@@ -40,6 +40,9 @@ msgstr "1,5-es sorköz"
 msgid "1/4 Em Space"
 msgstr "1/4 kvirtus szóköz"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "1×2-es üres mátrix"
 
@@ -1559,8 +1562,17 @@ msgstr "Átalakítások"
 msgid "Convert between built-up and linear form"
 msgstr "Váltás a kétdimenziós és a lineáris alak között"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Jegyzetek átalakítása"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Szöveg átalakítása táblázattá"
@@ -1889,6 +1901,9 @@ msgstr "Törlés az egyenletben a kurzor körül"
 msgid "Delete Back in Equation"
 msgstr "Visszatörlés az egyenletben"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Könyvjelző törlése"
 
@@ -1912,6 +1927,9 @@ msgstr "Címke törlése"
 
 msgid "Delete Next Word"
 msgstr "Következő szó törlése"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Előző szó törlése"
@@ -2723,6 +2741,9 @@ msgstr "Első rekord"
 msgid "First row of data contains column headers"
 msgstr "Az adatok első sora oszlopfejléceket tartalmaz"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Rögzített hely az oldalon"
 
@@ -3389,6 +3410,9 @@ msgstr "Beszúrás fölé"
 
 msgid "Insert Below"
 msgstr "Beszúrás alá"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Felirat beszúrása"
@@ -5201,6 +5225,9 @@ msgstr "Bekezdéstérköz"
 msgid "Paragraph style"
 msgstr "Bekezdésstílus"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Bekezdés fel"
 
@@ -5230,6 +5257,9 @@ msgstr "Beillesztés (⌘V)"
 
 msgid "Paste All"
 msgstr "Összes beillesztése"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Beillesztés mint:"
@@ -5717,6 +5747,9 @@ msgstr "Törlöd az összes egyéni billentyűparancsot, és visszaállítod a b
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Törlöd az összes egyéni lapot és csoportot, és újra megjelenítesz minden lapot?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Mező eltávolítása"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Link eltávolítása"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Pont (XY)"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
 
@@ -6277,6 +6319,9 @@ msgstr "Mondat"
 
 msgid "Sentence case."
 msgstr "Mondatkezdő nagybetű."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Szöveg elválasztása"
@@ -6886,6 +6931,9 @@ msgstr "Egyenes nyilas összekötő"
 
 msgid "Straight Connector"
 msgstr "Egyenes összekötő"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Vonás: {n}/{total}"

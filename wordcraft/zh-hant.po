@@ -40,6 +40,9 @@ msgstr "1.5 倍行距"
 msgid "1/4 Em Space"
 msgstr "1/4 全形空格"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -1559,8 +1562,17 @@ msgstr "轉換"
 msgid "Convert between built-up and linear form"
 msgstr ""
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "轉換附註"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "文字轉換為表格"
@@ -1889,6 +1901,9 @@ msgstr "在方程式中刪除游標周圍內容"
 msgid "Delete Back in Equation"
 msgstr "在方程式中向前刪除"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "刪除書籤"
 
@@ -1912,6 +1927,9 @@ msgstr "刪除標籤"
 
 msgid "Delete Next Word"
 msgstr "刪除下一個單字"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "刪除上一個單字"
@@ -2723,6 +2741,9 @@ msgstr "第一筆記錄"
 msgid "First row of data contains column headers"
 msgstr "資料第一列包含欄標題"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "固定於頁面上的位置"
 
@@ -3389,6 +3410,9 @@ msgstr "插入上方列"
 
 msgid "Insert Below"
 msgstr "插入下方列"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "插入標號"
@@ -5201,6 +5225,9 @@ msgstr "段落間距"
 msgid "Paragraph style"
 msgstr "段落樣式"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "上移一段"
 
@@ -5230,6 +5257,9 @@ msgstr "貼上 (⌘V)"
 
 msgid "Paste All"
 msgstr "全部貼上"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "貼上為："
@@ -5717,6 +5747,9 @@ msgstr "要移除所有自訂快速鍵並還原內建按鍵嗎？"
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "移除所有自訂索引標籤和群組，並重新顯示所有索引標籤？"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "移除欄位"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "移除超連結"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "散佈圖"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "上下標"
 
@@ -6277,6 +6319,9 @@ msgstr "句"
 
 msgid "Sentence case."
 msgstr "句首字母大寫。"
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "分隔文字於"
@@ -6886,6 +6931,9 @@ msgstr "直線箭頭接點"
 
 msgid "Straight Connector"
 msgstr "直線接點"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "第 {n} 筆，共 {total} 筆"

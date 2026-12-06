@@ -40,6 +40,9 @@ msgstr "تباعد أسطر 1.5"
 msgid "1/4 Em Space"
 msgstr "مسافة ربع Em"
 
+msgid "100%"
+msgstr "100%"
+
 msgid "1×2 Empty Matrix"
 msgstr "مصفوفة فارغة 1×2"
 
@@ -563,7 +566,7 @@ msgid "Armenian"
 msgstr "الأرمنية"
 
 msgid "Arrange All"
-msgstr ""
+msgstr "ترتيب الكل"
 
 msgid "Arrange\nAll"
 msgstr "ترتيب\nالكل"
@@ -995,7 +998,7 @@ msgid "Canada"
 msgstr "كندا"
 
 msgid "Canvas Member"
-msgstr "عضو اللوحة"
+msgstr "عنصر اللوحة"
 
 msgid "Capitalize Each Word"
 msgstr "تكبير أول حرف من كل كلمة"
@@ -1559,8 +1562,17 @@ msgstr "التحويلات"
 msgid "Convert between built-up and linear form"
 msgstr "التحويل بين الصيغة المبنية والصيغة الخطية"
 
+msgid "Convert Indents to Spaces"
+msgstr "تحويل المسافات البادئة إلى مسافات"
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr "تحويل فواصل الأسطر إلى فقرات"
+
 msgid "Convert Notes"
 msgstr "تحويل الحواشي"
+
+msgid "Convert Spaces to Indentation"
+msgstr "تحويل المسافات إلى مسافات بادئة"
 
 msgid "Convert Text to Table"
 msgstr "تحويل النص إلى جدول"
@@ -1889,6 +1901,9 @@ msgstr "حذف حول مؤشر الكتابة في المعادلة"
 msgid "Delete Back in Equation"
 msgstr "حذف للخلف في المعادلة"
 
+msgid "Delete Blank Paragraphs"
+msgstr "حذف الفقرات الفارغة"
+
 msgid "Delete Bookmark"
 msgstr "حذف الإشارة المرجعية"
 
@@ -1912,6 +1927,9 @@ msgstr "حذف الملصق"
 
 msgid "Delete Next Word"
 msgstr "حذف الكلمة التالية"
+
+msgid "Delete Previous Sentence"
+msgstr "حذف الجملة السابقة"
 
 msgid "Delete Previous Word"
 msgstr "حذف الكلمة السابقة"
@@ -2373,7 +2391,7 @@ msgid "Emphasis"
 msgstr "توكيد"
 
 msgid "Emphasis Mark"
-msgstr ""
+msgstr "علامة التوكيد"
 
 msgid "Empty Matrices"
 msgstr "المصفوفات الفارغة"
@@ -2722,6 +2740,9 @@ msgstr "السجل الأول"
 
 msgid "First row of data contains column headers"
 msgstr "الصف الأول من البيانات يحتوي على رؤوس الأعمدة"
+
+msgid "Fit One Page"
+msgstr "احتواء في صفحة واحدة"
 
 msgid "Fix Position on Page"
 msgstr "تثبيت الموضع في الصفحة"
@@ -3390,6 +3411,9 @@ msgstr "إدراج أعلى"
 msgid "Insert Below"
 msgstr "إدراج أسفل"
 
+msgid "Insert Blank Paragraphs Between"
+msgstr "إدراج فقرات فارغة بين الفقرات"
+
 msgid "Insert Caption"
 msgstr "إدراج تسمية توضيحية"
 
@@ -3673,7 +3697,7 @@ msgid "Italy"
 msgstr "إيطاليا"
 
 msgid "Item Color"
-msgstr ""
+msgstr "لون العنصر"
 
 msgid "Its dictionary couldn't be read: {reason}"
 msgstr "تعذّرت قراءة قاموسها: {reason}"
@@ -4313,7 +4337,7 @@ msgid "Mirrored"
 msgstr "معكوس"
 
 msgid "Missing Fonts"
-msgstr ""
+msgstr "الخطوط المفقودة"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. حقوق النشر (c) 2026 فريق ArtCraft والمساهمون في WordCraft."
@@ -5201,6 +5225,9 @@ msgstr "تباعد الفقرات"
 msgid "Paragraph style"
 msgstr "نمط فقرة"
 
+msgid "Paragraph Tools"
+msgstr "أدوات الفقرة"
+
 msgid "Paragraph Up"
 msgstr "فقرة للأعلى"
 
@@ -5230,6 +5257,9 @@ msgstr "لصق (⌘V)"
 
 msgid "Paste All"
 msgstr "لصق الكل"
+
+msgid "Paste as Nested Table"
+msgstr "لصق كجدول متداخل"
 
 msgid "Paste as:"
 msgstr "لصق كـ:"
@@ -5717,6 +5747,9 @@ msgstr "هل تريد إزالة كل الاختصارات المخصصة واس
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "هل تريد إزالة كل علامات التبويب والمجموعات المخصصة وإظهار كل علامات التبويب مجددًا؟"
 
+msgid "Remove Extra Spaces"
+msgstr "إزالة المسافات الزائدة"
+
 msgid "Remove field"
 msgstr "إزالة الحقل"
 
@@ -5737,6 +5770,12 @@ msgstr "إزالة الارتباط التشعبي"
 
 msgid "Remove Language Pack"
 msgstr "إزالة حزمة لغة"
+
+msgid "Remove Leading Spaces"
+msgstr "إزالة المسافات في بداية السطر"
+
+msgid "Remove Line Breaks"
+msgstr "إزالة فواصل الأسطر"
 
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "إزالة اسمي من التعليقات والتغييرات وخصائص الملف عند الحفظ"
@@ -6071,6 +6110,9 @@ msgstr "تحجيم إلى حجم الورق"
 msgid "Scatter"
 msgstr "مبعثر"
 
+msgid "Screen Paper Color"
+msgstr "لون الورق على الشاشة"
+
 msgid "Script"
 msgstr "الخط الكتابي"
 
@@ -6189,7 +6231,7 @@ msgid "select a text box linked to another first"
 msgstr "حدد مربع نص مرتبطًا بآخر أولًا"
 
 msgid "Select Canvas Member"
-msgstr ""
+msgstr "تحديد عنصر من اللوحة"
 
 msgid "Select Cell"
 msgstr "تحديد الخلية"
@@ -6277,6 +6319,9 @@ msgstr "جملة"
 
 msgid "Sentence case."
 msgstr "حالة الجملة."
+
+msgid "Separate Paragraphs"
+msgstr "فصل الفقرات"
 
 msgid "Separate text at"
 msgstr "فصل النص عند"
@@ -6887,6 +6932,9 @@ msgstr "موصل سهم مستقيم"
 msgid "Straight Connector"
 msgstr "موصل مستقيم"
 
+msgid "Strict Export Report"
+msgstr "تقرير التصدير بالوضع الصارم"
+
 msgid "Stroke {n} of {total}"
 msgstr "الضربة {n} من {total}"
 
@@ -7032,7 +7080,7 @@ msgid "Switzerland"
 msgstr "سويسرا"
 
 msgid "Synchronous Scrolling"
-msgstr ""
+msgstr "تمرير متزامن"
 
 msgid "Synonyms"
 msgstr "المرادفات"
@@ -7867,7 +7915,7 @@ msgid "View Gridlines"
 msgstr "عرض خطوط الشبكة"
 
 msgid "View Side by Side"
-msgstr ""
+msgstr "عرض جنبًا إلى جنب"
 
 msgid "View State"
 msgstr "حالة العرض"

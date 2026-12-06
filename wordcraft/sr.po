@@ -40,6 +40,9 @@ msgstr "Проређеност 1,5"
 msgid "1/4 Em Space"
 msgstr "Размак од 1/4 em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -1559,8 +1562,17 @@ msgstr "Конверзије"
 msgid "Convert between built-up and linear form"
 msgstr ""
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Претвори напомене"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Претвори текст у табелу"
@@ -1889,6 +1901,9 @@ msgstr "Обриши око курсора у формули"
 msgid "Delete Back in Equation"
 msgstr "Обриши уназад у формули"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Обриши обележивач"
 
@@ -1912,6 +1927,9 @@ msgstr "Обриши ознаку"
 
 msgid "Delete Next Word"
 msgstr "Обриши следећу реч"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Обриши претходну реч"
@@ -2723,6 +2741,9 @@ msgstr "Први запис"
 msgid "First row of data contains column headers"
 msgstr "Први ред података садржи заглавља колона"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Фиксирај положај на страници"
 
@@ -3389,6 +3410,9 @@ msgstr "Уметни изнад"
 
 msgid "Insert Below"
 msgstr "Уметни испод"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Уметни натпис"
@@ -5201,6 +5225,9 @@ msgstr "Размак пасуса"
 msgid "Paragraph style"
 msgstr "Стил пасуса"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Пасус нагоре"
 
@@ -5230,6 +5257,9 @@ msgstr "Налепи (⌘V)"
 
 msgid "Paste All"
 msgstr "Налепи све"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Налепи као:"
@@ -5717,6 +5747,9 @@ msgstr "Уклонити све прилагођене пречице и вра�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Уклонити све прилагођене картице и групе и поново приказати све картице?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Уклони поље"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Уклони хипервезу"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Распршени"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Индекс"
 
@@ -6277,6 +6319,9 @@ msgstr "Реченица"
 
 msgid "Sentence case."
 msgstr "Велико слово на почетку реченице."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Раздвоји текст на"
@@ -6886,6 +6931,9 @@ msgstr "Прави конектор са стрелицом"
 
 msgid "Straight Connector"
 msgstr "Прави конектор"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Потез {n} од {total}"

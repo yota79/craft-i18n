@@ -40,6 +40,9 @@ msgstr "Riadkovanie 1,5"
 msgid "1/4 Em Space"
 msgstr "Štvrtinová medzera em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Prázdna matica 1 × 2"
 
@@ -1559,8 +1562,17 @@ msgstr "Prevody"
 msgid "Convert between built-up and linear form"
 msgstr "Previesť medzi zloženým a lineárnym tvarom"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Previesť poznámky"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Previesť text na tabuľku"
@@ -1889,6 +1901,9 @@ msgstr ""
 msgid "Delete Back in Equation"
 msgstr "Vymazať dozadu v rovnici"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Odstrániť záložku"
 
@@ -1912,6 +1927,9 @@ msgstr "Odstrániť štítok"
 
 msgid "Delete Next Word"
 msgstr "Odstrániť nasledujúce slovo"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Odstrániť predchádzajúce slovo"
@@ -2723,6 +2741,9 @@ msgstr "Prvý záznam"
 msgid "First row of data contains column headers"
 msgstr "Prvý riadok údajov obsahuje hlavičky stĺpcov"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Ukotviť pozíciu na strane"
 
@@ -3389,6 +3410,9 @@ msgstr "Vložiť nad"
 
 msgid "Insert Below"
 msgstr "Vložiť pod"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Vložiť titulok"
@@ -5201,6 +5225,9 @@ msgstr "Medzery medzi odsekmi"
 msgid "Paragraph style"
 msgstr "Štýl odseku"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Odsek nahor"
 
@@ -5230,6 +5257,9 @@ msgstr "Prilepiť (⌘V)"
 
 msgid "Paste All"
 msgstr "Prilepiť všetko"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Prilepiť ako:"
@@ -5717,6 +5747,9 @@ msgstr "Odstrániť všetky vlastné skratky a obnoviť vstavané klávesové sk
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Odstrániť všetky vlastné karty a skupiny a znova zobraziť všetky karty?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Odstrániť pole"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Odstrániť hypertextové prepojenie"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "Prispôsobiť veľkosti papiera"
 msgid "Scatter"
 msgstr "Bodový graf"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
 
@@ -6277,6 +6319,9 @@ msgstr "Veta"
 
 msgid "Sentence case."
 msgstr "Prvé písmeno veľké."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Oddeliť text podľa"
@@ -6886,6 +6931,9 @@ msgstr "Spojnica s priamou šípkou"
 
 msgid "Straight Connector"
 msgstr "Priama spojnica"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Ťah {n} z {total}"

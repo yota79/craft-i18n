@@ -40,6 +40,9 @@ msgstr "Междуредие 1,5"
 msgid "1/4 Em Space"
 msgstr "1/4 Em интервал"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Празна матрица 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Преобразувания"
 msgid "Convert between built-up and linear form"
 msgstr "Превключване между професионален и линеен формат"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Преобразуване на бележки"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Преобразуване на текст в таблица"
@@ -1889,6 +1901,9 @@ msgstr "Изтриване около курсора в уравнението"
 msgid "Delete Back in Equation"
 msgstr "Изтриване назад в уравнението"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Изтриване на отметка"
 
@@ -1912,6 +1927,9 @@ msgstr "Изтриване на етикет"
 
 msgid "Delete Next Word"
 msgstr "Изтриване на следващата дума"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Изтриване на предишната дума"
@@ -2723,6 +2741,9 @@ msgstr "Първи запис"
 msgid "First row of data contains column headers"
 msgstr "Първият ред с данни съдържа заглавия на колони"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Фиксирана позиция на страницата"
 
@@ -3389,6 +3410,9 @@ msgstr "Вмъкване отгоре"
 
 msgid "Insert Below"
 msgstr "Вмъкване отдолу"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Вмъкване на надпис"
@@ -5201,6 +5225,9 @@ msgstr "Разстояние между абзаците"
 msgid "Paragraph style"
 msgstr "Стил на абзац"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Абзац нагоре"
 
@@ -5230,6 +5257,9 @@ msgstr "Поставяне (⌘V)"
 
 msgid "Paste All"
 msgstr "Поставяне на всичко"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Поставяне като:"
@@ -5717,6 +5747,9 @@ msgstr "Да се премахнат ли всички потребителск�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Да се премахнат ли всички потребителски раздели и групи и да се покажат отново всички раздели?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Премахване на поле"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Премахване на хипервръзката"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Точкова"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Индекс"
 
@@ -6277,6 +6319,9 @@ msgstr "Изречение"
 
 msgid "Sentence case."
 msgstr "Като в изречение."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Разделяне на текста при"
@@ -6886,6 +6931,9 @@ msgstr "Прав съединител със стрелка"
 
 msgid "Straight Connector"
 msgstr "Прав съединител"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Щрих {n} от {total}"

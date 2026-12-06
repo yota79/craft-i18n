@@ -40,6 +40,9 @@ msgstr "Razmak redaka 1,5"
 msgid "1/4 Em Space"
 msgstr "Razmak od 1/4 em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Prazna matrica 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Pretvorbe"
 msgid "Convert between built-up and linear form"
 msgstr "Pretvori između složenog i linearnog oblika"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Pretvori bilješke"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Pretvori tekst u tablicu"
@@ -1889,6 +1901,9 @@ msgstr "Izbriši oko kursora u jednadžbi"
 msgid "Delete Back in Equation"
 msgstr "Izbriši unatrag u jednadžbi"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Izbriši knjižnu oznaku"
 
@@ -1912,6 +1927,9 @@ msgstr "Izbriši oznaku"
 
 msgid "Delete Next Word"
 msgstr "Izbriši sljedeću riječ"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Izbriši prethodnu riječ"
@@ -2723,6 +2741,9 @@ msgstr "Prvi zapis"
 msgid "First row of data contains column headers"
 msgstr "Prvi redak podataka sadrži zaglavlja stupaca"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Učvrsti položaj na stranici"
 
@@ -3389,6 +3410,9 @@ msgstr "Umetni iznad"
 
 msgid "Insert Below"
 msgstr "Umetni ispod"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Umetni natpis"
@@ -5201,6 +5225,9 @@ msgstr "Razmak odlomaka"
 msgid "Paragraph style"
 msgstr "Stil odlomka"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Odlomak gore"
 
@@ -5230,6 +5257,9 @@ msgstr "Zalijepi (⌘V)"
 
 msgid "Paste All"
 msgstr "Zalijepi sve"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Zalijepi kao:"
@@ -5717,6 +5747,9 @@ msgstr "Želite li ukloniti sve prilagođene prečace i vratiti ugrađene tipke?
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Želite li ukloniti sve prilagođene kartice i grupe te ponovno prikazati sve kartice?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Ukloni polje"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Ukloni poveznicu"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Raspršeni"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeksi"
 
@@ -6277,6 +6319,9 @@ msgstr "Rečenica"
 
 msgid "Sentence case."
 msgstr "Veliko početno slovo rečenice."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Odvoji tekst na"
@@ -6886,6 +6931,9 @@ msgstr "Ravni strelasti konektor"
 
 msgid "Straight Connector"
 msgstr "Ravni konektor"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Potez {n} od {total}"

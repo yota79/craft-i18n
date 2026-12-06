@@ -40,6 +40,9 @@ msgstr "Interlinea 1,5"
 msgid "1/4 Em Space"
 msgstr "Spazio 1/4 em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matrice vuota 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Conversioni"
 msgid "Convert between built-up and linear form"
 msgstr "Converti tra formato professionale e lineare"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Converti note"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Converti testo in tabella"
@@ -1889,6 +1901,9 @@ msgstr "Elimina intorno al cursore nell'equazione"
 msgid "Delete Back in Equation"
 msgstr "Elimina indietro nell'equazione"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Elimina segnalibro"
 
@@ -1912,6 +1927,9 @@ msgstr "Elimina etichetta"
 
 msgid "Delete Next Word"
 msgstr "Elimina parola successiva"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Elimina parola precedente"
@@ -2723,6 +2741,9 @@ msgstr "Primo record"
 msgid "First row of data contains column headers"
 msgstr "La prima riga di dati contiene le intestazioni di colonna"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Blocca posizione nella pagina"
 
@@ -3389,6 +3410,9 @@ msgstr "Inserisci sopra"
 
 msgid "Insert Below"
 msgstr "Inserisci sotto"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Inserisci didascalia"
@@ -5201,6 +5225,9 @@ msgstr "Spaziatura paragrafo"
 msgid "Paragraph style"
 msgstr "Stile paragrafo"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Paragrafo su"
 
@@ -5230,6 +5257,9 @@ msgstr "Incolla (⌘V)"
 
 msgid "Paste All"
 msgstr "Incolla tutto"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Incolla come:"
@@ -5717,6 +5747,9 @@ msgstr "Rimuovere tutte le scelte rapide personalizzate e ripristinare i tasti p
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Rimuovere tutte le schede e i gruppi personalizzati e mostrare di nuovo tutte le schede?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Rimuovi campo"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Rimuovi collegamento"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "Adatta al formato carta"
 msgid "Scatter"
 msgstr "Dispersione"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Indice"
 
@@ -6277,6 +6319,9 @@ msgstr "Frase"
 
 msgid "Sentence case."
 msgstr "Iniziale maiuscola."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Separa il testo in corrispondenza di"
@@ -6886,6 +6931,9 @@ msgstr "Connettore diritto con freccia"
 
 msgid "Straight Connector"
 msgstr "Connettore diritto"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Tratto {n} di {total}"

@@ -40,6 +40,9 @@ msgstr "Interlinia 1,5"
 msgid "1/4 Em Space"
 msgstr "Spacja 1/4 firetu"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Pusta macierz 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Konwersje"
 msgid "Convert between built-up and linear form"
 msgstr "Konwertuj między postacią profesjonalną a liniową"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Konwertuj przypisy"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Konwertuj tekst na tabelę"
@@ -1889,6 +1901,9 @@ msgstr "Usuń wokół kursora w równaniu"
 msgid "Delete Back in Equation"
 msgstr "Usuń wstecz w równaniu"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Usuń zakładkę"
 
@@ -1912,6 +1927,9 @@ msgstr "Usuń etykietę"
 
 msgid "Delete Next Word"
 msgstr "Usuń następne słowo"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Usuń poprzednie słowo"
@@ -2723,6 +2741,9 @@ msgstr "Pierwszy rekord"
 msgid "First row of data contains column headers"
 msgstr "Pierwszy wiersz danych zawiera nagłówki kolumn"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Ustal położenie na stronie"
 
@@ -3389,6 +3410,9 @@ msgstr "Wstaw powyżej"
 
 msgid "Insert Below"
 msgstr "Wstaw poniżej"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Wstaw podpis"
@@ -5201,6 +5225,9 @@ msgstr "Odstępy między akapitami"
 msgid "Paragraph style"
 msgstr "Styl akapitowy"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Akapit w górę"
 
@@ -5230,6 +5257,9 @@ msgstr "Wklej (⌘V)"
 
 msgid "Paste All"
 msgstr "Wklej wszystko"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Wklej jako:"
@@ -5717,6 +5747,9 @@ msgstr "Usunąć wszystkie niestandardowe skróty i przywrócić wbudowane klawi
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Usunąć wszystkie niestandardowe karty i grupy oraz ponownie pokazać wszystkie karty?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Usuń pole"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Usuń hiperłącze"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "Skaluj do rozmiaru papieru"
 msgid "Scatter"
 msgstr "Punktowy"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeks"
 
@@ -6277,6 +6319,9 @@ msgstr "Zdanie"
 
 msgid "Sentence case."
 msgstr "Jak w zdaniu."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Oddziel tekst przy"
@@ -6886,6 +6931,9 @@ msgstr "Łącznik prosty ze strzałką"
 
 msgid "Straight Connector"
 msgstr "Łącznik prosty"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Pociągnięcie {n} z {total}"

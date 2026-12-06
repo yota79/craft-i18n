@@ -40,6 +40,9 @@ msgstr "Regelafstand 1,5"
 msgid "1/4 Em Space"
 msgstr "1/4 emspatie"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Lege matrix 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Conversies"
 msgid "Convert between built-up and linear form"
 msgstr "Schakelen tussen professioneel en lineair"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Notities converteren"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Tekst naar tabel converteren"
@@ -1889,6 +1901,9 @@ msgstr "Rond de invoegcursor in de vergelijking verwijderen"
 msgid "Delete Back in Equation"
 msgstr "Terug verwijderen in vergelijking"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Bladwijzer verwijderen"
 
@@ -1912,6 +1927,9 @@ msgstr "Label verwijderen"
 
 msgid "Delete Next Word"
 msgstr "Volgend woord verwijderen"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Vorig woord verwijderen"
@@ -2723,6 +2741,9 @@ msgstr "Eerste record"
 msgid "First row of data contains column headers"
 msgstr "Eerste gegevensrij bevat kolomkoppen"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Positie op pagina vastzetten"
 
@@ -3389,6 +3410,9 @@ msgstr "Boven invoegen"
 
 msgid "Insert Below"
 msgstr "Onder invoegen"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Bijschrift invoegen"
@@ -5201,6 +5225,9 @@ msgstr "Alineaafstand"
 msgid "Paragraph style"
 msgstr "Alineastijl"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Alinea omhoog"
 
@@ -5230,6 +5257,9 @@ msgstr "Plakken (⌘V)"
 
 msgid "Paste All"
 msgstr "Alles plakken"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Plakken als:"
@@ -5717,6 +5747,9 @@ msgstr "Alle eigen sneltoetsen verwijderen en de standaardtoetsen herstellen?"
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Alle eigen tabbladen en groepen verwijderen en alle tabbladen weer tonen?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Veld verwijderen"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Hyperlink verwijderen"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Spreiding"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
 
@@ -6277,6 +6319,9 @@ msgstr "Zin"
 
 msgid "Sentence case."
 msgstr "Zoals in een zin."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Tekst scheiden bij"
@@ -6886,6 +6931,9 @@ msgstr "Rechte verbindingslijn met pijl"
 
 msgid "Straight Connector"
 msgstr "Rechte verbindingslijn"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Streek {n} van {total}"

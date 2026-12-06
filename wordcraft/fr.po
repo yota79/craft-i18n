@@ -40,6 +40,9 @@ msgstr "Interligne 1,5"
 msgid "1/4 Em Space"
 msgstr "Espace quart de cadratin"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matrice vide 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Conversions"
 msgid "Convert between built-up and linear form"
 msgstr "Basculer entre forme développée et forme linéaire"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Convertir les notes"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Convertir le texte en tableau"
@@ -1889,6 +1901,9 @@ msgstr "Supprimer autour du point d’insertion dans l’équation"
 msgid "Delete Back in Equation"
 msgstr "Supprimer en arrière dans l’équation"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Supprimer le signet"
 
@@ -1912,6 +1927,9 @@ msgstr "Supprimer l’étiquette"
 
 msgid "Delete Next Word"
 msgstr "Supprimer le mot suivant"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Supprimer le mot précédent"
@@ -2723,6 +2741,9 @@ msgstr "Premier enregistrement"
 msgid "First row of data contains column headers"
 msgstr "La première ligne de données contient les en-têtes de colonnes"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fixer la position sur la page"
 
@@ -3389,6 +3410,9 @@ msgstr "Insérer au-dessus"
 
 msgid "Insert Below"
 msgstr "Insérer en dessous"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Insérer une légende"
@@ -5201,6 +5225,9 @@ msgstr "Espacement des paragraphes"
 msgid "Paragraph style"
 msgstr "Style de paragraphe"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Un paragraphe vers le haut"
 
@@ -5230,6 +5257,9 @@ msgstr "Coller (⌘V)"
 
 msgid "Paste All"
 msgstr "Coller tout"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Coller en tant que :"
@@ -5717,6 +5747,9 @@ msgstr "Supprimer tous les raccourcis personnalisés et rétablir les touches d�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Supprimer tous les onglets et groupes personnalisés et réafficher tous les onglets ?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Supprimer le champ"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Supprimer le lien hypertexte"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "Adapter au format du papier"
 msgid "Scatter"
 msgstr "Nuage de points"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Script"
 
@@ -6277,6 +6319,9 @@ msgstr "Phrase"
 
 msgid "Sentence case."
 msgstr "Comme une phrase."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Séparer le texte au niveau des"
@@ -6886,6 +6931,9 @@ msgstr "Connecteur droit avec flèche"
 
 msgid "Straight Connector"
 msgstr "Connecteur droit"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Trait {n} sur {total}"

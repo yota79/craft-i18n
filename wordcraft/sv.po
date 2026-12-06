@@ -40,6 +40,9 @@ msgstr "Radavstånd 1,5"
 msgid "1/4 Em Space"
 msgstr "Kvartsfyrkant"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Tom 1×2-matris"
 
@@ -1559,8 +1562,17 @@ msgstr "Konverteringar"
 msgid "Convert between built-up and linear form"
 msgstr "Konvertera mellan uppställd och linjär form"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Konvertera fot- och slutnoter"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Konvertera text till tabell"
@@ -1889,6 +1901,9 @@ msgstr "Ta bort runt markören i ekvationen"
 msgid "Delete Back in Equation"
 msgstr "Ta bort bakåt i ekvation"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Ta bort bokmärke"
 
@@ -1912,6 +1927,9 @@ msgstr "Ta bort etikett"
 
 msgid "Delete Next Word"
 msgstr "Ta bort nästa ord"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Ta bort föregående ord"
@@ -2723,6 +2741,9 @@ msgstr "Första post"
 msgid "First row of data contains column headers"
 msgstr "Första dataraden innehåller kolumnrubriker"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fast position på sidan"
 
@@ -3389,6 +3410,9 @@ msgstr "Infoga ovanför"
 
 msgid "Insert Below"
 msgstr "Infoga nedanför"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Infoga bildtext"
@@ -5201,6 +5225,9 @@ msgstr "Styckeavstånd"
 msgid "Paragraph style"
 msgstr "Styckestil"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Stycke uppåt"
 
@@ -5230,6 +5257,9 @@ msgstr "Klistra in (⌘V)"
 
 msgid "Paste All"
 msgstr "Klistra in alla"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Klistra in som:"
@@ -5717,6 +5747,9 @@ msgstr "Vill du ta bort alla egna kortkommandon och återställa de inbyggda?"
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Vill du ta bort alla egna flikar och grupper och visa alla flikar igen?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Ta bort fält"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Ta bort hyperlänk"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "Anpassa till pappersstorlek"
 msgid "Scatter"
 msgstr "Punktdiagram"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
 
@@ -6277,6 +6319,9 @@ msgstr "Mening"
 
 msgid "Sentence case."
 msgstr "Som i en mening."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Avgränsa text vid"
@@ -6886,6 +6931,9 @@ msgstr "Rak pilkoppling"
 
 msgid "Straight Connector"
 msgstr "Rak koppling"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Penndrag {n} av {total}"

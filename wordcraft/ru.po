@@ -40,6 +40,9 @@ msgstr "Полуторный интервал"
 msgid "1/4 Em Space"
 msgstr "Узкий пробел"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Пустая матрица 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Преобразования"
 msgid "Convert between built-up and linear form"
 msgstr "Переключить между профессиональным и линейным видом"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Преобразовать сноски"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Преобразовать текст в таблицу"
@@ -1889,6 +1901,9 @@ msgstr "Удалить вокруг курсора в уравнении"
 msgid "Delete Back in Equation"
 msgstr "Удалить назад в уравнении"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Удалить закладку"
 
@@ -1912,6 +1927,9 @@ msgstr "Удалить подпись"
 
 msgid "Delete Next Word"
 msgstr "Удалить следующее слово"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Удалить предыдущее слово"
@@ -2723,6 +2741,9 @@ msgstr "Первая запись"
 msgid "First row of data contains column headers"
 msgstr "Первая строка данных содержит заголовки столбцов"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Зафиксировать положение на странице"
 
@@ -3389,6 +3410,9 @@ msgstr "Вставить сверху"
 
 msgid "Insert Below"
 msgstr "Вставить снизу"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Вставить подпись"
@@ -5201,6 +5225,9 @@ msgstr "Интервал между абзацами"
 msgid "Paragraph style"
 msgstr "Стиль абзаца"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "На абзац вверх"
 
@@ -5230,6 +5257,9 @@ msgstr "Вставить (⌘V)"
 
 msgid "Paste All"
 msgstr "Вставить всё"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Вставить как:"
@@ -5717,6 +5747,9 @@ msgstr "Удалить все пользовательские сочетани�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Удалить все настраиваемые вкладки и группы и снова показать все вкладки?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Удалить поле"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Удалить гиперссылку"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Точечная"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Индекс"
 
@@ -6277,6 +6319,9 @@ msgstr "Предложение"
 
 msgid "Sentence case."
 msgstr "Как в предложениях."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Разделитель"
@@ -6886,6 +6931,9 @@ msgstr "Прямая соединительная линия со стрелко
 
 msgid "Straight Connector"
 msgstr "Прямая соединительная линия"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Штрих {n} из {total}"

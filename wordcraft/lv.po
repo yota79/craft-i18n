@@ -40,6 +40,9 @@ msgstr "1,5 rindstarpa"
 msgid "1/4 Em Space"
 msgstr "1/4 Em atstarpe"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "1×2 tukša matrica"
 
@@ -1559,8 +1562,17 @@ msgstr "Pārvēršanas"
 msgid "Convert between built-up and linear form"
 msgstr "Pārvērst starp izvērsto un lineāro formu"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Pārvērst piezīmes"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Pārvērst tekstu par tabulu"
@@ -1889,6 +1901,9 @@ msgstr "Dzēst ap kursoru vienādojumā"
 msgid "Delete Back in Equation"
 msgstr "Dzēst atpakaļ vienādojumā"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Dzēst grāmatzīmi"
 
@@ -1912,6 +1927,9 @@ msgstr "Dzēst etiķeti"
 
 msgid "Delete Next Word"
 msgstr "Dzēst nākamo vārdu"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Dzēst iepriekšējo vārdu"
@@ -2723,6 +2741,9 @@ msgstr "Pirmais ieraksts"
 msgid "First row of data contains column headers"
 msgstr "Datu pirmajā rindā ir kolonnu virsraksti"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fiksēt novietojumu lapā"
 
@@ -3389,6 +3410,9 @@ msgstr "Ievietot virs"
 
 msgid "Insert Below"
 msgstr "Ievietot zem"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Ievietot parakstu"
@@ -5201,6 +5225,9 @@ msgstr "Rindkopu atstatums"
 msgid "Paragraph style"
 msgstr "Rindkopas stils"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Rindkopa uz augšu"
 
@@ -5230,6 +5257,9 @@ msgstr "Ielīmēt (⌘V)"
 
 msgid "Paste All"
 msgstr "Ielīmēt visu"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Ielīmēt kā:"
@@ -5717,6 +5747,9 @@ msgstr "Vai noņemt visas pielāgotās saīsnes un atjaunot iebūvētos taustiņ
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Vai noņemt visas pielāgotās cilnes un grupas un atkal rādīt visas cilnes?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Noņemt lauku"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Noņemt hipersaiti"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "Mērogot atbilstoši papīra izmēram"
 msgid "Scatter"
 msgstr "Izkliedes diagramma"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Skripts"
 
@@ -6277,6 +6319,9 @@ msgstr "Teikums"
 
 msgid "Sentence case."
 msgstr "Kā teikumā."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Atdalīt tekstu pie"
@@ -6886,6 +6931,9 @@ msgstr "Taisns bultas savienotājs"
 
 msgid "Straight Connector"
 msgstr "Taisns savienotājs"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "{n}. vilciens no {total}"

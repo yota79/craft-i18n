@@ -40,6 +40,9 @@ msgstr "Spațiere între rânduri 1,5"
 msgid "1/4 Em Space"
 msgstr "Spațiu de 1/4 em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matrice goală 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Conversii"
 msgid "Convert between built-up and linear form"
 msgstr "Conversie între forma dezvoltată și cea liniară"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Conversie note"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Conversie text în tabel"
@@ -1889,6 +1901,9 @@ msgstr "Ștergere în jurul cursorului în ecuație"
 msgid "Delete Back in Equation"
 msgstr "Ștergere înapoi în ecuație"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Ștergere marcaj"
 
@@ -1912,6 +1927,9 @@ msgstr "Ștergere etichetă"
 
 msgid "Delete Next Word"
 msgstr "Ștergere cuvânt următor"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Ștergere cuvânt anterior"
@@ -2723,6 +2741,9 @@ msgstr "Prima înregistrare"
 msgid "First row of data contains column headers"
 msgstr "Primul rând de date conține anteturile coloanelor"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fixare poziție pe pagină"
 
@@ -3389,6 +3410,9 @@ msgstr "Inserare deasupra"
 
 msgid "Insert Below"
 msgstr "Inserare dedesubt"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Inserare legendă"
@@ -5201,6 +5225,9 @@ msgstr "Spațiere paragrafe"
 msgid "Paragraph style"
 msgstr "Stil de paragraf"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Paragraf în sus"
 
@@ -5230,6 +5257,9 @@ msgstr "Lipire (⌘V)"
 
 msgid "Paste All"
 msgstr "Lipire toate"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Lipiți ca:"
@@ -5717,6 +5747,9 @@ msgstr "Eliminați toate scurtăturile personalizate și restaurați tastele în
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Eliminați toate filele și grupurile personalizate și afișați din nou toate filele?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Eliminați câmpul"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Eliminare hyperlink"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Dispersie"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Script"
 
@@ -6277,6 +6319,9 @@ msgstr "Propoziție"
 
 msgid "Sentence case."
 msgstr "Majusculă la începutul propoziției."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Separă textul la"
@@ -6886,6 +6931,9 @@ msgstr "Conector săgeată drept"
 
 msgid "Straight Connector"
 msgstr "Conector drept"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Trasul {n} din {total}"

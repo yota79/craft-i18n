@@ -40,6 +40,9 @@ msgstr "სტრიქონთა დაშორება 1,5"
 msgid "1/4 Em Space"
 msgstr "მეოთხედი შორისი"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "ცარიელი მატრიცა 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "გარდაქმნები"
 msgid "Convert between built-up and linear form"
 msgstr "პროფესიულ და წრფივ ფორმებს შორის გარდაქმნა"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "სქოლიოების გარდაქმნა"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "ტექსტის ცხრილად გარდაქმნა"
@@ -1889,6 +1901,9 @@ msgstr "განტოლებაში კურსორის გარშ�
 msgid "Delete Back in Equation"
 msgstr "უკან წაშლა განტოლებაში"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "სანიშნის წაშლა"
 
@@ -1912,6 +1927,9 @@ msgstr "იარლიყის წაშლა"
 
 msgid "Delete Next Word"
 msgstr "შემდეგი სიტყვის წაშლა"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "წინა სიტყვის წაშლა"
@@ -2723,6 +2741,9 @@ msgstr "პირველი ჩანაწერი"
 msgid "First row of data contains column headers"
 msgstr "მონაცემების პირველი სტრიქონი სვეტების სათაურებს შეიცავს"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "პოზიციის გვერდზე დაფიქსირება"
 
@@ -3389,6 +3410,9 @@ msgstr "ზემოთ ჩასმა"
 
 msgid "Insert Below"
 msgstr "ქვემოთ ჩასმა"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "წარწერის ჩასმა"
@@ -5201,6 +5225,9 @@ msgstr "აბზაცთა ინტერვალი"
 msgid "Paragraph style"
 msgstr "აბზაცის სტილი"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "აბზაცით ზემოთ"
 
@@ -5230,6 +5257,9 @@ msgstr "ჩასმა (⌘V)"
 
 msgid "Paste All"
 msgstr "ყველას ჩასმა"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "ჩასმა როგორც:"
@@ -5717,6 +5747,9 @@ msgstr "წაიშალოს ყველა მორგებული კ
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "წაიშალოს ყველა მორგებული ჩანართი და ჯგუფი და ისევ გამოჩნდეს ყველა ჩანართი?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "ველის წაშლა"
 
@@ -5737,6 +5770,12 @@ msgstr "ბმულის მოხსნა"
 
 msgid "Remove Language Pack"
 msgstr "ენის პაკეტის წაშლა"
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
+msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "შენახვისას ჩემი სახელის წაშლა კომენტარებიდან, ცვლილებებიდან და ფაილის თვისებებიდან"
@@ -6071,6 +6110,9 @@ msgstr "ფურცლის ზომაზე მასშტაბირე�
 msgid "Scatter"
 msgstr "წერტილოვანი"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "სკრიპტი"
 
@@ -6277,6 +6319,9 @@ msgstr "წინადადება"
 
 msgid "Sentence case."
 msgstr "წინადადების რეგისტრი."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "ტექსტის გამყოფი"
@@ -6886,6 +6931,9 @@ msgstr "სწორი ისრიანი შემაერთებელ�
 
 msgid "Straight Connector"
 msgstr "სწორი შემაერთებელი"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "შტრიხი {n} / {total}"

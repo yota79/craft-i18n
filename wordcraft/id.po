@@ -40,6 +40,9 @@ msgstr "Spasi Baris 1,5"
 msgid "1/4 Em Space"
 msgstr "Spasi 1/4 Em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matriks Kosong 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Konversi"
 msgid "Convert between built-up and linear form"
 msgstr "Konversikan antara bentuk tersusun dan linear"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Konversikan Catatan"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Konversikan Teks ke Tabel"
@@ -1889,6 +1901,9 @@ msgstr ""
 msgid "Delete Back in Equation"
 msgstr "Hapus Mundur di Persamaan"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Hapus Penanda"
 
@@ -1912,6 +1927,9 @@ msgstr "Hapus Label"
 
 msgid "Delete Next Word"
 msgstr "Hapus Kata Berikutnya"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Hapus Kata Sebelumnya"
@@ -2723,6 +2741,9 @@ msgstr ""
 msgid "First row of data contains column headers"
 msgstr "Baris data pertama berisi header kolom"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Tetapkan Posisi di Halaman"
 
@@ -3389,6 +3410,9 @@ msgstr "Sisipkan di Atas"
 
 msgid "Insert Below"
 msgstr "Sisipkan di Bawah"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Sisipkan Keterangan"
@@ -5201,6 +5225,9 @@ msgstr "Spasi Paragraf"
 msgid "Paragraph style"
 msgstr "Gaya paragraf"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Paragraf ke Atas"
 
@@ -5230,6 +5257,9 @@ msgstr "Tempel (⌘V)"
 
 msgid "Paste All"
 msgstr "Tempel Semua"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Tempel sebagai:"
@@ -5717,6 +5747,9 @@ msgstr "Hapus semua pintasan kustom dan kembalikan tombol bawaan?"
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Hapus semua tab dan grup kustom lalu tampilkan lagi semua tab?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Hapus medan"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Hapus Tautan"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Sebar"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeks"
 
@@ -6277,6 +6319,9 @@ msgstr "Kalimat"
 
 msgid "Sentence case."
 msgstr "Huruf besar di awal kalimat."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Pisahkan teks di"
@@ -6886,6 +6931,9 @@ msgstr "Konektor Panah Lurus"
 
 msgid "Straight Connector"
 msgstr "Konektor Lurus"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Goresan {n} dari {total}"

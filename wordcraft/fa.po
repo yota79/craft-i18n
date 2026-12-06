@@ -40,6 +40,9 @@ msgstr "فاصلهٔ خط ۱٫۵"
 msgid "1/4 Em Space"
 msgstr "فاصلهٔ یک‌چهارم Em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "ماتریس خالی ۱×۲"
 
@@ -1559,8 +1562,17 @@ msgstr "تبدیل‌ها"
 msgid "Convert between built-up and linear form"
 msgstr "تبدیل میان شکل ساخته‌شده و خطی"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "تبدیل یادداشت‌ها"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "تبدیل متن به جدول"
@@ -1889,6 +1901,9 @@ msgstr "حذف پیرامون نشانگر در معادله"
 msgid "Delete Back in Equation"
 msgstr "حذف به عقب در معادله"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "حذف نشانک"
 
@@ -1912,6 +1927,9 @@ msgstr "حذف برچسب"
 
 msgid "Delete Next Word"
 msgstr "حذف واژهٔ بعدی"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "حذف واژهٔ پیشین"
@@ -2723,6 +2741,9 @@ msgstr "رکورد اول"
 msgid "First row of data contains column headers"
 msgstr "سطر اول داده شامل سرسطرهای ستون است"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "تثبیت موقعیت روی صفحه"
 
@@ -3389,6 +3410,9 @@ msgstr "درج در بالا"
 
 msgid "Insert Below"
 msgstr "درج در پایین"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "درج عنوان"
@@ -5201,6 +5225,9 @@ msgstr "فاصله‌گذاری پاراگراف"
 msgid "Paragraph style"
 msgstr "سبک پاراگراف"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "پاراگراف بالا"
 
@@ -5230,6 +5257,9 @@ msgstr "چسباندن (⌘V)"
 
 msgid "Paste All"
 msgstr "چسباندن همه"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "چسباندن به‌عنوان:"
@@ -5717,6 +5747,9 @@ msgstr "همهٔ میان‌برهای سفارشی حذف و کلیدهای ت�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "همهٔ زبانه‌ها و گروه‌های سفارشی حذف و همهٔ زبانه‌ها دوباره نمایش داده شوند؟"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "حذف فیلد"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "حذف پیوند"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "مقیاس به اندازهٔ کاغذ"
 msgid "Scatter"
 msgstr "پراکندگی"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "خط"
 
@@ -6277,6 +6319,9 @@ msgstr "جمله"
 
 msgid "Sentence case."
 msgstr "حالت جمله."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "جداکردن متن در"
@@ -6886,6 +6931,9 @@ msgstr "رابط فلش‌دار راست"
 
 msgid "Straight Connector"
 msgstr "رابط راست"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "ضربهٔ {n} از {total}"

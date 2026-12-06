@@ -205,6 +205,9 @@ msgstr "Poga"
 msgid "A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0."
 msgstr "Tīrtelpas metodē izstrādāta atvērtā koda PDF lietojumprogramma, kas rakstīta Rust valodā. MIT OR Apache-2.0."
 
+msgid "A CMap maps a character code to a CID above 65535"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr "Krāsains attēls ir attēlots ar {} ppi"
 
@@ -268,17 +271,47 @@ msgstr "Veidlapas XObject atsaucas uz cita faila lapu (atsauces XObject)"
 msgid "A form XObject with marked content (MCIDs) is drawn {n} times"
 msgstr "Veidlapas XObject ar marķētu saturu (MCID) ir attēlots {n} reizes"
 
+msgid "A graphics state has a halftone phase (HTP)"
+msgstr ""
+
+msgid "A graphics state has a rendering intent that isn't a name"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR)"
+msgstr ""
+
+msgid "A graphics state has a transfer function (TR2) other than Default"
+msgstr ""
+
+msgid "A graphics state has the rendering intent {}, which isn't a standard one"
+msgstr ""
+
 msgid "A graphics state sets an opacity below 1"
 msgstr "Grafikas stāvoklis iestata necaurredzamību, kas mazāka par 1"
 
 msgid "A graphics state uses a soft mask"
 msgstr "Grafikas stāvoklis izmanto mīksto masku"
 
+msgid "A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define"
+msgstr ""
+
 msgid "A graphics state uses the {} blend mode"
 msgstr "Grafikas stāvoklis izmanto sajaukšanas režīmu {}"
 
 msgid "A gray image is drawn at {} ppi"
 msgstr "Pelēktoņu attēls ir attēlots ar {} ppi"
+
+msgid "A halftone has a HalftoneName"
+msgstr ""
+
+msgid "A halftone has a transfer function, which only a non-primary colorant's halftone may have"
+msgstr ""
+
+msgid "A halftone has type {}: only types 1 and 5 are allowed"
+msgstr ""
+
+msgid "A halftone's HalftoneType is missing or isn't an integer"
+msgstr ""
 
 msgid "a header cell with no Scope, in a table that doesn't use Headers"
 msgstr "galvenes šūna bez Scope tabulā, kas neizmanto Headers"
@@ -306,6 +339,9 @@ msgstr "Logotips vai nosaukums pa kreisi no cilnēm, kur to rādītu virsraksta 
 
 msgid "A mesh shading's colours change too sharply between its corners to convert to CMYK exactly"
 msgstr "Tīkla ēnojuma krāsas starp tā stūriem mainās pārāk strauji, lai tās precīzi pārvērstu CMYK krāsās"
+
+msgid "A name is longer than 127 bytes"
+msgstr ""
 
 msgid "A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document."
 msgstr "Lapu skaits aptur padevēju pēc tik daudz lapām. Atcelšana pārtrauc pārsūtīšanu pirms laika; jau saņemtās lapas paliek dokumentā."
@@ -340,8 +376,14 @@ msgstr "PNG vai SVG fails. Tas tiek nolasīts no šīs vietas ikreiz, kad PdfCra
 msgid "A PrinterMark annotation overlaps the TrimBox or ArtBox"
 msgstr "PrinterMark anotācija pārklājas ar TrimBox vai ArtBox"
 
+msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
+msgstr ""
+
 msgid "A script"
 msgstr "Skripts"
+
+msgid "A script edited here can be at most 256 KiB long; that change wasn't made."
+msgstr ""
 
 msgid "a second {} in its table"
 msgstr "otrs {} tās tabulā"
@@ -381,6 +423,9 @@ msgstr "Straume izmanto JBIG2 saspiešanu"
 
 msgid "A stream uses LZW compression"
 msgstr "Straume izmanto LZW saspiešanu"
+
+msgid "A string is longer than 32767 bytes"
+msgstr ""
 
 msgid "A summary describes the table's purpose and layout. Add a Summary attribute to each table."
 msgstr "Kopsavilkums apraksta tabulas nolūku un izkārtojumu. Pievienojiet katrai tabulai atribūtu Summary."
@@ -435,6 +480,9 @@ msgstr "Pieņemt"
 
 msgid "Accept entire page"
 msgstr "Pieņemt visu lapu"
+
+msgid "Accept or reject the OCR review of the other document before running OCR here"
+msgstr ""
 
 msgid "Accepted"
 msgstr "Pieņemts"
@@ -498,6 +546,9 @@ msgstr "Faktiskais izmērs"
 
 msgid "Actual text"
 msgstr "Faktiskais teksts"
+
+msgid "Add 3D model"
+msgstr ""
 
 msgid "Add a bookmark for each file"
 msgstr "Pievienot grāmatzīmi katram failam"
@@ -1021,6 +1072,9 @@ msgstr "Indeksētas krāsu telpas tabula ir pārāk īsa, lai to pārvērstu"
 msgid "An inline image uses {} colour"
 msgstr "Iekļautais attēls izmanto {} krāsu"
 
+msgid "An integer is outside the 32-bit range"
+msgstr ""
+
 msgid "An object has additional actions (/AA)"
 msgstr "Objektam ir papildu darbības (/AA)"
 
@@ -1534,6 +1588,9 @@ msgstr "Pogas stils:"
 msgid "Buttons with the same name and value are selected in unison"
 msgstr "Pogas ar vienādu nosaukumu un vērtību tiek atlasītas vienlaikus"
 
+msgid "by"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Pēc standarta ierīču formulām; profili netiek lietoti."
 
@@ -1572,6 +1629,9 @@ msgstr "Atcelt paraksta novietošanu"
 
 msgid "Cancel drawing"
 msgstr "Atcelt zīmēšanu"
+
+msgid "Cancel re-read"
+msgstr ""
 
 msgid "Cancel reverse sides"
 msgstr "Atcelt otrās puses"
@@ -1788,6 +1848,9 @@ msgstr "Pārbaudīt pieejamību"
 
 msgid "Check for accessibility…"
 msgstr "Pārbaudīt pieejamību…"
+
+msgid "Check for updates when PdfCraft starts"
+msgstr ""
 
 msgid "Check for updates…"
 msgstr "Pārbaudīt atjauninājumus…"
@@ -2218,6 +2281,9 @@ msgstr "Kolonnu platumi"
 
 msgid "Column {n}"
 msgstr "{n}. kolonna"
+
+msgid "Columns and rows must each be 1 to 99."
+msgstr ""
 
 msgid "Comb of"
 msgstr "Ķemme no"
@@ -2843,6 +2909,9 @@ msgstr "Izveidotājs"
 msgid "Credit Cards"
 msgstr "Kredītkartes"
 
+msgid "Creep:"
+msgstr ""
+
 msgid "CRL Signing"
 msgstr "CRL parakstīšana"
 
@@ -2888,6 +2957,9 @@ msgstr "Kursora koordinātas"
 
 msgid "Cursor coordinates"
 msgstr "Kursora koordinātas"
+
+msgid "Custom calculation script:"
+msgstr ""
 
 msgid "Custom Color"
 msgstr "Pielāgota krāsa"
@@ -3208,6 +3280,12 @@ msgstr "Noteikts 1 veidlapas lauks"
 msgid "Detected {n} form fields"
 msgstr "Noteikti {n} veidlapas lauki"
 
+msgid "Detecting paper…"
+msgstr ""
+
+msgid "Detecting…"
+msgstr ""
+
 msgid "Device colour is used, but there is no PDF/A output intent"
 msgstr "Izmantota ierīces krāsa, bet nav PDF/A izvades nolūka"
 
@@ -3285,6 +3363,12 @@ msgstr "Atmest iegultos lapu sīktēlus"
 
 msgid "Discard embedded print settings"
 msgstr "Atmest iegultos drukas iestatījumus"
+
+msgid "Discard embedded search index"
+msgstr ""
+
+msgid "Discard external cross-references"
+msgstr ""
 
 msgid "Discard hidden layer content"
 msgstr "Atmest paslēpto slāņu saturu"
@@ -3726,6 +3810,9 @@ msgstr "Rediģēt PDF"
 msgid "Edit Action"
 msgstr "Rediģēt darbību"
 
+msgid "Edit attachment description"
+msgstr ""
+
 msgid "Edit comment"
 msgstr "Rediģēt komentāru"
 
@@ -3734,6 +3821,9 @@ msgstr "Rediģēt saturu"
 
 msgid "Edit content"
 msgstr "Rediģēt saturu"
+
+msgid "Edit description"
+msgstr ""
 
 msgid "Edit document JavaScript"
 msgstr "Rediģēt dokumenta JavaScript"
@@ -3940,6 +4030,9 @@ msgstr "Kļūdas"
 msgctxt "key"
 msgid "Esc"
 msgstr "Esc"
+
+msgid "Esc leaves full screen"
+msgstr ""
 
 msgid "Estimated size: about {size}"
 msgstr "Paredzamais lielums: apmēram {size}"
@@ -4868,6 +4961,9 @@ msgstr "Skenētas priekšpuses: {n}. Apgrieziet kaudzi tā, lai pēdējā loksne
 msgid "Full area"
 msgstr "Viss laukums"
 
+msgid "Full screen fills the screen with one page at a time"
+msgstr ""
+
 msgid "Full screen mode"
 msgstr "Pilnekrāna režīms"
 
@@ -5208,6 +5304,9 @@ msgstr "Attēli un teksts (pārvērsti par PDF)"
 msgid "Images on dark pages"
 msgstr "Attēli tumšās lapās"
 
+msgid "Import bookmarks"
+msgstr ""
+
 msgid "Import Certificates"
 msgstr "Importēt sertifikātus"
 
@@ -5273,6 +5372,9 @@ msgstr "Atkāpe"
 
 msgid "Information"
 msgstr "Informācija"
+
+msgid "Inherit Zoom"
+msgstr ""
 
 msgid "Initial View"
 msgstr "Sākotnējais skats"
@@ -5918,6 +6020,9 @@ msgstr "Bloķēt tagad"
 msgid "Lock your signature into the page?"
 msgstr "Vai iestrādāt parakstu lapā?"
 
+msgid "locked field"
+msgstr ""
+
 msgid "Logical Reading Order"
 msgstr "Loģiskā lasīšanas secība"
 
@@ -6193,6 +6298,12 @@ msgstr "Datu failu apvienošanai nepieciešama datora lietotne"
 msgid "metadata"
 msgstr "metadati"
 
+msgid "Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}"
+msgstr ""
+
+msgid "Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}"
+msgstr ""
+
 msgid "Metres"
 msgstr "Metri"
 
@@ -6367,6 +6478,9 @@ msgstr "Pārvietot uz augšu"
 
 msgid "Moved page"
 msgstr "Pārvietota lapa"
+
+msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
+msgstr ""
 
 msgid "Moves only what must move"
 msgstr "Pārvieto tikai nepieciešamo"
@@ -6715,6 +6829,9 @@ msgstr "Nav instalētu spraudņu. Spraudnis ir viens .wasm fails; instalējiet t
 
 msgid "No preview"
 msgstr "Nav priekšskatījuma"
+
+msgid "No printers match."
+msgstr ""
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "Printeri netika atrasti. Pārbaudiet, vai printeris ir instalēts un drukas spolētājs darbojas, un pēc tam vēlreiz atveriet Drukāt."
@@ -7114,6 +7231,9 @@ msgstr "Mainās tikai lapas saturs: saites, komentāri, veidlapu lauki un grāma
 msgid "Only the recipients can open the document, each with the private key of their own certificate."
 msgstr "Dokumentu var atvērt tikai adresāti, katrs ar sava sertifikāta privāto atslēgu."
 
+msgid "Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links."
+msgstr ""
+
 msgid "Open a document first"
 msgstr "Vispirms atveriet dokumentu"
 
@@ -7216,6 +7336,9 @@ msgstr "atveriet, lai redzētu, ko tas ietvers"
 msgid "Open Units and guides"
 msgstr "Atvērt Vienības un palīglīnijas"
 
+msgid "Open web and email addresses written in the page text"
+msgstr ""
+
 msgid "Opened from a CAdES signature envelope — read-only."
 msgstr "Atvērts no CAdES paraksta aploksnes — tikai lasīšanai."
 
@@ -7281,6 +7404,12 @@ msgstr "Optimizē… apvieno identiskus objektus"
 
 msgid "Optimizing… merging image fragments"
 msgstr "Optimizē… apvieno attēlu fragmentus"
+
+msgid "Optimizing… reading page {d} of {t}"
+msgstr ""
+
+msgid "Optimizing… reading the pages"
+msgstr ""
 
 msgid "Optimizing… removing user data"
 msgstr "Optimizē… noņem lietotāja datus"
@@ -7465,6 +7594,12 @@ msgstr "Lapu diapazons"
 msgid "Page Range Options"
 msgstr "Lapu diapazona opcijas"
 
+msgid "Page setup dialog is not available on this system."
+msgstr ""
+
+msgid "Page Setup…"
+msgstr ""
+
 msgid "Page size"
 msgstr "Lapas izmērs"
 
@@ -7558,8 +7693,14 @@ msgstr "{p}. lapa: {n} nemarķēta satura vienums"
 msgid "Page {p}: {n} untagged content items"
 msgstr "{p}. lapa: {n} nemarķēta satura vienumi"
 
+msgid "Page {} has a boundary smaller than 3 or larger than 14400 units"
+msgstr ""
+
 msgid "Page {} has additional actions"
 msgstr "{}. lapai ir papildu darbības"
+
+msgid "Page {} has transparency but no device-independent blending colour space or PDF/A output intent"
+msgstr ""
 
 msgid "Page {}'s TrimBox, BleedBox and CropBox don't overlap"
 msgstr "{}. lapas TrimBox, BleedBox un CropBox nepārklājas"
@@ -7681,6 +7822,9 @@ msgstr "Ielīmēt aiz"
 msgid "Paste an OpenRouter key"
 msgstr "Ielīmējiet OpenRouter atslēgu"
 
+msgid "Paste bookmarks"
+msgstr ""
+
 msgid "Paste comments"
 msgstr "Ielīmēt komentārus"
 
@@ -7794,6 +7938,12 @@ msgstr "PdfCraft {c} ir jaunākā versija."
 
 msgid "PdfCraft {v} is available."
 msgstr "Ir pieejams PdfCraft {v}."
+
+msgid "PdfCraft's checks found no problems for {level}. This is not a validator result."
+msgstr ""
+
+msgid "PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes."
+msgstr ""
 
 msgid "PdfCraft's own"
 msgstr "PdfCraft logotips"
@@ -7980,6 +8130,9 @@ msgstr "Sagatavot izplatīšanai"
 
 msgid "Prepare for distribution…"
 msgstr "Sagatavot izplatīšanai…"
+
+msgid "Prepare grouped text"
+msgstr ""
 
 msgid "Preparing form detection…"
 msgstr "Sagatavo veidlapu noteikšanu…"
@@ -8249,6 +8402,12 @@ msgstr "Atkārtot OCR visai lapai"
 msgid "Re-OCR this region"
 msgstr "Atkārtot OCR šim apgabalam"
 
+msgid "Re-reading the page…"
+msgstr ""
+
+msgid "Re-reading the region…"
+msgstr ""
+
 msgid "Re-type Password"
 msgstr "Ievadiet paroli vēlreiz"
 
@@ -8305,6 +8464,9 @@ msgstr "Lasīšanas iestatījumi"
 
 msgid "Reading preferences…"
 msgstr "Lasīšanas iestatījumi…"
+
+msgid "Reading the drawing for snapping…"
+msgstr ""
 
 msgid "Reading the printer's settings…"
 msgstr "Lasa printera iestatījumus…"
@@ -9542,6 +9704,9 @@ msgstr "Meklēšana pabeigta."
 msgid "Search panel"
 msgstr "Meklēšanas panelis"
 
+msgid "Search printers"
+msgstr ""
+
 msgid "Search results"
 msgstr "Meklēšanas rezultāti"
 
@@ -9701,6 +9866,9 @@ msgstr "Atlasītā vienība"
 msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Atlasot rezultātu, šis vaicājums tiek lietots galamērķa meklēšanā."
 
+msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
+msgstr ""
+
 msgid "Self-signed"
 msgstr "Pašparakstīts"
 
@@ -9764,6 +9932,9 @@ msgstr "Atsevišķas vertikālās vienības"
 
 msgid "Separating page {n}…"
 msgstr "Atdala {n}. lapu…"
+
+msgid "Separation colour spaces named {} differ in their alternate space or tint transform"
+msgstr ""
 
 msgid "Separator style:"
 msgstr "Atdalītāja stils:"
@@ -10024,6 +10195,9 @@ msgstr "Rādīt paroli"
 
 msgid "Show Report"
 msgstr "Rādīt pārskatu"
+
+msgid "Show tab numbers"
+msgstr ""
 
 msgid "Show template {name}"
 msgstr "Rādīt veidni {name}"
@@ -10343,6 +10517,9 @@ msgstr "Dažas grāmatzīmes šeit nav redzamas: panelis rāda ierobežotu skait
 
 msgid "Some content could not be classified safely and was kept in the count."
 msgstr "Daļu satura neizdevās droši klasificēt, un tā tika iekļauta skaitā."
+
+msgid "Some content could not be read for device colour"
+msgstr ""
 
 msgid "Some names are built as it runs"
 msgstr "Daži nosaukumi tiek veidoti darbības laikā"
@@ -10972,6 +11149,9 @@ msgstr "Nokopētie komentāri ir lielāki par šo lapu; tie novietoti, kā ir"
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Neizdevās ierakstīt pievienojamo kopiju: {e}"
 
+msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
 msgid "The default optional content configuration (D) has no Name"
 msgstr "Noklusējuma izvēles satura konfigurācijai (D) nav Name"
 
@@ -11004,6 +11184,9 @@ msgstr "Dokuments faila izvēles laikā mainījās, tāpēc nekas netika mainīt
 
 msgid "The document changed while you were editing field properties."
 msgstr "Dokuments lauka rekvizītu rediģēšanas laikā mainījās."
+
+msgid "The document changed. Reopen Document Properties to edit the current version."
+msgstr ""
 
 msgid "The document couldn't be prepared"
 msgstr "Dokumentu neizdevās sagatavot"
@@ -11179,8 +11362,17 @@ msgstr "Lauks {name} vairs nepastāv."
 msgid "The fields this signature locked ({names}) can be changed again."
 msgstr "Laukus, ko šis paraksts bloķēja ({names}), atkal var mainīt."
 
+msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
+msgstr ""
+
 msgid "The file has a reference XObject (Ref)"
 msgstr "Failā ir atsauces XObject (Ref)"
+
+msgid "The file header isn't followed by a comment of four bytes above 127"
+msgstr ""
+
+msgid "The file identifier (ID) in the trailer isn't two non-empty strings"
+msgstr ""
 
 msgid "The file is encrypted but its encryption dictionary has no permissions (P)"
 msgstr "Fails ir šifrēts, bet tā šifrēšanas vārdnīcā nav atļauju (P)"
@@ -11232,6 +11424,9 @@ msgstr "Veidlapas nolūks un tās lauki (nosaukumi, veidi, tabulēšanas secība
 
 msgid "The fronts already scanned are kept for the reverse-side pass."
 msgstr "Jau skenētās priekšpuses tiek saglabātas aizmugures pušu skenēšanai."
+
+msgid "The halftone for the colorant {} has no transfer function"
+msgstr ""
 
 msgid "The height follows the text. Widen the box or use one line to reduce it."
 msgstr "Augstums seko tekstam. Paplašiniet lodziņu vai izmantojiet vienu rindu, lai to samazinātu."
@@ -11506,11 +11701,17 @@ msgstr "Printera atbildi neizdevās saprast"
 msgid "The provider's page didn't come back in time. Try again."
 msgstr "Pakalpojumu sniedzēja lapa laikus neatgriezās. Mēģiniet vēlreiz."
 
+msgid "the range selects more than {limit} pages"
+msgstr ""
+
 msgid "The raw text was truncated to what fits."
 msgstr "RAW teksts tika saīsināts līdz tam, kas ietilpst."
 
 msgid "The re-read found no text; the existing words are unchanged"
 msgstr "Atkārtotā nolasīšana tekstu neatrada; esošie vārdi nav mainīti"
+
+msgid "The re-read was cancelled; the words are unchanged"
+msgstr ""
 
 msgid "The redaction does not fit page {page}; no pages were marked."
 msgstr "Aizklāšana neietilpst {page}. lapā; neviena lapa netika atzīmēta."
@@ -11779,6 +11980,9 @@ msgstr "Sadalītie faili nav aizsargāti: oriģināla drošības iestatījumi ne
 msgid "The spot colour {} has an alternate that can't be converted to CMYK yet"
 msgstr "Tīrtoņa krāsai {} ir alternatīva, ko vēl nevar pārvērst par CMYK"
 
+msgid "The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary"
+msgstr ""
+
 msgid "The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now."
 msgstr "Standarta fonti nevar attēlot „{c}” ({code}). Pagaidām kā tekstu var pievienot tikai Rietumeiropas rakstzīmes."
 
@@ -11860,6 +12064,9 @@ msgstr "Marķiera PIN ir nepareizs."
 msgid "The token PIN is locked. PUK is required."
 msgstr "Marķiera PIN ir bloķēts. Nepieciešams PUK."
 
+msgid "The trailer has no file identifier (ID)"
+msgstr ""
+
 msgid "The Trapped key and the metadata's pdf:Trapped disagree"
 msgstr "Trapped atslēga un metadatu pdf:Trapped nesakrīt"
 
@@ -11892,6 +12099,30 @@ msgstr "Neizdevās parādīt Windows krātuves digitālos ID: {e}"
 
 msgid "The XFA form requires dynamic rendering (dynamicRender)"
 msgstr "XFA veidlapai nepieciešama dinamiska attēlošana (dynamicRender)"
+
+msgid "The XMP extension schema container in metadata stream {object} holds no rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry"
+msgstr ""
+
+msgid "The XMP extension schema {schema} in metadata stream {object} has no {entry} entry"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object} should have the value type {type}"
+msgstr ""
+
+msgid "The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}"
+msgstr ""
 
 msgid "The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour"
 msgstr "Krāsu telpa {} nav atļauta: PDF/X-1a atļauj tikai CMYK, pelēktoņu un tīrtoņa krāsas"
@@ -12244,8 +12475,14 @@ msgstr "Šī printera draiveris nepieņem abpusējās drukas iestatījumus no ci
 msgid "This request comes from the document, not PdfCraft. Only enter a password if you trust this document."
 msgstr "Šis pieprasījums nāk no dokumenta, nevis no PdfCraft. Ievadiet paroli tikai tad, ja uzticaties šim dokumentam."
 
+msgid "This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is."
+msgstr ""
+
 msgid "this signature can't be removed on its own"
 msgstr "šo parakstu nevar noņemt atsevišķi"
+
+msgid "This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature."
+msgstr ""
 
 msgid "This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on."
 msgstr "Šis paraksts izmanto par 2048 bitiem īsāku RSA atslēgu, kas parakstiem vairs netiek uzskatīta par pietiekami stipru. Tas joprojām tiek validēts, bet uz to nevajadzētu paļauties."
@@ -12436,6 +12673,12 @@ msgstr "Pārvērst JPEG XL attēlus atpakaļ par JPEG, no kuriem tie izveidoti"
 
 msgid "Turn off continuous scrolling"
 msgstr "Izslēgt nepārtraukto ritināšanu"
+
+msgid "Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display."
+msgstr ""
+
+msgid "Turn off to keep the page display, such as continuous scrolling, in full screen."
+msgstr ""
 
 msgid "Turn on continuous scrolling"
 msgstr "Ieslēgt nepārtraukto ritināšanu"

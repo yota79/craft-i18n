@@ -40,6 +40,9 @@ msgstr "1.5 行"
 msgid "1/4 Em Space"
 msgstr "1/4 em スペース"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -1559,8 +1562,17 @@ msgstr "変換"
 msgid "Convert between built-up and linear form"
 msgstr ""
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "注の変換"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "文字列を表にする"
@@ -1889,6 +1901,9 @@ msgstr "数式内でカーソル周辺を削除"
 msgid "Delete Back in Equation"
 msgstr "数式内で前を削除"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "ブックマークの削除"
 
@@ -1912,6 +1927,9 @@ msgstr "ラベル削除"
 
 msgid "Delete Next Word"
 msgstr "次の単語を削除"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "前の単語を削除"
@@ -2723,6 +2741,9 @@ msgstr "最初のレコード"
 msgid "First row of data contains column headers"
 msgstr "データの先頭行を列見出しとして使う"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "ページ上で位置を固定する"
 
@@ -3389,6 +3410,9 @@ msgstr "上に行を挿入"
 
 msgid "Insert Below"
 msgstr "下に行を挿入"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "図表番号の挿入"
@@ -5201,6 +5225,9 @@ msgstr "段落の間隔"
 msgid "Paragraph style"
 msgstr "段落スタイル"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "前の段落へ"
 
@@ -5230,6 +5257,9 @@ msgstr "貼り付け (⌘V)"
 
 msgid "Paste All"
 msgstr "すべて貼り付け"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "貼り付ける形式:"
@@ -5717,6 +5747,9 @@ msgstr "すべてのカスタム ショートカットを削除し、既定の�
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "すべてのユーザー設定タブとグループを削除し、すべてのタブを再表示しますか?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "フィールドを削除"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "ハイパーリンクの削除"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "散布図"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "上付き/下付き"
 
@@ -6277,6 +6319,9 @@ msgstr "文"
 
 msgid "Sentence case."
 msgstr "文の先頭文字を大文字にする。"
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "文字列の区切り"
@@ -6886,6 +6931,9 @@ msgstr "直線矢印コネクタ"
 
 msgid "Straight Connector"
 msgstr "直線コネクタ"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "ストローク {n}/{total}"

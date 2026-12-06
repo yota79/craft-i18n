@@ -40,6 +40,9 @@ msgstr "Zeilenabstand 1,5"
 msgid "1/4 Em Space"
 msgstr "1/4-Geviert-Leerzeichen"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -1559,8 +1562,17 @@ msgstr "Umwandlungen"
 msgid "Convert between built-up and linear form"
 msgstr ""
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Notizen umwandeln"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Text in Tabelle umwandeln"
@@ -1889,6 +1901,9 @@ msgstr "In der Formel um die Einfügemarke herum löschen"
 msgid "Delete Back in Equation"
 msgstr "In der Formel rückwärts löschen"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Textmarke löschen"
 
@@ -1912,6 +1927,9 @@ msgstr "Bezeichnung löschen"
 
 msgid "Delete Next Word"
 msgstr "Nächstes Wort löschen"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Vorheriges Wort löschen"
@@ -2723,6 +2741,9 @@ msgstr "Erster Datensatz"
 msgid "First row of data contains column headers"
 msgstr "Erste Datenzeile enthält Spaltenüberschriften"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Position auf der Seite fixieren"
 
@@ -3389,6 +3410,9 @@ msgstr "Oberhalb einfügen"
 
 msgid "Insert Below"
 msgstr "Unterhalb einfügen"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Beschriftung einfügen"
@@ -5201,6 +5225,9 @@ msgstr "Absatzabstand"
 msgid "Paragraph style"
 msgstr "Absatzformatvorlage"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Absatz nach oben"
 
@@ -5230,6 +5257,9 @@ msgstr "Einfügen (⌘V)"
 
 msgid "Paste All"
 msgstr "Alle einfügen"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Einfügen als:"
@@ -5717,6 +5747,9 @@ msgstr "Alle eigenen Tastenkombinationen entfernen und die Standardbelegung wied
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Alle eigenen Registerkarten und Gruppen entfernen und wieder alle Registerkarten anzeigen?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Feld entfernen"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Hyperlink entfernen"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Punkt (XY)"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
 
@@ -6277,6 +6319,9 @@ msgstr "Satz"
 
 msgid "Sentence case."
 msgstr "Nur erstes Wort groß."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Text trennen bei"
@@ -6886,6 +6931,9 @@ msgstr "Gerade Verbindung mit Pfeil"
 
 msgid "Straight Connector"
 msgstr "Gerade Verbindung"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Strich {n} von {total}"

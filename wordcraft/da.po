@@ -40,6 +40,9 @@ msgstr "1,5 Linjeafstand"
 msgid "1/4 Em Space"
 msgstr "1/4 em-mellemrum"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Tom matrix 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Konverteringer"
 msgid "Convert between built-up and linear form"
 msgstr "Konvertér mellem professionel og lineær form"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Konvertér noter"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Konvertér tekst til tabel"
@@ -1889,6 +1901,9 @@ msgstr "Slet omkring markøren i formlen"
 msgid "Delete Back in Equation"
 msgstr "Slet tilbage i formel"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Slet bogmærke"
 
@@ -1912,6 +1927,9 @@ msgstr "Slet etiket"
 
 msgid "Delete Next Word"
 msgstr "Slet næste ord"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Slet forrige ord"
@@ -2723,6 +2741,9 @@ msgstr "Første post"
 msgid "First row of data contains column headers"
 msgstr "Første række data indeholder kolonneoverskrifter"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fastgør placering på siden"
 
@@ -3389,6 +3410,9 @@ msgstr "Indsæt ovenfor"
 
 msgid "Insert Below"
 msgstr "Indsæt nedenfor"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Indsæt billedtekst"
@@ -5201,6 +5225,9 @@ msgstr "Afstand mellem afsnit"
 msgid "Paragraph style"
 msgstr "Afsnitstil"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Afsnit op"
 
@@ -5230,6 +5257,9 @@ msgstr "Sæt ind (⌘V)"
 
 msgid "Paste All"
 msgstr "Sæt alle ind"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Sæt ind som:"
@@ -5717,6 +5747,9 @@ msgstr "Fjern alle tilpassede genveje og genopret de indbyggede taster?"
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Fjern alle tilpassede faneblader og grupper, og vis alle faneblader igen?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Fjern felt"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Fjern hyperlink"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Punktdiagram"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeks"
 
@@ -6277,6 +6319,9 @@ msgstr "Sætning"
 
 msgid "Sentence case."
 msgstr "Første bogstav i sætning med stort."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr ""
@@ -6886,6 +6931,9 @@ msgstr "Lige pilforbindelse"
 
 msgid "Straight Connector"
 msgstr "Lige forbindelse"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Streg {n} af {total}"

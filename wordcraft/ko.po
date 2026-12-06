@@ -40,6 +40,9 @@ msgstr "1.5줄 간격"
 msgid "1/4 Em Space"
 msgstr "1/4 전각 공백"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "빈 행렬 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "변환"
 msgid "Convert between built-up and linear form"
 msgstr "전문 형식과 선형 형식 간 전환"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "각주/미주 변환"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "텍스트를 표로 변환"
@@ -1889,6 +1901,9 @@ msgstr "수식에서 커서 주변 삭제"
 msgid "Delete Back in Equation"
 msgstr "수식에서 앞 문자 삭제"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "책갈피 삭제"
 
@@ -1912,6 +1927,9 @@ msgstr "레이블 삭제"
 
 msgid "Delete Next Word"
 msgstr "다음 단어 삭제"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "이전 단어 삭제"
@@ -2723,6 +2741,9 @@ msgstr "첫 레코드"
 msgid "First row of data contains column headers"
 msgstr "데이터의 첫 번째 행에 열 머리글이 포함됨"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "페이지에서 위치 고정"
 
@@ -3389,6 +3410,9 @@ msgstr "위에 삽입"
 
 msgid "Insert Below"
 msgstr "아래에 삽입"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "캡션 삽입"
@@ -5201,6 +5225,9 @@ msgstr "단락 간격"
 msgid "Paragraph style"
 msgstr "단락 스타일"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "단락 위로"
 
@@ -5230,6 +5257,9 @@ msgstr "붙여넣기(⌘V)"
 
 msgid "Paste All"
 msgstr "모두 붙여넣기"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "다음 형식으로 붙여넣기:"
@@ -5717,6 +5747,9 @@ msgstr "모든 사용자 지정 바로 가기 키를 제거하고 기본 키로 
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "모든 사용자 지정 탭과 그룹을 제거하고 모든 탭을 다시 표시하시겠습니까?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "필드 제거"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "하이퍼링크 제거"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "분산형"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "스크립트"
 
@@ -6277,6 +6319,9 @@ msgstr "문장"
 
 msgid "Sentence case."
 msgstr "문장식 대소문자."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "텍스트 구분 기호"
@@ -6886,6 +6931,9 @@ msgstr "직선 화살표 연결선"
 
 msgid "Straight Connector"
 msgstr "직선 연결선"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "획 {n}/{total}"

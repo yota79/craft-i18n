@@ -40,6 +40,9 @@ msgstr "Giãn dòng 1,5"
 msgid "1/4 Em Space"
 msgstr "Khoảng trắng 1/4 em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Ma trận trống 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Chuyển đổi"
 msgid "Convert between built-up and linear form"
 msgstr "Chuyển đổi giữa dạng trình bày và dạng tuyến tính"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Chuyển đổi chú thích chân trang và cuối tài liệu"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Chuyển văn bản thành bảng"
@@ -1889,6 +1901,9 @@ msgstr "Xóa xung quanh con trỏ trong phương trình"
 msgid "Delete Back in Equation"
 msgstr "Xóa lùi trong phương trình"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Xóa dấu trang"
 
@@ -1912,6 +1927,9 @@ msgstr "Gỡ nhãn"
 
 msgid "Delete Next Word"
 msgstr "Xóa từ tiếp theo"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Xóa từ phía trước"
@@ -2723,6 +2741,9 @@ msgstr "Bản ghi đầu tiên"
 msgid "First row of data contains column headers"
 msgstr "Hàng đầu tiên của dữ liệu chứa tiêu đề cột"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Cố định vị trí trên trang"
 
@@ -3389,6 +3410,9 @@ msgstr "Chèn lên trên"
 
 msgid "Insert Below"
 msgstr "Chèn xuống dưới"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Chèn chú thích"
@@ -5201,6 +5225,9 @@ msgstr "Khoảng cách đoạn"
 msgid "Paragraph style"
 msgstr "Kiểu đoạn"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Đưa con trỏ lên một đoạn"
 
@@ -5230,6 +5257,9 @@ msgstr "Dán (⌘V)"
 
 msgid "Paste All"
 msgstr "Dán tất cả"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Dán dưới dạng:"
@@ -5717,6 +5747,9 @@ msgstr "Xóa mọi phím tắt tự đặt và khôi phục phím mặc định?
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Xóa mọi tab tự tạo và nhóm tự tạo, hiện lại mọi tab?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Gỡ trường"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Gỡ siêu liên kết"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Phân tán"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Chỉ số"
 
@@ -6277,6 +6319,9 @@ msgstr "Câu"
 
 msgid "Sentence case."
 msgstr "Viết hoa đầu câu."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Tách văn bản tại"
@@ -6886,6 +6931,9 @@ msgstr "Đường nối thẳng có mũi tên"
 
 msgid "Straight Connector"
 msgstr "Đường nối thẳng"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Nét {n} trên tổng số {total}"

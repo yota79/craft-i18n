@@ -40,6 +40,9 @@ msgstr "1,5 Satır Aralığı"
 msgid "1/4 Em Space"
 msgstr "1/4 Em Boşluk"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "1×2 Boş Matris"
 
@@ -1559,8 +1562,17 @@ msgstr "Dönüşümler"
 msgid "Convert between built-up and linear form"
 msgstr "Biçimlendirilmiş ve doğrusal biçim arasında dönüştür"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Notları Dönüştür"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Metni Tabloya Dönüştür"
@@ -1889,6 +1901,9 @@ msgstr "Denklemde İmlecin Çevresini Sil"
 msgid "Delete Back in Equation"
 msgstr "Denklemde Geri Sil"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Yer İşaretini Sil"
 
@@ -1912,6 +1927,9 @@ msgstr "Etiketi Sil"
 
 msgid "Delete Next Word"
 msgstr "Sonraki Sözcüğü Sil"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Önceki Sözcüğü Sil"
@@ -2723,6 +2741,9 @@ msgstr "İlk Kayıt"
 msgid "First row of data contains column headers"
 msgstr "Verinin ilk satırı sütun başlıklarını içerir"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Sayfadaki konumu sabitle"
 
@@ -3389,6 +3410,9 @@ msgstr "Üste Ekle"
 
 msgid "Insert Below"
 msgstr "Alta Ekle"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Resim Yazısı Ekle"
@@ -5201,6 +5225,9 @@ msgstr "Paragraf Aralığı"
 msgid "Paragraph style"
 msgstr "Paragraf stili"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Önceki Paragraf"
 
@@ -5230,6 +5257,9 @@ msgstr "Yapıştır (⌘V)"
 
 msgid "Paste All"
 msgstr "Tümünü Yapıştır"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Yapıştırma biçimi:"
@@ -5717,6 +5747,9 @@ msgstr "Tüm özel kısayollar kaldırılıp yerleşik tuşlar geri yüklensin m
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Tüm özel sekmeler ve gruplar kaldırılıp tüm sekmeler yeniden gösterilsin mi?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Alanı kaldır"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Bağlantıyı Kaldır"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Dağılım"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Üst/Alt Simge"
 
@@ -6277,6 +6319,9 @@ msgstr "Cümle"
 
 msgid "Sentence case."
 msgstr "Cümle düzeni."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Metni ayırma yeri"
@@ -6886,6 +6931,9 @@ msgstr "Düz Oklu Bağlayıcı"
 
 msgid "Straight Connector"
 msgstr "Düz Bağlayıcı"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Vuruş {n} / {total}"

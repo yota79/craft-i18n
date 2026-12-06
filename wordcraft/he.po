@@ -40,6 +40,9 @@ msgstr "מרווח שורות 1.5"
 msgid "1/4 Em Space"
 msgstr "רווח של 1/4 Em"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "מטריצה ריקה 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "המרות"
 msgid "Convert between built-up and linear form"
 msgstr "המרה בין צורה בנויה לצורה ליניארית"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "המרת הערות"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "המרת טקסט לטבלה"
@@ -1889,6 +1901,9 @@ msgstr "מחיקה סביב הסמן במשוואה"
 msgid "Delete Back in Equation"
 msgstr "מחיקה לאחור במשוואה"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "מחיקת סימנייה"
 
@@ -1912,6 +1927,9 @@ msgstr "מחיקת תווית"
 
 msgid "Delete Next Word"
 msgstr "מחיקת המילה הבאה"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "מחיקת המילה הקודמת"
@@ -2723,6 +2741,9 @@ msgstr "הרשומה הראשונה"
 msgid "First row of data contains column headers"
 msgstr "השורה הראשונה בנתונים מכילה כותרות עמודות"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "קיבוע מיקום בעמוד"
 
@@ -3389,6 +3410,9 @@ msgstr "הוספה מעל"
 
 msgid "Insert Below"
 msgstr "הוספה מתחת"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "הוספת כיתוב"
@@ -5201,6 +5225,9 @@ msgstr "מרווח בין פסקאות"
 msgid "Paragraph style"
 msgstr "סגנון פסקה"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "פסקה למעלה"
 
@@ -5230,6 +5257,9 @@ msgstr "הדבקה (⌘V)"
 
 msgid "Paste All"
 msgstr "הדבקת הכול"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "הדבקה כ:"
@@ -5717,6 +5747,9 @@ msgstr "להסיר את כל קיצורי הדרך המותאמים אישית �
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "להסיר את כל הכרטיסיות והקבוצות המותאמות אישית ולהציג שוב את כל הכרטיסיות?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "הסרת שדה"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "הסרת היפר-קישור"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr "התאמה לגודל הנייר"
 msgid "Scatter"
 msgstr "פיזור"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "כתב"
 
@@ -6277,6 +6319,9 @@ msgstr "משפט"
 
 msgid "Sentence case."
 msgstr "אות גדולה בתחילת משפט."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "הפרדת הטקסט ב"
@@ -6886,6 +6931,9 @@ msgstr "מחבר חץ ישר"
 
 msgid "Straight Connector"
 msgstr "מחבר ישר"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "משיחה {n} מתוך {total}"

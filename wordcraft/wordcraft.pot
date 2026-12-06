@@ -38,6 +38,9 @@ msgstr ""
 msgid "1/4 Em Space"
 msgstr ""
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -1557,7 +1560,16 @@ msgstr ""
 msgid "Convert between built-up and linear form"
 msgstr ""
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
+msgstr ""
+
+msgid "Convert Spaces to Indentation"
 msgstr ""
 
 msgid "Convert Text to Table"
@@ -1887,6 +1899,9 @@ msgstr ""
 msgid "Delete Back in Equation"
 msgstr ""
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr ""
 
@@ -1909,6 +1924,9 @@ msgid "Delete Label"
 msgstr ""
 
 msgid "Delete Next Word"
+msgstr ""
+
+msgid "Delete Previous Sentence"
 msgstr ""
 
 msgid "Delete Previous Word"
@@ -2721,6 +2739,9 @@ msgstr ""
 msgid "First row of data contains column headers"
 msgstr ""
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr ""
 
@@ -3386,6 +3407,9 @@ msgid "Insert Above"
 msgstr ""
 
 msgid "Insert Below"
+msgstr ""
+
+msgid "Insert Blank Paragraphs Between"
 msgstr ""
 
 msgid "Insert Caption"
@@ -5199,6 +5223,9 @@ msgstr ""
 msgid "Paragraph style"
 msgstr ""
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr ""
 
@@ -5227,6 +5254,9 @@ msgid "Paste (⌘V)"
 msgstr ""
 
 msgid "Paste All"
+msgstr ""
+
+msgid "Paste as Nested Table"
 msgstr ""
 
 msgid "Paste as:"
@@ -5715,6 +5745,9 @@ msgstr ""
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr ""
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr ""
 
@@ -5734,6 +5767,12 @@ msgid "Remove Hyperlink"
 msgstr ""
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6069,6 +6108,9 @@ msgstr ""
 msgid "Scatter"
 msgstr ""
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr ""
 
@@ -6274,6 +6316,9 @@ msgid "Sentence"
 msgstr ""
 
 msgid "Sentence case."
+msgstr ""
+
+msgid "Separate Paragraphs"
 msgstr ""
 
 msgid "Separate text at"
@@ -6883,6 +6928,9 @@ msgid "Straight Arrow Connector"
 msgstr ""
 
 msgid "Straight Connector"
+msgstr ""
+
+msgid "Strict Export Report"
 msgstr ""
 
 msgid "Stroke {n} of {total}"

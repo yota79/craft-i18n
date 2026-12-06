@@ -40,6 +40,9 @@ msgstr "Espaçamento de 1,5 linha"
 msgid "1/4 Em Space"
 msgstr "Espaço de 1/4 de eme"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matriz vazia 1×2"
 
@@ -1559,8 +1562,17 @@ msgstr "Conversões"
 msgid "Convert between built-up and linear form"
 msgstr "Converter entre formato profissional e linear"
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Converter notas"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Converter texto em tabela"
@@ -1889,6 +1901,9 @@ msgstr "Excluir ao redor do ponto de inserção na equação"
 msgid "Delete Back in Equation"
 msgstr "Excluir para trás na equação"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Excluir indicador"
 
@@ -1912,6 +1927,9 @@ msgstr "Excluir rótulo"
 
 msgid "Delete Next Word"
 msgstr "Excluir próxima palavra"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Excluir palavra anterior"
@@ -2723,6 +2741,9 @@ msgstr "Primeiro registro"
 msgid "First row of data contains column headers"
 msgstr "A primeira linha de dados contém cabeçalhos de coluna"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fixar posição na página"
 
@@ -3389,6 +3410,9 @@ msgstr "Inserir acima"
 
 msgid "Insert Below"
 msgstr "Inserir abaixo"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Inserir legenda"
@@ -5201,6 +5225,9 @@ msgstr "Espaçamento entre parágrafos"
 msgid "Paragraph style"
 msgstr "Estilo de parágrafo"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Parágrafo acima"
 
@@ -5230,6 +5257,9 @@ msgstr "Colar (⌘V)"
 
 msgid "Paste All"
 msgstr "Colar tudo"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Colar como:"
@@ -5717,6 +5747,9 @@ msgstr "Remover todos os atalhos personalizados e restaurar as teclas padrão?"
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Remover todas as guias e grupos personalizados e mostrar todas as guias de novo?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Remover campo"
 
@@ -5737,6 +5770,12 @@ msgstr "Remover hiperlink"
 
 msgid "Remove Language Pack"
 msgstr "Remover pacote de idiomas"
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
+msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Remover meu nome dos comentários, alterações e propriedades do arquivo ao salvar"
@@ -6071,6 +6110,9 @@ msgstr "Ajustar ao tamanho do papel"
 msgid "Scatter"
 msgstr "Dispersão"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Índice"
 
@@ -6277,6 +6319,9 @@ msgstr "Frase"
 
 msgid "Sentence case."
 msgstr "Primeira letra maiúscula."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Separar texto em"
@@ -6886,6 +6931,9 @@ msgstr "Conector reto com seta"
 
 msgid "Straight Connector"
 msgstr "Conector reto"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Traço {n} de {total}"

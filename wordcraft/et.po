@@ -40,6 +40,9 @@ msgstr "Reavahe 1,5"
 msgid "1/4 Em Space"
 msgstr "1/4 Em-tühik"
 
+msgid "100%"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -1559,8 +1562,17 @@ msgstr "Teisendused"
 msgid "Convert between built-up and linear form"
 msgstr ""
 
+msgid "Convert Indents to Spaces"
+msgstr ""
+
+msgid "Convert Line Breaks to Paragraphs"
+msgstr ""
+
 msgid "Convert Notes"
 msgstr "Teisenda märkused"
+
+msgid "Convert Spaces to Indentation"
+msgstr ""
 
 msgid "Convert Text to Table"
 msgstr "Teisenda tekst tabeliks"
@@ -1889,6 +1901,9 @@ msgstr "Kustuta võrrandis tekstikursori ümbrus"
 msgid "Delete Back in Equation"
 msgstr "Kustuta võrrandis tagasi"
 
+msgid "Delete Blank Paragraphs"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Kustuta järjehoidja"
 
@@ -1912,6 +1927,9 @@ msgstr "Kustuta silt"
 
 msgid "Delete Next Word"
 msgstr "Kustuta järgmine sõna"
+
+msgid "Delete Previous Sentence"
+msgstr ""
 
 msgid "Delete Previous Word"
 msgstr "Kustuta eelmine sõna"
@@ -2723,6 +2741,9 @@ msgstr "Esimene kirje"
 msgid "First row of data contains column headers"
 msgstr "Andmete esimene rida sisaldab veerupäiseid"
 
+msgid "Fit One Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Fikseeri asukoht lehel"
 
@@ -3389,6 +3410,9 @@ msgstr "Lisa üles"
 
 msgid "Insert Below"
 msgstr "Lisa alla"
+
+msgid "Insert Blank Paragraphs Between"
+msgstr ""
 
 msgid "Insert Caption"
 msgstr "Lisa pealdis"
@@ -5201,6 +5225,9 @@ msgstr "Lõiguvahe"
 msgid "Paragraph style"
 msgstr "Lõigustiil"
 
+msgid "Paragraph Tools"
+msgstr ""
+
 msgid "Paragraph Up"
 msgstr "Lõigu võrra üles"
 
@@ -5230,6 +5257,9 @@ msgstr "Kleebi (⌘V)"
 
 msgid "Paste All"
 msgstr "Kleebi kõik"
+
+msgid "Paste as Nested Table"
+msgstr ""
 
 msgid "Paste as:"
 msgstr "Kleebi kujul:"
@@ -5717,6 +5747,9 @@ msgstr "Kas eemaldada kõik kohandatud kiirklahvid ja taastada sisseehitatud kla
 msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Kas eemaldada kõik kohandatud vahekaardid ja rühmad ning kuvada uuesti kõik vahekaardid?"
 
+msgid "Remove Extra Spaces"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Eemalda väli"
 
@@ -5736,6 +5769,12 @@ msgid "Remove Hyperlink"
 msgstr "Eemalda hüperlink"
 
 msgid "Remove Language Pack"
+msgstr ""
+
+msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Line Breaks"
 msgstr ""
 
 msgid "Remove my name from comments, changes and file properties when saving"
@@ -6071,6 +6110,9 @@ msgstr ""
 msgid "Scatter"
 msgstr "Hajuvus"
 
+msgid "Screen Paper Color"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeks"
 
@@ -6277,6 +6319,9 @@ msgstr "Lause"
 
 msgid "Sentence case."
 msgstr "Lause alguses suurtäht."
+
+msgid "Separate Paragraphs"
+msgstr ""
 
 msgid "Separate text at"
 msgstr "Eralda tekst kohas"
@@ -6886,6 +6931,9 @@ msgstr "Sirge noolega ühendusjoon"
 
 msgid "Straight Connector"
 msgstr "Sirge ühendusjoon"
+
+msgid "Strict Export Report"
+msgstr ""
 
 msgid "Stroke {n} of {total}"
 msgstr "Joon {n}/{total}"
