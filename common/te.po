@@ -227,11 +227,13 @@ msgstr "బాణం"
 msgid "Arrows"
 msgstr ""
 
+#, fuzzy
 msgid "Artboard"
-msgstr ""
+msgstr "ఆర్ట్‌బోర్డ్"
 
+#, fuzzy
 msgid "Artboards"
-msgstr ""
+msgstr "ఆర్ట్‌బోర్డ్‌లు"
 
 msgid "ArtCraft"
 msgstr ""
@@ -1225,8 +1227,9 @@ msgstr "ఎగుమతి చేయి"
 msgid "Export As"
 msgstr ""
 
+#, fuzzy
 msgid "Export As…"
-msgstr ""
+msgstr "పేరు, ఫార్మాట్‌తో ఎగుమతి చేయి…"
 
 msgid "Export Options"
 msgstr ""

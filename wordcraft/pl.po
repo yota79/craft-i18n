@@ -106,6 +106,12 @@ msgstr "<< Mniej"
 msgid "<< Remove"
 msgstr "<< Usuń"
 
+msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "a diagram holds at most {MAX_ITEMS} items"
@@ -140,6 +146,9 @@ msgstr ""
 
 msgid "A table of contents"
 msgstr "Spis treści"
+
+msgid "A window for “{name}” could not be opened, so that document has no window."
+msgstr ""
 
 msgid "A xor B"
 msgstr "A xor B"
@@ -203,6 +212,9 @@ msgstr "Zaakceptuj tę zmianę"
 
 msgid "Accessed on"
 msgstr "Data dostępu"
+
+msgid "Accessibility findings"
+msgstr ""
 
 msgid "Accessibility Pane"
 msgstr "Okienko ułatwień dostępu"
@@ -333,6 +345,12 @@ msgstr "Blok adresu"
 msgid "Address labels"
 msgstr "Etykiety adresowe"
 
+msgid "Address part"
+msgstr ""
+
+msgid "Address parts"
+msgstr ""
+
 msgid "Address:"
 msgstr "Adres:"
 
@@ -351,11 +369,20 @@ msgstr "Właściwości zaawansowane…"
 msgid "Afrikaans"
 msgstr "afrikaans"
 
+msgid "After"
+msgstr ""
+
 msgid "After:"
 msgstr "Po:"
 
 msgid "Agents"
 msgstr "Agenci"
+
+msgid "Agents can't open or save files: there is no agent folder. Choose one below."
+msgstr ""
+
+msgid "Agents can't open or save files: {error}"
+msgstr ""
 
 msgid "Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not."
 msgstr "Agenci połączeni z WordCraftem mogą wyświetlać ci wiadomości przez asystenta. Gdy je wyciszysz, dowiedzą się, że ich nie chcesz."
@@ -489,6 +516,9 @@ msgstr "Angola"
 msgid "Animate the caret (it glides and fades)"
 msgstr "Animuj kursor (płynnie się przesuwa i wygasa)"
 
+msgid "Animation effects are turned off because the window is drawn using software rendering."
+msgstr ""
+
 msgid "Animation effects:"
 msgstr "Efekty animacji:"
 
@@ -545,6 +575,9 @@ msgstr "Zastosuj styl"
 
 msgid "Apply Styles"
 msgstr "Zastosuj style"
+
+msgid "Apply to the whole document"
+msgstr ""
 
 msgid "Arabic"
 msgstr "Arabski"
@@ -685,6 +718,9 @@ msgstr "Automatycznie dodawaj wyrazy do listy (Pierwsza litera)"
 msgid "Automatically add words to list (INitial CAps)"
 msgstr "Automatycznie dodawaj wyrazy do listy (DWie POczątkowe WIelkie)"
 
+msgid "Automatically as you type"
+msgstr ""
+
 msgid "Automatically hyphenate document"
 msgstr "Automatycznie dziel wyrazy w dokumencie"
 
@@ -765,6 +801,9 @@ msgstr "Diagram Venna podstawowy"
 
 msgid "Bayes' rule"
 msgstr "Twierdzenie Bayesa"
+
+msgid "Before"
+msgstr ""
 
 msgid "Before:"
 msgstr "Przed:"
@@ -847,6 +886,9 @@ msgstr "Tytuł książki"
 msgid "Book title"
 msgstr "Tytuł książki"
 
+msgid "Booklets: duplex on the short edge. Blank pages are added at the end."
+msgstr ""
+
 msgid "Bookmark"
 msgstr "Zakładka"
 
@@ -855,6 +897,9 @@ msgstr "Nazwa zakładki:"
 
 msgid "Bookmark text"
 msgstr "Tekst zakładki"
+
+msgid "Bookmark:"
+msgstr ""
 
 msgid "Bookmarks"
 msgstr "Zakładki"
@@ -967,6 +1012,9 @@ msgstr "Nie można usuwać stylów wbudowanych."
 msgid "Bulgarian"
 msgstr "bułgarski"
 
+msgid "Bullet character"
+msgstr ""
+
 msgid "Bullet Library"
 msgstr "Biblioteka punktorów"
 
@@ -997,8 +1045,17 @@ msgstr "nie można podzielić tabeli na pierwszym wierszu"
 msgid "Canada"
 msgstr "Kanada"
 
+msgid "Cancel printing"
+msgstr ""
+
+msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Element kanwy"
+
+msgid "Cap type"
+msgstr ""
 
 msgid "Capitalize Each Word"
 msgstr "Każdy Wyraz Wielką Literą"
@@ -1141,6 +1198,9 @@ msgstr "Zmień na poziom 8"
 msgid "Change to Level 9"
 msgstr "Zmień na poziom 9"
 
+msgid "Change to Level {n}"
+msgstr ""
+
 msgid "Change to:"
 msgstr ""
 
@@ -1210,6 +1270,9 @@ msgstr "Znaków w wierszu:"
 msgid "Chart"
 msgstr "Wykres"
 
+msgid "Chart data"
+msgstr ""
+
 msgid "Chart Design"
 msgstr "Projekt wykresu"
 
@@ -1219,6 +1282,9 @@ msgstr "Układy wykresu"
 msgid "Chart Title"
 msgstr "Tytuł wykresu"
 
+msgid "Chart types"
+msgstr ""
+
 msgid "charts and diagrams can't be moved or resized yet"
 msgstr "wykresów i diagramów nie można jeszcze przenosić ani zmieniać ich rozmiaru"
 
@@ -1227,6 +1293,12 @@ msgstr "Daszek odwrócony"
 
 msgid "Check Accessibility"
 msgstr "Sprawdź ułatwienia dostępu"
+
+msgid "Check Again"
+msgstr ""
+
+msgid "Check box"
+msgstr ""
 
 msgid "Check Box Content Control"
 msgstr "Formant zawartości pola wyboru"
@@ -1285,6 +1357,12 @@ msgstr "Wybierz polecenie"
 msgid "Choose a shortcut"
 msgstr "Wybierz skrót"
 
+msgid "Choose date"
+msgstr ""
+
+msgid "Choose item"
+msgstr ""
+
 msgid "Choose List Item"
 msgstr "Wybierz element listy"
 
@@ -1302,6 +1380,9 @@ msgstr "Plus w okręgu"
 
 msgid "Circled Times"
 msgstr "Znak mnożenia w okręgu"
+
+msgid "Citation Provider"
+msgstr ""
 
 msgid "Citation Style"
 msgstr "Styl cytowania"
@@ -1365,6 +1446,9 @@ msgstr "Zamknij widok konspektu"
 
 msgid "Close Outline\nView"
 msgstr "Zamknij widok\nkonspektu"
+
+msgid "Close\nOutline View"
+msgstr ""
 
 msgid "Clustered Bar"
 msgstr "Słupkowy grupowany"
@@ -1431,6 +1515,9 @@ msgstr "Polecenia"
 
 msgid "Commas"
 msgstr "Przecinki"
+
+msgid "Comment edits paused. Reopen the comment with the draft."
+msgstr ""
 
 msgid "Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text."
 msgstr "Komentarze obok każdej strony i śledzone zmiany w plikach PDF, wydrukach i obrazach; lista komentarzy na końcu stron internetowych, plików Markdown i tekstu."
@@ -1510,6 +1597,9 @@ msgstr "Potwierdź hasło:"
 msgid "Connect Shapes"
 msgstr "Połącz kształty"
 
+msgid "Connection sites"
+msgstr ""
+
 msgid "Container Title"
 msgstr "Tytuł całości"
 
@@ -1518,6 +1608,9 @@ msgstr "Formant zawartości w zaznaczeniu"
 
 msgid "Content Control Properties"
 msgstr "Właściwości formantu zawartości"
+
+msgid "Content controls"
+msgstr ""
 
 msgid "Contents can't be edited"
 msgstr "Nie można edytować zawartości"
@@ -1528,6 +1621,12 @@ msgstr "Kontekstowe"
 msgctxt "numerals"
 msgid "Context"
 msgstr "Kontekstowe"
+
+msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual Tabs"
+msgstr ""
 
 msgid "Continue from previous section"
 msgstr "Kontynuuj od poprzedniej sekcji"
@@ -1643,6 +1742,9 @@ msgstr "Funkcja cotangens"
 msgid "Could not check for updates:\n{error}"
 msgstr ""
 
+msgid "Could not save the preferences: {error}"
+msgstr ""
+
 msgid "Couldn't download {name}: {error}"
 msgstr "Nie udało się pobrać pliku {name}: {error}"
 
@@ -1709,6 +1811,9 @@ msgstr "Przycinanie na stronie działa tylko na nieobróconych obrazach: najpier
 msgid "Cross-reference"
 msgstr "Odsyłacz"
 
+msgid "Cross-reference text:"
+msgstr ""
+
 msgid "Cross-reference:"
 msgstr "Odsyłacz:"
 
@@ -1765,6 +1870,9 @@ msgstr "Marginesy niestandardowe…"
 
 msgid "Custom mark:"
 msgstr "Znak niestandardowy:"
+
+msgid "Custom Properties"
+msgstr ""
 
 msgid "Custom range"
 msgstr "Zakres niestandardowy"
@@ -1838,6 +1946,9 @@ msgstr "Ciemniej −20%"
 msgid "Darkroom"
 msgstr "Ciemnia"
 
+msgid "Dash type"
+msgstr ""
+
 msgid "Data Labels"
 msgstr "Etykiety danych"
 
@@ -1871,6 +1982,12 @@ msgstr "Zmniejsz wcięcie"
 msgid "Deep"
 msgstr "Głęboki"
 
+msgid "Default (field language)"
+msgstr ""
+
+msgid "Default format saved."
+msgstr ""
+
 msgid "Default formatting"
 msgstr "Formatowanie domyślne"
 
@@ -1883,6 +2000,9 @@ msgstr "Domyślne tabulatory:"
 msgid "Define New Bullet"
 msgstr "Zdefiniuj nowy punktor"
 
+msgid "Define New Bullet…"
+msgstr ""
+
 msgid "Define New Multilevel List"
 msgstr "Definiuj nową listę wielopoziomową"
 
@@ -1894,6 +2014,12 @@ msgstr "Zdefiniuj nowy format numeracji"
 
 msgid "Deflate"
 msgstr "Wklęsły"
+
+msgid "Delete All Comments in Document"
+msgstr ""
+
+msgid "Delete All Resolved Comments"
+msgstr ""
 
 msgid "Delete Around Caret in Equation"
 msgstr "Usuń wokół kursora w równaniu"
@@ -2012,6 +2138,9 @@ msgstr "Słowniki"
 msgid "Dictionaries folder:"
 msgstr "Folder słowników:"
 
+msgid "Dictionary file:"
+msgstr ""
+
 msgid "Dictionary files"
 msgstr "Pliki słowników"
 
@@ -2041,6 +2170,9 @@ msgstr "Formatowanie bezpośrednie"
 
 msgid "Directory"
 msgstr "Katalog"
+
+msgid "Discard recovery copy"
+msgstr ""
 
 msgid "Discard the recovery copy of {name}?"
 msgstr "Odrzucić kopię odzyskiwania pliku {name}?"
@@ -2162,6 +2294,9 @@ msgstr "Nie czytaj cytatów ani bibliografii z Zotero, Mendeley i EndNote"
 msgid "Don't show me this tip again"
 msgstr "Nie pokazuj więcej tej wskazówki"
 
+msgid "Don't show this again"
+msgstr ""
+
 msgid "Dot dash"
 msgstr "Kreska-kropka"
 
@@ -2238,6 +2373,9 @@ msgid "Doughnut"
 msgstr "Pierścieniowy"
 
 msgid "Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads."
+msgstr ""
+
+msgid "Download the font. If it comes as a .zip file, unpack it."
 msgstr ""
 
 msgid "Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub."
@@ -2522,6 +2660,9 @@ msgstr "Równa się:"
 msgid "Equation"
 msgstr "Równanie"
 
+msgid "Equation frame"
+msgstr ""
+
 msgid "Equation Gallery"
 msgstr "Galeria równań"
 
@@ -2533,6 +2674,9 @@ msgstr "Numer równania"
 
 msgid "Equation Options"
 msgstr "Opcje równania"
+
+msgid "Equation options"
+msgstr ""
 
 msgid "Equatorial Guinea"
 msgstr "Gwinea Równikowa"
@@ -2591,6 +2735,12 @@ msgstr "Executive   7.25\" × 10.50\""
 msgid "Existing File or Web Page"
 msgstr "Istniejący plik lub strona sieci Web"
 
+msgid "Exit Focus"
+msgstr ""
+
+msgid "Exit Focus (Esc)"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Rozwiń lub zwiń nagłówek"
 
@@ -2624,11 +2774,17 @@ msgstr ""
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Szybciej: {command} to {key} na klawiaturze."
 
+msgid "Field Code"
+msgstr ""
+
 msgid "Field code:"
 msgstr "Kod pola:"
 
 msgid "Field Codes"
 msgstr "Kody pól"
+
+msgid "Field codes"
+msgstr ""
 
 msgid "Field codes:"
 msgstr "Kody pól:"
@@ -2744,6 +2900,9 @@ msgstr "Pierwszy wiersz danych zawiera nagłówki kolumn"
 msgid "Fit One Page"
 msgstr ""
 
+msgid "Fit\nOne Page"
+msgstr ""
+
 msgid "Fix Position on Page"
 msgstr "Ustal położenie na stronie"
 
@@ -2779,6 +2938,9 @@ msgstr "Okno dialogowe Czcionka"
 
 msgid "Font: {font}"
 msgstr "Czcionka: {font}"
+
+msgid "Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you."
+msgstr ""
 
 msgid "Font…"
 msgstr "Czcionka…"
@@ -2939,6 +3101,12 @@ msgstr "Niemcy"
 msgid "Get the list of languages again"
 msgstr ""
 
+msgid "Get the Missing Fonts"
+msgstr ""
+
+msgid "Get the Missing Fonts…"
+msgstr ""
+
 msgid "getartcraft.com/apps/wordcraft"
 msgstr "getartcraft.com/apps/wordcraft"
 
@@ -3065,6 +3233,9 @@ msgstr "Powiększ czcionkę o 1 punkt"
 msgid "Guatemala"
 msgstr "Gwatemala"
 
+msgid "Gujarati"
+msgstr ""
+
 msgid "H:"
 msgstr "Wys.:"
 
@@ -3127,6 +3298,9 @@ msgstr "Cześć! Jestem Nib, Twój asystent pisania. Podsuwam wskazówki, skrót
 
 msgid "Hidden bookmarks"
 msgstr "Ukryte zakładki"
+
+msgid "Hidden text is not shown unless you display it."
+msgstr ""
 
 msgid "Hide Codes"
 msgstr "Ukryj kody"
@@ -3197,6 +3371,9 @@ msgstr "węgierski"
 
 msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's."
 msgstr "Pliki Hunspell .aff i .dic z tego folderu (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) mają pierwszeństwo przed systemowymi."
+
+msgid "Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder."
+msgstr ""
 
 msgid "Hyperbolic Cosecant Function"
 msgstr "Funkcja cosecans hiperboliczny"
@@ -3341,6 +3518,9 @@ msgstr "Zwiększ wcięcie"
 
 msgid "Indent"
 msgstr "Wcięcie"
+
+msgid "Indent from left"
+msgstr ""
 
 msgid "Indent from left:"
 msgstr "Wcięcie od lewej:"
@@ -3525,6 +3705,9 @@ msgstr "Wstaw\ncytat"
 msgid "Insert\nFootnote"
 msgstr "Wstaw\nprzypis dolny"
 
+msgid "Inserted"
+msgstr ""
+
 msgid "Insertions and Deletions"
 msgstr "Wstawienia i usunięcia"
 
@@ -3702,6 +3885,9 @@ msgstr ""
 msgid "Its dictionary couldn't be read: {reason}"
 msgstr "Nie udało się odczytać jego słownika: {reason}"
 
+msgid "Its licence limits who may use it: read the terms first."
+msgstr ""
+
 msgid "Jamaica"
 msgstr "Jamajka"
 
@@ -3795,6 +3981,9 @@ msgstr ""
 msgid "Language Preferences…"
 msgstr "Preferencje językowe…"
 
+msgid "Languages"
+msgstr ""
+
 msgid "Large\nOperator"
 msgstr "Duży\noperator"
 
@@ -3803,6 +3992,9 @@ msgstr "Tylko największa strona"
 
 msgid "Lasso Select"
 msgstr "Zaznaczanie lassem"
+
+msgid "Lasso selection"
+msgstr ""
 
 msgid "Last Column"
 msgstr "Ostatnia kolumna"
@@ -3821,6 +4013,9 @@ msgstr "Czcionka tekstu łacińskiego:"
 
 msgid "Latvian"
 msgstr "łotewski"
+
+msgid "Layout & Properties"
+msgstr ""
 
 msgid "Layout Summary"
 msgstr "Podsumowanie układu"
@@ -4264,6 +4459,9 @@ msgstr "Oznaczanie pozycji indeksu"
 msgid "Mark selected text as:"
 msgstr "Oznacz zaznaczony tekst jako:"
 
+msgid "Mark the whole document as:"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Oznacz\ncytat"
 
@@ -4272,6 +4470,12 @@ msgstr "Oznacz\nhasło"
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
+
+msgid "Markdown Source"
+msgstr ""
+
+msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
 
 msgid "Match case"
 msgstr "Uwzględniaj wielkość liter"
@@ -4337,6 +4541,9 @@ msgid "Mirrored"
 msgstr "Lustrzane"
 
 msgid "Missing Fonts"
+msgstr ""
+
+msgid "Missing fonts"
 msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
@@ -4413,6 +4620,9 @@ msgstr "Więcej podkreśleń…"
 
 msgid "Morocco"
 msgstr "Maroko"
+
+msgid "Mouse wheel scroll speed:"
+msgstr ""
 
 msgid "Move in Equation"
 msgstr "Przesuń w równaniu"
@@ -4500,6 +4710,9 @@ msgstr "Przyroda"
 
 msgid "Navigation Pane"
 msgstr "Okienko nawigacji"
+
+msgid "Navigation views"
+msgstr ""
 
 msgid "Negated Relations"
 msgstr "Relacje zanegowane"
@@ -4600,6 +4813,9 @@ msgstr "Następne zdanie"
 msgid "Next sentence"
 msgstr "Następne zdanie"
 
+msgid "Next sheet"
+msgstr ""
+
 msgid "Nib floats over the window with tips and the occasional remark."
 msgstr "Nib unosi się nad oknem z poradami i od czasu do czasu jakąś uwagą."
 
@@ -4659,6 +4875,9 @@ msgstr "Żaden język nie pasuje do wyszukiwania."
 
 msgid "No languages to show yet."
 msgstr "Nie ma jeszcze języków do wyświetlenia."
+
+msgid "No line"
+msgstr ""
 
 msgid "No Markup"
 msgstr "Bez znaczników"
@@ -4726,6 +4945,9 @@ msgstr "Opcjonalny podział zerowej szerokości"
 msgid "Nonbreaking Hyphen"
 msgstr "Łącznik nierozdzielający"
 
+msgid "None of the fonts this document is missing can be downloaded free of charge from their publisher."
+msgstr ""
+
 msgid "Normal  {size} all"
 msgstr "Normalne  wszystkie {size}"
 
@@ -4775,6 +4997,9 @@ msgid "Not equal to"
 msgstr "Różne od"
 
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "Not installed — shown as"
 msgstr ""
 
 msgid "Not linked: click a text box"
@@ -4828,8 +5053,14 @@ msgstr "Wyrównanie numeru:"
 msgid "Number format"
 msgstr "Format numeru"
 
+msgid "Number of columns"
+msgstr ""
+
 msgid "Number of columns:"
 msgstr "Liczba kolumn:"
+
+msgid "Number of rows"
+msgstr ""
 
 msgid "Number of rows:"
 msgstr "Liczba wierszy:"
@@ -4869,6 +5100,9 @@ msgstr "Macierz jednostkowa n×n"
 
 msgid "n×n Matrix"
 msgstr "Macierz n×n"
+
+msgid "Object frame"
+msgstr ""
 
 msgid "Odd Banded Columns"
 msgstr "Nieparzyste kolumny naprzemienne"
@@ -4915,8 +5149,14 @@ msgstr "Przesunięcie: w górę i w lewo"
 msgid "Offset: Top Right"
 msgstr "Przesunięcie: w górę i w prawo"
 
+msgid "Old menu keys"
+msgstr ""
+
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Stare klawisze menu: Alt, {keys}. Pisz dalej lub naciśnij Esc, aby anulować."
+
+msgid "On X11, the touchpad follows the mouse wheel speed."
+msgstr ""
 
 msgid "On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off."
 msgstr "Włączone: kursor płynnie przesuwa się na nowe miejsce podczas pisania lub używania strzałek, a jego miganie łagodnie wygasa. Wyłączone: kursor przeskakuje i miga skokowo."
@@ -5018,8 +5258,20 @@ msgstr "Łącznik opcjonalny"
 msgid "Or"
 msgstr "Lub"
 
+msgid "Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft."
+msgstr ""
+
+msgid "Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft."
+msgstr ""
+
+msgid "Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft."
+msgstr ""
+
 msgid "Or save a copy in another format:"
 msgstr "Albo zapisz kopię w innym formacie:"
+
+msgid "Order"
+msgstr ""
 
 msgid "Ordinals (1st) as superscript"
 msgstr "Liczebniki porządkowe (1st) jako indeks górny"
@@ -5092,6 +5344,9 @@ msgstr "Zastępowanie"
 
 msgid "Overtype (typing replaces the characters after the caret)"
 msgstr "Zastępowanie (wpisywany tekst zastępuje znaki za kursorem)"
+
+msgid "Own name and code"
+msgstr ""
 
 msgid "Page Background"
 msgstr "Tło strony"
@@ -5192,6 +5447,9 @@ msgstr "Strony, np. 1-3, 5"
 msgid "Pages of bookmark:"
 msgstr "Strony zakładki:"
 
+msgid "Pages per sheet"
+msgstr ""
+
 msgid "Panama"
 msgstr "Panama"
 
@@ -5230,6 +5488,9 @@ msgstr ""
 
 msgid "Paragraph Up"
 msgstr "Akapit w górę"
+
+msgid "Paragraph\nTools"
+msgstr ""
 
 msgid "Paragraphs"
 msgstr "Akapity"
@@ -5333,6 +5594,15 @@ msgstr "Wybierz grupę niestandardową (utworzysz ją przyciskiem Nowa grupa)"
 msgid "Pick a field from the list"
 msgstr "Wybierz pole z listy"
 
+msgid "Pick a template on the desktop app"
+msgstr ""
+
+msgid "Pick the font files:"
+msgstr ""
+
+msgid "Picked objects"
+msgstr ""
+
 msgid "Picture"
 msgstr "Obraz"
 
@@ -5347,6 +5617,9 @@ msgstr "Formant zawartości obrazu"
 
 msgid "Picture Format"
 msgstr "Formatowanie obrazu"
+
+msgid "Picture source"
+msgstr ""
 
 msgid "Picture Styles"
 msgstr "Style obrazu"
@@ -5408,6 +5681,9 @@ msgstr "Kod pocztowy"
 msgid "Power series of (1+x)ⁿ"
 msgstr "Szereg potęgowy (1+x)ⁿ"
 
+msgid "Preferred width"
+msgstr ""
+
 msgid "Preferred width:"
 msgstr "Preferowana szerokość:"
 
@@ -5446,6 +5722,9 @@ msgstr "Poprzednie zdanie"
 
 msgid "Previous sentence"
 msgstr "Poprzednie zdanie"
+
+msgid "Previous sheet"
+msgstr ""
 
 msgid "Print Documents"
 msgstr "Drukuj dokumenty"
@@ -5491,6 +5770,9 @@ msgstr "Domyślne drukarki"
 
 msgid "Printer discovery failed."
 msgstr "Nie udało się znaleźć drukarek."
+
+msgid "Printing cancelled. Nothing was sent to the printer."
+msgstr ""
 
 msgid "Privacy for this document"
 msgstr "Prywatność tego dokumentu"
@@ -5549,6 +5831,9 @@ msgstr ""
 msgid "Protect Document"
 msgstr "Chroń dokument"
 
+msgid "Provider"
+msgstr ""
+
 msgid "pt"
 msgstr "pt"
 
@@ -5560,6 +5845,9 @@ msgstr "Portoryko"
 
 msgid "Put the caret in a content control first."
 msgstr "Najpierw umieść kursor w formancie zawartości."
+
+msgid "Put the caret in a table first."
+msgstr ""
 
 msgid "Put the default commands back on the Quick Access Toolbar?"
 msgstr "Przywrócić domyślne polecenia na pasku narzędzi Szybki dostęp?"
@@ -5654,6 +5942,9 @@ msgstr "Lista adresatów"
 msgid "Recipient lists"
 msgstr "Listy adresatów"
 
+msgid "Recipients"
+msgstr ""
+
 msgid "Recipients: {count}"
 msgstr "Adresaci: {count}"
 
@@ -5663,8 +5954,14 @@ msgstr "Zmień kolor jednobarwnego obrazu, na przykład ikony"
 msgid "Recolor Selected Ink"
 msgstr "Zmień kolor zaznaczonego pisma odręcznego"
 
+msgid "Record"
+msgstr ""
+
 msgid "Record Macro"
 msgstr "Zarejestruj makro"
+
+msgid "Records"
+msgstr ""
 
 msgid "Record…"
 msgstr "Zarejestruj…"
@@ -5810,17 +6107,29 @@ msgstr "Usuń spację przed znakiem interpunkcyjnym"
 msgid "Remove Watermark"
 msgstr "Usuń znak wodny"
 
+msgid "Removed {count} documents from the recent list"
+msgstr ""
+
+msgid "Removed {name} from the recent list"
+msgstr ""
+
 msgid "Rename Document"
 msgstr "Zmień nazwę dokumentu"
 
 msgid "Reopen"
 msgstr "Otwórz ponownie"
 
+msgid "Reopen this comment to recover its draft."
+msgstr ""
+
 msgid "Repeat as header row on each page"
 msgstr "Powtarzaj jako wiersz nagłówka na każdej stronie"
 
 msgid "Repeat Header Rows"
 msgstr "Powtarzaj wiersze nagłówka"
+
+msgid "Repeated word"
+msgstr ""
 
 msgid "Repeating Section Content Control"
 msgstr "Formant zawartości sekcji powtarzanej"
@@ -6032,6 +6341,9 @@ msgstr "Zaokrąglony"
 msgid "Row"
 msgstr "Wiersz"
 
+msgid "Row height is"
+msgstr ""
+
 msgid "Row:"
 msgstr "Wiersz:"
 
@@ -6083,6 +6395,9 @@ msgstr "Zapisz dokument, aby włączyć Autozapis (plik, który tylko otwarto, n
 msgid "Save these pages as PDF…"
 msgstr "Zapisz te strony jako PDF…"
 
+msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
+msgstr ""
+
 msgid "Saved. Saved again. Still saved. It's very saved."
 msgstr "Zapisane. Znowu zapisane. Wciąż zapisane. Bardzo zapisane."
 
@@ -6110,7 +6425,22 @@ msgstr "Skaluj do rozmiaru papieru"
 msgid "Scatter"
 msgstr "Punktowy"
 
+msgid "Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence."
+msgstr ""
+
+msgid "Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged."
+msgstr ""
+
 msgid "Screen Paper Color"
+msgstr ""
+
+msgid "Screen paper color:"
+msgstr ""
+
+msgid "Screen Text Smoothing"
+msgstr ""
+
+msgid "Screen text smoothing:"
 msgstr ""
 
 msgid "Script"
@@ -6121,6 +6451,9 @@ msgstr "Przewiń wstążkę w lewo"
 
 msgid "Scroll ribbon right"
 msgstr "Przewiń wstążkę w prawo"
+
+msgid "Scrolling"
+msgstr ""
 
 msgid "Search Commands"
 msgstr "Wyszukaj polecenia"
@@ -6217,6 +6550,9 @@ msgstr "najpierw zaznacz kształt"
 
 msgid "select a shape or decorative text first"
 msgstr "najpierw zaznacz kształt lub tekst ozdobny"
+
+msgid "Select a shape, text box or drawing canvas to format it."
+msgstr ""
 
 msgid "Select a shape, text box or drawing canvas to format its fill."
 msgstr "Zaznacz kształt, pole tekstowe lub kanwę rysunku, aby sformatować wypełnienie."
@@ -6395,6 +6731,9 @@ msgstr "Ustaw język sprawdzania…"
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
+msgid "set your name in File › Options"
+msgstr ""
+
 msgid "Setting:"
 msgstr "Ustawienie:"
 
@@ -6418,6 +6757,12 @@ msgstr "Kontur kształtu"
 
 msgid "Shape Styles"
 msgstr "Style kształtu"
+
+msgid "Sheet {page} of {pages}"
+msgstr ""
+
+msgid "Sheets"
+msgstr ""
 
 msgid "Shift+Enter starts a new line without starting a new paragraph."
 msgstr ""
@@ -6554,6 +6899,9 @@ msgstr "Pokazuj ekran startowy po uruchomieniu programu WordCraft"
 msgid "Show the tips you asked not to see again."
 msgstr "Ponownie pokazuje porady, które ukryto."
 
+msgid "Show {row}"
+msgstr ""
+
 msgid "Show/Hide ¶"
 msgstr "Pokaż/ukryj ¶"
 
@@ -6568,6 +6916,9 @@ msgstr "Pokaż\nkomentarze"
 
 msgid "Showing the first {count} items."
 msgstr "Pokazano pierwsze elementy: {count}."
+
+msgid "Shown as {fonts} · {publisher}"
+msgstr ""
 
 msgid "Shown in substitute fonts. Click for details."
 msgstr ""
@@ -6749,6 +7100,9 @@ msgstr "Jednolity akcent"
 msgid "Solid fill"
 msgstr "Wypełnienie pełne"
 
+msgid "Solid line"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Czasami"
 
@@ -6820,6 +7174,9 @@ msgstr "Macierze rzadkie"
 
 msgid "Special Characters"
 msgstr "Znaki specjalne"
+
+msgid "Specify height"
+msgstr ""
 
 msgid "Specify height:"
 msgstr "Określ wysokość:"
@@ -6911,8 +7268,14 @@ msgstr ""
 msgid "Status bar count:"
 msgstr ""
 
+msgid "Status count"
+msgstr ""
+
 msgid "Still there? I can hear you thinking."
 msgstr "Jesteś tam jeszcze? Słyszę, jak myślisz."
+
+msgid "Stop color"
+msgstr ""
 
 msgid "Stop Protection"
 msgstr "Wyłącz ochronę"
@@ -6921,6 +7284,9 @@ msgid "Stop Reading"
 msgstr "Zatrzymaj czytanie"
 
 msgid "Stop Recording"
+msgstr ""
+
+msgid "Stop recording first"
 msgstr ""
 
 msgid "Stopped"
@@ -6956,6 +7322,9 @@ msgstr "Podręcznik Studio (przykład)"
 msgid "Style based on:"
 msgstr "Styl bazuje na:"
 
+msgid "Style Color"
+msgstr ""
+
 msgid "Style Inspector"
 msgstr "Inspektor stylów"
 
@@ -6964,6 +7333,9 @@ msgstr "Nazwa stylu:"
 
 msgid "Style Set"
 msgstr "Zestaw stylów"
+
+msgid "Style Sets"
+msgstr ""
 
 msgid "Style: APA"
 msgstr ""
@@ -7079,6 +7451,9 @@ msgstr "Przełącz\nokna"
 msgid "Switzerland"
 msgstr "Szwajcaria"
 
+msgid "Symbol…"
+msgstr ""
+
 msgid "Synchronous Scrolling"
 msgstr "Przewijanie synchroniczne"
 
@@ -7119,11 +7494,17 @@ msgstr "Szerokość kolumny tabeli"
 msgid "Table Design"
 msgstr "Projekt tabeli"
 
+msgid "Table direction"
+msgstr ""
+
 msgid "Table direction:"
 msgstr "Kierunek tabeli:"
 
 msgid "Table Grid"
 msgstr "Siatka tabeli"
+
+msgid "Table gridlines"
+msgstr ""
 
 msgid "Table Layout"
 msgstr "Układ tabeli"
@@ -7164,6 +7545,9 @@ msgstr "Opcje stylu tabeli"
 msgid "Table Styles"
 msgstr "Style tabeli"
 
+msgid "Table styles are edited from Table Design."
+msgstr ""
+
 msgid "Tabloid   11.00\" × 17.00\""
 msgstr "Tabloid   11.00\" × 17.00\""
 
@@ -7194,6 +7578,9 @@ msgstr "Wzór na tangens"
 msgid "Tangent Function"
 msgstr "Funkcja tangens"
 
+msgid "Task Panes"
+msgstr ""
+
 msgid "TC entry fields"
 msgstr "Pola pozycji TC"
 
@@ -7202,6 +7589,12 @@ msgstr "Morski"
 
 msgid "Technology"
 msgstr "Technologia"
+
+msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Template"
+msgstr ""
 
 msgid "Templates and Add-ins"
 msgstr "Szablony i dodatki"
@@ -7212,14 +7605,23 @@ msgstr "Tutaj pojawiają się szablony zapisane w folderze szablonów."
 msgid "Text Box"
 msgstr "Pole tekstowe"
 
+msgid "Text box frame"
+msgstr ""
+
 msgid "Text boxes"
 msgstr "Pola tekstowe"
 
 msgid "text boxes can't go inside a text box"
 msgstr "pola tekstowego nie można umieścić w polu tekstowym"
 
+msgid "Text cursor"
+msgstr ""
+
 msgid "Text Direction"
 msgstr "Kierunek tekstu"
+
+msgid "Text direction"
+msgstr ""
 
 msgid "Text Effects"
 msgstr "Efekty tekstowe"
@@ -7235,6 +7637,9 @@ msgstr "Tekst z pliku"
 
 msgid "Text Highlight Color"
 msgstr "Kolor wyróżnienia tekstu"
+
+msgid "Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge."
+msgstr ""
 
 msgid "Text indent at:"
 msgstr "Wcięcie tekstu na:"
@@ -7290,11 +7695,17 @@ msgstr "Ten format nie zachowuje wszystkiego, więc dokument pozostaje otwarty. 
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Hasło jest nieprawidłowe. Sprawdź je (wielkość liter ma znaczenie) i spróbuj ponownie."
 
+msgid "That place is no longer in the document."
+msgstr ""
+
 msgid "The clipboard is empty."
 msgstr "Schowek jest pusty."
 
 msgid "the Clipboard pane is empty"
 msgstr "okienko Schowek jest puste"
+
+msgid "The comment was removed. Its draft could not be saved."
+msgstr ""
 
 msgid "the cursor isn't in a table"
 msgstr "kursor nie jest w tabeli"
@@ -7350,6 +7761,12 @@ msgstr "Hasło jest opcjonalne; bez niego każdy może wyłączyć ochronę."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Hasło zostało usunięte. Zapisz dokument, aby zachować tę zmianę."
 
+msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preview could not be drawn"
+msgstr ""
+
 msgid "The printer, two-sided printing and pages per sheet are chosen in that dialog."
 msgstr "Drukarkę, druk dwustronny i liczbę stron na arkuszu wybiera się w tym oknie."
 
@@ -7394,6 +7811,9 @@ msgstr "Lista motywów"
 
 msgid "Themes"
 msgstr "Motywy"
+
+msgid "Then add it to WordCraft"
+msgstr ""
 
 msgid "Then by"
 msgstr "Następnie według"
@@ -7440,6 +7860,9 @@ msgstr "Tej operacji nie można cofnąć. Oryginalny plik pozostaje bez zmian."
 msgid "this chart was made in another program: WordCraft shows it but can't edit it"
 msgstr "ten wykres został utworzony w innym programie: WordCraft go wyświetla, ale nie może go edytować"
 
+msgid "This comment is resolved. Reopen it to save the draft."
+msgstr ""
+
 msgid "this diagram can't be edited"
 msgstr "tego diagramu nie można edytować"
 
@@ -7448,6 +7871,9 @@ msgstr "ten diagram utworzono w innym programie: WordCraft go wyświetla, ale ni
 
 msgid "This document"
 msgstr "Ten dokument"
+
+msgid "This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back."
+msgstr ""
 
 msgid "This document has no custom properties."
 msgstr ""
@@ -7576,6 +8002,9 @@ msgstr "Prawa górna komórka"
 msgid "Total Row"
 msgstr "Wiersz sumy"
 
+msgid "Touchpad scroll speed:"
+msgstr ""
+
 msgid "Track Changes"
 msgstr "Śledzenie zmian"
 
@@ -7648,6 +8077,9 @@ msgstr "Turecki"
 msgid "turn on View Side by Side first"
 msgstr "najpierw włącz Wyświetl obok siebie"
 
+msgid "Turning object"
+msgstr ""
+
 msgid "Turquoise"
 msgstr "Turkusowy"
 
@@ -7674,6 +8106,9 @@ msgstr "Wpisz nową listę…"
 
 msgid "Type a page number, or +2 / -1."
 msgstr "Type a page number, or +2 / -1."
+
+msgid "Type a size in any unit, such as 3 cm or 300 px."
+msgstr ""
 
 msgid "Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions."
 msgstr "Wpisz rozmiar w dowolnej jednostce, np. 5 cm lub 300 px. Druga strona dopasuje się, więc obraz zachowa proporcje."
@@ -7833,6 +8268,9 @@ msgstr "Aktualizuj, aby pasował"
 msgid "Update to Match Selection"
 msgstr "Aktualizuj, aby pasował do zaznaczenia"
 
+msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
+msgstr ""
+
 msgid "URGENT"
 msgstr "PILNE"
 
@@ -7847,6 +8285,9 @@ msgstr "Przed głoską spółgłoskową użyj „a”"
 
 msgid "Use \"an\" before a vowel sound"
 msgstr "Przed głoską samogłoskową użyj „an”"
+
+msgid "Use a key combination with Ctrl, Alt or a function key."
+msgstr ""
 
 msgid "Use an Existing List…"
 msgstr "Użyj istniejącej listy…"
@@ -7892,6 +8333,9 @@ msgstr "Historia wersji"
 
 msgid "Version {version} ({build})"
 msgstr "Wersja {version} ({build})"
+
+msgid "Vertical alignment"
+msgstr ""
 
 msgid "Vertical alignment:"
 msgstr "Wyrównanie w pionie:"
@@ -8061,6 +8505,9 @@ msgstr "Słowo w prawo"
 msgid "Word sources"
 msgstr "Źródła Word"
 
+msgid "Word template"
+msgstr ""
+
 msgid "Word XML Document (*.xml)"
 msgstr "Dokument XML programu Word (*.xml)"
 
@@ -8136,6 +8583,9 @@ msgstr "Efekty animacji są wyłączone w systemie."
 msgid "Your system has animation effects turned on."
 msgstr "Efekty animacji są włączone w systemie."
 
+msgid "Zoom to"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8150,6 +8600,12 @@ msgstr "{added}; nie udało się odczytać ({count}): {names}"
 
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; pominięto: {n} (limit {max})"
+
+msgid "{chars} characters"
+msgstr ""
+
+msgid "{chars} characters (no spaces)"
+msgstr ""
 
 msgid "{cols}×{rows} Table"
 msgstr "Tabela {cols}×{rows}"
@@ -8271,11 +8727,20 @@ msgstr "{n} pt"
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
 
+msgid "{selected} of {chars} characters"
+msgstr ""
+
+msgid "{selected} of {chars} characters (no spaces)"
+msgstr ""
+
 msgid "{selected} of {words} words"
 msgstr "Słowa: {selected} z {words}"
 
 msgid "{size} pt"
 msgstr "{size} pt"
+
+msgid "{status} (not compared: {items})"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr "{width} × {height} mm"
