@@ -3999,6 +3999,9 @@ msgstr ""
 msgid "Last Column"
 msgstr ""
 
+msgid "Last Modified"
+msgstr ""
+
 msgid "Last Name"
 msgstr ""
 
@@ -7314,6 +7317,9 @@ msgid "Structures"
 msgstr ""
 
 msgid "Studio cover"
+msgstr ""
+
+msgid "Studio handbook"
 msgstr ""
 
 msgid "Studio handbook (sample)"

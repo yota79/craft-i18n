@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Zadnji stolpec"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Zadnja sprememba"
+
 msgid "Last Name"
 msgstr "Priimek"
 
@@ -7316,8 +7320,11 @@ msgstr "Strukture"
 msgid "Studio cover"
 msgstr "Naslovnica Studio"
 
+msgid "Studio handbook"
+msgstr "Priročnik Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Priročnik Studio (vzorec)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Slog temelji na:"
@@ -8709,8 +8716,33 @@ msgstr "{name} options"
 msgid "{name} wasn't found."
 msgstr "{name} ni bilo mogoče najti."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
 msgid "{n} entries marked."
 msgstr "Označeni vnosi: {n}."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "pred {n} h"
+msgstr[1] "pred {n} h"
+msgstr[2] "pred {n} h"
+msgstr[3] "pred {n} h"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8753,49 @@ msgstr "Vrstice: {n}"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "pred {n} min"
+msgstr[1] "pred {n} min"
+msgstr[2] "pred {n} min"
+msgstr[3] "pred {n} min"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

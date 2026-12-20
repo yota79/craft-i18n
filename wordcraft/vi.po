@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Cột cuối cùng"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Sửa đổi lần cuối"
+
 msgid "Last Name"
 msgstr "Họ"
 
@@ -7316,8 +7320,11 @@ msgstr "Cấu trúc"
 msgid "Studio cover"
 msgstr "Bìa Studio"
 
+msgid "Studio handbook"
+msgstr "Sổ tay Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Sổ tay Studio (mẫu)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Kiểu dựa trên:"
@@ -8709,8 +8716,24 @@ msgstr "Tùy chọn của {name}"
 msgid "{name} wasn't found."
 msgstr "Không tìm thấy {name}."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+
 msgid "{n} entries marked."
 msgstr "{n} mục được đánh dấu."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} giờ trước"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8744,34 @@ msgstr "{n} dòng"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} phút trước"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

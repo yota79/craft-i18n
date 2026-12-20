@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Sidste kolonne"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Senest ændret"
+
 msgid "Last Name"
 msgstr "Efternavn"
 
@@ -7316,8 +7320,11 @@ msgstr "Strukturer"
 msgid "Studio cover"
 msgstr "Studioomslag"
 
+msgid "Studio handbook"
+msgstr "Studiohåndbog"
+
 msgid "Studio handbook (sample)"
-msgstr "Studiohåndbog (eksempel)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Stil baseret på:"
@@ -8709,8 +8716,27 @@ msgstr ""
 msgid "{name} wasn't found."
 msgstr "{name} blev ikke fundet."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} entries marked."
 msgstr "Markerede elementer: {n}."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "for {n} t. siden"
+msgstr[1] "for {n} t. siden"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8747,39 @@ msgstr "Linjer: {n}"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "for {n} min. siden"
+msgstr[1] "for {n} min. siden"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

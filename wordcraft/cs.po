@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Poslední sloupec"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Poslední změna"
+
 msgid "Last Name"
 msgstr "Příjmení"
 
@@ -7316,8 +7320,11 @@ msgstr "Struktury"
 msgid "Studio cover"
 msgstr "Titulní stránka Studio"
 
+msgid "Studio handbook"
+msgstr "Příručka studia"
+
 msgid "Studio handbook (sample)"
-msgstr "Příručka studia (ukázka)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Styl založený na:"
@@ -8709,8 +8716,30 @@ msgstr "Možnosti: {name}"
 msgid "{name} wasn't found."
 msgstr "Položka {name} nebyla nalezena."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "{n} entries marked."
 msgstr "Označeno položek: {n}."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "před {n} h"
+msgstr[1] "před {n} h"
+msgstr[2] "před {n} h"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8750,44 @@ msgstr "Řádků: {n}"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "před {n} min"
+msgstr[1] "před {n} min"
+msgstr[2] "před {n} min"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "{n} pt"
 msgstr "{n} b."
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"

@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "마지막 열"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "최종 수정"
+
 msgid "Last Name"
 msgstr "성"
 
@@ -7316,8 +7320,11 @@ msgstr "구조"
 msgid "Studio cover"
 msgstr "스튜디오 표지"
 
+msgid "Studio handbook"
+msgstr "스튜디오 핸드북"
+
 msgid "Studio handbook (sample)"
-msgstr "스튜디오 핸드북 (샘플)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "기준 스타일:"
@@ -8709,8 +8716,24 @@ msgstr ""
 msgid "{name} wasn't found."
 msgstr "{name}을(를) 찾을 수 없습니다."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+
 msgid "{n} entries marked."
 msgstr "항목 {n}개를 표시했습니다."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n}시간 전"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8744,34 @@ msgstr "{n}줄"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n}분 전"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

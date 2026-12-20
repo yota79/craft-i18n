@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "ბოლო სვეტი"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "ბოლო ცვლილება"
+
 msgid "Last Name"
 msgstr "გვარი"
 
@@ -7316,6 +7320,9 @@ msgstr "სტრუქტურები"
 msgid "Studio cover"
 msgstr "სტუდიის ყდა"
 
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr "სტუდიის სახელმძღვანელო (ნიმუში)"
 
@@ -8709,8 +8716,27 @@ msgstr "{name}: პარამეტრები"
 msgid "{name} wasn't found."
 msgstr "{name} ვერ მოიძებნა."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} entries marked."
 msgstr "მარკირებული ჩანაწერი: {n}."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} საათის წინ"
+msgstr[1] "{n} საათის წინ"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{n} KB"
 msgstr "{n} KB"
@@ -8721,8 +8747,39 @@ msgstr "სტრიქონი: {n}"
 msgid "{n} MB"
 msgstr "{n} MB"
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} წუთის წინ"
+msgstr[1] "{n} წუთის წინ"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} pt"
 msgstr "{n} პტ"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"

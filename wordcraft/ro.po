@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Ultima coloană"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Ultima modificare"
+
 msgid "Last Name"
 msgstr "Nume de familie"
 
@@ -7316,8 +7320,11 @@ msgstr "Structuri"
 msgid "Studio cover"
 msgstr "Copertă Studio"
 
+msgid "Studio handbook"
+msgstr "Manual Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Manual Studio (exemplu)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Stil bazat pe:"
@@ -8709,8 +8716,30 @@ msgstr "Opțiuni {name}"
 msgid "{name} wasn't found."
 msgstr "{name} nu a fost găsit."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "{n} entries marked."
 msgstr "{n} intrări marcate."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "acum {n} h"
+msgstr[1] "acum {n} h"
+msgstr[2] "acum {n} h"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8750,44 @@ msgstr "{n} rânduri"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "acum {n} min"
+msgstr[1] "acum {n} min"
+msgstr[2] "acum {n} min"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

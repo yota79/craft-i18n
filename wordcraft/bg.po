@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Последна колона"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Последна промяна"
+
 msgid "Last Name"
 msgstr "Фамилия"
 
@@ -7316,8 +7320,11 @@ msgstr "Структури"
 msgid "Studio cover"
 msgstr "Корица „Студио“"
 
+msgid "Studio handbook"
+msgstr "Наръчник на студиото"
+
 msgid "Studio handbook (sample)"
-msgstr "Наръчник на студиото (пример)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Стил, базиран на:"
@@ -8709,8 +8716,27 @@ msgstr "{name}: опции"
 msgid "{name} wasn't found."
 msgstr "{name} не е намерен."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} entries marked."
 msgstr "Маркирани записи: {n}."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "преди {n} ч"
+msgstr[1] "преди {n} ч"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8747,39 @@ msgstr "Редове: {n}"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "преди {n} мин"
+msgstr[1] "преди {n} мин"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} pt"
 msgstr "{n} пт"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

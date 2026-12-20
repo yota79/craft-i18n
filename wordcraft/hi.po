@@ -3999,6 +3999,10 @@ msgstr "लैसो चयन"
 msgid "Last Column"
 msgstr "अंतिम कॉलम"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "अंतिम संशोधन"
+
 msgid "Last Name"
 msgstr "उपनाम"
 
@@ -7316,8 +7320,11 @@ msgstr "संरचनाएँ"
 msgid "Studio cover"
 msgstr "स्टूडियो कवर"
 
+msgid "Studio handbook"
+msgstr "स्टूडियो हैंडबुक"
+
 msgid "Studio handbook (sample)"
-msgstr "स्टूडियो हैंडबुक (नमूना)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "शैली इस पर आधारित:"
@@ -8709,8 +8716,27 @@ msgstr "{name} विकल्प"
 msgid "{name} wasn't found."
 msgstr "{name} नहीं मिला।"
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} entries marked."
 msgstr "{n} प्रविष्टियाँ चिह्नित की गईं।"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} घंटे पहले"
+msgstr[1] "{n} घंटे पहले"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8747,39 @@ msgstr "{n} पंक्तियाँ"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} मिनट पहले"
+msgstr[1] "{n} मिनट पहले"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} pt"
 msgstr ""
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""

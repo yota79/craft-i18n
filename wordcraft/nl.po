@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Laatste kolom"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Laatst gewijzigd"
+
 msgid "Last Name"
 msgstr "Achternaam"
 
@@ -7316,8 +7320,11 @@ msgstr "Structuren"
 msgid "Studio cover"
 msgstr "Studiokaft"
 
+msgid "Studio handbook"
+msgstr "Studiohandboek"
+
 msgid "Studio handbook (sample)"
-msgstr "Studiohandboek (voorbeeld)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Stijl op basis van:"
@@ -8709,8 +8716,27 @@ msgstr "Opties voor {name}"
 msgid "{name} wasn't found."
 msgstr "{name} is niet gevonden."
 
+msgctxt "@plural"
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} entries marked."
 msgstr "{n} items gemarkeerd."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} uur geleden"
+msgstr[1] "{n} uur geleden"
+
+msgctxt "@plural"
+msgid "{n} hour ago"
+msgid_plural "{n} hours ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{n} KB"
 msgstr ""
@@ -8721,8 +8747,39 @@ msgstr "{n} regels"
 msgid "{n} MB"
 msgstr ""
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} min geleden"
+msgstr[1] "{n} min geleden"
+
+msgctxt "@plural"
+msgid "{n} minute ago"
+msgid_plural "{n} minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} month ago"
+msgid_plural "{n} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgctxt "@plural"
+msgid "{n} reply"
+msgid_plural "{n} replies"
+msgstr[0] ""
+msgstr[1] ""
+
+msgctxt "@plural"
+msgid "{n} year ago"
+msgid_plural "{n} years ago"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
