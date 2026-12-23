@@ -243,6 +243,9 @@ msgstr "ცხრილის დამატება"
 msgid "Add at least one field."
 msgstr "დაამატეთ მინიმუმ ერთი ველი."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "დიაგრამის ელემენტის დამატება"
 
@@ -2030,6 +2033,9 @@ msgstr "უკან წაშლა განტოლებაში"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "სანიშნის წაშლა"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "შეწევა მარცხნიდან:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "შეწევა"
 
@@ -3536,6 +3545,9 @@ msgstr "შეწევები"
 
 msgid "Indents and Spacing"
 msgstr "შეწევა და ინტერვალი"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "ინდექსები და ცხრილები"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "იამაიკა"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "შემოუერთდით ArtCraft-ის საზოგადოებას Discord-ზე"
@@ -6051,6 +6066,9 @@ msgstr "წაიშალოს ყველა მორგებული ჩ
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "ველის წაშლა"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr "ენის პაკეტის წაშლა"
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "კრებულში ამოჭრა"
 
 msgid "Split Cells"
 msgstr "უჯრების დაყოფა"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "ცხრილის დაყოფა"

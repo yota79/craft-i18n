@@ -243,6 +243,9 @@ msgstr "Tilføj en tabel"
 msgid "Add at least one field."
 msgstr "Tilføj mindst ét felt."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Tilføj diagramelement"
 
@@ -2030,6 +2033,9 @@ msgstr "Slet tilbage i formel"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Slet bogmærke"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Indrykning fra venstre:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Indrykning"
 
@@ -3536,6 +3545,9 @@ msgstr "Indrykninger"
 
 msgid "Indents and Spacing"
 msgstr "Indrykninger og afstand"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Indeks og tabeller"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Deltag i ArtCraft-fællesskabet på Discord"
@@ -6051,6 +6066,9 @@ msgstr "Fjern alle tilpassede faneblader og grupper, og vis alle faneblader igen
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Fjern felt"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Klippekartotek"
 
 msgid "Split Cells"
 msgstr "Opdel celler"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Opdel tabel"

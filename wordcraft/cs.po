@@ -243,6 +243,9 @@ msgstr "Přidat tabulku"
 msgid "Add at least one field."
 msgstr "Přidejte alespoň jedno pole."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Přidat prvek grafu"
 
@@ -2030,6 +2033,9 @@ msgstr "Smazat zpět v rovnici"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Odstranit záložku"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Odsazení zleva:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Odsazení"
 
@@ -3536,6 +3545,9 @@ msgstr "Odsazení"
 
 msgid "Indents and Spacing"
 msgstr "Odsazení a mezery"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Rejstřík a seznamy"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamajka"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Připojte se ke komunitě ArtCraft na Discordu"
@@ -6051,6 +6066,9 @@ msgstr "Odebrat všechny vlastní karty a skupiny a znovu zobrazit všechny kart
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Odebrat pole"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Sběrač"
 
 msgid "Split Cells"
 msgstr "Rozdělit buňky"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Rozdělit tabulku"

@@ -243,6 +243,9 @@ msgstr "Tambah Tabel"
 msgid "Add at least one field."
 msgstr "Tambahkan setidaknya satu medan."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Tambah Elemen Bagan"
 
@@ -2030,6 +2033,9 @@ msgstr "Hapus Mundur di Persamaan"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Hapus Penanda"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Indentasi dari kiri:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Indentasi"
 
@@ -3536,6 +3545,9 @@ msgstr "Indentasi"
 
 msgid "Indents and Spacing"
 msgstr "Indentasi dan Spasi"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Indeks dan Tabel"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaika"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Bergabung dengan komunitas ArtCraft di Discord"
@@ -6051,6 +6066,9 @@ msgstr "Hapus semua tab dan grup kustom lalu tampilkan lagi semua tab?"
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Hapus medan"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Spike"
 
 msgid "Split Cells"
 msgstr "Pisahkan Sel"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Pisahkan Tabel"

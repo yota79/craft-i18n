@@ -243,6 +243,9 @@ msgstr "Додај табелу"
 msgid "Add at least one field."
 msgstr "Додајте бар једно поље."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Додај елемент графикона"
 
@@ -2030,6 +2033,9 @@ msgstr "Обриши уназад у формули"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Обриши обележивач"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Увлачење слева:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Увлачење"
 
@@ -3536,6 +3545,9 @@ msgstr "Увлачења"
 
 msgid "Indents and Spacing"
 msgstr "Увлачења и размаци"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Индекси и табеле"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Јамајка"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Придружите се ArtCraft заједници на Discord-у"
@@ -6051,6 +6066,9 @@ msgstr "Уклонити све прилагођене картице и гру�
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Уклони поље"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Сакупљач"
 
 msgid "Split Cells"
 msgstr "Подели ћелије"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Подели табелу"

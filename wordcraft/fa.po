@@ -243,6 +243,9 @@ msgstr "افزودن جدول"
 msgid "Add at least one field."
 msgstr "حداقل یک فیلد اضافه کنید."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "افزودن عنصر نمودار"
 
@@ -2030,6 +2033,9 @@ msgstr "حذف به عقب در معادله"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "حذف نشانک"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "تورفتگی از چپ:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "تورفتگی"
 
@@ -3536,6 +3545,9 @@ msgstr "تورفتگی‌ها"
 
 msgid "Indents and Spacing"
 msgstr "تورفتگی‌ها و فاصله‌گذاری"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "نمایه و جدول‌ها"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "جامائیکا"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "به انجمن ArtCraft در Discord بپیوندید"
@@ -6051,6 +6066,9 @@ msgstr "همهٔ زبانه‌ها و گروه‌های سفارشی حذف و �
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "حذف فیلد"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "واژه‌بانک"
 
 msgid "Split Cells"
 msgstr "تقسیم خانه‌ها"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "تقسیم جدول"

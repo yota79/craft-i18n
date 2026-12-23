@@ -3822,12 +3822,12 @@ msgstr "ズームツール"
 
 msgctxt "unit"
 msgid "{n} B"
-msgstr ""
+msgstr "{n} B"
 
 msgctxt "@plural"
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
+msgstr[0] "{n} バイト"
 
 msgctxt "@plural"
 msgid "{n} commit"
@@ -3839,11 +3839,11 @@ msgstr "{n} 個のファイル"
 
 msgctxt "unit"
 msgid "{n} GB"
-msgstr ""
+msgstr "{n} GB"
 
 msgctxt "unit"
 msgid "{n} GiB"
-msgstr ""
+msgstr "{n} GiB"
 
 msgid "{n} h ago"
 msgstr "{n} 時間前"
@@ -3855,11 +3855,11 @@ msgstr[0] "{n} 項目"
 
 msgctxt "unit"
 msgid "{n} KB"
-msgstr ""
+msgstr "{n} KB"
 
 msgctxt "unit"
 msgid "{n} KiB"
-msgstr ""
+msgstr "{n} KiB"
 
 msgctxt "@plural"
 msgid "{n} Layer"
@@ -3868,11 +3868,11 @@ msgstr[0] "{n} レイヤー"
 
 msgctxt "unit"
 msgid "{n} MB"
-msgstr ""
+msgstr "{n} MB"
 
 msgctxt "unit"
 msgid "{n} MiB"
-msgstr ""
+msgstr "{n} MiB"
 
 msgid "{n} min ago"
 msgstr "{n} 分前"
@@ -3884,11 +3884,11 @@ msgstr[0] "{n} ステップ"
 
 msgctxt "unit"
 msgid "{n} TB"
-msgstr ""
+msgstr "{n} TB"
 
 msgctxt "unit"
 msgid "{n} TiB"
-msgstr ""
+msgstr "{n} TiB"
 
 msgid "−Bin"
 msgstr "−Bin"

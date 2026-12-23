@@ -243,6 +243,9 @@ msgstr "Dodaj tabelo"
 msgid "Add at least one field."
 msgstr "Dodajte vsaj eno polje."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Dodaj element grafikona"
 
@@ -2030,6 +2033,9 @@ msgstr "Izbriši nazaj v enačbi"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Izbriši zaznamek"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Zamik od leve:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Zamiki"
 
@@ -3536,6 +3545,9 @@ msgstr "Zamiki"
 
 msgid "Indents and Spacing"
 msgstr "Zamiki in razmiki"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Kazala in tabele"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamajka"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Pridružite se skupnosti ArtCraft na Discordu"
@@ -6051,6 +6066,9 @@ msgstr "Želite odstraniti vse zavihke in skupine po meri ter znova prikazati vs
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Odstrani polje"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Spike"
 
 msgid "Split Cells"
 msgstr "Razdeli celice"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Razdeli tabelo"

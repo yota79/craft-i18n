@@ -243,6 +243,9 @@ msgstr "Aggiungi una tabella"
 msgid "Add at least one field."
 msgstr "Aggiungi almeno un campo."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Aggiungi elemento grafico"
 
@@ -2030,6 +2033,9 @@ msgstr "Elimina indietro nell'equazione"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Elimina segnalibro"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Rientro da sinistra:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Rientri"
 
@@ -3536,6 +3545,9 @@ msgstr "Rientri"
 
 msgid "Indents and Spacing"
 msgstr "Rientri e spaziatura"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Indici e tabelle"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Giamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Unisciti alla community di ArtCraft su Discord"
@@ -6051,6 +6066,9 @@ msgstr "Rimuovere tutte le schede e i gruppi personalizzati e mostrare di nuovo 
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Rimuovi campo"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Raccoglitore"
 
 msgid "Split Cells"
 msgstr "Dividi celle"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Dividi tabella"

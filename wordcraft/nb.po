@@ -243,6 +243,9 @@ msgstr "Legg til en tabell"
 msgid "Add at least one field."
 msgstr "Legg til minst ett felt."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Legg til diagramelement"
 
@@ -2030,6 +2033,9 @@ msgstr "Slett bakover i formelen"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Slett bokmerke"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Innrykk fra venstre:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Innrykk"
 
@@ -3536,6 +3545,9 @@ msgstr "Innrykk"
 
 msgid "Indents and Spacing"
 msgstr "Innrykk og avstand"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Register og fortegnelser"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Bli med i ArtCraft-fellesskapet på Discord"
@@ -6051,6 +6066,9 @@ msgstr "Vil du fjerne alle egendefinerte faner og grupper og vise alle faner igj
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Fjern felt"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Samlebunke"
 
 msgid "Split Cells"
 msgstr "Del celler"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Del tabell"

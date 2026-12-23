@@ -243,6 +243,9 @@ msgstr "표 추가"
 msgid "Add at least one field."
 msgstr "필드를 하나 이상 추가하세요."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "차트 요소 추가"
 
@@ -2030,6 +2033,9 @@ msgstr "수식에서 앞 문자 삭제"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "책갈피 삭제"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "왼쪽에서 들여쓰기:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "들여쓰기"
 
@@ -3536,6 +3545,9 @@ msgstr "들여쓰기"
 
 msgid "Indents and Spacing"
 msgstr "들여쓰기 및 간격"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "색인 및 목차"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "자메이카"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Discord에서 ArtCraft 커뮤니티에 참여하세요"
@@ -6051,6 +6066,9 @@ msgstr "모든 사용자 지정 탭과 그룹을 제거하고 모든 탭을 다�
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "필드 제거"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "스파이크"
 
 msgid "Split Cells"
 msgstr "셀 나누기"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "표 나누기"

@@ -241,6 +241,9 @@ msgstr ""
 msgid "Add at least one field."
 msgstr ""
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr ""
 
@@ -2028,6 +2031,9 @@ msgstr ""
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr ""
 
@@ -3523,6 +3529,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr ""
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr ""
 
@@ -3533,6 +3542,9 @@ msgid "Indents"
 msgstr ""
 
 msgid "Indents and Spacing"
+msgstr ""
+
+msgid "Indents to Leading Spaces"
 msgstr ""
 
 msgid "Index and Tables"
@@ -3887,6 +3899,9 @@ msgid "Its licence limits who may use it: read the terms first."
 msgstr ""
 
 msgid "Jamaica"
+msgstr ""
+
+msgid "Join Lines"
 msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
@@ -6048,6 +6063,9 @@ msgstr ""
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr ""
 
@@ -6070,6 +6088,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7207,6 +7228,9 @@ msgid "Spike"
 msgstr ""
 
 msgid "Split Cells"
+msgstr ""
+
+msgid "Split Lines into Paragraphs"
 msgstr ""
 
 msgid "Split Table"

@@ -243,6 +243,9 @@ msgstr "Adicionar uma tabela"
 msgid "Add at least one field."
 msgstr "Adicione pelo menos um campo."
 
+msgid "Add Blank Paragraphs Between"
+msgstr "Adicionar parágrafos em branco entre"
+
 msgid "Add Chart Element"
 msgstr "Adicionar elemento ao gráfico"
 
@@ -2028,7 +2031,10 @@ msgid "Delete Back in Equation"
 msgstr "Excluir para trás na equação"
 
 msgid "Delete Blank Paragraphs"
-msgstr ""
+msgstr "Excluir parágrafos em branco"
+
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr "Excluir parágrafos em branco em todo o documento"
 
 msgid "Delete Bookmark"
 msgstr "Excluir indicador"
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Recuo à esquerda:"
 
+msgid "Indent Leading Spaces"
+msgstr "Converter espaços iniciais em recuo"
+
 msgid "Indentation"
 msgstr "Recuo"
 
@@ -3536,6 +3545,9 @@ msgstr "Recuos"
 
 msgid "Indents and Spacing"
 msgstr "Recuos e espaçamento"
+
+msgid "Indents to Leading Spaces"
+msgstr "Converter recuos em espaços iniciais"
 
 msgid "Index and Tables"
 msgstr "Índices e tabelas"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr "Unir linhas"
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Junte-se à comunidade ArtCraft no Discord"
@@ -5488,13 +5503,13 @@ msgid "Paragraph style"
 msgstr "Estilo de parágrafo"
 
 msgid "Paragraph Tools"
-msgstr ""
+msgstr "Ferramentas de parágrafo"
 
 msgid "Paragraph Up"
 msgstr "Parágrafo acima"
 
 msgid "Paragraph\nTools"
-msgstr ""
+msgstr "Ferramentas de\nparágrafo"
 
 msgid "Paragraphs"
 msgstr "Parágrafos"
@@ -6049,7 +6064,10 @@ msgid "Remove every custom tab and group and show all tabs again?"
 msgstr "Remover todas as guias e grupos personalizados e mostrar todas as guias de novo?"
 
 msgid "Remove Extra Spaces"
-msgstr ""
+msgstr "Remover espaços extras"
+
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr "Remover espaços extras em todo o documento"
 
 msgid "Remove field"
 msgstr "Remover campo"
@@ -6073,7 +6091,10 @@ msgid "Remove Language Pack"
 msgstr "Remover pacote de idiomas"
 
 msgid "Remove Leading Spaces"
-msgstr ""
+msgstr "Remover espaços iniciais"
+
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr "Remover espaços iniciais em todo o documento"
 
 msgid "Remove Line Breaks"
 msgstr ""
@@ -6661,7 +6682,7 @@ msgid "Sentence case."
 msgstr "Primeira letra maiúscula."
 
 msgid "Separate Paragraphs"
-msgstr ""
+msgstr "Separar parágrafos"
 
 msgid "Separate text at"
 msgstr "Separar texto em"
@@ -7211,6 +7232,9 @@ msgstr "Coletor"
 
 msgid "Split Cells"
 msgstr "Dividir células"
+
+msgid "Split Lines into Paragraphs"
+msgstr "Dividir linhas em parágrafos"
 
 msgid "Split Table"
 msgstr "Dividir tabela"

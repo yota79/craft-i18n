@@ -243,6 +243,9 @@ msgstr "Додати таблицю"
 msgid "Add at least one field."
 msgstr "Додайте принаймні одне поле."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Додати елемент діаграми"
 
@@ -2030,6 +2033,9 @@ msgstr "Видалити назад у рівнянні"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Видалити закладку"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Відступ ліворуч:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Відступи"
 
@@ -3536,6 +3545,9 @@ msgstr "Відступи"
 
 msgid "Indents and Spacing"
 msgstr "Відступи й інтервали"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Покажчики й таблиці"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Ямайка"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Приєднатися до спільноти ArtCraft у Discord"
@@ -6051,6 +6066,9 @@ msgstr "Видалити всі користувацькі вкладки й г�
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Видалити поле"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Накопичувач"
 
 msgid "Split Cells"
 msgstr "Розділити клітинки"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Розділити таблицю"

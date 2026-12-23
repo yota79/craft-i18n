@@ -243,6 +243,9 @@ msgstr "إضافة جدول"
 msgid "Add at least one field."
 msgstr "أضف حقلًا واحدًا على الأقل."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "إضافة عنصر مخطط"
 
@@ -2044,6 +2047,9 @@ msgstr "حذف للخلف في المعادلة"
 msgid "Delete Blank Paragraphs"
 msgstr "حذف الفقرات الفارغة"
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "حذف الإشارة المرجعية"
 
@@ -3546,6 +3552,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "المسافة البادئة من اليسار:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "المسافات البادئة"
 
@@ -3557,6 +3566,9 @@ msgstr "المسافات البادئة"
 
 msgid "Indents and Spacing"
 msgstr "المسافات البادئة والتباعد"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "الفهرس والجداول"
@@ -3916,6 +3928,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "جامايكا"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "انضم إلى مجتمع ArtCraft على Discord"
@@ -6086,6 +6101,9 @@ msgstr "هل تريد إزالة كل علامات التبويب والمجمو
 msgid "Remove Extra Spaces"
 msgstr "إزالة المسافات الزائدة"
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "إزالة الحقل"
 
@@ -6109,6 +6127,9 @@ msgstr "إزالة حزمة لغة"
 
 msgid "Remove Leading Spaces"
 msgstr "إزالة المسافات في بداية السطر"
+
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
 
 msgid "Remove Line Breaks"
 msgstr "إزالة فواصل الأسطر"
@@ -7248,6 +7269,9 @@ msgstr "حافظة التجميع"
 
 msgid "Split Cells"
 msgstr "تقسيم الخلايا"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "تقسيم الجدول"

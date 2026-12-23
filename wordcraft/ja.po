@@ -243,6 +243,9 @@ msgstr "表を追加"
 msgid "Add at least one field."
 msgstr "フィールドを1つ以上追加してください。"
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "グラフ要素の追加"
 
@@ -2030,6 +2033,9 @@ msgstr "数式内で前を削除"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "ブックマークの削除"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "左インデント:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "インデント"
 
@@ -3536,6 +3545,9 @@ msgstr "インデント"
 
 msgid "Indents and Spacing"
 msgstr "インデントと間隔"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "索引と目次"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "ジャマイカ"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Discord の ArtCraft コミュニティに参加"
@@ -6051,6 +6066,9 @@ msgstr "すべてのユーザー設定タブとグループを削除し、すべ
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "フィールドを削除"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "スパイク"
 
 msgid "Split Cells"
 msgstr "セルの分割"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "表の分割"

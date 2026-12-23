@@ -243,6 +243,9 @@ msgstr "添加表格"
 msgid "Add at least one field."
 msgstr "请至少添加一个域。"
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "添加图表元素"
 
@@ -2030,6 +2033,9 @@ msgstr "在公式中向前删除"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "删除书签"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "左缩进："
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "缩进"
 
@@ -3536,6 +3545,9 @@ msgstr "缩进"
 
 msgid "Indents and Spacing"
 msgstr "缩进和间距"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "索引和目录"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "牙买加"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "加入 Discord 上的 ArtCraft 社区"
@@ -6051,6 +6066,9 @@ msgstr "删除所有自定义选项卡和组，并重新显示所有选项卡？
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "删除域"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "图文场"
 
 msgid "Split Cells"
 msgstr "拆分单元格"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "拆分表格"

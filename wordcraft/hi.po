@@ -243,6 +243,9 @@ msgstr "तालिका जोड़ें"
 msgid "Add at least one field."
 msgstr "कम से कम एक फ़ील्ड जोड़ें।"
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "चार्ट तत्व जोड़ें"
 
@@ -2030,6 +2033,9 @@ msgstr "समीकरण में पीछे हटाएँ"
 msgid "Delete Blank Paragraphs"
 msgstr "खाली अनुच्छेद हटाएँ"
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "बुकमार्क हटाएँ"
 
@@ -3525,6 +3531,9 @@ msgstr "बाईं ओर से इंडेंट"
 msgid "Indent from left:"
 msgstr "बाएँ से इंडेंट:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "इंडेंटेशन"
 
@@ -3536,6 +3545,9 @@ msgstr "इंडेंट"
 
 msgid "Indents and Spacing"
 msgstr "इंडेंट और अंतराल"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "अनुक्रमणिका और तालिकाएँ"
@@ -3890,6 +3902,9 @@ msgstr "इसका लाइसेंस तय करता है कि इ
 
 msgid "Jamaica"
 msgstr "जमैका"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Discord पर ArtCraft कम्युनिटी से जुड़ें"
@@ -6051,6 +6066,9 @@ msgstr "हर कस्टम टैब और ग्रुप हटाकर 
 msgid "Remove Extra Spaces"
 msgstr "अतिरिक्त स्पेस हटाएँ"
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "फ़ील्ड हटाएँ"
 
@@ -6074,6 +6092,9 @@ msgstr "भाषा पैक हटाएँ"
 
 msgid "Remove Leading Spaces"
 msgstr "शुरुआती स्पेस हटाएँ"
+
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
 
 msgid "Remove Line Breaks"
 msgstr "लाइन ब्रेक हटाएँ"
@@ -7211,6 +7232,9 @@ msgstr "संग्रह"
 
 msgid "Split Cells"
 msgstr "सेल विभाजित करें"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "तालिका विभाजित करें"

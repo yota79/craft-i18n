@@ -243,6 +243,9 @@ msgstr "Táblázat hozzáadása"
 msgid "Add at least one field."
 msgstr "Adj hozzá legalább egy mezőt."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Diagramelem hozzáadása"
 
@@ -2030,6 +2033,9 @@ msgstr "Visszatörlés az egyenletben"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Könyvjelző törlése"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Behúzás balról:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Behúzás"
 
@@ -3536,6 +3545,9 @@ msgstr "Behúzások"
 
 msgid "Indents and Spacing"
 msgstr "Behúzás és térköz"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Tárgymutató és jegyzékek"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Csatlakozz az ArtCraft közösséghez a Discordon"
@@ -6051,6 +6066,9 @@ msgstr "Törlöd az összes egyéni lapot és csoportot, és újra megjelenítes
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Mező eltávolítása"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Gyűjtő"
 
 msgid "Split Cells"
 msgstr "Cellák felosztása"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Táblázat felosztása"

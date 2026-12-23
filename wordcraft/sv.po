@@ -243,6 +243,9 @@ msgstr "Lägg till en tabell"
 msgid "Add at least one field."
 msgstr "Lägg till minst ett fält."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Lägg till diagramelement"
 
@@ -2030,6 +2033,9 @@ msgstr "Ta bort bakåt i ekvation"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Ta bort bokmärke"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Indrag från vänster:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Indrag"
 
@@ -3536,6 +3545,9 @@ msgstr "Indrag"
 
 msgid "Indents and Spacing"
 msgstr "Indrag och avstånd"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Register och förteckningar"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Gå med i ArtCrafts community på Discord"
@@ -6051,6 +6066,9 @@ msgstr "Vill du ta bort alla egna flikar och grupper och visa alla flikar igen?"
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Ta bort fält"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Samlare"
 
 msgid "Split Cells"
 msgstr "Dela celler"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Dela tabell"

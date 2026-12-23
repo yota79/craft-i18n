@@ -243,6 +243,9 @@ msgstr "Pievienot tabulu"
 msgid "Add at least one field."
 msgstr "Pievienojiet vismaz vienu lauku."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Pievienot diagrammas elementu"
 
@@ -2030,6 +2033,9 @@ msgstr "Dzēst atpakaļ vienādojumā"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Dzēst grāmatzīmi"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Atkāpe no kreisās:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Atkāpes"
 
@@ -3536,6 +3545,9 @@ msgstr "Atkāpes"
 
 msgid "Indents and Spacing"
 msgstr "Atkāpes un atstatumi"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Rādītājs un tabulas"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaika"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Pievienojieties ArtCraft kopienai Discord"
@@ -6051,6 +6066,9 @@ msgstr "Vai noņemt visas pielāgotās cilnes un grupas un atkal rādīt visas c
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Noņemt lauku"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Krājums"
 
 msgid "Split Cells"
 msgstr "Sadalīt šūnas"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Sadalīt tabulu"

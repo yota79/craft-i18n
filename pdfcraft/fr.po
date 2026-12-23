@@ -1469,7 +1469,7 @@ msgid "Black & White Document"
 msgstr "Document noir et blanc"
 
 msgid "Black and white (binarize)"
-msgstr ""
+msgstr "Noir et blanc (binarisation)"
 
 msgid "Black on white"
 msgstr "Noir sur blanc"
@@ -1565,7 +1565,7 @@ msgid "Browser's print dialog"
 msgstr "Boîte de dialogue d'impression du navigateur"
 
 msgid "Built-in"
-msgstr ""
+msgstr "Intégré"
 
 msgid "Bulleted list"
 msgstr "Liste à puces"
@@ -2291,7 +2291,7 @@ msgid "Comb of characters"
 msgstr "Peigne de caractères"
 
 msgid "Combine engines"
-msgstr ""
+msgstr "Combiner les moteurs"
 
 msgid "Combine files"
 msgstr "Combiner des fichiers"
@@ -3934,7 +3934,7 @@ msgid "Endpoints"
 msgstr "Extrémités"
 
 msgid "Engine"
-msgstr ""
+msgstr "Moteur"
 
 msgid "ENGINE · STRATEGY"
 msgstr "MOTEUR · STRATÉGIE"
@@ -8771,7 +8771,7 @@ msgid "Remove saved {what}"
 msgstr "Supprimer {what} (version enregistrée)"
 
 msgid "Remove scan speckle"
-msgstr ""
+msgstr "Supprimer le bruit de scan"
 
 msgid "Remove security"
 msgstr "Retirer la protection"
@@ -10427,7 +10427,7 @@ msgid "Single word or phrase"
 msgstr "Un seul mot ou une expression"
 
 msgid "Skip"
-msgstr ""
+msgstr "Ignorer"
 
 msgid "Skip files that already have text"
 msgstr "Ignorer les fichiers qui contiennent déjà du texte"
@@ -10710,7 +10710,7 @@ msgid "Straighten a page that is curved, folded or photographed at an angle, so 
 msgstr "Redresse une page courbée, pliée ou photographiée de biais, de sorte que ses lignes de texte soient droites"
 
 msgid "Straighten pages scanned sideways or upside down"
-msgstr ""
+msgstr "Redresser les pages numérisées de côté ou à l'envers"
 
 msgid "Straighten scanned page"
 msgstr "Redresser la page numérisée"
@@ -10719,7 +10719,7 @@ msgid "Straighten skewed scans"
 msgstr "Redresser les pages numérisées de travers"
 
 msgid "Straighten skewed text lines"
-msgstr ""
+msgstr "Redresser les lignes de texte inclinées"
 
 msgid "Straighten the page"
 msgstr "Redresser la page"
@@ -10928,7 +10928,7 @@ msgid "Task"
 msgstr "Tâche"
 
 msgid "Tesseract"
-msgstr ""
+msgstr "Tesseract"
 
 msgid "Test voice"
 msgstr "Tester la voix"

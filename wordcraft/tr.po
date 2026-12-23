@@ -243,6 +243,9 @@ msgstr "Tablo Ekle"
 msgid "Add at least one field."
 msgstr "En az bir alan ekleyin."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Grafik Öğesi Ekle"
 
@@ -2030,6 +2033,9 @@ msgstr "Denklemde Geri Sil"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Yer İşaretini Sil"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Soldan girinti:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Girintileme"
 
@@ -3536,6 +3545,9 @@ msgstr "Girintiler"
 
 msgid "Indents and Spacing"
 msgstr "Girintiler ve Aralık"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Dizin ve Tablolar"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaika"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Discord'da ArtCraft topluluğuna katılın"
@@ -6051,6 +6066,9 @@ msgstr "Tüm özel sekmeler ve gruplar kaldırılıp tüm sekmeler yeniden göst
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Alanı kaldır"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Biriktirici"
 
 msgid "Split Cells"
 msgstr "Hücreleri Böl"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Tabloyu Böl"

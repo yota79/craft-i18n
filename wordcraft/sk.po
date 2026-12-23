@@ -254,6 +254,9 @@ msgstr "Pridať tabuľku"
 msgid "Add at least one field."
 msgstr "Pridajte aspoň jedno pole."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Pridať prvok grafu"
 
@@ -2124,6 +2127,9 @@ msgstr "Vymazať dozadu v rovnici"
 msgid "Delete Blank Paragraphs"
 msgstr "Odstrániť prázdne odseky"
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Odstrániť záložku"
 
@@ -3670,6 +3676,9 @@ msgstr "Odsadenie zľava"
 msgid "Indent from left:"
 msgstr "Odsadenie zľava:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Odsadenie"
 
@@ -3681,6 +3690,9 @@ msgstr "Odsadenia"
 
 msgid "Indents and Spacing"
 msgstr "Odsadenia a medzery"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Register a tabuľky"
@@ -4048,6 +4060,9 @@ msgstr "Licencia obmedzuje okruh používateľov. Najprv si prečítajte podmien
 
 msgid "Jamaica"
 msgstr "Jamajka"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Pripojte sa ku komunite ArtCraft na Discorde"
@@ -6285,6 +6300,9 @@ msgstr "Odstrániť všetky vlastné karty a skupiny a znova zobraziť všetky k
 msgid "Remove Extra Spaces"
 msgstr "Odstrániť nadbytočné medzery"
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Odstrániť pole"
 
@@ -6310,6 +6328,9 @@ msgstr "Odstrániť jazykový balík"
 #, fuzzy
 msgid "Remove Leading Spaces"
 msgstr "Odstrániť úvodné medzery"
+
+msgid "Remove Leading Spaces in the Whole Document"
+msgstr ""
 
 #, fuzzy
 msgid "Remove Line Breaks"
@@ -7497,6 +7518,9 @@ msgstr "Zásobník výstrižkov"
 
 msgid "Split Cells"
 msgstr "Rozdeliť bunky"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Rozdeliť tabuľku"

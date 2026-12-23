@@ -243,6 +243,9 @@ msgstr "Προσθήκη πίνακα"
 msgid "Add at least one field."
 msgstr "Προσθέστε τουλάχιστον ένα πεδίο."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Προσθήκη στοιχείου γραφήματος"
 
@@ -2030,6 +2033,9 @@ msgstr "Διαγραφή προς τα πίσω στην εξίσωση"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Διαγραφή σελιδοδείκτη"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Εσοχή από αριστερά:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Εσοχές"
 
@@ -3536,6 +3545,9 @@ msgstr "Εσοχές"
 
 msgid "Indents and Spacing"
 msgstr "Εσοχές και διάστημα"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Ευρετήρια και πίνακες"
@@ -3889,6 +3901,9 @@ msgid "Its licence limits who may use it: read the terms first."
 msgstr ""
 
 msgid "Jamaica"
+msgstr ""
+
+msgid "Join Lines"
 msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
@@ -6051,6 +6066,9 @@ msgstr "Κατάργηση όλων των προσαρμοσμένων καρτ
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Κατάργηση πεδίου"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Συλλογή"
 
 msgid "Split Cells"
 msgstr "Διαίρεση κελιών"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Διαίρεση πίνακα"

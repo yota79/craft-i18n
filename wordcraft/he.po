@@ -243,6 +243,9 @@ msgstr "הוספת טבלה"
 msgid "Add at least one field."
 msgstr "יש להוסיף שדה אחד לפחות."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "הוספת רכיב תרשים"
 
@@ -2030,6 +2033,9 @@ msgstr "מחיקה לאחור במשוואה"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "מחיקת סימנייה"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "כניסה משמאל:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "כניסה"
 
@@ -3536,6 +3545,9 @@ msgstr "כניסות"
 
 msgid "Indents and Spacing"
 msgstr "כניסות וריווח"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "אינדקס וטבלאות"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "ג'מייקה"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "הצטרפו לקהילת ArtCraft ב-Discord"
@@ -6051,6 +6066,9 @@ msgstr "להסיר את כל הכרטיסיות והקבוצות המותאמו�
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "הסרת שדה"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "אוסף גזירות"
 
 msgid "Split Cells"
 msgstr "פיצול תאים"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "פיצול טבלה"

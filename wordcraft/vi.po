@@ -243,6 +243,9 @@ msgstr "Thêm bảng"
 msgid "Add at least one field."
 msgstr "Thêm ít nhất một trường."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Thêm thành phần biểu đồ"
 
@@ -2030,6 +2033,9 @@ msgstr "Xóa lùi trong phương trình"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Xóa dấu trang"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Thụt lề từ trái:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Thụt lề"
 
@@ -3536,6 +3545,9 @@ msgstr "Thụt lề"
 
 msgid "Indents and Spacing"
 msgstr "Thụt lề và giãn cách"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Chỉ mục và mục lục"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Tham gia cộng đồng ArtCraft trên Discord"
@@ -6051,6 +6066,9 @@ msgstr "Xóa mọi tab tự tạo và nhóm tự tạo, hiện lại mọi tab?"
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Gỡ trường"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Bộ gom"
 
 msgid "Split Cells"
 msgstr "Chia ô"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Chia bảng"

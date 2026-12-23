@@ -243,6 +243,9 @@ msgstr "Een tabel toevoegen"
 msgid "Add at least one field."
 msgstr "Voeg minstens één veld toe."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Grafiekelement toevoegen"
 
@@ -2030,6 +2033,9 @@ msgstr "Terug verwijderen in vergelijking"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Bladwijzer verwijderen"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Inspringen vanaf links:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Inspringen"
 
@@ -3536,6 +3545,9 @@ msgstr "Inspringen"
 
 msgid "Indents and Spacing"
 msgstr "Inspringen en afstand"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Index en tabellen"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Sluit je aan bij de ArtCraft-community op Discord"
@@ -6051,6 +6066,9 @@ msgstr "Alle eigen tabbladen en groepen verwijderen en alle tabbladen weer tonen
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Veld verwijderen"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Verzamelbak"
 
 msgid "Split Cells"
 msgstr "Cellen splitsen"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Tabel splitsen"

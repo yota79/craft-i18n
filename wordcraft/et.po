@@ -243,6 +243,9 @@ msgstr "Lisa tabel"
 msgid "Add at least one field."
 msgstr "Lisa vähemalt üks väli."
 
+msgid "Add Blank Paragraphs Between"
+msgstr ""
+
 msgid "Add Chart Element"
 msgstr "Lisa diagrammi element"
 
@@ -2030,6 +2033,9 @@ msgstr "Kustuta võrrandis tagasi"
 msgid "Delete Blank Paragraphs"
 msgstr ""
 
+msgid "Delete Blank Paragraphs in the Whole Document"
+msgstr ""
+
 msgid "Delete Bookmark"
 msgstr "Kustuta järjehoidja"
 
@@ -3525,6 +3531,9 @@ msgstr ""
 msgid "Indent from left:"
 msgstr "Taane vasakult:"
 
+msgid "Indent Leading Spaces"
+msgstr ""
+
 msgid "Indentation"
 msgstr "Taandus"
 
@@ -3536,6 +3545,9 @@ msgstr "Taanded"
 
 msgid "Indents and Spacing"
 msgstr "Taanded ja vahed"
+
+msgid "Indents to Leading Spaces"
+msgstr ""
 
 msgid "Index and Tables"
 msgstr "Register ja tabelid"
@@ -3890,6 +3902,9 @@ msgstr ""
 
 msgid "Jamaica"
 msgstr "Jamaica"
+
+msgid "Join Lines"
+msgstr ""
 
 msgid "Join the ArtCraft community on Discord"
 msgstr "Liitu ArtCrafti kogukonnaga Discordis"
@@ -6051,6 +6066,9 @@ msgstr "Kas eemaldada kõik kohandatud vahekaardid ja rühmad ning kuvada uuesti
 msgid "Remove Extra Spaces"
 msgstr ""
 
+msgid "Remove Extra Spaces in the Whole Document"
+msgstr ""
+
 msgid "Remove field"
 msgstr "Eemalda väli"
 
@@ -6073,6 +6091,9 @@ msgid "Remove Language Pack"
 msgstr ""
 
 msgid "Remove Leading Spaces"
+msgstr ""
+
+msgid "Remove Leading Spaces in the Whole Document"
 msgstr ""
 
 msgid "Remove Line Breaks"
@@ -7211,6 +7232,9 @@ msgstr "Koguja"
 
 msgid "Split Cells"
 msgstr "Tükelda lahtrid"
+
+msgid "Split Lines into Paragraphs"
+msgstr ""
 
 msgid "Split Table"
 msgstr "Tükelda tabel"
