@@ -37,6 +37,30 @@ msgstr "32 بت/بكسل"
 msgid "8 bit"
 msgstr "8 بت"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "تجري إزالة خط من {installed}. أعد المحاولة بعد اكتمال ذلك."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "يوجد خط مثبّت خارج مخزن الخطوط يحمل بالفعل اسم {family} أو اسم أحد أنماطه، ولا يمكن لمخزن الخطوط استبداله. لتثبيت إصدار {source}، أزِل ذلك الخط أولًا بأدوات الخطوط في نظامك."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "يحمل خط مثبّت خارج مخزن الخطوط هذا الاسم. أزِله بأدوات الخطوط في نظامك لتثبيت هذا الخط."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "تعذّر استخدام قائمة خطوط أحدث كاملةً، لذا تبقى القائمة الحالية قيد الاستخدام."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "لم تجتز قائمة خطوط أحدث الفحص، لذا لم تُستخدم."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "تتطلب قائمة الخطوط الأحدث تحديث التطبيق."
+
 msgid "About"
 msgstr "حول"
 
@@ -148,6 +172,14 @@ msgstr "كل الصفحات"
 msgid "All Slices"
 msgstr "كل الشرائح"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "السماح بالتنزيل"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "هل تريد السماح بتنزيل الخطوط؟"
+
 msgid "Alpha"
 msgstr "ألفا"
 
@@ -177,6 +209,10 @@ msgstr "تحريك"
 
 msgid "Animation effects"
 msgstr "تأثيرات الحركة"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "أجب أولًا عن السؤال المتعلق بالتنزيل."
 
 msgid "Anti-Alias"
 msgstr "إزالة التسنن"
@@ -211,6 +247,14 @@ msgstr "تطبيق مجموعة البيانات"
 
 msgid "Apply to:"
 msgstr "تطبيق على:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "تطبيق {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "تطبيق {style}"
 
 msgid "Arc"
 msgstr "قوس"
@@ -455,8 +499,24 @@ msgstr "خيش"
 msgid "Calculate"
 msgstr "الحساب"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "يتعذّر فتح قائمة الخطوط"
+
 msgid "Cancel"
 msgstr "إلغاء"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "إلغاء التنزيل"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "إلغاء تنزيل {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "إلغاء تنزيل {style}"
 
 msgid "Canvas"
 msgstr "مساحة الرسم"
@@ -758,6 +818,14 @@ msgstr "الزوايا"
 msgid "Correction"
 msgstr "تصحيح"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "تعذّر التحقق من وجود قائمة خطوط أحدث. تُعرض القائمة المضمّنة."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "تعذّر التحقق من وجود قائمة خطوط أحدث. تُعرض القائمة بتاريخ {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "تعذّر فتح {name}: {e}"
 
@@ -765,6 +833,14 @@ msgstr "تعذّر فتح {name}: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "تعذر فتح {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "تعذّرت إزالة النسخ من مجلد خطوط نظامك: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "تعذّر حفظ مكان إتاحة هذه العائلة: {error}"
 
 msgid "Country"
 msgstr "الدولة"
@@ -777,6 +853,10 @@ msgstr "عمق التشققات"
 
 msgid "Crack Spacing"
 msgstr "تباعد التشققات"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "ستتوقف تطبيقات Craft عن استخدام هذا الخط. وستعرض المستندات التي تستخدمه خطًا آخر مكانه."
 
 msgid "Create"
 msgstr "إنشاء"
@@ -1054,6 +1134,10 @@ msgstr "أسفل"
 msgid "Download"
 msgstr "تنزيل"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "أُلغي التنزيل."
+
 msgid "Draft"
 msgstr "مسودة"
 
@@ -1315,6 +1399,21 @@ msgstr "التعبئة:"
 msgid "Filter"
 msgstr "تصفية"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "تحدّ المرشحات من القائمة. امسحها للبحث في كل الخطوط."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "المرشحات المفعّلة: {n}"
+msgstr[1] "المرشحات المفعّلة: {n}"
+msgstr[2] "المرشحات المفعّلة: {n}"
+msgstr[3] "المرشحات المفعّلة: {n}"
+msgstr[4] "المرشحات المفعّلة: {n}"
+msgstr[5] "المرشحات المفعّلة: {n}"
+
 msgid "Find"
 msgstr "بحث"
 
@@ -1374,6 +1473,10 @@ msgstr "مجلد"
 
 msgid "Font"
 msgstr "الخط"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "قائمة الخطوط بتاريخ {date}"
 
 msgid "Font Size"
 msgstr "حجم الخط"
@@ -1603,6 +1706,10 @@ msgstr "إخفاء الكل"
 msgid "Hide Grid"
 msgstr "إخفاء الشبكة"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "إخفاء الخطوط المثبّتة"
+
 msgid "Hide Others"
 msgstr "إخفاء الطبقات الأخرى"
 
@@ -1713,6 +1820,10 @@ msgstr "داخل"
 
 msgid "Inspect Document"
 msgstr "فحص المستند"
+
+#, fuzzy
+msgid "Install All"
+msgstr "تثبيت الكل"
 
 msgid "Install Plug-in"
 msgstr "تثبيت ملحق"
@@ -1870,6 +1981,10 @@ msgstr "يسار"
 msgid "Left Diagonal"
 msgstr "قطري لليسار"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "تُركت في مجلد خطوط نظامك لأن النسخ تغيّرت: {files}"
+
 msgid "Left to Right"
 msgstr "من اليسار إلى اليمين"
 
@@ -1920,6 +2035,10 @@ msgstr "المكتبات"
 
 msgid "Library"
 msgstr "المكتبة"
+
+#, fuzzy
+msgid "License text"
+msgstr "نص الترخيص"
 
 msgid "Light"
 msgstr "فاتح"
@@ -2182,6 +2301,14 @@ msgstr "أحادي اللون"
 msgid "More"
 msgstr "المزيد"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "المزيد من خيارات «تثبيت الكل»"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "المزيد من الخيارات لـ {family}"
+
 msgid "Mosaic"
 msgstr "فسيفساء"
 
@@ -2302,6 +2429,10 @@ msgstr "لا يوجد مستند"
 msgid "No document open"
 msgstr "لا يوجد مستند مفتوح"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "لا توجد خطوط تطابق «{text}»"
+
 msgid "No limit"
 msgstr "بلا حد"
 
@@ -2379,6 +2510,10 @@ msgstr "تشغيل"
 
 msgid "Only Web Colors"
 msgstr "ألوان الويب فقط"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "أنت وحدك من يمكنه إجراء هذا التغيير، بنقرة أو ضغطة مفتاح منك. لا يمكن لبرنامج أتمتة إجراؤه."
 
 msgid "Opacity"
 msgstr "العتامة"
@@ -2665,6 +2800,10 @@ msgstr "الضغط"
 msgid "Preview"
 msgstr "معاينة"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "معاينة {family} غير متاحة"
+
 msgid "Previous"
 msgstr "السابق"
 
@@ -2836,6 +2975,10 @@ msgstr "إزالة الخلفية"
 msgid "Remove from favorites"
 msgstr "إزالة من المفضلة"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "هل تريد إزالة {family}؟"
+
 msgid "Rename"
 msgstr "إعادة تسمية"
 
@@ -2853,6 +2996,10 @@ msgstr "تكرار"
 
 msgid "Replace"
 msgstr "استبدال"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "هل تريد استبدال {family}؟"
 
 msgid "Replace:"
 msgstr "استبدال:"
@@ -2968,8 +3115,16 @@ msgstr "المساطر والشبكات"
 msgid "Russian"
 msgstr "الروسية"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "خط بالاسم نفسه مثبّت"
+
 msgid "Sample Size"
 msgstr "حجم العينة"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "تُحمَّل العينات عند عودة الاتصال."
 
 msgid "Sandstone"
 msgstr "حجري رملي"
@@ -3051,6 +3206,10 @@ msgstr "الأجزاء"
 
 msgid "Select"
 msgstr "تحديد"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "حدد خطًا لعرض أنماطه."
 
 msgid "Select All"
 msgstr "تحديد الكل"
@@ -3163,11 +3322,23 @@ msgstr "إظهار الأدلة"
 msgid "Show in Folder"
 msgstr "إظهار في المجلد"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "عرض المثبّتة"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "عرض نص الترخيص"
+
 msgid "Show Mask"
 msgstr "إظهار القناع"
 
 msgid "Show Mesh"
 msgstr "إظهار الشبكة"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "عرض الإشعار القانوني"
 
 msgid "Show Rulers"
 msgstr "إظهار المساطر"
@@ -3252,6 +3423,10 @@ msgstr "النعومة"
 
 msgid "Solarize"
 msgstr "تشميس"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "لم تُنسخ بعض الأنماط إلى مجلد خطوط نظامك بعد"
 
 msgid "Sort"
 msgstr "فرز"
@@ -3475,17 +3650,41 @@ msgstr "النص:"
 msgid "Texture"
 msgstr "الملمس"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "قائمة الخطوط المعروضة أقدم من القائمة المستخدمة حاليًا، لذا لم تُستخدم."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "تعذّر تحديث خطوط {families} في مجلد خطوط نظامك. افتح إحدى العائلات لمعرفة السبب."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "القائمة الموجودة على هذا الكمبيوتر تالفة. ما زالت خطوطك المثبّتة تعمل."
+
 msgid "The passwords don't match."
 msgstr "كلمتا المرور غير متطابقتين."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "عائلة {source} التي تحمل هذا الاسم مثبّتة. يعرض عليك «تثبيت» استبدالها."
+
 msgid "Theme"
 msgstr "السمة"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "لا توجد ملفات خطوط لإزالتها."
 
 msgid "Thickness"
 msgstr "السماكة"
 
 msgid "This document has no bookmarks."
 msgstr "هذا المستند لا يحتوي على إشارات مرجعية."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "تأتي هذه العائلة من مصدر أضفته ({url}). لا تراجع Craft خطوطه ولا تراخيصها."
 
 msgid "Threshold"
 msgstr "العتبة"
@@ -3576,6 +3775,10 @@ msgstr "حصر الألوان…"
 
 msgid "Triangle"
 msgstr "مثلث"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "إعادة محاولة {family}"
 
 msgid "Turbulent"
 msgstr "مضطرب"
@@ -3799,6 +4002,10 @@ msgstr "نعم"
 msgid "yesterday"
 msgstr "أمس"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "أنت غير متصل بالإنترنت"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "ستفقد تغييراتك إن لم تحفظها."
 
@@ -3819,6 +4026,34 @@ msgstr "تصغير"
 
 msgid "Zoom Tool"
 msgstr "أداة التكبير/التصغير"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "لا يمكن تثبيت {family}"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "تعذّرت إزالة {family}: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "يجري تثبيت {family} من {installed}. بعد اكتمال ذلك، يمكنك استبداله بإصدار {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "الخط {family} مثبّت بالفعل من {installed}. هل تريد استبداله بإصدار {source}؟"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "تم تثبيت {family}."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "سيُنزَّل {family} ({size}) من {host}، خادم {source}، وهو مصدر أضفته. تسري إجابتك على كل تطبيقات ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "سيُنزَّل {family} ({size}) من {source}. تسري إجابتك على كل تطبيقات ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3914,6 +4149,22 @@ msgstr "{n} ت.ب"
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr "{n} ت.ب.ث"
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "العائلات: {shown} من {total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}، {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}، {percent}% من {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

@@ -37,6 +37,30 @@ msgstr "32 bit/εικονοστοιχείο"
 msgid "8 bit"
 msgstr "8 bit ανά κανάλι"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Αφαιρείται μια γραμματοσειρά που είχε εγκατασταθεί από την πηγή {installed}. Δοκιμάστε ξανά όταν ολοκληρωθεί."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Μια γραμματοσειρά εγκατεστημένη εκτός της αποθήκης γραμματοσειρών έχει ήδη το όνομα της {family} ή ενός από τα στυλ της, και η αποθήκη γραμματοσειρών δεν μπορεί να την αντικαταστήσει. Για να εγκαταστήσετε την έκδοση της πηγής {source}, αφαιρέστε πρώτα εκείνη τη γραμματοσειρά με τα εργαλεία γραμματοσειρών του συστήματος."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Μια γραμματοσειρά εγκατεστημένη εκτός της αποθήκης γραμματοσειρών έχει αυτό το όνομα. Για να εγκαταστήσετε αυτήν εδώ, αφαιρέστε εκείνη με τα εργαλεία γραμματοσειρών του συστήματος."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Δεν ήταν δυνατή η πλήρης χρήση μιας νεότερης λίστας γραμματοσειρών, οπότε παραμένει η τρέχουσα λίστα."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Μια νεότερη λίστα γραμματοσειρών δεν πέρασε τον έλεγχο, οπότε δεν χρησιμοποιήθηκε."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Μια νεότερη λίστα γραμματοσειρών απαιτεί ενημέρωση της εφαρμογής."
+
 msgid "About"
 msgstr "Πληροφορίες"
 
@@ -148,6 +172,14 @@ msgstr "Όλες οι σελίδες"
 msgid "All Slices"
 msgstr "Όλες οι τομές"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Να επιτρέπονται οι λήψεις"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Να επιτρέπονται οι λήψεις γραμματοσειρών;"
+
 msgid "Alpha"
 msgstr "Άλφα"
 
@@ -177,6 +209,10 @@ msgstr ""
 
 msgid "Animation effects"
 msgstr "Εφέ κίνησης"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Απαντήστε πρώτα στην ερώτηση για τις λήψεις."
 
 msgid "Anti-Alias"
 msgstr "Εξομάλυνση ακμών"
@@ -211,6 +247,14 @@ msgstr "Εφαρμογή συνόλου δεδομένων"
 
 msgid "Apply to:"
 msgstr ""
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Εφαρμογή της {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Εφαρμογή του στυλ {style}"
 
 msgid "Arc"
 msgstr "Τόξο"
@@ -455,8 +499,24 @@ msgstr "Λινάτσα"
 msgid "Calculate"
 msgstr "Υπολογισμός"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Δεν είναι δυνατό το άνοιγμα της λίστας γραμματοσειρών"
+
 msgid "Cancel"
 msgstr "Ακύρωση"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Ακύρωση της λήψης"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Ακύρωση της λήψης της {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Ακύρωση της λήψης του στυλ {style}"
 
 msgid "Canvas"
 msgstr "Καμβάς"
@@ -758,6 +818,14 @@ msgstr "Γωνίες"
 msgid "Correction"
 msgstr "Διόρθωση"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Δεν ήταν δυνατός ο έλεγχος για νεότερη λίστα γραμματοσειρών. Εμφανίζεται η ενσωματωμένη λίστα."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Δεν ήταν δυνατός ο έλεγχος για νεότερη λίστα γραμματοσειρών. Εμφανίζεται η λίστα με ημερομηνία {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "Δεν ήταν δυνατό το άνοιγμα του {name}: {e}"
 
@@ -765,6 +833,14 @@ msgstr "Δεν ήταν δυνατό το άνοιγμα του {name}: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Δεν ήταν δυνατό το άνοιγμα του {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Δεν ήταν δυνατή η αφαίρεση των αντιγράφων από τον φάκελο γραμματοσειρών του συστήματος: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Δεν ήταν δυνατή η αποθήκευση του πού θα είναι διαθέσιμη αυτή η οικογένεια: {error}"
 
 msgid "Country"
 msgstr "Χώρα"
@@ -777,6 +853,10 @@ msgstr "Βάθος ρωγμών"
 
 msgid "Crack Spacing"
 msgstr "Απόσταση ρωγμών"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Οι εφαρμογές Craft θα σταματήσουν να χρησιμοποιούν αυτή τη γραμματοσειρά. Τα έγγραφα που τη χρησιμοποιούν θα εμφανίζουν άλλη γραμματοσειρά στη θέση της."
 
 msgid "Create"
 msgstr "Δημιουργία"
@@ -1054,6 +1134,10 @@ msgstr "Κάτω"
 msgid "Download"
 msgstr "Λήψη"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Η λήψη ακυρώθηκε."
+
 msgid "Draft"
 msgstr "Πρόχειρη"
 
@@ -1315,6 +1399,17 @@ msgstr "Γέμισμα:"
 msgid "Filter"
 msgstr "Φίλτρο"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Τα φίλτρα περιορίζουν τη λίστα. Καταργήστε τα για αναζήτηση σε όλες τις γραμματοσειρές."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Φίλτρα: {n} ενεργό"
+msgstr[1] "Φίλτρα: {n} ενεργά"
+
 msgid "Find"
 msgstr "Εύρεση"
 
@@ -1374,6 +1469,10 @@ msgstr "Φάκελος"
 
 msgid "Font"
 msgstr "Γραμματοσειρά"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Λίστα γραμματοσειρών με ημερομηνία {date}"
 
 msgid "Font Size"
 msgstr "Μέγεθος γραμματοσειράς"
@@ -1603,6 +1702,10 @@ msgstr "Απόκρυψη όλων"
 msgid "Hide Grid"
 msgstr "Απόκρυψη πλέγματος"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Απόκρυψη εγκατεστημένων γραμματοσειρών"
+
 msgid "Hide Others"
 msgstr "Απόκρυψη άλλων"
 
@@ -1713,6 +1816,10 @@ msgstr "Εσωτερικά"
 
 msgid "Inspect Document"
 msgstr "Επιθεώρηση εγγράφου"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Εγκατάσταση όλων"
 
 msgid "Install Plug-in"
 msgstr "Εγκατάσταση προσθέτου"
@@ -1870,6 +1977,10 @@ msgstr "Αριστερά"
 msgid "Left Diagonal"
 msgstr "Αριστερή διαγώνιος"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Παρέμειναν στον φάκελο γραμματοσειρών του συστήματος, επειδή τα αντίγραφα άλλαξαν: {files}"
+
 msgid "Left to Right"
 msgstr "Αριστερά προς δεξιά"
 
@@ -1920,6 +2031,10 @@ msgstr "Βιβλιοθήκες"
 
 msgid "Library"
 msgstr "Βιβλιοθήκη"
+
+#, fuzzy
+msgid "License text"
+msgstr "Κείμενο άδειας χρήσης"
 
 msgid "Light"
 msgstr "Ανοιχτό"
@@ -2182,6 +2297,14 @@ msgstr "Μονόχρωμο"
 msgid "More"
 msgstr "Περισσότερα"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Εγκατάσταση όλων: περισσότερες επιλογές"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Περισσότερες επιλογές για {family}"
+
 msgid "Mosaic"
 msgstr "Μωσαϊκό"
 
@@ -2302,6 +2425,10 @@ msgstr "Δεν υπάρχει έγγραφο"
 msgid "No document open"
 msgstr "Δεν υπάρχει ανοιχτό έγγραφο"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Δεν βρέθηκαν γραμματοσειρές που να ταιριάζουν με «{text}»"
+
 msgid "No limit"
 msgstr "Χωρίς όριο"
 
@@ -2379,6 +2506,10 @@ msgstr "Ενεργό"
 
 msgid "Only Web Colors"
 msgstr "Μόνο χρώματα ιστού"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Μόνο εσείς μπορείτε να κάνετε αυτή την αλλαγή, με δικό σας κλικ ή πάτημα πλήκτρου. Ένα πρόγραμμα αυτοματισμού δεν μπορεί."
 
 msgid "Opacity"
 msgstr "Αδιαφάνεια"
@@ -2665,6 +2796,10 @@ msgstr "Πίεση"
 msgid "Preview"
 msgstr "Προεπισκόπηση"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Η προεπισκόπηση της {family} δεν είναι διαθέσιμη"
+
 msgid "Previous"
 msgstr "Προηγούμενο"
 
@@ -2836,6 +2971,10 @@ msgstr "Αφαίρεση φόντου"
 msgid "Remove from favorites"
 msgstr "Αφαίρεση από τα αγαπημένα"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Αφαίρεση της {family};"
+
 msgid "Rename"
 msgstr "Μετονομασία"
 
@@ -2853,6 +2992,10 @@ msgstr "Επανάληψη"
 
 msgid "Replace"
 msgstr "Αντικατάσταση"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Αντικατάσταση της {family};"
 
 msgid "Replace:"
 msgstr ""
@@ -2968,8 +3111,16 @@ msgstr "Χάρακες και πλέγματα"
 msgid "Russian"
 msgstr ""
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Εγκατεστημένη με το ίδιο όνομα"
+
 msgid "Sample Size"
 msgstr "Μέγεθος δείγματος"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Τα δείγματα θα φορτωθούν όταν συνδεθείτε ξανά."
 
 msgid "Sandstone"
 msgstr "Ψαμμίτης"
@@ -3051,6 +3202,10 @@ msgstr "Τμήματα"
 
 msgid "Select"
 msgstr "Επιλογή"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Επιλέξτε μια γραμματοσειρά για να δείτε τα στυλ της."
 
 msgid "Select All"
 msgstr "Επιλογή όλων"
@@ -3163,11 +3318,23 @@ msgstr "Εμφάνιση οδηγών"
 msgid "Show in Folder"
 msgstr "Εμφάνιση στον φάκελο"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Εμφάνιση εγκατεστημένων"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Εμφάνιση κειμένου άδειας χρήσης"
+
 msgid "Show Mask"
 msgstr "Εμφάνιση μάσκας"
 
 msgid "Show Mesh"
 msgstr "Εμφάνιση πλέγματος"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Εμφάνιση νομικής σημείωσης"
 
 msgid "Show Rulers"
 msgstr "Εμφάνιση χαράκων"
@@ -3252,6 +3419,10 @@ msgstr "Απαλότητα"
 
 msgid "Solarize"
 msgstr "Ηλιακή έκθεση"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Ορισμένα στυλ δεν έχουν αντιγραφεί ακόμη στον φάκελο γραμματοσειρών του συστήματος"
 
 msgid "Sort"
 msgstr "Ταξινόμηση"
@@ -3475,17 +3646,41 @@ msgstr "Κείμενο:"
 msgid "Texture"
 msgstr "Υφή"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Η λίστα γραμματοσειρών που προσφέρθηκε είναι παλαιότερη από την τρέχουσα, οπότε δεν χρησιμοποιήθηκε."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Δεν ήταν δυνατή η ενημέρωση των γραμματοσειρών για {families} στον φάκελο γραμματοσειρών του συστήματος. Ανοίξτε μια οικογένεια για να δείτε τον λόγο."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Η λίστα σε αυτόν τον υπολογιστή έχει υποστεί φθορά. Οι εγκατεστημένες γραμματοσειρές σας εξακολουθούν να λειτουργούν."
+
 msgid "The passwords don't match."
 msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Η οικογένεια με αυτό το όνομα είναι εγκατεστημένη από την πηγή {source}. Η Εγκατάσταση προτείνει την αντικατάστασή της."
+
 msgid "Theme"
 msgstr "Θέμα"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Δεν υπάρχουν αρχεία γραμματοσειρών για αφαίρεση."
 
 msgid "Thickness"
 msgstr "Πάχος"
 
 msgid "This document has no bookmarks."
 msgstr "Αυτό το έγγραφο δεν έχει σελιδοδείκτες."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Αυτή η οικογένεια προέρχεται από μια πηγή που προσθέσατε ({url}). Το Craft δεν αξιολογεί τις γραμματοσειρές της ούτε τις άδειες χρήσης τους."
 
 msgid "Threshold"
 msgstr "Κατώφλι"
@@ -3576,6 +3771,10 @@ msgstr "Παγίδευση χρωμάτων…"
 
 msgid "Triangle"
 msgstr "Τρίγωνο"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Επανάληψη για {family}"
 
 msgid "Turbulent"
 msgstr "Τυρβώδες"
@@ -3799,6 +3998,10 @@ msgstr "Ναι"
 msgid "yesterday"
 msgstr "χθες"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Είστε εκτός σύνδεσης"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Οι αλλαγές σας θα χαθούν αν δεν τις αποθηκεύσετε."
 
@@ -3819,6 +4022,34 @@ msgstr "Σμίκρυνση"
 
 msgid "Zoom Tool"
 msgstr "Μεγέθυνση (Zoom Tool)"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "Δεν είναι δυνατή η εγκατάσταση της {family}"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Δεν ήταν δυνατή η αφαίρεση της {family}: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "Γίνεται εγκατάσταση της {family} από την πηγή {installed}. Όταν ολοκληρωθεί, μπορείτε να την αντικαταστήσετε με την έκδοση της πηγής {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "Η {family} είναι ήδη εγκατεστημένη από την πηγή {installed}. Αντικατάσταση με την έκδοση της πηγής {source};"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "Η {family} εγκαταστάθηκε."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "Η {family} έχει μέγεθος {size} και προέρχεται από τον διακομιστή {host} της πηγής {source}, την οποία προσθέσατε εσείς. Η απάντησή σας ισχύει για όλες τις εφαρμογές ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "Η {family} έχει μέγεθος {size} και προέρχεται από την πηγή {source}. Η απάντησή σας ισχύει για όλες τις εφαρμογές ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "Οικογένειες: {shown} από {total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% από {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Δυαδ."

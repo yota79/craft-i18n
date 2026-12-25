@@ -37,6 +37,30 @@ msgstr "32 ビット/ピクセル"
 msgid "8 bit"
 msgstr "8 ビット"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "{installed} のフォントを削除しています。完了してからもう一度お試しください。"
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "フォントストアの外でインストールされたフォントが、{family} またはそのスタイルのいずれかの名前を既に使用しており、フォントストアでは置き換えられません。{source} のバージョンをインストールするには、先にシステムのフォント管理ツールでそのフォントを削除してください。"
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "この名前のフォントが、フォントストアの外でインストールされています。このフォントをインストールするには、システムのフォント管理ツールでそのフォントを削除してください。"
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "新しいフォントリストの一部を使用できなかったため、現在のリストを引き続き使用します。"
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "新しいフォントリストは検証に失敗したため、使用されませんでした。"
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "新しいフォントリストを使うには、アプリの更新が必要です。"
+
 msgid "About"
 msgstr "概要"
 
@@ -148,6 +172,14 @@ msgstr "すべてのページ"
 msgid "All Slices"
 msgstr "すべてのスライス"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "ダウンロードを許可"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "フォントのダウンロードを許可しますか？"
+
 msgid "Alpha"
 msgstr "アルファ"
 
@@ -177,6 +209,10 @@ msgstr "アニメーション"
 
 msgid "Animation effects"
 msgstr "アニメーション効果"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "先にダウンロードに関する質問に答えてください。"
 
 msgid "Anti-Alias"
 msgstr "アンチエイリアス"
@@ -211,6 +247,14 @@ msgstr "データセットを適用"
 
 msgid "Apply to:"
 msgstr "適用先:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} を適用"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} を適用"
 
 msgid "Arc"
 msgstr "円弧"
@@ -455,8 +499,24 @@ msgstr "麻布"
 msgid "Calculate"
 msgstr "計算"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "フォントリストを開けません"
+
 msgid "Cancel"
 msgstr "キャンセル"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "ダウンロードをキャンセル"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "{family} のダウンロードをキャンセル"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "{style} のダウンロードをキャンセル"
 
 msgid "Canvas"
 msgstr "カンバス"
@@ -758,6 +818,14 @@ msgstr "コーナー"
 msgid "Correction"
 msgstr "補正"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "新しいフォントリストを確認できませんでした。内蔵のリストを表示しています。"
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "新しいフォントリストを確認できませんでした。{date} のリストを表示しています。"
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} を開けませんでした: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} を開けませんでした: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} を開けませんでした: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "システムのフォントフォルダーからコピーを削除できませんでした: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "このファミリーを利用できる範囲を保存できませんでした: {error}"
 
 msgid "Country"
 msgstr "国"
@@ -777,6 +853,10 @@ msgstr "溝の深さ"
 
 msgid "Crack Spacing"
 msgstr "溝の間隔"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft アプリでこのフォントが使われなくなります。このフォントを使用しているドキュメントは、代わりに別のフォントで表示されます。"
 
 msgid "Create"
 msgstr "作成"
@@ -1049,10 +1129,14 @@ msgid "Double-click"
 msgstr "ダブルクリック"
 
 msgid "Down"
-msgstr "下"
+msgstr "下へ"
 
 msgid "Download"
 msgstr "ダウンロード"
+
+#, fuzzy
+msgid "Download canceled."
+msgstr "ダウンロードをキャンセルしました。"
 
 msgid "Draft"
 msgstr "ドラフト"
@@ -1315,6 +1399,16 @@ msgstr "塗り:"
 msgid "Filter"
 msgstr "フィルター"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "フィルターで一覧が絞り込まれています。すべてのフォントを検索するには、フィルターを解除してください。"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "フィルター: {n} 件オン"
+
 msgid "Find"
 msgstr "検索"
 
@@ -1374,6 +1468,10 @@ msgstr "フォルダー"
 
 msgid "Font"
 msgstr "フォント"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "{date} のフォントリスト"
 
 msgid "Font Size"
 msgstr "フォントサイズ"
@@ -1603,6 +1701,10 @@ msgstr "すべて非表示"
 msgid "Hide Grid"
 msgstr "グリッドを隠す"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "インストール済みのフォントを隠す"
+
 msgid "Hide Others"
 msgstr "その他を隠す"
 
@@ -1713,6 +1815,10 @@ msgstr "内側"
 
 msgid "Inspect Document"
 msgstr "ドキュメントを調査"
+
+#, fuzzy
+msgid "Install All"
+msgstr "すべてインストール"
 
 msgid "Install Plug-in"
 msgstr "プラグインをインストール"
@@ -1870,6 +1976,10 @@ msgstr "左"
 msgid "Left Diagonal"
 msgstr "左斜め"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "コピーが変更されていたため、システムのフォントフォルダーに残しました: {files}"
+
 msgid "Left to Right"
 msgstr "左から右"
 
@@ -1920,6 +2030,10 @@ msgstr "ライブラリ"
 
 msgid "Library"
 msgstr "ライブラリ"
+
+#, fuzzy
+msgid "License text"
+msgstr "ライセンスの本文"
 
 msgid "Light"
 msgstr "ライト"
@@ -2182,6 +2296,14 @@ msgstr "モノクロ"
 msgid "More"
 msgstr "多く"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "「すべてインストール」のその他のオプション"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "{family} のその他のオプション"
+
 msgid "Mosaic"
 msgstr "モザイク"
 
@@ -2302,6 +2424,10 @@ msgstr "ドキュメントがありません"
 msgid "No document open"
 msgstr "ドキュメントが開かれていません"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "「{text}」に一致するフォントはありません"
+
 msgid "No limit"
 msgstr "制限なし"
 
@@ -2379,6 +2505,10 @@ msgstr "オン"
 
 msgid "Only Web Colors"
 msgstr "Web カラーのみ"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "この変更は、ご自身のクリックまたはキー操作でのみ行えます。自動化クライアントからは行えません。"
 
 msgid "Opacity"
 msgstr "不透明度"
@@ -2665,6 +2795,10 @@ msgstr "筆圧"
 msgid "Preview"
 msgstr "プレビュー"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "{family} のプレビューは利用できません"
+
 msgid "Previous"
 msgstr "前へ"
 
@@ -2836,6 +2970,10 @@ msgstr "背景を削除"
 msgid "Remove from favorites"
 msgstr "お気に入りから削除"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "{family} を削除しますか？"
+
 msgid "Rename"
 msgstr "名前を変更"
 
@@ -2853,6 +2991,10 @@ msgstr "繰り返し"
 
 msgid "Replace"
 msgstr "置換"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "{family} を置き換えますか？"
 
 msgid "Replace:"
 msgstr "置換前:"
@@ -2968,8 +3110,16 @@ msgstr "定規とグリッド"
 msgid "Russian"
 msgstr "ロシア語"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "同名のフォントがインストール済み"
+
 msgid "Sample Size"
 msgstr "サンプルサイズ"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "サンプルは、インターネットに再接続すると読み込まれます。"
 
 msgid "Sandstone"
 msgstr "砂岩"
@@ -3051,6 +3201,10 @@ msgstr "分割数"
 
 msgid "Select"
 msgstr "選択"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "フォントを選択するとスタイルが表示されます。"
 
 msgid "Select All"
 msgstr "すべて選択"
@@ -3163,11 +3317,23 @@ msgstr "ガイドを表示"
 msgid "Show in Folder"
 msgstr "フォルダーに表示"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "インストール済みを表示"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "ライセンスの本文を表示"
+
 msgid "Show Mask"
 msgstr "マスクを表示"
 
 msgid "Show Mesh"
 msgstr "メッシュを表示"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "帰属情報を表示"
 
 msgid "Show Rulers"
 msgstr "定規を表示"
@@ -3252,6 +3418,10 @@ msgstr "柔らかさ"
 
 msgid "Solarize"
 msgstr "ソラリゼーション"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "一部のスタイルは、まだシステムのフォントフォルダーにコピーされていません"
 
 msgid "Sort"
 msgstr "並べ替え"
@@ -3475,17 +3645,41 @@ msgstr "テキスト:"
 msgid "Texture"
 msgstr "テクスチャ"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "提供されたフォントリストは現在のものより古いため、使用されませんでした。"
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "システムのフォントフォルダーにある {families} のフォントを更新できませんでした。ファミリーを開くと理由を確認できます。"
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "このコンピューターにあるリストが破損しています。インストール済みのフォントは引き続き使えます。"
+
 msgid "The passwords don't match."
 msgstr "パスワードが一致しません。"
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "{source} の同名のファミリーがインストールされています。「インストール」を選ぶと、置き換えるかどうかを確認します。"
+
 msgid "Theme"
 msgstr "テーマ"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "削除するフォントファイルはありません。"
 
 msgid "Thickness"
 msgstr "太さ"
 
 msgid "This document has no bookmarks."
 msgstr "この文書にしおりはありません。"
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "このファミリーは、追加したソース ({url}) のものです。Craft はそのフォントやライセンスを審査していません。"
 
 msgid "Threshold"
 msgstr "しきい値"
@@ -3576,6 +3770,10 @@ msgstr "トラップ…"
 
 msgid "Triangle"
 msgstr "三角形"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "{family} を再試行"
 
 msgid "Turbulent"
 msgstr "乱流"
@@ -3799,6 +3997,10 @@ msgstr "はい"
 msgid "yesterday"
 msgstr "昨日"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "オフラインです"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "保存しないと変更は失われます。"
 
@@ -3819,6 +4021,34 @@ msgstr "縮小"
 
 msgid "Zoom Tool"
 msgstr "ズームツール"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} をインストールできません"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} を削除できませんでした: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{installed} の {family} をインストールしています。完了すると、{source} のバージョンに置き換えられます。"
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} は既に {installed} からインストールされています。{source} のバージョンに置き換えますか？"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} をインストールしました。"
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) を、追加したソース {source} のサーバー {host} からダウンロードします。選択した内容は、すべての ArtCraft アプリに適用されます。"
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) を {source} からダウンロードします。選択した内容は、すべての ArtCraft アプリに適用されます。"
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3889,6 +4119,22 @@ msgstr "{n} TB"
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr "{n} TiB"
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "全 {total} ファミリー中 {shown} 件"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}、{size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}、{size} の {percent}%"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

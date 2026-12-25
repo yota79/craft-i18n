@@ -28,8 +28,17 @@ msgstr "(그림 또는 개체)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "문자 0개 이상"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. 서식 제한"
@@ -37,10 +46,16 @@ msgstr "1. 서식 제한"
 msgid "1.5 Line Spacing"
 msgstr "1.5줄 간격"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 전각 공백"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3차원"
 msgid "3. Start enforcement"
 msgstr "3. 보호 시작"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "빈 행렬 3×1"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< 제거"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Rust로 처음부터 새로 만든 무료 오픈 소스 워드 프로세
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "Word 잉크가 들어 있는 그룹은 아직 그룹 해제할 수 없습니다"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "메일 병합 필드"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "그림, 표 등에 붙이는 번호 매기기 시퀀스"
@@ -141,11 +186,20 @@ msgstr "그림, 표 등에 붙이는 번호 매기기 시퀀스"
 msgid "A password is required to open this document."
 msgstr "문서를 열려면 암호가 필요합니다."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "목차"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "WordCraft 정보"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "차트 위"
@@ -210,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "이 변경 내용 수락"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "접속 날짜"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr "언어 추가…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "줄 번호 추가"
 
 msgid "Add New Source…"
 msgstr "새 원본 추가…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "선택 영역에 개체 추가"
@@ -315,6 +381,12 @@ msgstr "스타일 갤러리에 추가"
 msgid "Add whether it is above or below"
 msgstr "위인지 아래인지 덧붙이기"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "참고 문헌\n추가/편집"
 
@@ -360,6 +432,12 @@ msgstr "주소:"
 msgid "Address\nBlock"
 msgstr "주소\n블록"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "고급 찾기"
 
@@ -375,11 +453,29 @@ msgstr "아프리칸스어"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "뒤쪽:"
 
 msgid "Agents"
 msgstr "에이전트"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "아, 라틴어군요. 마감 직전에 다들 쓰는 언어죠."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "아, 편집 단계군요. 제가 제일 좋아하는 시간이에요. 아주 결단력 있으시네요."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "알바니아어"
@@ -441,11 +543,17 @@ msgstr "모든 테두리"
 msgid "All caps"
 msgstr "모두 대문자"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "모든 명령"
 
 msgid "All documents based on the Normal template?"
 msgstr "기본 서식 파일을 기반으로 하는 모든 문서?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "모든 글꼴"
@@ -459,11 +567,20 @@ msgstr "모든 변경 내용"
 msgid "All pages in the range"
 msgstr "범위의 모든 페이지"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "모든 기호 집합"
 
 msgid "All system fonts are already available."
 msgstr "모든 시스템 글꼴을 이미 사용할 수 있습니다."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "문장 부호 내어쓰기 허용"
@@ -500,6 +617,15 @@ msgstr "에이전트"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "설치된 언어 팩은 이 폴더 다음에 사용됩니다."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "그리고"
@@ -549,8 +675,17 @@ msgstr "임의의 숫자"
 msgid "Any field"
 msgstr "모든 필드"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "임의의 알파벳 문자"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "누구나 이 문서를 열 수 있습니다. 비공개로 유지하려면 암호로 암호화하세요."
@@ -601,11 +736,17 @@ msgstr "아르헨티나"
 msgid "Armenian"
 msgstr "아르메니아어"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "모두 정렬"
 
 msgid "Arrange\nAll"
 msgstr "모두\n정렬"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "제 I 조"
@@ -628,11 +769,17 @@ msgstr "아시아 문자 글꼴:"
 msgid "Asian Typography"
 msgstr "아시아 문자 조판"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "도우미"
 
 msgid "Assistant Suggestions"
 msgstr "도우미 제안"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "최소"
@@ -659,6 +806,9 @@ msgid "Austria"
 msgstr "오스트리아"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -708,6 +858,12 @@ msgstr "자동은 시스템 언어를 따릅니다. 메뉴와 명령의 언어�
 
 msgid "Automatic numbered lists"
 msgstr "자동 번호 매기기 목록"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "자동 목차 1(3수준)"
@@ -760,6 +916,18 @@ msgstr ""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr ""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "말풍선"
 
@@ -808,6 +976,9 @@ msgstr "베이즈 정리"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "앞쪽:"
 
@@ -832,6 +1003,9 @@ msgstr "텍스트 아래"
 msgid "Below the item"
 msgstr "항목 아래"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "사이"
 
@@ -850,6 +1024,9 @@ msgstr "꺾쇠 괄호 이항 계수"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "(x+a)ⁿ의 이항 전개"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "빈 문서"
 
@@ -861,6 +1038,9 @@ msgstr "빈 문서"
 
 msgid "Blank Page"
 msgstr "빈 페이지"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "작성자\n차단"
@@ -922,6 +1102,9 @@ msgstr "테두리 및 음영"
 msgid "Borders and Shading…"
 msgstr "테두리 및 음영…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "보스니아 헤르체고비나"
 
@@ -934,6 +1117,9 @@ msgstr "양쪽"
 msgid "Bottom Border"
 msgstr "아래쪽 테두리"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "왼쪽 아래 셀"
 
@@ -942,6 +1128,9 @@ msgstr "아래쪽 여백"
 
 msgid "Bottom of Page"
 msgstr "페이지 아래쪽"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "오른쪽 아래 셀"
@@ -975,6 +1164,9 @@ msgstr "구분 기호 있는 대괄호"
 
 msgid "Brazil"
 msgstr "브라질"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "나누기"
@@ -1024,8 +1216,14 @@ msgstr "글머리 기호 라이브러리"
 msgid "Bullets"
 msgstr "글머리 기호"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "작성자별"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "카보베르데"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "캔버스 구성원"
 
@@ -1075,6 +1279,9 @@ msgstr "요일 이름을 대문자로 시작하기"
 msgid "Capitalize the first word of a sentence"
 msgstr "문장의 첫 단어를 대문자로 시작하세요"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "캡션 번호 매기기"
 
@@ -1093,8 +1300,14 @@ msgstr "조심하세요. 더 돌아가면 종이의 발명까지 실행 취소�
 msgid "Caret Character"
 msgstr "캐럿 문자"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "대소문자 변경"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "경우 (조건 3개)"
@@ -1135,8 +1348,20 @@ msgstr "셀\n여백"
 msgid "Center Glow"
 msgstr "가운데 광선"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "그룹으로 가운데 맞춤"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "차트 종류 변경"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "차트 종류\n변경"
 
@@ -1233,6 +1461,9 @@ msgstr "장 시작 번호:"
 
 msgid "Character Border"
 msgstr "문자 테두리"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "문자 코드:"
@@ -1266,6 +1497,9 @@ msgstr "문자 수(공백 제외)"
 
 msgid "Characters (with spaces)"
 msgstr "문자 수(공백 포함)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "줄당 문자 수:"
@@ -1315,14 +1549,23 @@ msgstr "오류 검사"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "입력할 때 맞춤법 검사"
 
 msgid "Check spelling as you type"
 msgstr "입력할 때 맞춤법 검사"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "접근성\n검사"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "선택한 스타일 허용:"
@@ -1331,6 +1574,9 @@ msgid "Checked symbol"
 msgstr "선택된 기호"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1360,6 +1606,12 @@ msgstr "명령 선택"
 msgid "Choose a shortcut"
 msgstr "바로 가기 키 선택"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "목록 항목 선택"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "받는 사람이 있는 시트를 선택하세요."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "반지름으로 구하는 원의 넓이"
@@ -1408,8 +1663,17 @@ msgstr "문자 스타일 지우기"
 msgid "Clear Formatting Level"
 msgstr "서식 수준 지우기"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "단락 서식 지우기"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "두 셀 사이의 테두리를 클릭하면 셀이 병합됩니다. Esc 키를 누르면 중지됩니다."
@@ -1423,6 +1687,9 @@ msgstr "수정할 수준을 클릭하세요:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "텍스트를 이어 쓸 빈 텍스트 상자를 클릭하세요(Esc를 누르면 취소)."
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "클릭하여 삽입 모드로 전환"
 
@@ -1434,6 +1701,9 @@ msgstr "클립보드 항목"
 
 msgid "Clipboard Pane"
 msgstr "클립보드 창"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1450,6 +1720,18 @@ msgstr "개요 보기 닫기"
 msgid "Close Outline\nView"
 msgstr "개요 보기\n닫기"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "열 번호:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "선택 영역 축소"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "한 부씩 인쇄"
@@ -1486,6 +1789,9 @@ msgstr "색 모델:"
 msgid "Color only"
 msgstr "색만"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "색: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "열"
 
 msgid "Column Break"
 msgstr "단 나누기"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "열 선택"
@@ -1513,6 +1822,9 @@ msgstr "문서 결합"
 msgid "Combo Box Content Control"
 msgstr "콤보 상자 콘텐츠 컨트롤"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "명령"
 
@@ -1527,6 +1839,9 @@ msgstr "PDF, 인쇄물, 이미지에서는 각 페이지 옆에 주석과 변경
 
 msgid "Comments Pane"
 msgstr "댓글 창"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "자주 쓰는 악센트 개체"
@@ -1579,8 +1894,20 @@ msgstr "다른 파일과 비교하려면 데스크톱 앱이 필요합니다."
 msgid "Comparison settings"
 msgstr "비교 설정"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "그림 압축"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "줄 시작 부분의 문장 부호 압축"
@@ -1628,6 +1955,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "윤곽 적분 (위아래 한계 포함)"
 
 msgid "Contour Integrals"
 msgstr "윤곽 적분"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "컨트롤"
@@ -1709,6 +2042,9 @@ msgstr "책갈피가 지정한 텍스트 사본"
 msgid "Copy Styles"
 msgstr "스타일 복사"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "다른 위치에 복사"
 
@@ -1757,16 +2093,31 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft를 기본 앱으로 설정하지 못했습니다: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "{path}을(를) 열 수 없습니다: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr ""
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -1777,6 +2128,9 @@ msgstr "증가 단위:"
 
 msgid "Count words in text boxes and notes"
 msgstr "텍스트 상자와 메모의 단어 수 포함"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "호칭"
@@ -1799,11 +2153,20 @@ msgstr "그래픽 만들기"
 msgid "Create Link"
 msgstr "연결 만들기"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "새 스타일 만들기"
 
 msgid "Create Source"
 msgstr "원본 만들기"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "크로아티아어"
@@ -1967,8 +2330,14 @@ msgstr "날짜 선택 콘텐츠 컨트롤"
 msgid "Day"
 msgstr "일"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "소수점"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "장식용 개체는 시각적 효과만 더하며, 화면 읽기 프로그램에서 건너뜁니다."
@@ -1988,11 +2357,17 @@ msgstr "진하게"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "기본 서식"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "기본 단락 글꼴"
@@ -2017,6 +2392,9 @@ msgstr "새 번호 서식 정의"
 
 msgid "Deflate"
 msgstr "오목하게"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "열 삭제"
 
 msgid "Delete Comment"
 msgstr "댓글 삭제"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "수식에서 삭제"
@@ -2096,6 +2477,9 @@ msgstr "수준 내리기"
 msgid "Demote to Body Text"
 msgstr "본문 텍스트로 수준 내리기"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "극한으로 나타낸 도함수"
 
@@ -2116,6 +2500,9 @@ msgstr "서식 파일 연결 해제"
 
 msgid "Detect language automatically"
 msgstr "언어 자동 감지"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "개발 도구"
@@ -2189,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Discord 커뮤니티"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "검토용 표시"
 
@@ -2240,8 +2630,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "문서 끝"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "문서 서식"
@@ -2255,11 +2654,20 @@ msgstr "문서 정보"
 msgid "Document name"
 msgstr "문서 이름"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "문서 속성"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "문서 시작"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "문서 서식 파일:"
@@ -2291,16 +2699,31 @@ msgstr "같은 스타일의 단락 사이에 간격을 추가하지 않음"
 msgid "Don't capitalize after:"
 msgstr "다음 뒤에는 대문자로 바꾸지 않음:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "하이픈 넣지 않음"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Zotero, Mendeley 또는 EndNote의 인용 및 참고 문헌을 읽지 않음"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "이 팁을 다시 표시 안 함"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "다운로드가 꺼져 있습니다. “언어 추가…” 또는 “�
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "초안"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "사각형을 끌어 표를 그리거나 셀을 가로지르는 선을 그어 셀을 나누세요. Esc 키를 누르면 중지됩니다."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "잉크 그리기"
@@ -2438,13 +2870,34 @@ msgstr "본문 안"
 msgid "Drops all formatting and pastes plain text."
 msgstr "모든 서식을 제거하고 일반 텍스트로 붙여넣습니다."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "네덜란드어, Nederlands 또는 nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "전자 메일 메시지"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "바닥글 편집"
 
 msgid "Edit Header"
 msgstr "머리글 편집"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "개별 문서 편집…"
@@ -2531,10 +2987,16 @@ msgstr "꺾은선 화살표 연결선"
 msgid "Elbow Connector"
 msgstr "꺾은선 연결선"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "강조"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "암호로 암호화"
 msgid "Encrypt with Password…"
 msgstr "암호로 암호화…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "문서 끝"
 
@@ -2560,6 +3025,9 @@ msgstr "구역 끝"
 
 msgid "End of Word"
 msgstr "단어 끝"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "미주 참조"
@@ -2690,8 +3158,17 @@ msgstr "적도 기니"
 msgid "Erase Ink"
 msgstr "잉크 지우기"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "오류({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "에스페란토"
@@ -2735,6 +3212,9 @@ msgstr "예외(선택 사항)"
 msgid "Exceptions…"
 msgstr "예외…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "제목 확장 또는 축소"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "지수 함수"
@@ -2759,8 +3257,14 @@ msgstr "지수 급수"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "공유할 사본 내보내기(PDF, Word 문서)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "페이지를 PNG로 내보내기"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "선택 영역 확장"
@@ -2771,14 +3275,29 @@ msgstr "단위별로 선택 영역 확장"
 msgid "Extra space"
 msgstr "불필요한 공백"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "더 빠른 방법: {command} 기능은 키보드에서 {key}입니다."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "필드…"
 msgid "Figure"
 msgstr "그림"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "파일 위치"
 
@@ -2825,8 +3347,14 @@ msgstr "파일 이름:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "파일 › 새로 만들기의 개인 아래에 이 폴더의 .dotx 및 .dotm 서식 파일이 표시됩니다. Word 서식 파일로 저장은 여기에서 시작합니다."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "채우기 색:"
@@ -2840,8 +3368,20 @@ msgstr "영화"
 msgid "Filter and Sort"
 msgstr "거르기와 정렬"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "받는 사람 필터"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "목록에서 찾기:"
@@ -2849,11 +3389,17 @@ msgstr "목록에서 찾기:"
 msgid "Find Next Editable Region"
 msgstr "다음 편집 가능 영역 찾기"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "이전 찾기"
 
 msgid "Find Recipient"
 msgstr "받는 사람 찾기"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "찾을 식"
@@ -2863,6 +3409,9 @@ msgstr "찾을 텍스트"
 
 msgid "Find what:"
 msgstr "찾을 내용:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr ""
@@ -2890,6 +3439,9 @@ msgstr "첫 번째 열"
 
 msgid "First line"
 msgstr "첫 줄"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "첫 줄:"
@@ -2924,11 +3476,23 @@ msgstr ""
 msgid "Floor"
 msgstr "내림(바닥 함수)"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "번호 뒤에 입력할 항목:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "글꼴 색"
@@ -2942,6 +3506,21 @@ msgstr "글꼴 색:"
 msgid "Font Dialog"
 msgstr "글꼴 대화 상자"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "글꼴: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "글꼴…"
 msgid "Footer"
 msgstr "바닥글"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "각주 및 미주"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "각주 참조"
@@ -3032,7 +3617,13 @@ msgstr "분수"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "분수(1/2)를 분수 문자(½)로 바꾸기"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3067,6 +3658,9 @@ msgstr "보낸 사람: {name}"
 
 msgid "From:"
 msgstr "시작:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "같은 레이블 전체 페이지"
@@ -3104,6 +3698,9 @@ msgstr "독일어(독일)"
 msgid "Germany"
 msgstr "독일"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "언어 팩 목록을 가져온 다음, 이 언어의 팩이 있으면 그것을 가져옵니다."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr "그레이브(`)"
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr "과테말라"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "높이:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "내어쓰기"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr ""
@@ -3259,6 +3883,9 @@ msgstr "머리글"
 
 msgid "Header & Footer"
 msgstr "머리글 및 바닥글"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "머리글 행"
@@ -3293,8 +3920,14 @@ msgstr ""
 msgid "Heading {n}"
 msgstr "제목 {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "히브리어"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "16진수:"
@@ -3305,11 +3938,20 @@ msgstr "안녕하세요! 글쓰기 도우미 Nib이에요. 팁, 바로 가기 �
 msgid "Hidden bookmarks"
 msgstr "숨은 책갈피"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "코드 숨기기"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "스타일 목록에서 숨기기"
@@ -3319,6 +3961,9 @@ msgstr "잉크 숨기기"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "빠른 실행 도구 모음 숨기기"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "공백 숨기기"
@@ -3332,6 +3977,12 @@ msgstr "계층 구조"
 msgid "Highlight"
 msgstr "강조 표시"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "병합 필드 강조 표시"
 
@@ -3341,8 +3992,23 @@ msgstr "병합 필드\n강조 표시"
 msgid "Highlighter"
 msgstr "형광펜"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
 msgstr ""
 
 msgid "Home folder"
@@ -3353,6 +4019,9 @@ msgstr "온두라스"
 
 msgid "Hong Kong SAR"
 msgstr "홍콩 특별행정구"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "가로줄"
@@ -3417,6 +4086,9 @@ msgstr "하이픈 넣기 옵션…"
 msgid "Hyphenation zone:"
 msgstr "하이픈 넣기 영역:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "하이픈(--)을 대시(—)로 바꾸기"
 
@@ -3450,6 +4122,9 @@ msgstr "단위 행렬"
 msgid "IEEE"
 msgstr ""
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "조건문 (If…Then…Else)"
 
@@ -3476,6 +4151,9 @@ msgstr "숫자가 포함된 단어 무시"
 
 msgid "Illustrations"
 msgstr "일러스트레이션"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "몰입형"
@@ -3561,6 +4239,12 @@ msgstr "색인 {n}"
 msgid "India"
 msgstr "인도"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "인도네시아어"
 
@@ -3573,8 +4257,14 @@ msgstr "이니셜:"
 msgid "Ink"
 msgstr "잉크"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "잉크 재생"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "잉크를 도형으로 변환"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3812,6 +4505,15 @@ msgstr "교집합 (아래 한계 포함)"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "교집합 (아래·위 첨자 한계 포함)"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "학술지"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "별도 행 수식의 맞춤"
 
 msgid "Justified"
 msgstr "양쪽 맞춤"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "카자흐스탄"
@@ -3954,6 +4665,9 @@ msgstr "다음 단락과 함께 유지"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "복사한 텍스트의 글꼴과 서식을 유지합니다."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "글꼴 커닝:"
 
@@ -3962,6 +4676,9 @@ msgstr "바로 가기 키:"
 
 msgid "Keys for this command:"
 msgstr "이 명령의 키:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "쿠웨이트"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "큰\n연산자"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "공간이 넓은 쪽만"
 
@@ -4021,11 +4741,17 @@ msgstr "최종 수정"
 msgid "Last Name"
 msgstr "성"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "마지막 레코드"
 
 msgid "Last, First; Last, First"
 msgstr "성, 이름; 성, 이름"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "라틴 문자 글꼴:"
@@ -4084,6 +4810,9 @@ msgstr "왼쪽 대괄호 두 번"
 msgid "Left indent"
 msgstr "왼쪽 들여쓰기"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "왼쪽 여백"
 
@@ -4117,6 +4846,9 @@ msgstr "위 왼쪽 작살 화살표"
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "법률 형식 번호 매기기"
 
@@ -4132,11 +4864,17 @@ msgstr "보다 작음"
 msgid "Less than or equal"
 msgstr "작거나 같음"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr ""
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4175,8 +4913,17 @@ msgstr "수준:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "리히텐슈타인"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "밝은 그라데이션"
@@ -4274,11 +5021,23 @@ msgstr "선 및 문자"
 msgid "Lines only"
 msgstr "선만"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "페이지당 줄 수:"
 
 msgid "Lines to drop:"
 msgstr "장식할 줄 수:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "항목을 제목에 연결"
@@ -4286,11 +5045,17 @@ msgstr "항목을 제목에 연결"
 msgid "Link level to style:"
 msgstr "수준을 스타일에 연결:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "이전 머리글/바닥글과 연결"
 
 msgid "Link to:"
 msgstr "연결 대상:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "연결된 스타일 (단락 및 문자)"
@@ -4309,6 +5074,9 @@ msgstr "목록 정의"
 
 msgid "List entries"
 msgstr "목록 항목"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "목록 단락"
@@ -4340,6 +5108,9 @@ msgstr "시스템에 설치된 글꼴 불러오기…"
 msgid "Loaded {count} system fonts."
 msgstr "시스템 글꼴 {count}개를 불러왔습니다."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "이 브라우저는 로컬 글꼴 액세스를 지원하지 않습니다."
 
@@ -4357,6 +5128,9 @@ msgstr "가로 세로 비율 고정"
 
 msgid "Lock Fields"
 msgstr "필드 잠금"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr ""
@@ -4378,6 +5152,9 @@ msgstr "논리합"
 
 msgid "Logical OR with Limits"
 msgstr "논리합 (한계 포함)"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: 진짜 글은 아직 카페에서 쉬는 중이라서요."
@@ -4421,6 +5198,9 @@ msgstr "Word 문서의 기본 앱으로 WordCraft 설정…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "도구 줄, 메뉴, 대화 상자를 더 크게 또는 작게 합니다. 자동은 시스템의 화면 배율을 따르며, 100% 는 1포인트에 화면 한 픽셀입니다. 문서 확대/축소는 따로 정합니다."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "말레이시아"
 
@@ -4432,6 +5212,9 @@ msgstr "스타일 관리"
 
 msgid "Manage Styles…"
 msgstr "스타일 관리…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "수동 하이픈 넣기"
@@ -4481,11 +5264,17 @@ msgstr "선택한 텍스트를 다음으로 표시:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "인용\n표시"
 
 msgid "Mark\nEntry"
 msgstr "항목\n표시"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "괄호 행렬"
 msgid "Matrix"
 msgstr "행렬"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "최댓값 예"
 
@@ -4528,6 +5326,12 @@ msgstr "측정 기준"
 
 msgid "Measurement units:"
 msgstr "측정 단위:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "나누기 전에 셀 병합"
@@ -4538,8 +5342,17 @@ msgstr "서식 병합"
 msgid "Merge Record #"
 msgstr "병합 레코드 번호"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "중간권"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "멕시코"
@@ -4547,8 +5360,17 @@ msgstr "멕시코"
 msgid "Midline Dots"
 msgstr "가운데 점"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "빼기 등호"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "좌우 대칭 들여쓰기"
@@ -4562,11 +5384,15 @@ msgstr "좌우 대칭"
 msgid "Missing Fonts"
 msgstr ""
 
+#, fuzzy
 msgid "Missing fonts"
-msgstr ""
+msgstr "없는 글꼴"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr ""
@@ -4595,14 +5421,23 @@ msgstr "월"
 msgid "Monaco"
 msgstr "모나코"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "몬테네그로"
 
 msgid "Month"
 msgstr "월"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "더 보기 >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "색 더 보기…"
@@ -4643,6 +5478,9 @@ msgstr "모로코"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "수식 내에서 이동"
 
@@ -4650,6 +5488,15 @@ msgid "Move or Resize"
 msgstr "이동 또는 크기 조정"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4666,6 +5513,9 @@ msgstr "인용\n뒤로 이동"
 
 msgid "Move Selected Ink"
 msgstr "선택한 잉크 이동"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "드래그하여 표 이동"
@@ -4699,6 +5549,9 @@ msgstr "다단계 목록"
 
 msgid "Multilevel List Library"
 msgstr "다단계 목록 라이브러리"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "여러 페이지"
@@ -4823,6 +5676,12 @@ msgstr "다음 각주"
 msgid "Next Record"
 msgstr "다음 레코드"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "다음 구역"
 
@@ -4853,6 +5712,15 @@ msgstr "테두리 없음"
 msgid "No changes (read only)"
 msgstr "변경 내용 없음(읽기 전용)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "이 빌드에는 기여자 정보가 포함되지 않았습니다."
 
@@ -4862,14 +5730,29 @@ msgstr "열려 있는 문서가 없습니다. 문서를 만들거나 먼저 여�
 msgid "no equation at the caret"
 msgstr "커서 위치에 수식이 없습니다"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "오류가 없습니다. 모든 병합 필드가 받는 사람 목록에 있습니다."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "채우기 없음"
 
 msgid "No fill"
 msgstr "채우기 없음"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "광채 없음"
@@ -4883,8 +5766,14 @@ msgstr "눈금 없음"
 msgid "No header row"
 msgstr "머리글 행 없음"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "검색 조건에 맞는 아이콘이 없습니다."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr ""
@@ -4901,8 +5790,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "변경 내용 표시 안 함"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "이 빌드에는 모델 크레딧이 포함되지 않았습니다."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr ""
@@ -4919,6 +5820,9 @@ msgstr "단락 간격 없음"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "프린터를 찾을 수 없습니다. 시스템 프린터를 설정하거나 PDF로 내보내세요."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4930,6 +5834,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "그림자 없음"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "부드러운 가장자리 없음"
@@ -5015,11 +5922,21 @@ msgstr "수식을 편집하고 있지 않습니다"
 msgid "Not equal to"
 msgstr "같지 않음"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
 msgstr ""
 
-msgid "Not installed — shown as"
+msgid "not in Read Mode"
 msgstr ""
+
+msgid "Not installed"
+msgstr ""
+
+#, fuzzy
+msgid "Not installed — shown as"
+msgstr "설치되지 않음 — 대신 보이는 글꼴"
 
 msgid "Not linked: click a text box"
 msgstr "연결되지 않음: 텍스트 상자를 클릭하세요"
@@ -5036,17 +5953,29 @@ msgstr "아직 저장되지 않음"
 msgid "Not set"
 msgstr "설정 안 됨"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "정하지 않음: 시스템의 보통 위치"
 
 msgid "Not used by any command"
 msgstr "어떤 명령에서도 사용되지 않음"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "{name} 아님"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "없음"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "아직 수집된 항목이 없습니다. 복사하거나 잘라낸 항목이 여기에 표시됩니다."
@@ -5055,6 +5984,24 @@ msgid "nothing is selected"
 msgstr "선택한 항목이 없습니다"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5077,6 +6024,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "열 수:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6082,12 @@ msgstr "홀수 줄무늬 행"
 msgid "Odd Page"
 msgstr "홀수 페이지"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "사무실"
 
@@ -5174,6 +6130,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "이전 메뉴 키: Alt, {keys}. 계속 입력하거나 Esc 키를 눌러 취소하세요."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6141,9 @@ msgstr "사용: 입력하거나 방향키를 누르면 커서가 새 위치로 �
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "켜기: WordCraft를 실행하면 파일 › 홈에 빈 문서, 서식 파일 및 최근 문서가 표시됩니다. 끄기: 빈 문서가 열립니다."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "하나"
@@ -5201,17 +6163,32 @@ msgstr "한 페이지"
 msgid "One-sided"
 msgstr "단면 인쇄"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "다음 유형의 편집만 허용:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "편집 가능으로 표시된 영역을 제외하고 주석만 추가할 수 있습니다."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "고른 글에만"
 
 msgid "Only form fields can be filled in."
 msgstr "양식 필드만 채울 수 있습니다."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "개요 보기에서만 사용할 수 있습니다"
@@ -5237,6 +6214,9 @@ msgstr "웹(http, https) 및 이메일(mailto) 링크만 열 수 있습니다."
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5247,14 +6227,38 @@ msgstr "먼저 문서를 여세요"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "시스템 파일 대화상자가 나타나지 않을 때 WordCraft의 파일 브라우저로 파일을 엽니다."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument Text (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "인쇄 대화 상자 여는 중…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "이제부터 .docx, .doc, .rtf, .odt 파일과 Word 템플릿을 WordCraft에서 엽니다."
@@ -5318,6 +6322,9 @@ msgstr "기타:"
 
 msgid "Otherwise insert:"
 msgstr "그렇지 않으면 삽입:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "개요 수준"
@@ -5430,6 +6437,9 @@ msgstr "책갈피가 지정된 구절이 있는 페이지"
 msgid "Page Setup"
 msgstr "페이지 설정"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "페이지 제목"
 
@@ -5445,8 +6455,17 @@ msgstr "페이지 너비"
 msgid "Page X of Y"
 msgstr "전체 X/Y페이지"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "{page}페이지"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "페이지\n테두리"
@@ -5473,6 +6492,15 @@ msgid "Panama"
 msgstr "파나마"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5526,6 +6554,9 @@ msgstr "소괄호"
 msgid "Parentheses with Separator"
 msgstr "구분 기호 있는 소괄호"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "편미분"
 
@@ -5562,11 +6593,17 @@ msgstr "붙여넣기: 텍스트만 유지"
 msgid "Paste: Merge Formatting"
 msgstr "붙여넣기: 서식 병합"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "클립보드의 그림을 붙여넣습니다."
 
 msgid "Paused"
 msgstr "일시 정지됨"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF 문서 (*.pdf)"
@@ -5576,6 +6613,9 @@ msgstr "펜"
 
 msgid "People"
 msgstr "사람"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "정기간행물"
@@ -5610,13 +6650,25 @@ msgstr "2분의 파이"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "사용자 지정 그룹을 선택하세요(새 그룹을 만들려면 ‘새 그룹’을 선택)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "목록에서 필드 선택"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6689,9 @@ msgstr "그림 콘텐츠 컨트롤"
 msgid "Picture Format"
 msgstr "그림 서식"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6709,27 @@ msgstr "그림"
 
 msgid "Pie"
 msgstr "원형"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "이 문서 안의 위치"
@@ -5679,6 +6755,10 @@ msgstr "더하기 등호"
 msgid "Points and above"
 msgstr "pt 이상"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "폴란드어"
 
@@ -5694,11 +6774,29 @@ msgstr "포르투갈어(포르투갈)"
 msgid "Possible spelling mistake"
 msgstr "맞춤법 오류 가능성"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "우편번호"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "(1+x)ⁿ의 멱급수"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6812,12 @@ msgstr "미리 설정된 그라데이션"
 
 msgid "Press a key combination"
 msgstr "키 조합을 누르세요"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "결과 미리 보기"
@@ -5732,6 +6836,12 @@ msgstr "이전 필드"
 
 msgid "Previous Record"
 msgstr "이전 레코드"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "이전 구역"
@@ -5898,8 +7008,17 @@ msgstr "차수가 있는 근호"
 msgid "Radicals"
 msgstr "근호"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "올림/내림"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "소리 내어 읽기"
@@ -5949,6 +7068,9 @@ msgstr "클립보드의 웹 콘텐츠를 읽어 서식을 유지합니다."
 msgid "Recent documents to show:"
 msgstr "표시할 최근 문서 수:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "최근 사용한 글꼴"
 
@@ -5967,6 +7089,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "받는 사람: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "아이콘처럼 단색 그림의 색상 변경"
 
@@ -5978,6 +7109,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "매크로 기록"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7143,17 @@ msgstr ""
 msgid "References"
 msgstr "참조"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "반사"
 
 msgid "Refresh printers"
 msgstr "프린터 목록 새로 고침"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "지역:"
@@ -6042,14 +7182,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "변경 내용 거부"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "관계"
 
 msgid "Relative to original picture size"
 msgstr "원래 그림 크기 기준"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "추가된 글꼴 제거"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "조건 지우기"
@@ -6099,6 +7251,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "저장할 때 메모, 고침, 파일 속성에서 내 이름 지우기"
 
@@ -6132,6 +7287,12 @@ msgstr "문장 부호 앞의 공백을 제거하세요"
 msgid "Remove Watermark"
 msgstr "워터마크 제거"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7301,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "문서 이름 바꾸기"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "다시 열기"
@@ -6159,6 +7323,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "반복 구역 콘텐츠 컨트롤"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "모두 바꾸기"
 
@@ -6168,11 +7335,20 @@ msgstr "입력할 때 바꾸기"
 msgid "Replace Document Text"
 msgstr "문서 텍스트 바꾸기"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "입력할 때 텍스트 바꾸기"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "바꿀 내용:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "다시 재생"
@@ -6189,6 +7365,9 @@ msgstr "조사 도우미는 온라인 서비스가 필요합니다. WordCraft �
 msgid "Reset All…"
 msgstr "모두 초기화…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "문자 서식 초기화"
 
@@ -6201,14 +7380,26 @@ msgstr "기본 서식 재설정"
 msgid "Reset Graphic"
 msgstr "그래픽 초기화"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "단락 서식 초기화"
 
 msgid "Reset Picture"
 msgstr "그림 재설정"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "팁 초기화"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "표준으로 재설정"
@@ -6239,6 +7430,12 @@ msgstr "각 구역에서 다시 시작"
 
 msgid "Restart list after:"
 msgstr "다음 항목 뒤에서 목록 다시 시작:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6282,6 +7479,9 @@ msgstr "리본"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "리본 및 빠른 실행 도구 모음:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "리본 탭"
 
@@ -6315,6 +7515,9 @@ msgstr "오른쪽 대괄호 두 번"
 msgid "Right indent"
 msgstr "오른쪽 들여쓰기"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "오른쪽 여백"
 
@@ -6329,6 +7532,9 @@ msgstr "오른쪽에서 왼쪽 구역"
 
 msgid "Right-to-Left Table"
 msgstr "오른쪽에서 왼쪽 표"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "오른쪽에서 왼쪽 텍스트 방향"
@@ -6359,6 +7565,9 @@ msgstr "오른쪽으로 90° 회전"
 
 msgid "Rotate with shape"
 msgstr "도형과 함께 회전"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr ""
@@ -6396,6 +7605,15 @@ msgstr "이력서"
 msgid "SAMPLE"
 msgstr "견본"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "채도:"
 
@@ -6405,11 +7623,20 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "다른 형식으로 사본을 저장합니다. 인쇄하려면 PDF로 저장한 뒤 원하는 뷰어에서 인쇄할 수 있습니다."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Word 서식 파일로 저장…"
 
 msgid "Save documents"
 msgstr "문서 저장"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "자동 저장을 사용하려면 문서를 저장하세요."
@@ -6420,6 +7647,9 @@ msgstr "자동 저장을 사용하려면 문서를 저장하세요(열기만 한
 msgid "Save these pages as PDF…"
 msgstr "이 페이지를 PDF로 저장…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7658,9 @@ msgstr "저장했어요. 또 저장했어요. 여전히 저장됨. 아주 확실
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr ".dotx 서식 파일을 서식 파일 폴더에 저장합니다. 파일 › 새로 만들기의 개인 아래에 표시됩니다."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "{name} 저장을 취소해서 문서는 그대로 열려 있고 잃은 것은 없습니다."
@@ -6445,6 +7678,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6468,8 +7704,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "스크립트"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "리본을 왼쪽으로 스크롤"
@@ -6480,11 +7725,26 @@ msgstr "리본을 오른쪽으로 스크롤"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "명령 검색"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "명령 및 도움말 검색"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "문서 검색"
@@ -6495,14 +7755,26 @@ msgstr "템플릿 검색"
 msgid "Search icons"
 msgstr "아이콘 검색"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "검색 옵션"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "검색:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "시컨트 함수"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "제 1.01 절"
@@ -6515,6 +7787,9 @@ msgstr "구역 나누기"
 
 msgid "Section Character"
 msgstr "구역 문자"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "구역 방향:"
@@ -6591,6 +7866,9 @@ msgstr "먼저 텍스트 상자를 선택하세요"
 msgid "select a text box linked to another first"
 msgstr "먼저 다른 상자에 연결된 텍스트 상자를 선택하세요"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7935,9 @@ msgstr "먼저 그림이나 도형을 두 개 이상 선택하세요 (Shift+클�
 msgid "Select Word"
 msgstr "단어 선택"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "받는 사람\n선택"
 
@@ -6711,6 +7992,9 @@ msgstr "계열 이름"
 msgid "Series {n}"
 msgstr "계열 {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "기본값으로 설정"
 
@@ -6753,10 +8037,16 @@ msgstr "단락 서식 설정"
 msgid "Set Proofing Language…"
 msgstr "맞춤법 언어 정하기…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8094,9 @@ msgstr "바로 가기 키:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "그림과 도형을 옮길 때 맞춤 안내선 보이기"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "모든 서식 기호 표시"
 
@@ -6828,11 +8121,26 @@ msgstr "보기 › 모드 전환처럼 문서의 색상을 반전해 표시합�
 msgid "Show every bibliography field"
 msgstr "모든 참고 문헌 필드 표시"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "첫 줄만 표시"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "스타일 갤러리에 표시"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "목록 번호 보이기"
@@ -6845,6 +8153,9 @@ msgstr "모든 상위 단계를 붙인 번호 보이기"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "KeyTips 표시(Alt 또는 F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "수준 표시"
@@ -6879,6 +8190,9 @@ msgstr "수준 9 표시"
 msgid "Show Markup"
 msgstr "변경 내용 표시"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "메모 표시"
 
@@ -6894,8 +8208,17 @@ msgstr "스타일 표시 또는 숨기기"
 msgid "Show Quick Access Toolbar"
 msgstr "빠른 실행 도구 모음 표시"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "말풍선에 변경 내용 표시"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "텍스트 서식 표시"
@@ -6924,6 +8247,12 @@ msgstr "WordCraft 시작 시 시작 화면 표시"
 msgid "Show the tips you asked not to see again."
 msgstr "숨긴 팁을 다시 표시합니다."
 
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
+
 msgid "Show {row}"
 msgstr ""
 
@@ -6945,8 +8274,9 @@ msgstr "처음 {count}개 항목 표시 중"
 msgid "Shown as {fonts} · {publisher}"
 msgstr ""
 
+#, fuzzy
 msgid "Shown in substitute fonts. Click for details."
-msgstr ""
+msgstr "대신하는 글꼴로 보입니다. 누르면 자세히 봅니다."
 
 msgid "Shows a tree: each item below the item it belongs to."
 msgstr "항목 아래에 해당 항목의 하위 항목을 배치해 트리 구조로 표시합니다."
@@ -6989,6 +8319,9 @@ msgstr "직각삼각형의 변"
 
 msgid "Signature Line"
 msgstr "서명란"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7077,11 +8410,23 @@ msgstr "조건에 따라 레코드 건너뛰기"
 msgid "Skip Record If…"
 msgstr "조건에 따라 레코드 건너뛰기…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "아래쪽 기울임"
 
 msgid "Slant Up"
 msgstr "위쪽 기울임"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "슬로바키아어"
@@ -7089,11 +8434,17 @@ msgstr "슬로바키아어"
 msgid "Slovenian"
 msgstr "슬로베니아어"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "작은 대문자"
 
 msgid "Small change"
 msgstr "작은 변화량"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "곧은 따옴표 대신 스마트 따옴표 사용"
@@ -7110,6 +8461,9 @@ msgstr "SmartArt 스타일"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "부드럽게 스크롤하고 확대/축소하며 메뉴와 단추가 서서히 나타납니다. 끄면 모든 변경 사항이 즉시 표시됩니다."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -7118,6 +8472,12 @@ msgstr "부드러운 가장자리"
 
 msgid "Soft Glow"
 msgstr "부드러운 광채"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "강조 단색"
@@ -7128,11 +8488,17 @@ msgstr "단색 채우기"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "가끔"
 
 msgid "Sort by:"
 msgstr "정렬 기준:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "정렬 순서:"
@@ -7164,11 +8530,17 @@ msgstr "공백"
 msgid "Space after"
 msgstr "단락 뒤 간격"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "단락 뒤 간격: {pt} pt"
 
 msgid "Space before"
 msgstr "단락 앞 간격"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "앞/뒤 간격:"
@@ -7176,8 +8548,20 @@ msgstr "앞/뒤 간격:"
 msgid "Space before: {pt} pt"
 msgstr "단락 앞 간격: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "간격 (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "스페인"
@@ -7287,6 +8671,9 @@ msgstr "시작 화면"
 msgid "State"
 msgstr "주/도"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7297,6 +8684,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8737,10 @@ msgstr "스튜디오 표지"
 msgid "Studio handbook"
 msgstr "스튜디오 핸드북"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8780,17 @@ msgstr "스타일:"
 msgid "Subentry:"
 msgstr "하위 항목:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "인쇄 작업 보내기"
 
 msgid "Submitting print job…"
 msgstr "인쇄 작업 전송 중…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "아래·위 첨자"
@@ -7406,6 +8806,9 @@ msgstr "은은한 강조"
 
 msgid "Subtle Reference"
 msgstr "은은한 참조"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "추천"
@@ -7464,6 +8867,9 @@ msgstr "스와힐리어"
 msgid "Swap footnotes and endnotes"
 msgstr "각주와 미주 바꾸기"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "스웨덴어"
 
@@ -7481,6 +8887,9 @@ msgstr "창\n전환"
 
 msgid "Switzerland"
 msgstr "스위스"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8973,9 @@ msgstr "표 속성"
 msgid "Table Properties…"
 msgstr "표 속성…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "표 행 높이"
 
@@ -7572,6 +8984,9 @@ msgstr "표 크기"
 
 msgid "Table Style Options"
 msgstr "표 스타일 옵션"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "표 스타일"
@@ -7624,6 +9039,9 @@ msgstr "기술"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9050,9 @@ msgstr "서식 파일 및 추가 기능"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "서식 파일 폴더에 저장한 서식 파일이 여기에 표시됩니다."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "텍스트 상자"
@@ -7656,6 +9077,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "텍스트 효과"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "텍스트 효과 및 타이포그래피"
@@ -7711,6 +9135,12 @@ msgstr "텍스트 워터마크"
 msgid "Text Wrapping"
 msgstr "텍스트 배치"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "텍스트\n상자"
 
@@ -7723,10 +9153,22 @@ msgstr "태국어"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "이 형식은 모든 내용을 보존하지 못하므로 문서는 계속 열려 있습니다. 계속하려면 Word 문서 (.docx)로 저장하세요."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "암호가 올바르지 않습니다. 암호는 대/소문자를 구분하므로 확인한 후 다시 시도하세요."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9185,9 @@ msgstr "커서가 표 안에 있지 않습니다"
 
 msgid "The date it is today"
 msgstr "오늘 날짜"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "문서에 책갈피가 아직 없습니다."
@@ -7762,6 +9207,21 @@ msgstr "문서는 암호를 설정하여 저장됩니다. 문서를 보호하려
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "고치고 있는 문서에는 이름과 날짜가 그대로 남고, 저장한 파일에서만 빠집니다."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "이 크기의 쪽에는 여백이 맞지 않습니다. 먼저 여백을 줄이세요."
 
@@ -7770,6 +9230,9 @@ msgstr "측정값은 {min}에서 {max} 사이여야 합니다."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "새 스타일은 현재 단락의 서식을 사용합니다."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "기본 서식 파일을 읽을 수 없어 이 문서는 WordCraft의 기본 제공 서식을 사용합니다."
@@ -7792,7 +9255,19 @@ msgstr "암호는 선택 사항입니다. 암호가 없으면 누구나 보호�
 msgid "The password is removed. Save the document to keep the change."
 msgstr "암호가 제거되었습니다. 변경 내용을 유지하려면 문서를 저장하세요."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9278,9 @@ msgstr "프린터, 양면 인쇄 및 용지당 페이지 수는 해당 대화 �
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "주소 블록과 인사말의 각 부분에 값을 채우는 받는 사람 목록 필드입니다."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "맞춤법 및 문법 검사가 완료되었습니다."
@@ -7822,8 +9300,20 @@ msgstr "시스템 파일 대화상자를 사용할 수 없어 WordCraft의 파�
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "삽입 위치의 텍스트 설정: 맞춤법 및 문법 검사 안 함"
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "현재 시각"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9363,12 @@ msgstr "이 기호는 표시/숨기기 ¶가 꺼져 있어도 표시됩니다."
 msgid "These merge fields aren't in the recipient list:"
 msgstr "다음 병합 필드는 받는 사람 목록에 없습니다:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "이 설정은 새 문서에 쓰입니다."
 
@@ -7915,14 +9411,29 @@ msgstr "이 문서만?"
 msgid "This field has no options."
 msgstr "이 필드에는 옵션이 없습니다."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "이 폴더를 읽을 수 없습니다: {error}"
 
 msgid "This font has no characters to show."
 msgstr "이 글꼴에는 표시할 문자가 없습니다."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "이 항목은 이미 가장 위 단계입니다"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "이 페이지"
@@ -7948,6 +9459,9 @@ msgstr "이 SmartArt는 다른 프로그램에서 만들어졌습니다: WordCra
 msgid "this text box is already linked: break the link first"
 msgstr "이 텍스트 상자는 이미 연결되어 있습니다: 먼저 연결을 끊으세요"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "세 개"
 
@@ -7959,6 +9473,9 @@ msgstr "좁게"
 
 msgid "Tilde"
 msgstr "물결표(~)"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "팁"
@@ -8015,6 +9532,9 @@ msgstr "위쪽 및 아래쪽"
 msgid "Top Border"
 msgstr "위쪽 테두리"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "왼쪽 위 셀"
 
@@ -8027,6 +9547,9 @@ msgstr "페이지 위쪽"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "오른쪽 위 셀"
 
@@ -8034,6 +9557,9 @@ msgid "Total Row"
 msgstr "요약 행"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9715,9 @@ msgstr "우크라이나"
 msgid "Ukrainian"
 msgstr "우크라이나어"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "선택되지 않은 기호"
 
@@ -8243,16 +9772,28 @@ msgstr "합집합 (아래·위 첨자 한계 포함)"
 msgid "Unions and Intersections"
 msgstr "합집합과 교집합"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "영국"
 
 msgid "United States"
 msgstr "미국"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "알 수 없는 장식 텍스트 스타일 `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "필드 연결 해제"
@@ -8263,13 +9804,34 @@ msgstr "인용\n연결 해제"
 msgid "Unlock Fields"
 msgstr "필드 잠금 해제"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "오른쪽 위 대각선 점"
 
 msgid "Up one level"
 msgstr "한 단계 위로"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9840,14 @@ msgstr "필드 업데이트"
 msgid "Update fields before printing"
 msgstr "인쇄하기 전에 필드 업데이트"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "색인 업데이트"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "선택 영역에 맞게 스타일 업데이트"
@@ -8302,6 +9870,9 @@ msgstr "선택 영역에 맞게 업데이트"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "긴급"
 
@@ -8310,6 +9881,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "우루과이"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "자음 소리 앞에는 \"a\"를 사용하세요"
@@ -8350,6 +9924,12 @@ msgstr "사용자 이름:"
 msgid "User templates:"
 msgstr "사용자 서식 파일:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "벡터 A"
 
@@ -8376,6 +9956,9 @@ msgstr "세로선"
 
 msgid "Vertical Dots"
 msgstr "세로 점"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "베트남어"
@@ -8407,6 +9990,9 @@ msgstr ""
 msgid "Views"
 msgstr "보기"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "시각 효과"
 
@@ -8425,6 +10011,9 @@ msgstr "체적분 (한계 포함)"
 msgid "Volume Integral with Stacked Limits"
 msgstr "체적분 (위아래 한계 포함)"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr ""
 
@@ -8433,6 +10022,9 @@ msgstr "저장이 끝나기를 기다리는 중…"
 
 msgid "Waiting for Zotero…"
 msgstr "Zotero 응답 대기 중…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "윤곽선 있는 따뜻한 그라데이션"
@@ -8464,6 +10056,9 @@ msgstr "웨일스어"
 msgid "West"
 msgstr "서쪽"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "이 문서를 처음 만든 날짜"
 
@@ -8472,6 +10067,9 @@ msgstr "이 문서를 가장 최근에 인쇄한 날짜"
 
 msgid "When this document was most recently saved"
 msgstr "이 문서를 가장 최근에 저장한 날짜"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "공백"
@@ -8493,6 +10091,9 @@ msgstr "전체 표"
 
 msgid "Whole words"
 msgstr "단어 단위"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "넓게"
@@ -8560,6 +10161,9 @@ msgstr ""
 msgid "Words only"
 msgstr "단어만"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "텍스트 줄 바꿈"
 
@@ -8580,6 +10184,9 @@ msgstr "글이 막히셨나요? 저는 커서를 가만히 보고 있으면 도�
 
 msgid "x bar"
 msgstr "x 윗줄"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "연도"
@@ -8617,6 +10224,9 @@ msgstr "시스템에서 애니메이션 효과가 켜져 있습니다."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10242,24 @@ msgstr "{added}; 읽을 수 없는 파일 {count}개: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n}개 건너뜀 (한도 {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10269,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "{cols}×{rows} 표"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "기여자 {contributors}명 · 커밋 {commits}개"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count}개 항목 강조 표시됨"
@@ -8652,6 +10286,30 @@ msgstr "페이지 {count}/{total}개를 인쇄합니다"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "받는 사람 {total} 명 중 {count} 명을 병합합니다."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10346,12 @@ msgstr "{key}+클릭하여 링크 열기"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language}(기본값)"
@@ -8728,25 +10392,65 @@ msgstr "{name}   {height} × {width} 인치"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name}이(가) 이미 있습니다. 바꾸려면 저장을 다시 선택하세요."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} 문서는 암호로 보호됩니다."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
+msgstr ""
+
+msgid "{name} vertical"
 msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name}을(를) 찾을 수 없습니다."
 
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
+
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} day ago"
 msgid_plural "{n} days ago"
-msgstr[0] ""
+msgstr[0] "{n}일 전"
 
 msgid "{n} entries marked."
 msgstr "항목 {n}개를 표시했습니다."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] "설치되지 않은 글꼴 {n}개"
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8754,18 +10458,37 @@ msgid "{n} h ago"
 msgid_plural "{n} h ago"
 msgstr[0] "{n}시간 전"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} hour ago"
 msgid_plural "{n} hours ago"
-msgstr[0] ""
+msgstr[0] "{n}시간 전"
+
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
 
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n}줄"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8774,28 +10497,53 @@ msgid "{n} min ago"
 msgid_plural "{n} min ago"
 msgstr[0] "{n}분 전"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} minute ago"
 msgid_plural "{n} minutes ago"
-msgstr[0] ""
+msgstr[0] "{n}분 전"
 
+msgid "{n} mm"
+msgstr ""
+
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
-msgstr[0] ""
+msgstr[0] "{n}개월 전"
+
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
 
+msgid "{n} pt and above"
+msgstr ""
+
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} reply"
 msgid_plural "{n} replies"
-msgstr[0] ""
+msgstr[0] "답글 {n}개"
 
+msgid "{n} yd"
+msgstr ""
+
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
-msgstr[0] ""
+msgstr[0] "{n}년 전"
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8809,10 +10557,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "전체 {words}개 중 {selected}개 선택"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8833,8 +10599,23 @@ msgstr "{words}단어! 축하 종이를 날리고 싶지만 정리는 제가 해
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words}단어. 제가 오늘 쓴 것보다 {words}단어 더 많네요."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "“{text}”({row}, {series})은(는) 숫자가 아닙니다."
+
+msgid "…and {n} more"
+msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] "…그 밖에 {n}개"
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ 없음"

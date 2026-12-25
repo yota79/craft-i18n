@@ -29,8 +29,17 @@ msgstr "(obrázok alebo objekt)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr "Použiť skutočné formátovanie pre *tučné písmo* a _kurzívu_"
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 alebo viac znakov"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Obmedzenia formátovania"
@@ -38,12 +47,18 @@ msgstr "1. Obmedzenia formátovania"
 msgid "1.5 Line Spacing"
 msgstr "Riadkovanie 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Štvrtinová medzera em"
 
 #, fuzzy
 msgid "100%"
 msgstr "100 %"
+
+msgid "1×"
+msgstr ""
 
 msgid "1×2 Empty Matrix"
 msgstr "Prázdna matica 1 × 2"
@@ -87,6 +102,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Spustiť ochranu"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Prázdna matica 3 × 1"
 
@@ -111,6 +129,27 @@ msgstr "<< Odstrániť"
 #, fuzzy
 msgid "<<Selection in document>>"
 msgstr "<<Výber v dokumente>>"
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
+msgstr ""
 
 #, fuzzy
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -137,8 +176,14 @@ msgstr "Bezplatný textový procesor s otvoreným zdrojovým kódom vytvorený o
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "zoskupenie s rukopisom z Wordu zatiaľ nemožno zrušiť"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Pole hromadnej korešpondencie"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Číslovaná postupnosť (obrázky, tabuľky…)"
@@ -146,12 +191,21 @@ msgstr "Číslovaná postupnosť (obrázky, tabuľky…)"
 msgid "A password is required to open this document."
 msgstr "Na otvorenie tohto dokumentu je potrebné heslo."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 #, fuzzy
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr "umiestnenie tvaru na kresliacom plátne určuje plátno"
 
 msgid "A table of contents"
 msgstr "Obsah dokumentu"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 #, fuzzy
 msgid "A window for “{name}” could not be opened, so that document has no window."
@@ -174,6 +228,9 @@ msgstr "AaÁáÔôŽž"
 
 msgid "About WordCraft"
 msgstr "O aplikácii WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Nad grafom"
@@ -219,6 +276,9 @@ msgstr "Prijať a prejsť na ďalšiu zmenu"
 msgid "Accept This Change"
 msgstr "Prijať túto zmenu"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Dátum prístupu"
 
@@ -247,6 +307,9 @@ msgstr "Pridať jazyk…"
 #, fuzzy
 msgid "Add a period with double-space"
 msgstr "Po dvojitom stlačení medzerníka vložiť bodku"
+
+msgid "Add a reply"
+msgstr ""
 
 msgid "Add a Table"
 msgstr "Pridať tabuľku"
@@ -277,6 +340,9 @@ msgstr "Pridať číslovanie riadkov"
 
 msgid "Add New Source…"
 msgstr "Pridať nový zdroj…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Pridať objekt do výberu"
@@ -327,6 +393,12 @@ msgstr "Pridať do galérie štýlov"
 msgid "Add whether it is above or below"
 msgstr "Pridať údaj, či je nad alebo pod"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Pridať/upraviť\nbibliografiu"
 
@@ -374,6 +446,12 @@ msgstr "Adresa:"
 msgid "Address\nBlock"
 msgstr "Adresný\nblok"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Rozšírené hľadanie"
 
@@ -391,11 +469,29 @@ msgstr "afrikánčina"
 msgid "After"
 msgstr "Za"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Za:"
 
 msgid "Agents"
 msgstr "Agenti"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 #, fuzzy
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
@@ -416,6 +512,12 @@ msgstr "Ach, latinčina. Jazyk termínov odovzdania."
 #, fuzzy
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ach, úpravy. Moja obľúbená fáza. Toľko ráznosti."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "albánčina"
@@ -462,11 +564,17 @@ msgstr "Všetky orámovania"
 msgid "All caps"
 msgstr "Všetky veľké písmená"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Všetky príkazy"
 
 msgid "All documents based on the Normal template?"
 msgstr "Všetky dokumenty založené na šablóne Normálne?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Všetky písma"
@@ -480,11 +588,20 @@ msgstr "Všetky označenia"
 msgid "All pages in the range"
 msgstr "Všetky strany v rozsahu"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Všetky sady symbolov"
 
 msgid "All system fonts are already available."
 msgstr "Všetky systémové písma sú už dostupné."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Povoliť predsadenú interpunkciu"
@@ -522,6 +639,15 @@ msgstr "agent"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Nainštalovaný jazykový balík sa použije po tomto priečinku."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "A"
@@ -573,8 +699,17 @@ msgstr "Ľubovoľná číslica"
 msgid "Any field"
 msgstr "Ľubovoľné pole"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Ľubovoľné písmeno"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Tento dokument môže otvoriť ktokoľvek. Ak ho chcete uchovať v súkromí, zašifrujte ho heslom."
@@ -628,12 +763,18 @@ msgstr "Argentína"
 msgid "Armenian"
 msgstr "arménčina"
 
+msgid "Around"
+msgstr ""
+
 #, fuzzy
 msgid "Arrange All"
 msgstr "Usporiadať všetko"
 
 msgid "Arrange\nAll"
 msgstr "Usporiadať\nvšetko"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Článok I."
@@ -656,6 +797,9 @@ msgstr "Písmo ázijského textu:"
 msgid "Asian Typography"
 msgstr "Ázijská typografia"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 #, fuzzy
 msgid "Assistant"
 msgstr "Asistent"
@@ -663,6 +807,9 @@ msgstr "Asistent"
 #, fuzzy
 msgid "Assistant Suggestions"
 msgstr "Návrhy asistenta"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Najmenej"
@@ -690,6 +837,9 @@ msgstr "Rakúsko"
 
 msgid "Auto orientation"
 msgstr "Automatická orientácia"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "Automatické opravy"
@@ -739,6 +889,12 @@ msgstr "Automatický výber nasleduje jazyk systému. Ponuky a príkazy sa zmeni
 
 msgid "Automatic numbered lists"
 msgstr "Automatické číslované zoznamy"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automatický obsah 1 (3 úrovne)"
@@ -792,6 +948,18 @@ msgstr "B4 (JIS)   10,12\" × 14,33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7,17\" × 10,12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Bubliny"
 
@@ -841,6 +1009,9 @@ msgstr "Bayesovo pravidlo"
 msgid "Before"
 msgstr "Pred"
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Pred:"
 
@@ -865,6 +1036,9 @@ msgstr "Pod textom"
 msgid "Below the item"
 msgstr "Pod položkou"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Medzi"
 
@@ -883,6 +1057,9 @@ msgstr "Binomický koeficient v lomených zátvorkách"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Binomický rozvoj výrazu (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Prázdne"
 
@@ -894,6 +1071,9 @@ msgstr "Prázdny dokument"
 
 msgid "Blank Page"
 msgstr "Prázdna strana"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Autori\nv bloku"
@@ -958,6 +1138,9 @@ msgstr "Orámovanie a podfarbenie"
 msgid "Borders and Shading…"
 msgstr "Orámovanie a podfarbenie…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosna a Hercegovina"
 
@@ -970,6 +1153,9 @@ msgstr "Obe strany"
 msgid "Bottom Border"
 msgstr "Dolné orámovanie"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Ľavá dolná bunka"
 
@@ -978,6 +1164,9 @@ msgstr "Dolný okraj"
 
 msgid "Bottom of Page"
 msgstr "Dolná časť strany"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Pravá dolná bunka"
@@ -1011,6 +1200,9 @@ msgstr "Zátvorky s oddeľovačmi"
 
 msgid "Brazil"
 msgstr "Brazília"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Zlomy"
@@ -1063,8 +1255,14 @@ msgstr "Knižnica odrážok"
 msgid "Bullets"
 msgstr "Odrážky"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Podľa autora"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Kapverdy"
@@ -1097,6 +1295,12 @@ msgstr "Zrušiť tlač"
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr "Zrušenie sa tu nepodarilo potvrdiť. Ovládač tlačiarne možno úlohu stále spracúva. Ak sa zobrazí v systémovom tlačovom fronte, zrušte ju tam."
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Prvok plátna"
 
@@ -1119,6 +1323,9 @@ msgstr "Veľké začiatočné písmeno v názvoch dní"
 msgid "Capitalize the first word of a sentence"
 msgstr "Veľké začiatočné písmeno prvého slova vety"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Číslovanie titulkov"
 
@@ -1138,8 +1345,14 @@ msgstr "Opatrne, ešte pár krokov späť a zrušíme aj vynález papiera."
 msgid "Caret Character"
 msgstr "Znak striešky"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Zmeny veľkosti písmen"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Prípady (tri podmienky)"
@@ -1180,8 +1393,20 @@ msgstr "Okraje\nbunky"
 msgid "Center Glow"
 msgstr "Žiara zo stredu"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Na stred ako skupina"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Zmeniť typ grafu"
@@ -1254,6 +1479,9 @@ msgstr "Zmeniť na úroveň {n}"
 msgid "Change to:"
 msgstr "Zmeniť na:"
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Zmeniť\ntyp grafu"
 
@@ -1281,6 +1509,9 @@ msgstr "Kapitoly začínajú na:"
 
 msgid "Character Border"
 msgstr "Orámovanie znaku"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Kód znaku:"
@@ -1314,6 +1545,9 @@ msgstr "Znaky (bez medzier)"
 
 msgid "Characters (with spaces)"
 msgstr "Znaky (s medzerami)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Počet znakov na riadok:"
@@ -1368,14 +1602,23 @@ msgstr "Skontrolovať chyby"
 msgid "Check for\nUpdates…"
 msgstr "Vyhľadať\naktualizácie…"
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Kontrolovať pravopis počas písania"
 
 msgid "Check spelling as you type"
 msgstr "Kontrolovať pravopis počas písania"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Skontrolovať\nprístupnosť"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Začiarknuté štýly sú povolené:"
@@ -1386,6 +1629,9 @@ msgstr "Začiarknutý symbol"
 #, fuzzy
 msgid "Checking for updates…"
 msgstr "Vyhľadávajú sa aktualizácie…"
+
+msgid "Checkmark"
+msgstr ""
 
 msgid "Chevron Down"
 msgstr "Dvojitá šípka nadol"
@@ -1414,6 +1660,12 @@ msgstr "Vybrať príkaz"
 msgid "Choose a shortcut"
 msgstr "Vybrať klávesovú skratku"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 #, fuzzy
 msgid "Choose date"
 msgstr "Vybrať dátum"
@@ -1427,6 +1679,9 @@ msgstr "Vybrať položku zoznamu"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Vyberte hárok s príjemcami."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Obsah kruhu z polomeru"
@@ -1465,8 +1720,17 @@ msgstr "Vymazať znakový štýl"
 msgid "Clear Formatting Level"
 msgstr "Vymazať úroveň formátovania"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Vymazať formátovanie odseku"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Kliknite na orámovanie medzi dvoma bunkami, aby sa spojili. Stlačením Esc ukončíte režim."
@@ -1480,6 +1744,9 @@ msgstr "Kliknite na úroveň, ktorú chcete upraviť:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Kliknite na prázdne textové pole, v ktorom má text pokračovať (Esc zruší)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Kliknutím prepnite späť na vkladanie"
 
@@ -1491,6 +1758,9 @@ msgstr "Položky schránky"
 
 msgid "Clipboard Pane"
 msgstr "Tabla schránky"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 #, fuzzy
 msgid "Close Document"
@@ -1508,6 +1778,18 @@ msgstr "Zavrieť zobrazenie osnovy"
 msgid "Close Outline\nView"
 msgstr "Zavrieť zobrazenie\nosnovy"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 #, fuzzy
 msgid "Close\nOutline View"
 msgstr "Zavrieť\nzobrazenie osnovy"
@@ -1524,8 +1806,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Stĺpec č.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Zbaliť výber"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Zoradiť kópie"
@@ -1545,6 +1848,9 @@ msgstr "Farebný model:"
 msgid "Color only"
 msgstr "Iba farba"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Farba: {color}"
 
@@ -1556,6 +1862,9 @@ msgstr "Stĺpec"
 
 msgid "Column Break"
 msgstr "Zlom stĺpca"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Výber stĺpca"
@@ -1572,6 +1881,9 @@ msgstr "Spojiť dokumenty"
 msgid "Combo Box Content Control"
 msgstr "Ovládací prvok obsahu kombinovaného zoznamu"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Príkazy"
 
@@ -1587,6 +1899,9 @@ msgstr "Komentáre vedľa každej strany a sledované zmeny v PDF, výtlačkoch 
 
 msgid "Comments Pane"
 msgstr "Tabla komentárov"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Bežné objekty s akcentmi"
@@ -1639,8 +1954,20 @@ msgstr "Na porovnanie s iným súborom je potrebná počítačová aplikácia."
 msgid "Comparison settings"
 msgstr "Nastavenia porovnávania"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Komprimovať obrázky"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Zúžiť interpunkciu na začiatku riadka"
@@ -1691,6 +2018,9 @@ msgstr "Podľa okolitého textu"
 msgid "Context Menu"
 msgstr "Kontextová ponuka"
 
+msgid "Contextual"
+msgstr ""
+
 #, fuzzy
 msgid "Contextual Tabs"
 msgstr "Kontextové karty"
@@ -1718,6 +2048,9 @@ msgstr "Krivkový integrál s medzami nad sebou"
 
 msgid "Contour Integrals"
 msgstr "Krivkové integrály"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "Ovládacie prvky"
@@ -1776,6 +2109,9 @@ msgstr "Kópia textu označeného záložkou"
 msgid "Copy Styles"
 msgstr "Kopírovať štýly"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Kopírovať do"
 
@@ -1829,18 +2165,33 @@ msgstr "Nepodarilo sa získať zoznam jazykov: {error}"
 msgid "Couldn't install: {error}"
 msgstr "Inštalácia zlyhala: {error}"
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Nepodarilo sa nastaviť WordCraft ako predvolenú aplikáciu: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Nepodarilo sa otvoriť {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 #, fuzzy
 msgid "Couldn't remove: {error}"
 msgstr "Odstránenie zlyhalo: {error}"
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Dokument {name} sa nepodarilo uložiť, preto zostal otvorený a nič sa nestratilo: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 #, fuzzy
 msgid "Couldn't turn on downloading: {error}"
@@ -1851,6 +2202,9 @@ msgstr "Počítať podľa:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Počítať slová v textových poliach a poznámkach"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Oslovenie"
@@ -1873,11 +2227,20 @@ msgstr "Vytvoriť grafiku"
 msgid "Create Link"
 msgstr "Vytvoriť prepojenie"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Vytvoriť nový štýl"
 
 msgid "Create Source"
 msgstr "Vytvoriť zdroj"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Chorvátčina"
@@ -2052,8 +2415,14 @@ msgstr "Ovládací prvok obsahu na výber dátumu"
 msgid "Day"
 msgstr "Deň"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Desatinné"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Dekoratívne objekty slúžia iba na vzhľad: čítačky obrazovky ich preskakujú."
@@ -2076,12 +2445,18 @@ msgstr "Sýty"
 msgid "Default (field language)"
 msgstr "Predvolené (jazyk poľa)"
 
+msgid "Default font"
+msgstr ""
+
 #, fuzzy
 msgid "Default format saved."
 msgstr "Predvolený formát bol uložený."
 
 msgid "Default formatting"
 msgstr "Predvolené formátovanie"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "Predvolené písmo odseku"
@@ -2107,6 +2482,9 @@ msgstr "Definovať nový formát číslovania"
 
 msgid "Deflate"
 msgstr "Zmenšiť"
+
+msgid "Degrees"
+msgstr ""
 
 #, fuzzy
 msgid "Delete All Comments in Document"
@@ -2144,6 +2522,9 @@ msgstr "Odstrániť stĺpce"
 
 msgid "Delete Comment"
 msgstr "Odstrániť komentár"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Vymazať v rovnici"
@@ -2191,6 +2572,9 @@ msgstr "Znížiť úroveň"
 msgid "Demote to Body Text"
 msgstr "Znížiť na úroveň hlavného textu"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Derivácia ako limita"
 
@@ -2211,6 +2595,9 @@ msgstr "Odpojiť šablónu"
 
 msgid "Detect language automatically"
 msgstr "Automaticky rozpoznať jazyk"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Vývojár"
@@ -2289,6 +2676,9 @@ msgstr "Zahodiť…"
 msgid "Discord community"
 msgstr "Komunita na Discorde"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Zobrazenie revízií"
 
@@ -2343,8 +2733,17 @@ msgstr "Ukotviť vľavo"
 msgid "Dock Right"
 msgstr "Ukotviť vpravo"
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Koniec dokumentu"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Formátovanie dokumentu"
@@ -2358,11 +2757,20 @@ msgstr "Informácie o dokumente"
 msgid "Document name"
 msgstr "Názov dokumentu"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Vlastnosť dokumentu"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Začiatok dokumentu"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Šablóna dokumentu:"
@@ -2394,11 +2802,20 @@ msgstr "Nepridávať medzeru medzi odseky s rovnakým štýlom"
 msgid "Don't capitalize after:"
 msgstr "Nepísať veľké začiatočné písmeno po:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Nedeliť slová"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Nečítať citácie a bibliografie Zotero, Mendeley ani EndNote"
+
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
 
 #, fuzzy
 msgid "Don't show me this tip again"
@@ -2407,6 +2824,12 @@ msgstr "Tento tip už nezobrazovať"
 #, fuzzy
 msgid "Don't show this again"
 msgstr "Viac nezobrazovať"
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
+msgstr ""
 
 msgid "Dot dash"
 msgstr "Bodka a pomlčka"
@@ -2498,6 +2921,9 @@ msgstr "Sťahovanie je vypnuté. Kliknutím na „Pridať jazyk…“ alebo „N
 msgid "Downloading the {language} dictionary…"
 msgstr "Sťahuje sa slovník pre jazyk {language}…"
 
+msgid "Downloading {name}"
+msgstr ""
+
 #, fuzzy
 msgid "Downloading…"
 msgstr "Sťahuje sa…"
@@ -2507,6 +2933,12 @@ msgstr "NÁVRH"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Potiahnutím nakreslite obdĺžnik pre tabuľku alebo čiaru cez bunky na ich rozdelenie. Stlačením Esc ukončíte režim."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Kresliť rukopis"
@@ -2547,8 +2979,17 @@ msgstr "Zapustená iniciála"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Odstráni všetko formátovanie a prilepí obyčajný text."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Holandčina, Nederlands alebo nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "E-mailové správy"
@@ -2556,6 +2997,18 @@ msgstr "E-mailové správy"
 #, fuzzy
 msgid "East"
 msgstr "Východ"
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
+msgstr ""
 
 msgid "Ecuador"
 msgstr "Ekvádor"
@@ -2583,6 +3036,9 @@ msgstr "Upraviť pätu"
 
 msgid "Edit Header"
 msgstr "Upraviť hlavičku"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Upraviť jednotlivé dokumenty…"
@@ -2642,12 +3098,18 @@ msgstr "Zalomená spojovacia šípka"
 msgid "Elbow Connector"
 msgstr "Zalomená spojovacia čiara"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Zvýraznenie"
 
 #, fuzzy
 msgid "Emphasis Mark"
 msgstr "Značka zvýraznenia"
+
+msgid "Emphasis mark"
+msgstr ""
 
 msgid "Empty Matrices"
 msgstr "Prázdne matice"
@@ -2664,6 +3126,9 @@ msgstr "Zašifrovať heslom"
 msgid "Encrypt with Password…"
 msgstr "Zašifrovať heslom…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Koniec dokumentu"
 
@@ -2672,6 +3137,9 @@ msgstr "Koniec oddielu"
 
 msgid "End of Word"
 msgstr "Koniec slova"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Odkaz na koncovú poznámku"
@@ -2804,8 +3272,17 @@ msgstr "Rovníková Guinea"
 msgid "Erase Ink"
 msgstr "Vymazať rukopis"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Chyby ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "esperanto"
@@ -2849,6 +3326,9 @@ msgstr "Výnimky (voliteľné)"
 msgid "Exceptions…"
 msgstr "Výnimky…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7,25\" × 10,50\""
 
@@ -2863,8 +3343,26 @@ msgstr "Ukončiť režim sústredenia"
 msgid "Exit Focus (Esc)"
 msgstr "Ukončiť režim sústredenia (Esc)"
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Rozbaliť alebo zbaliť nadpis"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Exponenciálna"
@@ -2875,8 +3373,14 @@ msgstr "Exponenciálny rad"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Exportovať kópiu na zdieľanie (PDF, dokument Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Exportovať stranu ako PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Rozšíriť výber"
@@ -2887,6 +3391,9 @@ msgstr "Rozšíriť výber po jednotkách"
 msgid "Extra space"
 msgstr "Nadbytočná medzera"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 #, fuzzy
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr "F4 zopakuje poslednú akciu. Na formátovanie desiatich nadpisov zrazu stačí jedno kliknutie a deväť stlačení klávesu."
@@ -2895,9 +3402,21 @@ msgstr "F4 zopakuje poslednú akciu. Na formátovanie desiatich nadpisov zrazu s
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr "F7 skontroluje pravopis a gramatiku celého dokumentu."
 
+msgid "Facing Pages"
+msgstr ""
+
 #, fuzzy
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Rýchlejšie to ide klávesnicou. Príkaz {command} má skratku {key}."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 #, fuzzy
 msgid "Field Code"
@@ -2937,6 +3456,9 @@ msgstr "Pole…"
 msgid "Figure"
 msgstr "Obrázok"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Umiestnenia súborov"
 
@@ -2947,8 +3469,14 @@ msgstr "Názov súboru:"
 msgid "File type"
 msgstr "Typ súboru"
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Súbor › Nový zobrazuje šablóny .dotx a .dotm odtiaľto v časti Osobné; Uložiť ako šablónu Wordu začína tu."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Farba výplne:"
@@ -2962,8 +3490,20 @@ msgstr "Film"
 msgid "Filter and Sort"
 msgstr "Filtrovať a zoradiť"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Filtrovať príjemcov"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Nájsť v zozname:"
@@ -2971,11 +3511,17 @@ msgstr "Nájsť v zozname:"
 msgid "Find Next Editable Region"
 msgstr "Nájsť ďalšiu upraviteľnú oblasť"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Nájsť predchádzajúce"
 
 msgid "Find Recipient"
 msgstr "Nájsť príjemcu"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Nájsť hľadaný výraz"
@@ -2985,6 +3531,9 @@ msgstr "Nájsť hľadaný text"
 
 msgid "Find what:"
 msgstr "Hľadať:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Nájsť „{text}“ v dokumente"
@@ -3012,6 +3561,9 @@ msgstr "Prvý stĺpec"
 
 msgid "First line"
 msgstr "Prvý riadok"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Prvý riadok:"
@@ -3050,12 +3602,24 @@ msgstr "Uvoľniť"
 msgid "Floor"
 msgstr "Dolná celá časť"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 #, fuzzy
 msgid "Folder path"
 msgstr "Cesta k priečinku"
 
+msgid "Folder unavailable"
+msgstr ""
+
 msgid "Follow number with:"
 msgstr "Za číslom vložiť:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Farba písma"
@@ -3068,6 +3632,21 @@ msgstr "Farba písma:"
 
 msgid "Font Dialog"
 msgstr "Dialógové okno Písmo"
+
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
 
 msgid "Font: {font}"
 msgstr "Písmo: {font}"
@@ -3082,8 +3661,14 @@ msgstr "Písmo…"
 msgid "Footer"
 msgstr "Päta"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Poznámka pod čiarou a koncová poznámka"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Odkaz na poznámku pod čiarou"
@@ -3160,8 +3745,14 @@ msgstr "Zlomok"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Zlomky (1/2) ako zlomkové znaky (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
 msgstr "Rámy a efekty"
+
+msgid "Frames/Second"
+msgstr ""
 
 msgid "France"
 msgstr "Francúzsko"
@@ -3196,6 +3787,9 @@ msgstr "Od používateľa {name}"
 
 msgid "From:"
 msgstr "Od:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Celá strana s rovnakým štítkom"
@@ -3234,6 +3828,9 @@ msgstr "Nemčina (Nemecko)"
 msgid "Germany"
 msgstr "Nemecko"
 
+msgid "Get Add-ins"
+msgstr ""
+
 #, fuzzy
 msgid "Get the list of languages again"
 msgstr "Znova načítať zoznam jazykov"
@@ -3255,6 +3852,9 @@ msgstr "Načíta zoznam jazykových balíkov a potom balík tohto jazyka, ak exi
 #, fuzzy
 msgid "Getting the list of languages…"
 msgstr "Načítava sa zoznam jazykov…"
+
+msgid "GitHub's request limit was reached. Try again later."
+msgstr ""
 
 msgid "Glow Colors"
 msgstr "Farby žiary"
@@ -3317,6 +3917,9 @@ msgstr "Gravis"
 msgid "Gray 0%"
 msgstr "Odtiene sivej 0 %"
 
+msgid "gray, grey"
+msgstr ""
+
 #, fuzzy
 msgid "Gray-25%"
 msgstr "Sivá 25 %"
@@ -3324,6 +3927,9 @@ msgstr "Sivá 25 %"
 #, fuzzy
 msgid "Gray-50%"
 msgstr "Sivá 50 %"
+
+msgid "grayscale, greyscale"
+msgstr ""
 
 msgid "Greater than"
 msgstr "Väčšie ako"
@@ -3380,11 +3986,29 @@ msgstr "Guatemala"
 msgid "Gujarati"
 msgstr "Gudžarátčina"
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "V:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Predsadenie"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3397,6 +4021,9 @@ msgstr "Hlavička"
 
 msgid "Header & Footer"
 msgstr "Hlavička a päta"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Riadok hlavičky"
@@ -3431,8 +4058,14 @@ msgstr "Text nadpisu"
 msgid "Heading {n}"
 msgstr "Nadpis {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Hebrejčina"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3444,12 +4077,21 @@ msgstr "Ahoj! Som Nib, váš pomocník pri písaní. Ponúkam tipy, skratky a ob
 msgid "Hidden bookmarks"
 msgstr "Skryté záložky"
 
+msgid "Hidden in web view"
+msgstr ""
+
 #, fuzzy
 msgid "Hidden text is not shown unless you display it."
 msgstr "Skrytý text uvidíte až po zapnutí jeho zobrazovania."
 
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "Skryť kódy"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Skryť v zoznamoch štýlov"
@@ -3459,6 +4101,9 @@ msgstr "Skryť rukopis"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Skryť panel rýchleho prístupu"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Skryť prázdne miesto"
@@ -3472,6 +4117,12 @@ msgstr "Hierarchia"
 msgid "Highlight"
 msgstr "Zvýrazniť"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Zvýrazniť zlučovacie polia"
 
@@ -3481,9 +4132,24 @@ msgstr "Zvýrazniť\nzlučovacie polia"
 msgid "Highlighter"
 msgstr "Zvýrazňovač"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "Východoarabské číslice"
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
 
 msgid "Home folder"
 msgstr "Domovský priečinok"
@@ -3493,6 +4159,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "OAO Hongkong"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Vodorovná čiara"
@@ -3558,6 +4227,9 @@ msgstr "Možnosti delenia slov…"
 msgid "Hyphenation zone:"
 msgstr "Oblasť delenia slov:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Spojovníky (--) ako pomlčky (—)"
 
@@ -3593,6 +4265,9 @@ msgstr "Jednotkové matice"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Ak…Potom…Inak"
 
@@ -3620,6 +4295,9 @@ msgstr "Ignorovať slová s číslami"
 
 msgid "Illustrations"
 msgstr "Ilustrácie"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Pohlcujúci režim"
@@ -3706,6 +4384,12 @@ msgstr "Register {n}"
 msgid "India"
 msgstr "India"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indonézština"
 
@@ -3718,8 +4402,14 @@ msgstr "Iniciály:"
 msgid "Ink"
 msgstr "Rukopis"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Prehrať rukopis"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Rukopis na tvar"
@@ -3912,6 +4602,9 @@ msgstr "Nainštalované"
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr "Inštaláciou povolíte sťahovanie písiem a jazykových balíkov z GitHubu."
 
+msgid "Installing…"
+msgstr ""
+
 #, fuzzy
 msgid "Installing… {percent}%"
 msgstr "Inštaluje sa… {percent} %"
@@ -3966,6 +4659,15 @@ msgstr "Prienik s dolnou medzou"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Prienik s dolným a horným indexom"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 #, fuzzy
 msgid "Inverse"
@@ -4079,11 +4781,20 @@ msgstr "Časopis"
 msgid "Journal article"
 msgstr "Článok v odbornom časopise"
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Zarovnanie zobrazenej rovnice"
 
 msgid "Justified"
 msgstr "Zarovnané do bloku"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazachstan"
@@ -4113,6 +4824,9 @@ msgstr "Zviazať s nasledujúcim"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Zachová písma a formátovanie skopírovaného textu."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Vyrovnávanie párov znakov:"
 
@@ -4121,6 +4835,9 @@ msgstr "Klávesové skratky:"
 
 msgid "Keys for this command:"
 msgstr "Klávesy pre tento príkaz:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuvajt"
@@ -4169,6 +4886,9 @@ msgstr "Jazyky"
 msgid "Large\nOperator"
 msgstr "Veľký\noperátor"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Len najväčšie"
 
@@ -4189,11 +4909,17 @@ msgstr "Posledná zmena"
 msgid "Last Name"
 msgstr "Priezvisko"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Posledný záznam"
 
 msgid "Last, First; Last, First"
 msgstr "Priezvisko, meno; priezvisko, meno"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Písmo latinského textu:"
@@ -4253,6 +4979,9 @@ msgstr "Dvojitá ľavá zátvorka"
 msgid "Left indent"
 msgstr "Odsadenie zľava"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Ľavý okraj"
 
@@ -4286,6 +5015,9 @@ msgstr "Háčiková šípka doľava nad výrazom"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8,50\" × 14,00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Číslovanie v právnom štýle"
 
@@ -4301,12 +5033,18 @@ msgstr "Menšie ako"
 msgid "Less than or equal"
 msgstr "Menšie alebo rovné"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "List"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8,50\" × 11,00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Nadpisy listov"
@@ -4346,8 +5084,17 @@ msgstr "Úrovne:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr "Licencia: {licence}. Zdroj: {source}"
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "Lichtenštajnsko"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Svetlé varianty"
@@ -4445,11 +5192,23 @@ msgstr "Riadky a znaky"
 msgid "Lines only"
 msgstr "Len riadky"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Riadkov na stranu:"
 
 msgid "Lines to drop:"
 msgstr "Počet riadkov iniciály:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Prepojiť položky s ich nadpismi"
@@ -4457,11 +5216,17 @@ msgstr "Prepojiť položky s ich nadpismi"
 msgid "Link level to style:"
 msgstr "Prepojiť úroveň so štýlom:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Prepojiť s predchádzajúcim"
 
 msgid "Link to:"
 msgstr "Prepojiť s:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Prepojený štýl (odsek a znak)"
@@ -4481,6 +5246,9 @@ msgstr "Definícia zoznamu"
 
 msgid "List entries"
 msgstr "Položky zoznamu"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Odsek zoznamu"
@@ -4512,6 +5280,9 @@ msgstr "Načítať systémové písma…"
 msgid "Loaded {count} system fonts."
 msgstr "Načítaných systémových písiem: {count}."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Prehliadač nepodporuje prístup k miestnym písmam."
 
@@ -4529,6 +5300,9 @@ msgstr "Zamknúť pomer strán"
 
 msgid "Lock Fields"
 msgstr "Zamknúť polia"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Log"
@@ -4550,6 +5324,9 @@ msgstr "Logické ALEBO"
 
 msgid "Logical OR with Limits"
 msgstr "Logické ALEBO s medzami"
+
+msgid "Looking for files…"
+msgstr ""
 
 #, fuzzy
 msgid "Lorem ipsum: because the real words are still at the café."
@@ -4595,6 +5372,9 @@ msgstr "Nastaviť WordCraft ako predvolenú aplikáciu pre dokumenty Wordu…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Zväčšuje alebo zmenšuje pás s nástrojmi, ponuky a dialógové okná. Automatická veľkosť sa riadi mierkou zobrazenia systému; pri 100 % zodpovedá jeden bod jednému pixelu obrazovky. Priblíženie dokumentu sa nastavuje samostatne."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malajzia"
 
@@ -4606,6 +5386,9 @@ msgstr "Spravovať štýly"
 
 msgid "Manage Styles…"
 msgstr "Spravovať štýly…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Ručné delenie slov"
@@ -4656,11 +5439,17 @@ msgstr "Označiť vybraný text ako:"
 msgid "Mark the whole document as:"
 msgstr "Označiť celý dokument ako:"
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Označiť\ncitáciu"
 
 msgid "Mark\nEntry"
 msgstr "Označiť\npoložku"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4672,6 +5461,12 @@ msgstr "Zdrojový text Markdown"
 #, fuzzy
 msgid "Markdown Source takes up to 2 MB of text"
 msgstr "Zdrojový text Markdown môže mať najviac 2 MB"
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
+msgstr ""
 
 msgid "Match case"
 msgstr "Rozlišovať veľké a malé písmená"
@@ -4697,6 +5492,9 @@ msgstr "Matice so zátvorkami"
 msgid "Matrix"
 msgstr "Matica"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Príklad maxima"
 
@@ -4705,6 +5503,12 @@ msgstr "Merané podľa"
 
 msgid "Measurement units:"
 msgstr "Merné jednotky:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Pred rozdelením zlúčiť bunky"
@@ -4715,8 +5519,17 @@ msgstr "Zlúčiť formátovanie"
 msgid "Merge Record #"
 msgstr "Zlučovaný záznam č."
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mezosféra"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Mexiko"
@@ -4724,8 +5537,17 @@ msgstr "Mexiko"
 msgid "Midline Dots"
 msgstr "Bodky v strede riadka"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Mínus rovná sa"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Zrkadliť odsadenia"
@@ -4746,6 +5568,9 @@ msgstr "Chýbajúce písma"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Autorské práva (c) 2026 ArtCraft Team a prispievatelia projektu WordCraft."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4774,14 +5599,23 @@ msgstr "Po"
 msgid "Monaco"
 msgstr "Monako"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Čierna Hora"
 
 msgid "Month"
 msgstr "Mesiac"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Viac >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Ďalšie farby…"
@@ -4824,6 +5658,9 @@ msgstr "Maroko"
 msgid "Mouse wheel scroll speed:"
 msgstr "Rýchlosť posúvania kolieskom myši:"
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Pohybovať sa v rovnici"
 
@@ -4833,6 +5670,15 @@ msgstr "Presunúť alebo zmeniť veľkosť"
 #, fuzzy
 msgid "Move Pane: {title}"
 msgstr "Presunúť tablu: {title}"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
 
 msgid "Move Paragraph Down"
 msgstr "Posunúť odsek nadol"
@@ -4848,6 +5694,9 @@ msgstr "Prejsť za\ncitáciu"
 
 msgid "Move Selected Ink"
 msgstr "Presunúť vybraný rukopis"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Presunúť tabuľku potiahnutím"
@@ -4881,6 +5730,9 @@ msgstr "Viacúrovňový zoznam"
 
 msgid "Multilevel List Library"
 msgstr "Knižnica viacúrovňových zoznamov"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Viac strán"
@@ -5007,6 +5859,12 @@ msgstr "Ďalšia poznámka pod čiarou"
 msgid "Next Record"
 msgstr "Ďalší záznam"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Ďalší oddiel"
 
@@ -5040,6 +5898,15 @@ msgstr "Bez orámovania"
 msgid "No changes (read only)"
 msgstr "Žiadne zmeny (iba na čítanie)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Táto kópia neobsahuje údaje o prispievateľoch."
 
@@ -5049,14 +5916,29 @@ msgstr "Nie je otvorený žiadny dokument. Najprv vytvorte alebo otvorte dokumen
 msgid "no equation at the caret"
 msgstr "na pozícii kurzora nie je rovnica"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Nenašli sa chyby: každé zlučovacie pole je v zozname príjemcov."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Bez výplne"
 
 msgid "No fill"
 msgstr "Bez výplne"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Bez žiary"
@@ -5070,8 +5952,14 @@ msgstr "Bez mriežky"
 msgid "No header row"
 msgstr "Bez riadka hlavičky"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Vášmu hľadaniu nezodpovedajú žiadne ikony."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Žiadne položky na zobrazenie."
@@ -5089,8 +5977,20 @@ msgstr "Bez čiary"
 msgid "No Markup"
 msgstr "Bez označení"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Táto kópia neobsahuje údaje o použitých modeloch."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr "V tomto súbore sa nenašli žiadne nové zdroje"
@@ -5108,6 +6008,9 @@ msgstr "Bez medzery medzi odsekmi"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Nenašli sa tlačiarne. Nastavte systémovú tlačiareň alebo exportujte PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr "Žiadne kópie na obnovenie."
 
@@ -5119,6 +6022,9 @@ msgstr "Bez zmeny mierky"
 
 msgid "No Shadow"
 msgstr "Bez tieňa"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Bez mäkkých okrajov"
@@ -5205,9 +6111,18 @@ msgstr "práve sa neupravuje rovnica"
 msgid "Not equal to"
 msgstr "Nerovná sa"
 
+msgid "not in a protected document"
+msgstr ""
+
 #, fuzzy
 msgid "Not in Dictionary"
 msgstr "Nie je v slovníku"
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
 
 #, fuzzy
 msgid "Not installed — shown as"
@@ -5229,17 +6144,29 @@ msgstr "Ešte neuložené"
 msgid "Not set"
 msgstr "Nenastavené"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Nenastavené: bežné systémové umiestnenia"
 
 msgid "Not used by any command"
 msgstr "Nepoužíva sa v žiadnom príkaze"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Nie {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Nič"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Zatiaľ sa nič nezhromaždilo. Položky, ktoré skopírujete alebo vystrihnete, sa zobrazia tu."
@@ -5249,6 +6176,24 @@ msgstr "nie je nič vybrané"
 
 msgid "Nothing of this type in the document."
 msgstr "V dokumente nie sú žiadne položky tohto typu."
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
+msgstr ""
 
 msgid "Now used by {command}"
 msgstr "Teraz používa príkaz {command}"
@@ -5271,6 +6216,9 @@ msgstr "Počet stĺpcov"
 
 msgid "Number of columns:"
 msgstr "Počet stĺpcov:"
+
+msgid "Number of Pages"
+msgstr ""
 
 #, fuzzy
 msgid "Number of rows"
@@ -5328,6 +6276,12 @@ msgstr "Nepárne pruhované riadky"
 msgid "Odd Page"
 msgstr "Nepárna strana"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Office"
 
@@ -5371,6 +6325,9 @@ msgstr "Pôvodné klávesy ponuky"
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Staré klávesy ponúk: Alt, {keys}. Pokračujte v písaní alebo zrušte klávesom Esc."
 
+msgid "Oldstyle"
+msgstr ""
+
 #, fuzzy
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr "V X11 sa rýchlosť posúvania na touchpade riadi nastavením kolieska myši."
@@ -5380,6 +6337,9 @@ msgstr "Zapnuté: kurzor sa pri písaní alebo použití šípok plynulo presúv
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Zapnuté: WordCraft sa otvorí v Súbor › Domov s prázdnym dokumentom, šablónami a vašimi nedávnymi dokumentmi. Vypnuté: otvorí sa prázdny dokument."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Jeden"
@@ -5399,17 +6359,32 @@ msgstr "Jedna strana"
 msgid "One-sided"
 msgstr "Jednostranne"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Povoliť len tento druh úprav:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Pridávať možno len komentáre, okrem oblastí označených ako upraviteľné."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Iba pre vybraný text"
 
 msgid "Only form fields can be filled in."
 msgstr "Vyplniť možno len polia formulára."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "dostupné iba v zobrazení Osnova"
@@ -5438,6 +6413,9 @@ msgstr "Otvárať možno len webové odkazy (http, https) a e-mailové odkazy (m
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr "Sťahovanie môžete povoliť iba vy osobným kliknutím na tlačidlo. Potom budú môcť inštalovať aj agenti."
 
+msgid "opacity, transparency"
+msgstr ""
+
 #, fuzzy
 msgctxt "spacing"
 msgid "Open"
@@ -5449,6 +6427,21 @@ msgstr "Najprv otvorte dokument"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Keď sa nezobrazí systémové okno na výber súboru, otvorte súbor vo vlastnom prehliadači súborov WordCraftu."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "Text OpenDocument (*.odt)"
 
@@ -5456,8 +6449,17 @@ msgstr "Text OpenDocument (*.odt)"
 msgid "OpenDocument Text Template (*.ott)"
 msgstr "Šablóna textu OpenDocument (*.ott)"
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Otvára sa okno tlače…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Odteraz sa súbory .docx, .doc, .rtf a .odt a šablóny Wordu budú otvárať vo WordCrafte."
@@ -5525,6 +6527,9 @@ msgstr "Iné:"
 
 msgid "Otherwise insert:"
 msgstr "Inak vložiť:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Úroveň osnovy"
@@ -5639,6 +6644,9 @@ msgstr "Strana, na ktorej je záložkou označený text"
 msgid "Page Setup"
 msgstr "Nastavenie strany"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Názov strany"
 
@@ -5654,8 +6662,17 @@ msgstr "Šírka strany"
 msgid "Page X of Y"
 msgstr "Strana X z Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Strana {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Orámovanie\nstrán"
@@ -5686,6 +6703,15 @@ msgstr "Panama"
 #, fuzzy
 msgid "Pane Options"
 msgstr "Možnosti tably"
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
+msgstr ""
 
 msgid "Paper size:"
 msgstr "Veľkosť papiera:"
@@ -5740,6 +6766,9 @@ msgstr "Okrúhle zátvorky"
 msgid "Parentheses with Separator"
 msgstr "Okrúhle zátvorky s oddeľovačom"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Parciálna derivácia"
 
@@ -5777,11 +6806,17 @@ msgstr "Prilepiť: ponechať len text"
 msgid "Paste: Merge Formatting"
 msgstr "Prilepiť: zlúčiť formátovanie"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Prilepí obrázok zo schránky."
 
 msgid "Paused"
 msgstr "Pozastavené"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
@@ -5791,6 +6826,9 @@ msgstr "Perá"
 
 msgid "People"
 msgstr "Ľudia"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Periodikum"
@@ -5825,6 +6863,9 @@ msgstr "Pí delené dvomi"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Vyberte vlastnú skupinu (tlačidlom Nová skupina ju vytvoríte)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Vyberte pole zo zoznamu"
 
@@ -5832,9 +6873,18 @@ msgstr "Vyberte pole zo zoznamu"
 msgid "Pick a template on the desktop app"
 msgstr "Vyberte šablónu v počítačovej aplikácii"
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 #, fuzzy
 msgid "Pick the font files:"
 msgstr "Vyberte súbory písiem:"
+
+msgid "picked"
+msgstr ""
 
 #, fuzzy
 msgid "Picked objects"
@@ -5855,6 +6905,9 @@ msgstr "Ovládací prvok pre obrázok"
 msgid "Picture Format"
 msgstr "Formát obrázka"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 #, fuzzy
 msgid "Picture source"
 msgstr "Zdroj obrázka"
@@ -5873,6 +6926,27 @@ msgstr "Obrázky"
 
 msgid "Pie"
 msgstr "Koláčový graf"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Umiestniť do tohto dokumentu"
@@ -5898,6 +6972,10 @@ msgstr "Plus rovná sa"
 msgid "Points and above"
 msgstr "Bodov a viac"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Poľština"
 
@@ -5913,11 +6991,29 @@ msgstr "Portugalčina (Portugalsko)"
 msgid "Possible spelling mistake"
 msgstr "Možná pravopisná chyba"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "PSČ"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Mocninový rad pre (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 #, fuzzy
 msgid "Preferred width"
@@ -5934,6 +7030,12 @@ msgstr "Predvolené prechody"
 
 msgid "Press a key combination"
 msgstr "Stlačte kombináciu klávesov"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Ukážka výsledkov"
@@ -5952,6 +7054,12 @@ msgstr "Predchádzajúce pole"
 
 msgid "Previous Record"
 msgstr "Predchádzajúci záznam"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Predchádzajúci oddiel"
@@ -6124,8 +7232,17 @@ msgstr "Odmocnina so stupňom"
 msgid "Radicals"
 msgstr "Odmocniny"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Zvýšené/znížené"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Čítať nahlas"
@@ -6176,6 +7293,9 @@ msgstr "Načíta webový obsah zo schránky a zachová jeho formátovanie."
 msgid "Recent documents to show:"
 msgstr "Počet zobrazených nedávnych dokumentov:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Nedávno použité písma"
 
@@ -6195,6 +7315,15 @@ msgstr "Príjemcovia"
 msgid "Recipients: {count}"
 msgstr "Príjemcovia: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Zmeniť farbu jednofarebného obrázka, napríklad ikony"
 
@@ -6207,6 +7336,9 @@ msgstr "Záznam"
 
 msgid "Record Macro"
 msgstr "Zaznamenať makro"
+
+msgid "Recording"
+msgstr ""
 
 #, fuzzy
 msgid "Records"
@@ -6240,11 +7372,17 @@ msgstr "Typ odkazu:"
 msgid "References"
 msgstr "Odkazy"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Odraz"
 
 msgid "Refresh printers"
 msgstr "Obnoviť zoznam tlačiarní"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Oblasť:"
@@ -6275,14 +7413,26 @@ msgstr "Odmietnuť a prejsť na ďalšiu zmenu"
 msgid "Reject Change"
 msgstr "Odmietnuť zmenu"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Vzťah"
 
 msgid "Relative to original picture size"
 msgstr "Vzhľadom na pôvodnú veľkosť obrázka"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Odstrániť pridané písmo"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Odstrániť podmienku"
@@ -6336,6 +7486,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr "Odstrániť zlomy riadkov"
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Pri ukladaní odstrániť moje meno z komentárov, zmien a vlastností súboru"
 
@@ -6369,6 +7522,12 @@ msgstr "Odstrániť medzeru pred interpunkciou"
 msgid "Remove Watermark"
 msgstr "Odstrániť vodotlač"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 #, fuzzy
 msgid "Removed {count} documents from the recent list"
 msgstr "Počet dokumentov odstránených zo zoznamu nedávnych: {count}"
@@ -6379,6 +7538,9 @@ msgstr "Položka {name} bola odstránená zo zoznamu nedávnych"
 
 msgid "Rename Document"
 msgstr "Premenovať dokument"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Znova otvoriť"
@@ -6400,6 +7562,9 @@ msgstr "Opakované slovo"
 msgid "Repeating Section Content Control"
 msgstr "Ovládací prvok pre opakujúci sa oddiel"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Nahradiť všetko"
 
@@ -6409,11 +7574,20 @@ msgstr "Nahradiť počas písania"
 msgid "Replace Document Text"
 msgstr "Nahradiť text dokumentu"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Nahrádzať text počas písania"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Nahradiť čím:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Prehrať znova"
@@ -6430,6 +7604,9 @@ msgstr "Výskumník potrebuje online službu; WordCraft uchováva vaše dokument
 msgid "Reset All…"
 msgstr "Obnoviť všetko…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Obnoviť formátovanie znakov"
 
@@ -6442,15 +7619,27 @@ msgstr "Obnoviť predvolené formátovanie"
 msgid "Reset Graphic"
 msgstr "Obnoviť grafiku"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Obnoviť formátovanie odseku"
 
 msgid "Reset Picture"
 msgstr "Obnoviť obrázok"
 
+msgid "Reset Section"
+msgstr ""
+
 #, fuzzy
 msgid "Reset tips"
 msgstr "Obnoviť tipy"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Nastaviť štýl Normálny"
@@ -6482,6 +7671,12 @@ msgstr "Začať odznova v každom oddiele"
 
 msgid "Restart list after:"
 msgstr "Začať zoznam odznova po:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "Obnovením sa otvorí neuložená kópia. Pôvodný súbor zostane nezmenený."
@@ -6526,6 +7721,9 @@ msgstr "Pás s nástrojmi"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Pás s nástrojmi a panel rýchleho prístupu:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "Karty pásu s nástrojmi"
 
@@ -6559,6 +7757,9 @@ msgstr "Dvojitá pravá hranatá zátvorka"
 msgid "Right indent"
 msgstr "Odsadenie sprava"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Pravý okraj"
 
@@ -6573,6 +7774,9 @@ msgstr "Oddiel sprava doľava"
 
 msgid "Right-to-Left Table"
 msgstr "Tabuľka sprava doľava"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Smer textu sprava doľava"
@@ -6603,6 +7807,9 @@ msgstr "Otočiť doprava o 90°"
 
 msgid "Rotate with shape"
 msgstr "Otáčať s tvarom"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr "Zaoblené"
@@ -6642,6 +7849,15 @@ msgstr "Životopis"
 msgid "SAMPLE"
 msgstr "UKÁŽKA"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "So:"
 
@@ -6651,11 +7867,20 @@ msgstr "Sýtosť a zmena farby"
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Uložte kópiu v inom formáte. Tlačí sa cez PDF, ktoré môžete vytlačiť v ľubovoľnom prehliadači."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Uložiť ako šablónu Wordu…"
 
 msgid "Save documents"
 msgstr "Ukladať dokumenty"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Ak chcete zapnúť automatické ukladanie, uložte dokument"
@@ -6665,6 +7890,9 @@ msgstr "Ak chcete zapnúť automatické ukladanie, uložte dokument (súbor, kto
 
 msgid "Save these pages as PDF…"
 msgstr "Uložiť tieto strany ako PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 #, fuzzy
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
@@ -6676,6 +7904,9 @@ msgstr "Uložené. Znova uložené. Stále uložené. Uloženejšie to už ani n
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Uloží šablónu .dotx do vášho priečinka so šablónami. Zobrazí sa v ponuke Súbor › Nový v časti Osobné."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Ukladanie dokumentu {name} sa zrušilo, preto zostáva otvorený a nič sa nestratilo."
@@ -6697,6 +7928,9 @@ msgstr "Meniť mierku veľkostí písma"
 
 msgid "Scale to paper size"
 msgstr "Prispôsobiť veľkosti papiera"
+
+msgid "scale, resize"
+msgstr ""
 
 msgid "Scatter"
 msgstr "Bodový graf"
@@ -6725,8 +7959,17 @@ msgstr "Vyhladzovanie textu na obrazovke"
 msgid "Screen text smoothing:"
 msgstr "Vyhladzovanie textu na obrazovke:"
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Posunúť pás s nástrojmi doľava"
@@ -6738,11 +7981,26 @@ msgstr "Posunúť pás s nástrojmi doprava"
 msgid "Scrolling"
 msgstr "Posúvanie"
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Hľadať príkazy"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Hľadať príkazy a pomoc"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Hľadať v dokumente"
@@ -6753,14 +8011,26 @@ msgstr "Hľadať šablóny"
 msgid "Search icons"
 msgstr "Hľadať ikony"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Možnosti hľadania"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Hľadať:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Funkcia sekans"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "Oddiel 1.01"
@@ -6773,6 +8043,9 @@ msgstr "Zlomy oddielov"
 
 msgid "Section Character"
 msgstr "Znak oddielu"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Smer oddielu:"
@@ -6853,6 +8126,9 @@ msgstr "najprv vyberte textové pole"
 msgid "select a text box linked to another first"
 msgstr "najprv vyberte textové pole prepojené s iným"
 
+msgid "select an embedded object first"
+msgstr ""
+
 #, fuzzy
 msgid "Select Canvas Member"
 msgstr "Vybrať prvok plátna"
@@ -6920,6 +8196,9 @@ msgstr "najprv vyberte aspoň dva obrázky alebo tvary (Shift+kliknutie)"
 msgid "Select Word"
 msgstr "Vybrať slovo"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Vybrať\npríjemcov"
 
@@ -6976,6 +8255,9 @@ msgstr "Názov radu"
 msgid "Series {n}"
 msgstr "Rad {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Nastaviť ako predvolené"
 
@@ -7019,6 +8301,9 @@ msgstr "Nastaviť formátovanie odseku"
 msgid "Set Proofing Language…"
 msgstr "Nastaviť jazyk kontroly pravopisu…"
 
+msgid "Set status"
+msgstr ""
+
 #, fuzzy
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr "Ak chcete použiť vlastné farby, nastavte ich na textovej table."
@@ -7026,6 +8311,9 @@ msgstr "Ak chcete použiť vlastné farby, nastavte ich na textovej table."
 #, fuzzy
 msgid "set your name in File › Options"
 msgstr "nastavte svoje meno v ponuke Súbor › Možnosti"
+
+msgid "Set {row} as History Brush Source"
+msgstr ""
 
 msgid "Setting:"
 msgstr "Nastavenie:"
@@ -7076,6 +8364,9 @@ msgstr "Klávesová skratka:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Pri presúvaní obrázkov a tvarov zobrazovať vodiace čiary zarovnania"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Zobraziť všetky značky formátovania"
 
@@ -7100,11 +8391,26 @@ msgstr "Zobraziť dokumenty s prevrátenými farbami, ako pri Zobraziť › Prep
 msgid "Show every bibliography field"
 msgstr "Zobraziť všetky polia bibliografie"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Zobraziť iba prvý riadok"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Zobraziť v galérii štýlov"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Zobraziť číslo položky zoznamu"
@@ -7117,6 +8423,9 @@ msgstr "Zobraziť číslo položky so všetkými vyššími úrovňami"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Zobraziť klávesové tipy (Alt alebo F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Zobraziť úroveň"
@@ -7151,6 +8460,9 @@ msgstr "Zobraziť úroveň 9"
 msgid "Show Markup"
 msgstr "Zobraziť označenia"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Zobraziť poznámky"
 
@@ -7166,8 +8478,17 @@ msgstr "Zobraziť alebo skryť štýl"
 msgid "Show Quick Access Toolbar"
 msgstr "Zobraziť panel rýchleho prístupu"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Zobraziť revízie v bublinách"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Zobraziť formátovanie textu"
@@ -7197,6 +8518,12 @@ msgstr "Pri spustení WordCraftu zobraziť úvodnú obrazovku"
 #, fuzzy
 msgid "Show the tips you asked not to see again."
 msgstr "Znova zobrazovať tipy, ktoré ste skryli."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 #, fuzzy
 msgid "Show {row}"
@@ -7268,6 +8595,9 @@ msgstr "Strany pravouhlého trojuholníka"
 
 msgid "Signature Line"
 msgstr "Riadok na podpis"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr "Jednoduchý rám"
@@ -7356,11 +8686,23 @@ msgstr "Vynechať záznam, ak"
 msgid "Skip Record If…"
 msgstr "Vynechať záznam, ak…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Šikmo nadol"
 
 msgid "Slant Up"
 msgstr "Šikmo nahor"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "slovenčina"
@@ -7368,11 +8710,17 @@ msgstr "slovenčina"
 msgid "Slovenian"
 msgstr "slovinčina"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Kapitálky"
 
 msgid "Small change"
 msgstr "Malá zmena"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Typografické úvodzovky namiesto rovných"
@@ -7389,6 +8737,9 @@ msgstr "Štýly SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Plynulé posúvanie a približovanie a ponuky a tlačidlá, ktoré sa postupne zobrazujú. Po vypnutí sa každá zmena zobrazí naraz."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "Mäkké okraje"
 
@@ -7397,6 +8748,12 @@ msgstr "Mäkké okraje"
 
 msgid "Soft Glow"
 msgstr "Jemná žiara"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Plná akcentová farba"
@@ -7408,12 +8765,18 @@ msgstr "Plná výplň"
 msgid "Solid line"
 msgstr "Plná čiara"
 
+msgid "Some preferences were reset"
+msgstr ""
+
 #, fuzzy
 msgid "Sometimes"
 msgstr "Niekedy"
 
 msgid "Sort by:"
 msgstr "Zoradiť podľa:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Poradie zoradenia:"
@@ -7445,11 +8808,17 @@ msgstr "Medzera"
 msgid "Space after"
 msgstr "Medzera za"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Medzera za: {pt} b"
 
 msgid "Space before"
 msgstr "Medzera pred"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Medzera pred/za:"
@@ -7457,8 +8826,20 @@ msgstr "Medzera pred/za:"
 msgid "Space before: {pt} pt"
 msgstr "Medzera pred: {pt} b"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Rozostupy (b):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španielsko"
@@ -7573,6 +8954,9 @@ msgstr "Spustenie"
 msgid "State"
 msgstr "Štát/provincia"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
@@ -7587,6 +8971,9 @@ msgstr "Počítadlo v stavovom riadku:"
 #, fuzzy
 msgid "Status count"
 msgstr "Počítadlo v stavovom riadku"
+
+msgid "Still rendering…"
+msgstr ""
 
 #, fuzzy
 msgid "Still there? I can hear you thinking."
@@ -7641,6 +9028,10 @@ msgstr "Obal štúdia"
 msgid "Studio handbook"
 msgstr "Príručka štúdia"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7683,11 +9074,17 @@ msgstr "Štýly:"
 msgid "Subentry:"
 msgstr "Podpoložka:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Odoslať tlačovú úlohu"
 
 msgid "Submitting print job…"
 msgstr "Odosiela sa tlačová úloha…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Dolný a horný index"
@@ -7703,6 +9100,9 @@ msgstr "Jemné zvýraznenie"
 
 msgid "Subtle Reference"
 msgstr "Nenápadný odkaz"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Navrhnuté"
@@ -7762,6 +9162,9 @@ msgstr "svahilčina"
 msgid "Swap footnotes and endnotes"
 msgstr "Zameniť poznámky pod čiarou a koncové poznámky"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Švédčina"
 
@@ -7781,6 +9184,9 @@ msgstr "Prepnúť\nokná"
 
 msgid "Switzerland"
 msgstr "Švajčiarsko"
+
+msgid "Symbol font"
+msgstr ""
 
 #, fuzzy
 msgid "Symbol…"
@@ -7868,6 +9274,9 @@ msgstr "Vlastnosti tabuľky"
 msgid "Table Properties…"
 msgstr "Vlastnosti tabuľky…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Výška riadka tabuľky"
 
@@ -7876,6 +9285,9 @@ msgstr "Veľkosť tabuľky"
 
 msgid "Table Style Options"
 msgstr "Možnosti štýlu tabuľky"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Štýly tabuliek"
@@ -7933,6 +9345,9 @@ msgstr "Technológia"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr "Upozorniť ma, keď sa dajú stiahnuť chýbajúce písma dokumentu"
 
+msgid "Telugu"
+msgstr ""
+
 #, fuzzy
 msgid "Template"
 msgstr "Šablóna"
@@ -7942,6 +9357,9 @@ msgstr "Šablóny a doplnky"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "Šablóny, ktoré uložíte do priečinka so šablónami, sa zobrazia tu."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "Textové pole"
@@ -7969,6 +9387,9 @@ msgstr "Smer textu"
 
 msgid "Text Effects"
 msgstr "Efekty textu"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Efekty textu a typografia"
@@ -8027,6 +9448,12 @@ msgstr "Textová vodotlač"
 msgid "Text Wrapping"
 msgstr "Obtekanie textu"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Textové\npole"
 
@@ -8039,12 +9466,24 @@ msgstr "thajčina"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Tento formát nezachová všetko, preto dokument zostáva otvorený. Ak chcete pokračovať, uložte ho ako dokument Wordu (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Heslo je nesprávne. Skontrolujte ho (rozlišujú sa veľké a malé písmená) a skúste to znova."
 
 #, fuzzy
 msgid "That place is no longer in the document."
 msgstr "Toto miesto už v dokumente nie je."
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
+msgstr ""
 
 msgid "The clipboard is empty."
 msgstr "Schránka je prázdna."
@@ -8061,6 +9500,9 @@ msgstr "kurzor nie je v tabuľke"
 
 msgid "The date it is today"
 msgstr "Dnešný dátum"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Dokument zatiaľ nemá záložky."
@@ -8081,6 +9523,21 @@ msgstr "Dokument sa uloží s heslom. Uložte ho, aby bol chránený."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "V upravovanom dokumente mená a dátumy zostanú; vynechajú sa iba z uloženého súboru."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Okraje sa na stranu tejto veľkosti nezmestia; najprv ich zmenšite."
 
@@ -8089,6 +9546,9 @@ msgstr "Rozmer musí byť od {min} do {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Nový štýl prevezme formátovanie aktuálneho odseku."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Šablónu Normálne sa nepodarilo prečítať, preto tento dokument používa vstavané formátovanie WordCraftu."
@@ -8111,9 +9571,21 @@ msgstr "Heslo je voliteľné; bez neho môže ochranu vypnúť ktokoľvek."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Heslo bolo odstránené. Uložte dokument, aby sa zmena zachovala."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 #, fuzzy
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr "Obrázok zo schránky sa nepodarilo prečítať: {error}"
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
+msgstr ""
 
 #, fuzzy
 msgid "The preview could not be drawn"
@@ -8124,6 +9596,9 @@ msgstr "V tomto dialógovom okne sa vyberá tlačiareň, obojstranná tlač a po
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Pole zoznamu príjemcov, ktorým sa vypĺňajú jednotlivé časti bloku adresy a riadka s oslovením."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Kontrola pravopisu a gramatiky sa dokončila."
@@ -8145,8 +9620,20 @@ msgstr "Systémové dialógové okno výberu súboru nie je dostupné, preto Wor
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Text na mieste vloženia má zapnutú možnosť Nekontrolovať pravopis ani gramatiku."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Aktuálny čas"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 #, fuzzy
 msgid "The {language} dictionary couldn't be downloaded: {error}"
@@ -8200,6 +9687,12 @@ msgstr "Tieto značky sa zobrazujú, aj keď je vypnuté Zobraziť alebo skryť 
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Tieto zlučovacie polia nie sú v zozname príjemcov:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Tieto nastavenia sa použijú pre nové dokumenty."
 
@@ -8247,14 +9740,29 @@ msgstr "Iba tento dokument?"
 msgid "This field has no options."
 msgstr "Toto pole nemá možnosti."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Tento priečinok sa nedá prečítať: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Toto písmo neobsahuje žiadne znaky na zobrazenie."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "táto položka je už na najvyššej úrovni"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Táto strana"
@@ -8280,6 +9788,9 @@ msgstr "tento objekt SmartArt bol vytvorený v inom programe: WordCraft ho zobra
 msgid "this text box is already linked: break the link first"
 msgstr "toto textové pole je už prepojené: najprv zrušte prepojenie"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Tri"
 
@@ -8291,6 +9802,9 @@ msgstr "Tesné"
 
 msgid "Tilde"
 msgstr "Vlnovka"
+
+msgid "Times"
+msgstr ""
 
 #, fuzzy
 msgid "Tip"
@@ -8348,6 +9862,9 @@ msgstr "Hore a dole"
 msgid "Top Border"
 msgstr "Horné orámovanie"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Ľavá horná bunka"
 
@@ -8360,6 +9877,9 @@ msgstr "Horná časť strany"
 msgid "Top of the Document"
 msgstr "Začiatok dokumentu"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Pravá horná bunka"
 
@@ -8369,6 +9889,9 @@ msgstr "Riadok súčtu"
 #, fuzzy
 msgid "Touchpad scroll speed:"
 msgstr "Rýchlosť posúvania na touchpade:"
+
+msgid "trace, vectorize"
+msgstr ""
 
 msgid "Track Changes"
 msgstr "Sledovať zmeny"
@@ -8527,6 +10050,9 @@ msgstr "Ukrajina"
 msgid "Ukrainian"
 msgstr "Ukrajinčina"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Nezačiarknutý symbol"
 
@@ -8582,17 +10108,29 @@ msgstr "Zjednotenie s medzami v dolnom a hornom indexe"
 msgid "Unions and Intersections"
 msgstr "Zjednotenia a prieniky"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Spojené kráľovstvo"
 
 msgid "United States"
 msgstr "Spojené štáty"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 #, fuzzy
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "neznámy štýl ozdobného textu `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "Zrušiť prepojenie polí"
@@ -8603,15 +10141,36 @@ msgstr "Zrušiť prepojenie\ncitácií"
 msgid "Unlock Fields"
 msgstr "Odomknúť polia"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Stúpajúce uhlopriečne bodky"
 
 msgid "Up one level"
 msgstr "O úroveň vyššie"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 #, fuzzy
 msgid "Update check is not supported in the web browser."
 msgstr "Webový prehliadač nepodporuje kontrolu aktualizácií."
+
+msgid "Update checks are turned off in {app}."
+msgstr ""
 
 msgid "Update Field"
 msgstr "Aktualizovať pole"
@@ -8619,8 +10178,14 @@ msgstr "Aktualizovať pole"
 msgid "Update fields before printing"
 msgstr "Aktualizovať polia pred tlačou"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Aktualizovať register"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Aktualizovať štýl podľa výberu"
@@ -8644,6 +10209,9 @@ msgstr "Aktualizovať podľa výberu"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr "Aktualizácie sú v tomto okne vypnuté. WordCraft sa spustil s nastaveniami AppImage iného programu. Ak ho chcete aktualizovať, spustite ho cez jeho vlastnú položku v ponuke."
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "NALIEHAVÉ"
 
@@ -8652,6 +10220,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Uruguaj"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Použiť „a“ pred spoluhláskovým zvukom"
@@ -8693,6 +10264,12 @@ msgstr "Meno používateľa:"
 msgid "User templates:"
 msgstr "Používateľské šablóny:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vektor A"
 
@@ -8720,6 +10297,9 @@ msgstr "Zvislé čiary"
 
 msgid "Vertical Dots"
 msgstr "Zvislé bodky"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "vietnamčina"
@@ -8756,6 +10336,9 @@ msgstr "Prezeranie – súbor si môžete prezerať bez možnosti úprav"
 msgid "Views"
 msgstr "Zobrazenia"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Vizuálne efekty"
 
@@ -8774,6 +10357,9 @@ msgstr "Objemový integrál s medzami"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Objemový integrál s medzami nad a pod symbolom"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "Pred zatvorením počkajte na dokončenie odosielania tlačovej úlohy."
 
@@ -8782,6 +10368,9 @@ msgstr "Čaká sa na dokončenie ukladania…"
 
 msgid "Waiting for Zotero…"
 msgstr "Čaká sa na Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Teplý farebný prechod s obrysom"
@@ -8813,6 +10402,9 @@ msgstr "waleština"
 msgid "West"
 msgstr "Západ"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Kedy bol tento dokument prvýkrát vytvorený"
 
@@ -8821,6 +10413,9 @@ msgstr "Kedy bol tento dokument naposledy vytlačený"
 
 msgid "When this document was most recently saved"
 msgstr "Kedy bol tento dokument naposledy uložený"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Prázdne miesto"
@@ -8842,6 +10437,9 @@ msgstr "Celá tabuľka"
 
 msgid "Whole words"
 msgstr "Celé slová"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Široké"
@@ -8911,6 +10509,9 @@ msgstr "WordCraft {version} je najnovšia dostupná verzia."
 msgid "Words only"
 msgstr "Iba slová"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Obtekanie textu"
 
@@ -8932,6 +10533,9 @@ msgstr "Neviete, čo písať? Mne pomáha pozerať sa na kurzor. Žmurká na mň
 
 msgid "x bar"
 msgstr "x s pruhom"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Rok"
@@ -8974,6 +10578,9 @@ msgstr "V systéme sú animované efekty zapnuté."
 msgid "Zoom to"
 msgstr "Priblížiť na"
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8989,6 +10596,24 @@ msgstr "{added}; nepodarilo sa prečítať písma ({count}): {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; preskočené: {n} (limit {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 #, fuzzy
 msgid "{chars} characters"
 msgstr "Počet znakov: {chars}"
@@ -9000,8 +10625,14 @@ msgstr "Počet znakov bez medzier: {chars}"
 msgid "{cols}×{rows} Table"
 msgstr "Tabuľka {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "Počet prispievateľov: {contributors} · počet commitov: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "Zvýraznených položiek: {count}"
@@ -9011,6 +10642,30 @@ msgstr "Počet strán na tlač: {count} z {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Príjemcovia na zlúčenie: {count} z {total}."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 #, fuzzy
 msgid "{field}, record {n}"
@@ -9057,6 +10712,12 @@ msgstr "Odkaz otvoríte pomocou {key}+kliknutia"
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
 
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
+
 msgid "{language} (default)"
 msgstr "{language} (predvolený)"
 
@@ -9099,17 +10760,47 @@ msgstr "{name}   {height} × {width} in"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} už existuje. Ak ho chcete nahradiť, znova zvoľte Uložiť."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} je chránený heslom."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Možnosti pre {name}"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} sa nenašiel."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -9120,6 +10811,16 @@ msgstr[2] ""
 
 msgid "{n} entries marked."
 msgstr "Označených položiek: {n}."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -9136,16 +10837,34 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 #, fuzzy
 msgid "{n} KB"
 msgstr "{n} kB"
 
+msgid "{n} letters"
+msgstr ""
+
 msgid "{n} lines"
 msgstr "Počet riadkov: {n}"
+
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
 
 #, fuzzy
 msgid "{n} MB"
 msgstr "{n} MB"
+
+msgid "{n} min"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -9162,6 +10881,9 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
@@ -9169,8 +10891,20 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} b"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -9179,12 +10913,18 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
@@ -9200,12 +10940,30 @@ msgstr "Vybrané znaky bez medzier: {selected} z {chars}"
 msgid "{selected} of {words} words"
 msgstr "Počet slov: {words}; vo výbere: {selected}"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} b"
 
 #, fuzzy
 msgid "{status} (not compared: {items})"
 msgstr "{status} (neporovnané položky: {items})"
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr "{width} × {height} mm"
@@ -9228,8 +10986,24 @@ msgstr "Počet slov: {words}! Rozhodil by som konfety, ale potom by som ich muse
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "Počet slov: {words}. To je o {words} viac, než som dnes napísal ja."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}“ ({row}, {series}) nie je číslo."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Žiadne"

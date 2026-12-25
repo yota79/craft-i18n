@@ -37,6 +37,30 @@ msgstr "32 bittiä/pikseli"
 msgid "8 bit"
 msgstr "8 bittiä"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Lähteestä {installed} asennettua fonttia poistetaan. Yritä uudelleen, kun poisto on valmis."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Fonttivaraston ulkopuolelle asennetulla fontilla on jo sama nimi kuin fonttiperheellä {family} tai jollakin sen tyyleistä, eikä fonttivarasto voi korvata sitä. Jos haluat asentaa lähteen {source} version, poista ensin kyseinen fontti järjestelmän fonttityökaluilla."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Fonttivaraston ulkopuolelle asennetulla fontilla on tämä nimi. Jos haluat asentaa tämän fontin, poista se ensin järjestelmän fonttityökaluilla."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Uudempaa fonttiluetteloa ei voitu käyttää kokonaan, joten nykyinen luettelo jää käyttöön."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Uudempi fonttiluettelo ei läpäissyt tarkistusta, joten sitä ei otettu käyttöön."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Uudempi fonttiluettelo edellyttää sovelluksen päivittämistä."
+
 msgid "About"
 msgstr "Tietoja"
 
@@ -148,6 +172,14 @@ msgstr ""
 msgid "All Slices"
 msgstr "Kaikki viipaleet"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Salli lataukset"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Sallitaanko fonttien lataaminen?"
+
 msgid "Alpha"
 msgstr ""
 
@@ -177,6 +209,10 @@ msgstr ""
 
 msgid "Animation effects"
 msgstr ""
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Vastaa ensin latauksia koskevaan kysymykseen."
 
 msgid "Anti-Alias"
 msgstr "Reunanpehmennys"
@@ -211,6 +247,14 @@ msgstr "Käytä tietojoukkoa"
 
 msgid "Apply to:"
 msgstr ""
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Käytä fonttia {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Käytä tyyliä {style}"
 
 msgid "Arc"
 msgstr "Kaari"
@@ -455,8 +499,24 @@ msgstr "Juuttikangas"
 msgid "Calculate"
 msgstr ""
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Fonttiluetteloa ei voi avata"
+
 msgid "Cancel"
 msgstr "Peruuta"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Peruuta lataus"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Peruuta fontin {family} lataus"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Peruuta tyylin {style} lataus"
 
 msgid "Canvas"
 msgstr "Kangas"
@@ -758,6 +818,14 @@ msgstr "Kulmat"
 msgid "Correction"
 msgstr ""
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Uudempaa fonttiluetteloa ei voitu tarkistaa. Näytetään sisäinen luettelo."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Uudempaa fonttiluetteloa ei voitu tarkistaa. Näytetään luettelo, jonka päiväys on {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
@@ -765,6 +833,14 @@ msgstr ""
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Tiedostoa {name} ei voitu avata: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Kopioiden poistaminen järjestelmän fonttikansiosta epäonnistui: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Tietoa siitä, missä tämän fonttiperheen pitäisi olla käytettävissä, ei voitu tallentaa: {error}"
 
 msgid "Country"
 msgstr ""
@@ -777,6 +853,10 @@ msgstr "Halkeamien syvyys"
 
 msgid "Crack Spacing"
 msgstr "Halkeamien väli"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft-sovellukset lakkaavat käyttämästä tätä fonttia. Sitä käyttävissä asiakirjoissa näytetään sen tilalla toinen fontti."
 
 msgid "Create"
 msgstr "Luo"
@@ -1054,6 +1134,10 @@ msgstr ""
 msgid "Download"
 msgstr "Lataa"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Lataus peruutettu."
+
 msgid "Draft"
 msgstr "Vedos"
 
@@ -1315,6 +1399,17 @@ msgstr "Täyttö:"
 msgid "Filter"
 msgstr "Suodata"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Suodattimet rajaavat luetteloa. Tyhjennä ne, jos haluat hakea kaikista fonteista."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Suodattimet: {n} käytössä"
+msgstr[1] "Suodattimet: {n} käytössä"
+
 msgid "Find"
 msgstr "Etsi"
 
@@ -1374,6 +1469,10 @@ msgstr "Kansio"
 
 msgid "Font"
 msgstr "Fontti"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Fonttiluettelon päiväys: {date}"
 
 msgid "Font Size"
 msgstr "Fonttikoko"
@@ -1603,6 +1702,10 @@ msgstr ""
 msgid "Hide Grid"
 msgstr "Piilota ruudukko"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Piilota asennetut fontit"
+
 msgid "Hide Others"
 msgstr "Piilota muut"
 
@@ -1713,6 +1816,10 @@ msgstr "Sisäpuoli"
 
 msgid "Inspect Document"
 msgstr "Tarkastele asiakirjaa"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Asenna kaikki"
 
 msgid "Install Plug-in"
 msgstr "Asenna laajennus"
@@ -1870,6 +1977,10 @@ msgstr "Vasen"
 msgid "Left Diagonal"
 msgstr "Vasen vinottainen"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Jätettiin järjestelmän fonttikansioon, koska kopiot olivat muuttuneet: {files}"
+
 msgid "Left to Right"
 msgstr "Vasemmalta oikealle"
 
@@ -1920,6 +2031,10 @@ msgstr "Kirjastot"
 
 msgid "Library"
 msgstr "Kirjasto"
+
+#, fuzzy
+msgid "License text"
+msgstr "Lisenssiteksti"
 
 msgid "Light"
 msgstr "Vaalea"
@@ -2182,6 +2297,14 @@ msgstr "Yksivärinen"
 msgid "More"
 msgstr "Lisää"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Asenna kaikki: lisää vaihtoehtoja"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Lisää vaihtoehtoja: {family}"
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2302,6 +2425,10 @@ msgstr "Ei asiakirjaa"
 msgid "No document open"
 msgstr "Ei avointa asiakirjaa"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Mikään fontti ei vastaa hakua ”{text}”"
+
 msgid "No limit"
 msgstr ""
 
@@ -2379,6 +2506,10 @@ msgstr "Käytössä"
 
 msgid "Only Web Colors"
 msgstr "Vain verkkovärit"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Vain sinä voit tehdä tämän muutoksen omalla napsautuksellasi tai näppäinpainalluksellasi. Automaatio-ohjelma ei voi tehdä sitä."
 
 msgid "Opacity"
 msgstr "Peittävyys"
@@ -2665,6 +2796,10 @@ msgstr "Paine"
 msgid "Preview"
 msgstr "Esikatselu"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Fontin {family} esikatselu ei ole saatavilla"
+
 msgid "Previous"
 msgstr "Edellinen"
 
@@ -2836,6 +2971,10 @@ msgstr ""
 msgid "Remove from favorites"
 msgstr ""
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Poistetaanko {family}?"
+
 msgid "Rename"
 msgstr "Nimeä uudelleen"
 
@@ -2853,6 +2992,10 @@ msgstr "Toisto"
 
 msgid "Replace"
 msgstr "Korvaa"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Korvataanko {family}?"
 
 msgid "Replace:"
 msgstr ""
@@ -2968,8 +3111,16 @@ msgstr "Viivaimet ja ruudukot"
 msgid "Russian"
 msgstr ""
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Samanniminen asennettu"
+
 msgid "Sample Size"
 msgstr ""
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Näytteet ladataan, kun yhteys palautuu."
 
 msgid "Sandstone"
 msgstr "Hiekkakivi"
@@ -3051,6 +3202,10 @@ msgstr "Segmentit"
 
 msgid "Select"
 msgstr "Valitse"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Valitse fontti, niin näet sen tyylit."
 
 msgid "Select All"
 msgstr "Valitse kaikki"
@@ -3163,11 +3318,23 @@ msgstr "Näytä apuviivat"
 msgid "Show in Folder"
 msgstr "Näytä kansiossa"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Näytä asennetut"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Näytä lisenssiteksti"
+
 msgid "Show Mask"
 msgstr ""
 
 msgid "Show Mesh"
 msgstr "Näytä verkko"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Näytä oikeudellinen ilmoitus"
 
 msgid "Show Rulers"
 msgstr "Näytä viivaimet"
@@ -3252,6 +3419,10 @@ msgstr "Pehmeys"
 
 msgid "Solarize"
 msgstr ""
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Joitakin tyylejä ei ole vielä kopioitu järjestelmän fonttikansioon"
 
 msgid "Sort"
 msgstr "Lajittele"
@@ -3475,17 +3646,41 @@ msgstr "Teksti:"
 msgid "Texture"
 msgstr "Tekstuuri"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Tarjottu fonttiluettelo on vanhempi kuin käytössä oleva, joten sitä ei otettu käyttöön."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Seuraavien fonttiperheiden fontteja ei voitu päivittää järjestelmän fonttikansioon: {families}. Näet syyn avaamalla fonttiperheen."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Tällä tietokoneella oleva luettelo on vioittunut. Asennetut fontit toimivat edelleen."
+
 msgid "The passwords don't match."
 msgstr ""
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Samanniminen fonttiperhe on jo asennettu lähteestä {source}. Asenna tarjoutuu korvaamaan sen."
+
 msgid "Theme"
 msgstr ""
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Poistettavia fonttitiedostoja ei ole."
 
 msgid "Thickness"
 msgstr ""
 
 msgid "This document has no bookmarks."
 msgstr ""
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Tämä fonttiperhe on peräisin lisäämästäsi lähteestä ({url}). Craft ei arvioi lähteen fontteja eikä niiden lisenssejä."
 
 msgid "Threshold"
 msgstr "Kynnys"
@@ -3576,6 +3771,10 @@ msgstr "Ylitäyttö…"
 
 msgid "Triangle"
 msgstr "Kolmio"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Yritä uudelleen: {family}"
 
 msgid "Turbulent"
 msgstr ""
@@ -3799,6 +3998,10 @@ msgstr ""
 msgid "yesterday"
 msgstr ""
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Ei verkkoyhteyttä"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Muutokset menetetään, jos niitä ei tallenneta."
 
@@ -3819,6 +4022,34 @@ msgstr ""
 
 msgid "Zoom Tool"
 msgstr "Zoomaustyökalu"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "Fonttia {family} ei voi asentaa"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Fonttia {family} ei voitu poistaa: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "Fonttia {family} asennetaan lähteestä {installed}. Kun asennus on valmis, voit korvata fontin lähteen {source} versiolla."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} on jo asennettu lähteestä {installed}. Korvataanko se lähteen {source} versiolla?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} on asennettu."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "Fontin {family} koko on {size}, ja se ladataan palvelimelta {host}, joka kuuluu lisäämällesi lähteelle {source}. Vastauksesi koskee kaikkia ArtCraft-sovelluksia."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "Fontin {family} koko on {size}, ja se ladataan lähteestä {source}. Vastauksesi koskee kaikkia ArtCraft-sovelluksia."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "Fonttiperheitä: {shown}/{total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent} % / {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

@@ -28,7 +28,16 @@ msgstr "(ચિત્ર કે ઑબ્જેક્ટ)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr "*ઘાટું* અને _ત્રાંસું_ ખરા ફૉર્મેટિંગ તરીકે"
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
+msgstr ""
+
+msgid "0 picks a free port; AI apps find it by themselves"
 msgstr ""
 
 msgid "1. Formatting restrictions"
@@ -37,10 +46,16 @@ msgstr "1. ફૉર્મેટિંગ પર પ્રતિબંધ"
 msgid "1.5 Line Spacing"
 msgstr "1.5 લીટી-અંતર"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 એમ જગ્યા"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr ""
 msgid "3. Start enforcement"
 msgstr "3. અમલ શરૂ કરો"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "3×1 ખાલી શ્રેણિક"
 
@@ -109,6 +127,27 @@ msgstr "<< દૂર કરો"
 msgid "<<Selection in document>>"
 msgstr "<<દસ્તાવેજમાંની પસંદગી>>"
 
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
+msgstr ""
+
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
 msgstr "મુખ્ય શબ્દકોશ સાથે વપરાતી કસ્ટમ શબ્દોની શબ્દકોશ ફાઇલ (.dic કે સાદું લખાણ). ખાલી હોય તો custom-dictionary.txt વપરાય છે."
 
@@ -132,8 +171,14 @@ msgstr "Rustમાં શરૂઆતથી લખાયેલું મફત, 
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "Word શાહીવાળા જૂથને હજી છૂટું પાડી શકાતું નથી"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "મેઇલ મર્જ ફીલ્ડ"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "ક્રમાંકિત શ્રેણી (આકૃતિઓ, કોષ્ટકો…)"
@@ -141,11 +186,20 @@ msgstr "ક્રમાંકિત શ્રેણી (આકૃતિઓ, ક�
 msgid "A password is required to open this document."
 msgstr "આ દસ્તાવેજ ખોલવા માટે પાસવર્ડ જરૂરી છે."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr "ડ્રૉઇંગ કૅનવાસની અંદરનો આકાર કૅનવાસ ગોઠવે છે"
 
 msgid "A table of contents"
 msgstr "અનુક્રમણિકા"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr "“{name}” માટે વિન્ડો ખોલી શકાઈ નહીં, તેથી તે દસ્તાવેજની કોઈ વિન્ડો નથી."
@@ -167,6 +221,9 @@ msgstr ""
 
 msgid "About WordCraft"
 msgstr "WordCraft વિશે"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "ચાર્ટની ઉપર"
@@ -210,6 +267,9 @@ msgstr "સ્વીકારો અને આગળ વધો"
 msgid "Accept This Change"
 msgstr "આ ફેરફાર સ્વીકારો"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "જોયાની તારીખ"
 
@@ -236,6 +296,9 @@ msgstr "ભાષા ઉમેરો…"
 
 msgid "Add a period with double-space"
 msgstr "બે વાર સ્પેસ દબાવવાથી પૂર્ણવિરામ ઉમેરો"
+
+msgid "Add a reply"
+msgstr ""
 
 msgid "Add a Table"
 msgstr "કોષ્ટક ઉમેરો"
@@ -266,6 +329,9 @@ msgstr "લીટી ક્રમાંકન ઉમેરો"
 
 msgid "Add New Source…"
 msgstr "નવો સ્રોત ઉમેરો…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "ઑબ્જેક્ટને પસંદગીમાં ઉમેરો"
@@ -315,6 +381,12 @@ msgstr "શૈલી ગૅલેરીમાં ઉમેરો"
 msgid "Add whether it is above or below"
 msgstr "ઉપર છે કે નીચે તે ઉમેરો"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "ગ્રંથસૂચિ\nઉમેરો/સંપાદિત કરો"
 
@@ -360,6 +432,12 @@ msgstr "સરનામું:"
 msgid "Address\nBlock"
 msgstr "સરનામા\nબ્લૉક"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "વિગતવાર શોધ"
 
@@ -375,11 +453,29 @@ msgstr "આફ્રિકાન્સ"
 msgid "After"
 msgstr "પછી"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "પછી:"
 
 msgid "Agents"
 msgstr "એજન્ટ"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr "એજન્ટ ફાઇલો ખોલી કે સાચવી શકતા નથી: કોઈ એજન્ટ ફોલ્ડર નથી. નીચે એક પસંદ કરો."
@@ -394,6 +490,12 @@ msgid "Ah, Latin. The language of deadlines."
 msgstr ""
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
+msgstr ""
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
 msgstr ""
 
 msgid "Albanian"
@@ -441,11 +543,17 @@ msgstr "બધી બોર્ડર"
 msgid "All caps"
 msgstr "બધા કૅપિટલ"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "બધા આદેશો"
 
 msgid "All documents based on the Normal template?"
 msgstr "Normal ટેમ્પ્લેટ પર આધારિત બધા દસ્તાવેજો?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "બધા ફૉન્ટ"
@@ -459,11 +567,20 @@ msgstr "બધું માર્કઅપ"
 msgid "All pages in the range"
 msgstr "શ્રેણીનાં બધાં પાનાં"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "બધા ચિહ્ન સમૂહો"
 
 msgid "All system fonts are already available."
 msgstr "સિસ્ટમના બધા ફૉન્ટ પહેલેથી ઉપલબ્ધ છે."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "લટકતાં વિરામચિહ્નોની છૂટ આપો"
@@ -500,6 +617,15 @@ msgstr "એક એજન્ટ"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "આ ફોલ્ડર પછી ઇન્સ્ટૉલ કરેલો ભાષા પૅક વપરાય છે."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "અને"
@@ -549,8 +675,17 @@ msgstr "કોઈ પણ અંક"
 msgid "Any field"
 msgstr ""
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "કોઈ પણ મૂળાક્ષર"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "આ દસ્તાવેજ કોઈ પણ ખોલી શકે છે. તેને ખાનગી રાખવા માટે પાસવર્ડથી એન્ક્રિપ્ટ કરો."
@@ -601,11 +736,17 @@ msgstr "આર્જેન્ટિના"
 msgid "Armenian"
 msgstr "આર્મેનિયન"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "બધું ગોઠવો"
 
 msgid "Arrange\nAll"
 msgstr "બધું\nગોઠવો"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "કલમ I."
@@ -628,10 +769,16 @@ msgstr "એશિયન લખાણનો ફૉન્ટ:"
 msgid "Asian Typography"
 msgstr "એશિયન ટાઇપોગ્રાફી"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr ""
 
 msgid "Assistant Suggestions"
+msgstr ""
+
+msgid "At"
 msgstr ""
 
 msgid "At least"
@@ -660,6 +807,9 @@ msgstr "ઑસ્ટ્રિયા"
 
 msgid "Auto orientation"
 msgstr "આપમેળે દિશા"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "આપમેળે સુધારણા"
@@ -708,6 +858,12 @@ msgstr "સ્વચાલિત તમારી સિસ્ટમની ભા
 
 msgid "Automatic numbered lists"
 msgstr "આપમેળે ક્રમાંકિત યાદીઓ"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "આપમેળે બનતું કોષ્ટક 1 (3 સ્તર)"
@@ -760,6 +916,18 @@ msgstr ""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr ""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "બલૂન"
 
@@ -808,6 +976,9 @@ msgstr "બેયસનો નિયમ"
 msgid "Before"
 msgstr "પહેલાં"
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "પહેલાં:"
 
@@ -832,6 +1003,9 @@ msgstr "લખાણની નીચે"
 msgid "Below the item"
 msgstr "આઇટમની નીચે"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "વચ્ચે"
 
@@ -850,6 +1024,9 @@ msgstr "ખૂણિયા કૌંસ સાથે દ્વિપદી સ�
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "(x+a)ⁿનું દ્વિપદી વિસ્તરણ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "ખાલી"
 
@@ -861,6 +1038,9 @@ msgstr "ખાલી દસ્તાવેજ"
 
 msgid "Blank Page"
 msgstr "ખાલી પાનું"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "લેખકોને\nરોકો"
@@ -922,6 +1102,9 @@ msgstr "બોર્ડર અને છાયા"
 msgid "Borders and Shading…"
 msgstr "બોર્ડર અને છાયા…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "બોસ્નિયા અને હર્ઝેગોવિના"
 
@@ -934,6 +1117,9 @@ msgstr "બંને બાજુ"
 msgid "Bottom Border"
 msgstr "નીચેની બોર્ડર"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "નીચેનો ડાબો કોષ"
 
@@ -942,6 +1128,9 @@ msgstr "નીચેનો હાંસિયો"
 
 msgid "Bottom of Page"
 msgstr "પાનાની નીચે"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "નીચેનો જમણો કોષ"
@@ -975,6 +1164,9 @@ msgstr "વિભાજકો સાથે કૌંસ"
 
 msgid "Brazil"
 msgstr "બ્રાઝિલ"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "વિરામ"
@@ -1024,8 +1216,14 @@ msgstr "બુલેટ લાઇબ્રેરી"
 msgid "Bullets"
 msgstr "બુલેટ"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "લેખક મુજબ"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "કેપ વર્ડે"
@@ -1054,6 +1252,12 @@ msgstr "છાપકામ રદ કરો"
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr "રદ થયાની પુષ્ટિ અહીં થઈ શકી નહીં. પ્રિન્ટર ડ્રાઇવર હજી છાપકામ પર કામ કરતું હોઈ શકે. જો તે સિસ્ટમની છાપવાની કતારમાં દેખાય, તો ત્યાં રદ કરો."
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "કૅનવાસનો ભાગ"
 
@@ -1075,6 +1279,9 @@ msgstr "દિવસોનાં નામ કૅપિટલ કરો"
 msgid "Capitalize the first word of a sentence"
 msgstr "વાક્યનો પહેલો શબ્દ કૅપિટલ કરો"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "કૅપ્શન ક્રમાંકન"
 
@@ -1093,8 +1300,14 @@ msgstr ""
 msgid "Caret Character"
 msgstr "કૅરેટ અક્ષર"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "કેસના ફેરફારો"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "કિસ્સા (ત્રણ શરતો)"
@@ -1135,8 +1348,20 @@ msgstr "કોષના\nહાંસિયા"
 msgid "Center Glow"
 msgstr "મધ્યમાં ચમક"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "જૂથ તરીકે મધ્યમાં"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "ચાર્ટનો પ્રકાર બદલો"
@@ -1207,6 +1432,9 @@ msgstr "સ્તર {n}માં બદલો"
 msgid "Change to:"
 msgstr "આમાં બદલો:"
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "ચાર્ટનો પ્રકાર\nબદલો"
 
@@ -1233,6 +1461,9 @@ msgstr "પ્રકરણો આનાથી શરૂ થાય છે:"
 
 msgid "Character Border"
 msgstr "અક્ષરની બોર્ડર"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "અક્ષરનો કોડ:"
@@ -1266,6 +1497,9 @@ msgstr "અક્ષરો (જગ્યા વગર)"
 
 msgid "Characters (with spaces)"
 msgstr "અક્ષરો (જગ્યા સાથે)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr ""
@@ -1315,14 +1549,23 @@ msgstr "ભૂલો તપાસો"
 msgid "Check for\nUpdates…"
 msgstr "અપડેટ્સ માટે\nતપાસો…"
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "લખતી વખતે જોડણી તપાસો"
 
 msgid "Check spelling as you type"
 msgstr "લખતી વખતે જોડણી તપાસો"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "સુલભતા\nતપાસો"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "ચેક કરેલી શૈલીઓની છૂટ છે:"
@@ -1332,6 +1575,9 @@ msgstr "ચેક કરેલું ચિહ્ન"
 
 msgid "Checking for updates…"
 msgstr "અપડેટ માટે તપાસ થઈ રહી છે…"
+
+msgid "Checkmark"
+msgstr ""
 
 msgid "Chevron Down"
 msgstr "નીચે શેવરોન"
@@ -1360,6 +1606,12 @@ msgstr "આદેશ પસંદ કરો"
 msgid "Choose a shortcut"
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr "તારીખ પસંદ કરો"
 
@@ -1371,6 +1623,9 @@ msgstr "યાદીની આઇટમ પસંદ કરો"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "પ્રાપ્તકર્તાઓ ધરાવતી શીટ પસંદ કરો."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "ત્રિજ્યા પરથી વર્તુળનું ક્ષેત્રફળ"
@@ -1408,8 +1663,17 @@ msgstr "અક્ષર શૈલી દૂર કરો"
 msgid "Clear Formatting Level"
 msgstr "ફૉર્મેટિંગનું સ્તર દૂર કરો"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "ફકરાનું ફૉર્મેટિંગ દૂર કરો"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "બે કોષોને ભેળવવા માટે તેમની વચ્ચેની બોર્ડર પર ક્લિક કરો. Esc બંધ કરે છે."
@@ -1423,6 +1687,9 @@ msgstr "ફેરફાર કરવા માટે સ્તર પર ક્�
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "જે ખાલી ટેક્સ્ટ બૉક્સમાં લખાણ આગળ વધવું જોઈએ તેના પર ક્લિક કરો (Esc રદ કરે છે)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "ફરી દાખલ કરવાના મોડમાં જવા માટે ક્લિક કરો"
 
@@ -1434,6 +1701,9 @@ msgstr "ક્લિપબોર્ડની આઇટમો"
 
 msgid "Clipboard Pane"
 msgstr "ક્લિપબોર્ડ ફલક"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr "દસ્તાવેજ બંધ કરો"
@@ -1450,6 +1720,18 @@ msgstr "રૂપરેખા દૃશ્ય બંધ કરો"
 msgid "Close Outline\nView"
 msgstr "રૂપરેખા દૃશ્ય\nબંધ કરો"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr "રૂપરેખા દૃશ્ય\nબંધ કરો"
 
@@ -1465,8 +1747,29 @@ msgstr ""
 msgid "Col #:"
 msgstr ""
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "પસંદગી સંકેલો"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "નકલો ક્રમમાં ગોઠવો"
@@ -1486,6 +1789,9 @@ msgstr "રંગ મૉડલ:"
 msgid "Color only"
 msgstr "માત્ર રંગ"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "રંગ: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "કૉલમ"
 
 msgid "Column Break"
 msgstr "કૉલમ-વિરામ"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "કૉલમ પસંદગી"
@@ -1513,6 +1822,9 @@ msgstr "દસ્તાવેજો જોડો"
 msgid "Combo Box Content Control"
 msgstr "કૉમ્બો બૉક્સ સામગ્રી નિયંત્રણ"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "આદેશો"
 
@@ -1527,6 +1839,9 @@ msgstr "PDF, પ્રિન્ટ અને ચિત્રોમાં દર�
 
 msgid "Comments Pane"
 msgstr "ટિપ્પણીઓનું ફલક"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "સામાન્ય ઉચ્ચારચિહ્ન ઑબ્જેક્ટ"
@@ -1579,8 +1894,20 @@ msgstr "બીજી ફાઇલ સાથે સરખામણી માટ�
 msgid "Comparison settings"
 msgstr "સરખામણીનાં સેટિંગ્સ"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "ચિત્રો સંકુચિત કરો"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "લીટીની શરૂઆતમાં વિરામચિહ્નો સંકુચિત કરો"
@@ -1628,6 +1955,9 @@ msgstr "સંદર્ભ મુજબ"
 msgid "Context Menu"
 msgstr "સંદર્ભ મેનુ"
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr "સંદર્ભ મુજબનાં ટૅબ"
 
@@ -1654,6 +1984,9 @@ msgstr "ઉપર-નીચે સીમાઓ સાથે સમોચ્ચ �
 
 msgid "Contour Integrals"
 msgstr "સમોચ્ચ સંકલો"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "નિયંત્રણો"
@@ -1709,6 +2042,9 @@ msgstr "બુકમાર્કે ચિહ્નિત કરેલા લખ
 msgid "Copy Styles"
 msgstr "શૈલીઓની નકલ કરો"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "અહીં નકલ કરો"
 
@@ -1757,17 +2093,32 @@ msgstr "ભાષાઓની યાદી મેળવી શકાઈ નહ�
 msgid "Couldn't install: {error}"
 msgstr "ઇન્સ્ટૉલ કરી શકાયું નહીં: {error}"
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraftને ડિફૉલ્ટ બનાવી શકાયું નહીં: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "{path} ખોલી શકાયું નહીં: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr "દૂર કરી શકાયું નહીં: {error}"
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "{name} સાચવી શકાયું નહીં, તેથી તે હજી ખુલ્લું છે અને કંઈ ગુમાવ્યું નથી: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr "ડાઉનલોડ ચાલુ કરી શકાયું નહીં: {error}"
@@ -1777,6 +2128,9 @@ msgstr "ગણતરીનો ગાળો:"
 
 msgid "Count words in text boxes and notes"
 msgstr "ટેક્સ્ટ બૉક્સ અને નોંધોમાંના શબ્દો ગણો"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "સંબોધન"
@@ -1799,11 +2153,20 @@ msgstr "ગ્રાફિક બનાવો"
 msgid "Create Link"
 msgstr "લિંક બનાવો"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "નવી શૈલી બનાવો"
 
 msgid "Create Source"
 msgstr "સ્રોત બનાવો"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "ક્રોએશિયન"
@@ -1967,8 +2330,14 @@ msgstr "તારીખ પસંદગી સામગ્રી નિયંત
 msgid "Day"
 msgstr "દિવસ"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "દશાંશ"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "સુશોભન ઑબ્જેક્ટ માત્ર દેખાવ માટે હોય છે: સ્ક્રીન રીડર તેમને છોડી દે છે."
@@ -1988,11 +2357,17 @@ msgstr "ઘેરું"
 msgid "Default (field language)"
 msgstr "ડિફૉલ્ટ (ફીલ્ડની ભાષા)"
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr "ડિફૉલ્ટ ફૉર્મેટ સાચવ્યું."
 
 msgid "Default formatting"
 msgstr "ડિફૉલ્ટ ફૉર્મેટિંગ"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "ડિફૉલ્ટ ફકરા ફૉન્ટ"
@@ -2017,6 +2392,9 @@ msgstr "નવું સંખ્યા ફૉર્મેટ વ્યાખ્
 
 msgid "Deflate"
 msgstr "સંકોચાયેલું"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr "દસ્તાવેજની બધી ટિપ્પણીઓ કાઢી નાખો"
@@ -2050,6 +2428,9 @@ msgstr "કૉલમ કાઢી નાખો"
 
 msgid "Delete Comment"
 msgstr "ટિપ્પણી કાઢી નાખો"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "સમીકરણમાં કાઢી નાખો"
@@ -2096,6 +2477,9 @@ msgstr "નીચલા સ્તરે લઈ જાઓ"
 msgid "Demote to Body Text"
 msgstr "મુખ્ય લખાણ બનાવો"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "લક્ષ તરીકે વિકલિત"
 
@@ -2116,6 +2500,9 @@ msgstr "ટેમ્પ્લેટ અલગ કરો"
 
 msgid "Detect language automatically"
 msgstr "ભાષા આપમેળે ઓળખો"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "ડેવલપર"
@@ -2189,6 +2576,9 @@ msgstr "છોડી દો…"
 msgid "Discord community"
 msgstr "Discord સમુદાય"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "સમીક્ષા માટેનું દૃશ્ય"
 
@@ -2240,8 +2630,17 @@ msgstr "ડાબે ડૉક કરો"
 msgid "Dock Right"
 msgstr "જમણે ડૉક કરો"
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "દસ્તાવેજનો અંત"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "દસ્તાવેજનું ફૉર્મેટિંગ"
@@ -2255,11 +2654,20 @@ msgstr "દસ્તાવેજની માહિતી"
 msgid "Document name"
 msgstr "દસ્તાવેજનું નામ"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "દસ્તાવેજ ગુણધર્મ"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "દસ્તાવેજની શરૂઆત"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "દસ્તાવેજ ટેમ્પ્લેટ:"
@@ -2291,17 +2699,32 @@ msgstr "એક જ શૈલીના ફકરાઓ વચ્ચે જગ્�
 msgid "Don't capitalize after:"
 msgstr "આના પછી કૅપિટલ ન કરો:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "હાઇફનેશન ન કરો"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Zotero, Mendeley કે EndNoteનાં ઉદ્ધરણો અને ગ્રંથસૂચિઓ ન વાંચો"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr ""
 
 msgid "Don't show this again"
 msgstr "આ ફરી ન બતાવો"
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
+msgstr ""
 
 msgid "Dot dash"
 msgstr "ટપકું-ડૅશ"
@@ -2390,6 +2813,9 @@ msgstr "ડાઉનલોડ બંધ છે. ભાષા ઉમેરો… 
 msgid "Downloading the {language} dictionary…"
 msgstr "{language} શબ્દકોશ ડાઉનલોડ થઈ રહ્યો છે…"
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "મુસદ્દો"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "કોષ્ટક દોરવા માટે લંબચોરસ ખેંચો, અથવા કોષો વિભાજિત કરવા માટે તેમની આરપાર લીટી ખેંચો. Esc બંધ કરે છે."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "શાહીથી દોરો"
@@ -2438,7 +2870,16 @@ msgstr "અંદર ઉતારેલું"
 msgid "Drops all formatting and pastes plain text."
 msgstr "બધું ફૉર્મેટિંગ કાઢીને સાદું લખાણ ચોંટાડે છે."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
+msgstr ""
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
 msgstr ""
 
 msgid "E-mail Messages"
@@ -2446,6 +2887,18 @@ msgstr "ઈ-મેઇલ સંદેશા"
 
 msgid "East"
 msgstr "પૂર્વ"
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
+msgstr ""
 
 msgid "Ecuador"
 msgstr "એક્વાડોર"
@@ -2473,6 +2926,9 @@ msgstr "ફૂટર સંપાદિત કરો"
 
 msgid "Edit Header"
 msgstr "હેડર સંપાદિત કરો"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "અલગ અલગ દસ્તાવેજો સંપાદિત કરો…"
@@ -2531,11 +2987,17 @@ msgstr "ખૂણાવાળું તીર કનેક્ટર"
 msgid "Elbow Connector"
 msgstr "ખૂણાવાળું કનેક્ટર"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "ભાર"
 
 msgid "Emphasis Mark"
 msgstr "ભાર ચિહ્ન"
+
+msgid "Emphasis mark"
+msgstr ""
 
 msgid "Empty Matrices"
 msgstr "ખાલી શ્રેણિકો"
@@ -2552,6 +3014,9 @@ msgstr "પાસવર્ડથી એન્ક્રિપ્ટ કરો"
 msgid "Encrypt with Password…"
 msgstr "પાસવર્ડથી એન્ક્રિપ્ટ કરો…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "દસ્તાવેજનો અંત"
 
@@ -2560,6 +3025,9 @@ msgstr "વિભાગનો અંત"
 
 msgid "End of Word"
 msgstr "શબ્દનો અંત"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "એન્ડનોટ સંદર્ભ"
@@ -2690,8 +3158,17 @@ msgstr "વિષુવવૃત્તીય ગિની"
 msgid "Erase Ink"
 msgstr "શાહી ભૂંસો"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "ભૂલો ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "એસ્પેરાન્ટો"
@@ -2735,6 +3212,9 @@ msgstr ""
 msgid "Exceptions…"
 msgstr "અપવાદો…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2747,8 +3227,26 @@ msgstr "ફોકસમાંથી બહાર નીકળો"
 msgid "Exit Focus (Esc)"
 msgstr "ફોકસમાંથી બહાર નીકળો (Esc)"
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "મથાળું વિસ્તારો કે સંકેલો"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "ઘાતાંકીય"
@@ -2759,8 +3257,14 @@ msgstr "ઘાતાંકીય શ્રેણી"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr ""
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "પાનું PNG તરીકે નિકાસ કરો"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "પસંદગી વધારો"
@@ -2771,14 +3275,29 @@ msgstr "એકમો પ્રમાણે પસંદગી વધારો"
 msgid "Extra space"
 msgstr "વધારાની જગ્યા"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "વધુ ઝડપી: કીબોર્ડ પર {command} એટલે {key}."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr "ફીલ્ડ કોડ"
@@ -2816,6 +3335,9 @@ msgstr "ફીલ્ડ…"
 msgid "Figure"
 msgstr "આકૃતિ"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "ફાઇલનાં સ્થાનો"
 
@@ -2825,8 +3347,14 @@ msgstr ""
 msgid "File type"
 msgstr "ફાઇલનો પ્રકાર"
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "ફાઇલ › નવું અહીંનાં .dotx અને .dotm ટેમ્પ્લેટ વ્યક્તિગત હેઠળ બતાવે છે; Word ટેમ્પ્લેટ તરીકે સાચવો અહીંથી શરૂ થાય છે."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "ભરણનો રંગ:"
@@ -2840,8 +3368,20 @@ msgstr "ફિલ્મ"
 msgid "Filter and Sort"
 msgstr "ફિલ્ટર અને ક્રમ"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "પ્રાપ્તકર્તાઓ ફિલ્ટર કરો"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "યાદીમાં શોધો:"
@@ -2849,11 +3389,17 @@ msgstr "યાદીમાં શોધો:"
 msgid "Find Next Editable Region"
 msgstr "સંપાદનયોગ્ય આગલો વિસ્તાર શોધો"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "પાછલું શોધો"
 
 msgid "Find Recipient"
 msgstr "પ્રાપ્તકર્તા શોધો"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "શોધવાની અભિવ્યક્તિ"
@@ -2863,6 +3409,9 @@ msgstr "શોધવાનું લખાણ"
 
 msgid "Find what:"
 msgstr "શું શોધવું:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "દસ્તાવેજમાં “{text}” શોધો"
@@ -2890,6 +3439,9 @@ msgstr "પહેલી કૉલમ"
 
 msgid "First line"
 msgstr "પહેલી લીટી"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "પહેલી લીટી:"
@@ -2924,11 +3476,23 @@ msgstr "તરતું રાખો"
 msgid "Floor"
 msgstr "ફ્લોર"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
 msgstr "ફોલ્ડરનો પાથ"
 
+msgid "Folder unavailable"
+msgstr ""
+
 msgid "Follow number with:"
 msgstr "નંબર પછી:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "ફૉન્ટનો રંગ"
@@ -2942,6 +3506,21 @@ msgstr "ફૉન્ટનો રંગ:"
 msgid "Font Dialog"
 msgstr "ફૉન્ટ સંવાદ"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "ફૉન્ટ: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "ફૉન્ટ…"
 msgid "Footer"
 msgstr "ફૂટર"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "ફૂટનોટ અને એન્ડનોટ"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "ફૂટનોટ સંદર્ભ"
@@ -3032,8 +3617,14 @@ msgstr "અપૂર્ણાંક"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "અપૂર્ણાંક (1/2)ને અપૂર્ણાંક અક્ષર (½)માં"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
 msgstr "ફ્રેમ અને અસરો"
+
+msgid "Frames/Second"
+msgstr ""
 
 msgid "France"
 msgstr "ફ્રાંસ"
@@ -3067,6 +3658,9 @@ msgstr "{name} તરફથી"
 
 msgid "From:"
 msgstr "થી:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "એક જ લેબલનું આખું પાનું"
@@ -3104,6 +3698,9 @@ msgstr "જર્મન (જર્મની)"
 msgid "Germany"
 msgstr "જર્મની"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3121,6 +3718,9 @@ msgstr ""
 
 msgid "Getting the list of languages…"
 msgstr "ભાષાઓની યાદી મેળવી રહ્યાં છીએ…"
+
+msgid "GitHub's request limit was reached. Try again later."
+msgstr ""
 
 msgid "Glow Colors"
 msgstr "ચમકના રંગો"
@@ -3182,11 +3782,17 @@ msgstr "ગ્રેવ"
 msgid "Gray 0%"
 msgstr "રાખોડી 0%"
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr "રાખોડી-25%"
 
 msgid "Gray-50%"
 msgstr "રાખોડી-50%"
+
+msgid "grayscale, greyscale"
+msgstr ""
 
 msgid "Greater than"
 msgstr "થી મોટું"
@@ -3242,11 +3848,29 @@ msgstr "ગ્વાટેમાલા"
 msgid "Gujarati"
 msgstr "ગુજરાતી"
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
+msgstr ""
+
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
 msgstr ""
 
 msgid "Hanging Indent"
 msgstr "હેંગિંગ ઇન્ડેન્ટ"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr ""
@@ -3259,6 +3883,9 @@ msgstr "હેડર"
 
 msgid "Header & Footer"
 msgstr "હેડર અને ફૂટર"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "હેડર હરોળ"
@@ -3293,8 +3920,14 @@ msgstr "મથાળાનું લખાણ"
 msgid "Heading {n}"
 msgstr "મથાળું {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "હિબ્રૂ"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr ""
@@ -3305,11 +3938,20 @@ msgstr ""
 msgid "Hidden bookmarks"
 msgstr "છુપાયેલા બુકમાર્ક"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr "છુપાયેલું લખાણ તમે બતાવો નહીં ત્યાં સુધી દેખાતું નથી."
 
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "કોડ છુપાવો"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "શૈલીની યાદીઓમાંથી છુપાવો"
@@ -3319,6 +3961,9 @@ msgstr "શાહી છુપાવો"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "ઝડપી ઍક્સેસ ટૂલબાર છુપાવો"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "ખાલી જગ્યા છુપાવો"
@@ -3332,6 +3977,12 @@ msgstr "વંશવેલો"
 msgid "Highlight"
 msgstr "હાઇલાઇટ"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "મર્જ ફીલ્ડ હાઇલાઇટ કરો"
 
@@ -3341,9 +3992,24 @@ msgstr "મર્જ ફીલ્ડ\nહાઇલાઇટ કરો"
 msgid "Highlighter"
 msgstr "હાઇલાઇટર"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "અરબી-ભારતીય"
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
 
 msgid "Home folder"
 msgstr ""
@@ -3353,6 +4019,9 @@ msgstr "હોન્ડુરાસ"
 
 msgid "Hong Kong SAR"
 msgstr "હોંગકોંગ SAR"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "આડી લીટી"
@@ -3417,6 +4086,9 @@ msgstr "હાઇફનેશનના વિકલ્પો…"
 msgid "Hyphenation zone:"
 msgstr "હાઇફનેશન ક્ષેત્ર:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "હાઇફન (--)ને ડૅશ (—)માં"
 
@@ -3450,6 +4122,9 @@ msgstr "એકમ શ્રેણિકો"
 msgid "IEEE"
 msgstr ""
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "જો…તો…નહીં તો"
 
@@ -3476,6 +4151,9 @@ msgstr "સંખ્યાવાળા શબ્દોને અવગણો"
 
 msgid "Illustrations"
 msgstr "ચિત્રાંકન"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "તલ્લીન"
@@ -3561,6 +4239,12 @@ msgstr "સૂચિ {n}"
 msgid "India"
 msgstr "ભારત"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "ઇન્ડોનેશિયન"
 
@@ -3573,8 +4257,14 @@ msgstr "આદ્યાક્ષરો:"
 msgid "Ink"
 msgstr "શાહી"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "શાહી રીપ્લે"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "શાહીથી આકાર"
@@ -3759,6 +4449,9 @@ msgstr "ઇન્સ્ટૉલ થયેલું"
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr "ઇન્સ્ટૉલ કરવાથી GitHub પરથી ફૉન્ટ અને ભાષા પૅકનું ડાઉનલોડ ચાલુ થાય છે."
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr "ઇન્સ્ટૉલ થઈ રહ્યું છે… {percent}%"
 
@@ -3812,6 +4505,15 @@ msgstr "નીચલી સીમા સાથે છેદ"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "સબસ્ક્રિપ્ટ-સુપરસ્ક્રિપ્ટ સીમાઓ સાથે છેદ"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr "ઊલટું"
@@ -3921,11 +4623,20 @@ msgstr "જર્નલ"
 msgid "Journal article"
 msgstr "જર્નલ લેખ"
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "અલગ લીટીના સમીકરણની ગોઠવણી"
 
 msgid "Justified"
 msgstr "બંને બાજુ સરખું"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "કઝાખસ્તાન"
@@ -3954,6 +4665,9 @@ msgstr "આગલા સાથે રાખો"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "નકલ કરેલા લખાણના ફૉન્ટ અને ફૉર્મેટિંગ જાળવે છે."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "ફૉન્ટ માટે કર્નિંગ:"
 
@@ -3961,6 +4675,9 @@ msgid "Keyboard shortcuts:"
 msgstr "કીબોર્ડ શૉર્ટકટ:"
 
 msgid "Keys for this command:"
+msgstr ""
+
+msgid "Kinsoku line breaking"
 msgstr ""
 
 msgid "Kuwait"
@@ -4002,6 +4719,9 @@ msgstr "ભાષાઓ"
 msgid "Large\nOperator"
 msgstr "મોટો\nસંકારક"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "માત્ર મોટી બાજુએ"
 
@@ -4020,11 +4740,17 @@ msgstr "છેલ્લો ફેરફાર"
 msgid "Last Name"
 msgstr "અટક"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "છેલ્લો રેકોર્ડ"
 
 msgid "Last, First; Last, First"
 msgstr "અટક, નામ; અટક, નામ"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "લૅટિન લખાણનો ફૉન્ટ:"
@@ -4083,6 +4809,9 @@ msgstr "બે વાર ડાબો કૌંસ"
 msgid "Left indent"
 msgstr "ડાબું ઇન્ડેન્ટ"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "ડાબો હાંસિયો"
 
@@ -4116,6 +4845,9 @@ msgstr "ઉપર ડાબી તરફનો હાર્પૂન"
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "કાનૂની શૈલીનું ક્રમાંકન"
 
@@ -4131,11 +4863,17 @@ msgstr "થી નાનું"
 msgid "Less than or equal"
 msgstr "થી નાનું અથવા બરાબર"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "પત્ર"
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4174,8 +4912,17 @@ msgstr "સ્તર:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr "લાઇસન્સ: {licence}. સ્રોત: {source}"
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "લિકટેંસ્ટેઇન"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "આછા પ્રકારો"
@@ -4273,11 +5020,23 @@ msgstr "લીટીઓ અને અક્ષરો"
 msgid "Lines only"
 msgstr "માત્ર લીટીઓ"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr ""
 
 msgid "Lines to drop:"
 msgstr "નીચે ઉતારવાની લીટીઓ:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "પ્રવિષ્ટિઓને તેમનાં મથાળાં સાથે જોડો"
@@ -4285,11 +5044,17 @@ msgstr "પ્રવિષ્ટિઓને તેમનાં મથાળા�
 msgid "Link level to style:"
 msgstr "સ્તરને શૈલી સાથે જોડો:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "પાછલા સાથે જોડો"
 
 msgid "Link to:"
 msgstr "આની સાથે લિંક કરો:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "જોડેલી શૈલી (ફકરો અને અક્ષર)"
@@ -4308,6 +5073,9 @@ msgstr "યાદીની વ્યાખ્યા"
 
 msgid "List entries"
 msgstr "યાદીની પ્રવિષ્ટિઓ"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "યાદી ફકરો"
@@ -4339,6 +5107,9 @@ msgstr "સિસ્ટમમાં ઇન્સ્ટૉલ કરેલા ફ
 msgid "Loaded {count} system fonts."
 msgstr "સિસ્ટમના {count} ફૉન્ટ લોડ કર્યા."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "તમારું બ્રાઉઝર સ્થાનિક ફૉન્ટ ઍક્સેસને સમર્થન આપતું નથી."
 
@@ -4356,6 +5127,9 @@ msgstr "પાસાં ગુણોત્તર લૉક કરો"
 
 msgid "Lock Fields"
 msgstr "ફીલ્ડ લૉક કરો"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "લઘુગણક"
@@ -4377,6 +5151,9 @@ msgstr "તાર્કિક OR"
 
 msgid "Logical OR with Limits"
 msgstr "સીમાઓ સાથે તાર્કિક OR"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr ""
@@ -4420,6 +5197,9 @@ msgstr "Word દસ્તાવેજો માટે WordCraftને ડિફ�
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "રિબન, મેનુ અને સંવાદોને મોટા કે નાના કરે છે. આપમેળે તમારી સિસ્ટમના ડિસ્પ્લે સ્કેલિંગને અનુસરે છે; 100% એટલે પૉઇન્ટ દીઠ એક સ્ક્રીન પિક્સેલ. દસ્તાવેજનું ઝૂમ અલગ છે."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "મલેશિયા"
 
@@ -4431,6 +5211,9 @@ msgstr "શૈલીઓનું સંચાલન"
 
 msgid "Manage Styles…"
 msgstr "શૈલીઓનું સંચાલન…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "જાતે હાઇફનેશન"
@@ -4480,11 +5263,17 @@ msgstr "પસંદ કરેલું લખાણ આ રીતે ચિહ�
 msgid "Mark the whole document as:"
 msgstr "આખા દસ્તાવેજને આ રીતે ચિહ્નિત કરો:"
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "ઉદ્ધરણ\nચિહ્નિત કરો"
 
 msgid "Mark\nEntry"
 msgstr "પ્રવિષ્ટિ\nચિહ્નિત કરો"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr ""
@@ -4494,6 +5283,12 @@ msgstr "Markdown સ્રોત"
 
 msgid "Markdown Source takes up to 2 MB of text"
 msgstr "Markdown સ્રોતમાં 2 MB સુધીનું લખાણ સમાય છે"
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
+msgstr ""
 
 msgid "Match case"
 msgstr "કૅપિટલ-નાના અક્ષર મેળવો"
@@ -4519,6 +5314,9 @@ msgstr "કૌંસ સાથે શ્રેણિકો"
 msgid "Matrix"
 msgstr "મૅટ્રિક્સ"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "મહત્તમનું ઉદાહરણ"
 
@@ -4527,6 +5325,12 @@ msgstr "માપેલું"
 
 msgid "Measurement units:"
 msgstr "માપનાં એકમ:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "વિભાજન પહેલાં કોષો ભેળવો"
@@ -4537,8 +5341,17 @@ msgstr "ફૉર્મેટિંગ ભેળવો"
 msgid "Merge Record #"
 msgstr "મર્જ રેકોર્ડ #"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "મધ્યમંડળ"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "મેક્સિકો"
@@ -4546,8 +5359,17 @@ msgstr "મેક્સિકો"
 msgid "Midline Dots"
 msgstr "મધ્યરેખા પરનાં ટપકાં"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "બાદબાકી બરાબર"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "અરીસા જેવાં ઇન્ડેન્ટ"
@@ -4566,6 +5388,9 @@ msgstr "ખૂટતા ફૉન્ટ"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team અને WordCraftના ફાળો આપનારા."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr ""
@@ -4594,14 +5419,23 @@ msgstr "સોમ"
 msgid "Monaco"
 msgstr "મોનાકો"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "મોન્ટેનેગ્રો"
 
 msgid "Month"
 msgstr "મહિનો"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "વધુ >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "વધુ રંગો…"
@@ -4642,6 +5476,9 @@ msgstr "મોરોક્કો"
 msgid "Mouse wheel scroll speed:"
 msgstr "માઉસ વ્હીલની સ્ક્રોલ ઝડપ:"
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "સમીકરણમાં ખસો"
 
@@ -4649,6 +5486,15 @@ msgid "Move or Resize"
 msgstr "ખસેડો કે કદ બદલો"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4665,6 +5511,9 @@ msgstr "ઉદ્ધરણ\nપછી ખસો"
 
 msgid "Move Selected Ink"
 msgstr "પસંદ કરેલી શાહી ખસેડો"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "ખેંચીને કોષ્ટક ખસેડો"
@@ -4698,6 +5547,9 @@ msgstr "બહુસ્તરીય યાદી"
 
 msgid "Multilevel List Library"
 msgstr "બહુસ્તરીય યાદી લાઇબ્રેરી"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "અનેક પાનાં"
@@ -4822,6 +5674,12 @@ msgstr "આગલી ફૂટનોટ"
 msgid "Next Record"
 msgstr "આગલો રેકોર્ડ"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "આગલો વિભાગ"
 
@@ -4852,6 +5710,15 @@ msgstr "બોર્ડર નહીં"
 msgid "No changes (read only)"
 msgstr "કોઈ ફેરફાર નહીં (માત્ર વાંચન)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "આ નકલમાં ફાળો આપનારાઓની માહિતી સામેલ નથી."
 
@@ -4861,14 +5728,29 @@ msgstr "કોઈ દસ્તાવેજ ખુલ્લો નથી. પહ�
 msgid "no equation at the caret"
 msgstr "કર્સર પર કોઈ સમીકરણ નથી"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "કોઈ ભૂલ મળી નથી: દરેક મર્જ ફીલ્ડ પ્રાપ્તકર્તાઓની યાદીમાં છે."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "ભરણ નહીં"
 
 msgid "No fill"
 msgstr "ભરણ નહીં"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "ચમક નહીં"
@@ -4882,8 +5764,14 @@ msgstr "ગ્રિડ નહીં"
 msgid "No header row"
 msgstr "હેડર હરોળ નથી"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "તમારી શોધ સાથે કોઈ આઇકન મેળ ખાતું નથી."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "બતાવવા માટે કોઈ આઇટમ નથી."
@@ -4900,8 +5788,20 @@ msgstr "લીટી નહીં"
 msgid "No Markup"
 msgstr "માર્કઅપ નહીં"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "આ નકલમાં મૉડલના શ્રેય સામેલ નથી."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr "તે ફાઇલમાં કોઈ નવા સ્રોત નથી"
@@ -4918,6 +5818,9 @@ msgstr "ફકરા વચ્ચે જગ્યા નહીં"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "કોઈ પ્રિન્ટર મળ્યું નથી. સિસ્ટમ પ્રિન્ટર ગોઠવો અથવા PDF નિકાસ કરો."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr "પુનઃપ્રાપ્તિની કોઈ નકલ નથી."
 
@@ -4929,6 +5832,9 @@ msgstr "માપ બદલ્યા વગર"
 
 msgid "No Shadow"
 msgstr "પડછાયો નહીં"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "નરમ કિનારી નહીં"
@@ -5014,8 +5920,17 @@ msgstr "સમીકરણ સંપાદિત થઈ રહ્યું ન�
 msgid "Not equal to"
 msgstr "બરાબર નથી"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
 msgstr "શબ્દકોશમાં નથી"
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
 
 msgid "Not installed — shown as"
 msgstr "ઇન્સ્ટૉલ નથી — આ રીતે બતાવ્યું"
@@ -5035,17 +5950,29 @@ msgstr "હજી સાચવ્યું નથી"
 msgid "Not set"
 msgstr "સેટ નથી"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "સેટ નથી: સિસ્ટમનાં સામાન્ય સ્થાનો"
 
 msgid "Not used by any command"
 msgstr "કોઈ આદેશ વાપરતો નથી"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "{name} નહીં"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "કંઈ નહીં"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "હજી કંઈ એકત્ર થયું નથી. તમે નકલ કે કટ કરેલી આઇટમ અહીં દેખાય છે."
@@ -5055,6 +5982,24 @@ msgstr "કંઈ પસંદ કરેલું નથી"
 
 msgid "Nothing of this type in the document."
 msgstr "દસ્તાવેજમાં આ પ્રકારનું કંઈ નથી."
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
+msgstr ""
 
 msgid "Now used by {command}"
 msgstr "હવે {command} વાપરે છે"
@@ -5076,6 +6021,9 @@ msgstr "કૉલમની સંખ્યા"
 
 msgid "Number of columns:"
 msgstr "કૉલમની સંખ્યા:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr "હરોળોની સંખ્યા"
@@ -5131,6 +6079,12 @@ msgstr "એકી પટ્ટાવાળી હરોળો"
 msgid "Odd Page"
 msgstr "એકી પાનું"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr ""
 
@@ -5173,6 +6127,9 @@ msgstr "જૂની મેનુ કી"
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "જૂની મેનુ કી: Alt, {keys}. લખવાનું ચાલુ રાખો, અથવા રદ કરવા માટે Esc દબાવો."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr "X11 પર, ટચપૅડ માઉસ વ્હીલની ઝડપને અનુસરે છે."
 
@@ -5181,6 +6138,9 @@ msgstr "ચાલુ: તમે લખો કે ઍરો કી વાપર�
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "ચાલુ: WordCraft ફાઇલ › હોમ પર ખૂલે છે, જેમાં ખાલી દસ્તાવેજ, ટેમ્પ્લેટ અને તમારા તાજેતરના દસ્તાવેજો હોય છે. બંધ: તે ખાલી દસ્તાવેજ ખોલે છે."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "એક"
@@ -5200,17 +6160,32 @@ msgstr "એક પાનું"
 msgid "One-sided"
 msgstr "એક બાજુ"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "માત્ર આ પ્રકારના સંપાદનની છૂટ આપો:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "સંપાદનયોગ્ય ચિહ્નિત વિસ્તારો સિવાય, માત્ર ટિપ્પણીઓ ઉમેરી શકાય છે."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "માત્ર પસંદ કરેલા લખાણ માટે"
 
 msgid "Only form fields can be filled in."
 msgstr "માત્ર ફૉર્મનાં ફીલ્ડ ભરી શકાય છે."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "માત્ર રૂપરેખા દૃશ્યમાં"
@@ -5236,6 +6211,9 @@ msgstr "માત્ર વેબ (http, https) અને ઈ-મેઇલ (mail
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr "ડાઉનલોડ માત્ર તમે જ ચાલુ કરી શકો: બટન પર જાતે ક્લિક કરો. તે ચાલુ થાય પછી એજન્ટ ઇન્સ્ટૉલ કરી શકે છે."
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr "ખુલ્લું"
@@ -5246,13 +6224,37 @@ msgstr "પહેલાં દસ્તાવેજ ખોલો"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "સિસ્ટમનો ફાઇલ સંવાદ ન દેખાય ત્યારે WordCraftના પોતાના બ્રાઉઝરથી ફાઇલ ખોલો."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument લખાણ (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr "OpenDocument લખાણ ટેમ્પ્લેટ (*.ott)"
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
+msgstr ""
+
+msgid "Opening {name}…"
 msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
@@ -5317,6 +6319,9 @@ msgstr "અન્ય:"
 
 msgid "Otherwise insert:"
 msgstr "નહીં તો આ દાખલ કરો:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "રૂપરેખાનું સ્તર"
@@ -5429,6 +6434,9 @@ msgstr "બુકમાર્ક કરેલો ભાગ જે પાના �
 msgid "Page Setup"
 msgstr "પાનાની ગોઠવણ"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "પાનાનું શીર્ષક"
 
@@ -5444,8 +6452,17 @@ msgstr "પાનાની પહોળાઈ"
 msgid "Page X of Y"
 msgstr "Yમાંથી પાનું X"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "પાનું {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "પાનાની\nબોર્ડર"
@@ -5472,6 +6489,15 @@ msgid "Panama"
 msgstr "પનામા"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5525,6 +6551,9 @@ msgstr "ગોળ કૌંસ"
 msgid "Parentheses with Separator"
 msgstr "વિભાજક સાથે ગોળ કૌંસ"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "આંશિક વિકલ"
 
@@ -5561,11 +6590,17 @@ msgstr "ચોંટાડો: માત્ર લખાણ રાખો"
 msgid "Paste: Merge Formatting"
 msgstr "ચોંટાડો: ફૉર્મેટિંગ ભેળવો"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "ક્લિપબોર્ડનું ચિત્ર ચોંટાડે છે."
 
 msgid "Paused"
 msgstr "થોભાવ્યું"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF દસ્તાવેજ (*.pdf)"
@@ -5575,6 +6610,9 @@ msgstr "પેન"
 
 msgid "People"
 msgstr "લોકો"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "સામયિક"
@@ -5609,14 +6647,26 @@ msgstr "પાઇ ભાગ્યા 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr ""
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "યાદીમાંથી ફીલ્ડ પસંદ કરો"
 
 msgid "Pick a template on the desktop app"
 msgstr "ડેસ્કટૉપ ઍપમાં ટેમ્પ્લેટ પસંદ કરો"
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
 msgstr "ફૉન્ટ ફાઇલો પસંદ કરો:"
+
+msgid "picked"
+msgstr ""
 
 msgid "Picked objects"
 msgstr "પસંદ કરેલા ઑબ્જેક્ટ"
@@ -5636,6 +6686,9 @@ msgstr "ચિત્ર સામગ્રી નિયંત્રણ"
 msgid "Picture Format"
 msgstr "ચિત્ર ફૉર્મેટ"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr "ચિત્રનો સ્રોત"
 
@@ -5653,6 +6706,27 @@ msgstr "ચિત્રો"
 
 msgid "Pie"
 msgstr "પાઇ"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "આ દસ્તાવેજમાં સ્થાન"
@@ -5678,6 +6752,10 @@ msgstr "સરવાળો બરાબર"
 msgid "Points and above"
 msgstr "પૉઇન્ટ અને વધુ"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "પોલિશ"
 
@@ -5693,11 +6771,29 @@ msgstr "પોર્ટુગીઝ (પોર્ટુગલ)"
 msgid "Possible spelling mistake"
 msgstr "જોડણીની સંભવિત ભૂલ"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "પિન કોડ"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "(1+x)ⁿની ઘાત શ્રેણી"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr "પસંદગીની પહોળાઈ"
@@ -5712,6 +6808,12 @@ msgid "Preset gradients"
 msgstr "તૈયાર ગ્રેડિયન્ટ"
 
 msgid "Press a key combination"
+msgstr ""
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
 msgstr ""
 
 msgid "Preview Results"
@@ -5731,6 +6833,12 @@ msgstr "પાછલું ફીલ્ડ"
 
 msgid "Previous Record"
 msgstr "પાછલો રેકોર્ડ"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "પાછલો વિભાગ"
@@ -5897,8 +7005,17 @@ msgstr "ઘાત સાથે કરણી"
 msgid "Radicals"
 msgstr "કરણીઓ"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "ઊંચું/નીચું"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "મોટેથી વાંચો"
@@ -5948,6 +7065,9 @@ msgstr "ક્લિપબોર્ડની વેબ સામગ્રી વ
 msgid "Recent documents to show:"
 msgstr "બતાવવાના તાજેતરના દસ્તાવેજો:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "તાજેતરમાં વાપરેલા ફૉન્ટ"
 
@@ -5966,6 +7086,15 @@ msgstr "પ્રાપ્તકર્તાઓ"
 msgid "Recipients: {count}"
 msgstr "પ્રાપ્તકર્તાઓ: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "એક રંગના ચિત્રને ફરી રંગો, જેમ કે આઇકન"
 
@@ -5977,6 +7106,9 @@ msgstr "રેકોર્ડ"
 
 msgid "Record Macro"
 msgstr "મૅક્રો રેકોર્ડ કરો"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr "રેકોર્ડ"
@@ -6008,10 +7140,16 @@ msgstr "સંદર્ભનો પ્રકાર:"
 msgid "References"
 msgstr "સંદર્ભો"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "પ્રતિબિંબ"
 
 msgid "Refresh printers"
+msgstr ""
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
 msgstr ""
 
 msgid "Region:"
@@ -6041,14 +7179,26 @@ msgstr "નકારો અને આગળ વધો"
 msgid "Reject Change"
 msgstr "ફેરફાર નકારો"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "સંબંધ"
 
 msgid "Relative to original picture size"
 msgstr "મૂળ ચિત્રના કદની સાપેક્ષે"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "ઉમેરેલો ફૉન્ટ દૂર કરો"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr ""
@@ -6098,6 +7248,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr "લીટી-વિરામ દૂર કરો"
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "સાચવતી વખતે ટિપ્પણીઓ, ફેરફારો અને ફાઇલના ગુણધર્મોમાંથી મારું નામ દૂર કરો"
 
@@ -6131,6 +7284,12 @@ msgstr "વિરામચિહ્ન પહેલાંની જગ્યા 
 msgid "Remove Watermark"
 msgstr "વૉટરમાર્ક દૂર કરો"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr "તાજેતરની યાદીમાંથી {count} દસ્તાવેજો દૂર કર્યા"
 
@@ -6139,6 +7298,9 @@ msgstr "તાજેતરની યાદીમાંથી {name} દૂર �
 
 msgid "Rename Document"
 msgstr "દસ્તાવેજનું નામ બદલો"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "ફરી ખોલો"
@@ -6158,6 +7320,9 @@ msgstr "પુનરાવર્તિત શબ્દ"
 msgid "Repeating Section Content Control"
 msgstr "પુનરાવર્તિત વિભાગ સામગ્રી નિયંત્રણ"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "બધું બદલો"
 
@@ -6167,11 +7332,20 @@ msgstr "લખતી વખતે બદલો"
 msgid "Replace Document Text"
 msgstr "દસ્તાવેજનું લખાણ બદલો"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "લખતી વખતે લખાણ બદલો"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "આનાથી બદલો:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "રીપ્લે"
@@ -6188,6 +7362,9 @@ msgstr "સંશોધકને ઑનલાઇન સેવાની જરૂ
 msgid "Reset All…"
 msgstr "બધું રીસેટ કરો…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "અક્ષરનું ફૉર્મેટિંગ રીસેટ કરો"
 
@@ -6200,13 +7377,25 @@ msgstr "ડિફૉલ્ટ ફૉર્મેટિંગ રીસેટ ક
 msgid "Reset Graphic"
 msgstr "ગ્રાફિક રીસેટ કરો"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "ફકરાનું ફૉર્મેટિંગ રીસેટ કરો"
 
 msgid "Reset Picture"
 msgstr "ચિત્ર રીસેટ કરો"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
+msgstr ""
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
 msgstr ""
 
 msgid "Reset to Normal"
@@ -6238,6 +7427,12 @@ msgstr "દરેક વિભાગમાં ફરી શરૂ કરો"
 
 msgid "Restart list after:"
 msgstr "આ પછી યાદી ફરી શરૂ કરો:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "પુનઃસ્થાપિત કરવાથી સાચવ્યા વગરની નકલ ખૂલે છે. તમારી મૂળ ફાઇલ બદલાતી નથી."
@@ -6281,6 +7476,9 @@ msgstr "રિબન"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "રિબન અને ઝડપી ઍક્સેસ ટૂલબાર:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "રિબનનાં ટૅબ"
 
@@ -6314,6 +7512,9 @@ msgstr "બે વાર જમણો કૌંસ"
 msgid "Right indent"
 msgstr "જમણું ઇન્ડેન્ટ"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "જમણો હાંસિયો"
 
@@ -6328,6 +7529,9 @@ msgstr "જમણેથી ડાબે વિભાગ"
 
 msgid "Right-to-Left Table"
 msgstr "જમણેથી ડાબે કોષ્ટક"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "જમણેથી ડાબે લખાણની દિશા"
@@ -6358,6 +7562,9 @@ msgstr "જમણે 90° ફેરવો"
 
 msgid "Rotate with shape"
 msgstr "આકાર સાથે ફેરવો"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr "ગોળ ખૂણાવાળું"
@@ -6395,6 +7602,15 @@ msgstr "રિઝ્યુમે"
 msgid "SAMPLE"
 msgstr "નમૂનો"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr ""
 
@@ -6404,11 +7620,20 @@ msgstr "સંતૃપ્તિ અને ફરી રંગવું"
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "બીજા ફૉર્મેટમાં નકલ સાચવો. છાપકામ PDF દ્વારા થાય છે, જેને તમે કોઈ પણ વ્યૂઅરમાંથી છાપી શકો."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Word ટેમ્પ્લેટ તરીકે સાચવો…"
 
 msgid "Save documents"
 msgstr "દસ્તાવેજો સાચવો"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "ઑટોસેવ ચાલુ કરવા માટે દસ્તાવેજ સાચવો"
@@ -6419,6 +7644,9 @@ msgstr "ઑટોસેવ ચાલુ કરવા માટે દસ્ત�
 msgid "Save these pages as PDF…"
 msgstr "આ પાનાં PDF તરીકે સાચવો…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr "સાચવ્યું. ફૉર્મેટ કરેલા દૃશ્યમાંના ફેરફારોને કારણે Markdown ફરીથી લખવું પડ્યું, તેથી તેનું પોતાનું લેઆઉટ જળવાયું નથી."
 
@@ -6427,6 +7655,9 @@ msgstr ""
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "તમારા ટેમ્પ્લેટ ફોલ્ડરમાં .dotx ટેમ્પ્લેટ સાચવે છે. તે ફાઇલ › નવું માં વ્યક્તિગત હેઠળ દેખાય છે."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "{name} સાચવવાનું રદ થયું, તેથી તે હજી ખુલ્લું છે અને કંઈ ગુમાવ્યું નથી."
@@ -6445,6 +7676,9 @@ msgstr "ફૉન્ટનાં કદ પ્રમાણસર બદલો"
 
 msgid "Scale to paper size"
 msgstr "કાગળના કદ મુજબ માપ બદલો"
+
+msgid "scale, resize"
+msgstr ""
 
 msgid "Scatter"
 msgstr "સ્કેટર"
@@ -6467,8 +7701,17 @@ msgstr "સ્ક્રીન પર લખાણની સુંવાળપ"
 msgid "Screen text smoothing:"
 msgstr "સ્ક્રીન પર લખાણની સુંવાળપ:"
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "સ્ક્રિપ્ટ"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "રિબન ડાબે સ્ક્રોલ કરો"
@@ -6479,11 +7722,26 @@ msgstr "રિબન જમણે સ્ક્રોલ કરો"
 msgid "Scrolling"
 msgstr "સ્ક્રોલિંગ"
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "આદેશો શોધો"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "આદેશો અને મદદ શોધો"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "દસ્તાવેજમાં શોધો"
@@ -6494,14 +7752,26 @@ msgstr "ટેમ્પ્લેટ શોધો"
 msgid "Search icons"
 msgstr "આઇકન શોધો"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "શોધના વિકલ્પો"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "શોધો:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "સેકન્ટ વિધેય"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "વિભાગ 1.01"
@@ -6514,6 +7784,9 @@ msgstr "વિભાગ-વિરામ"
 
 msgid "Section Character"
 msgstr "વિભાગ અક્ષર"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr ""
@@ -6590,6 +7863,9 @@ msgstr "પહેલાં ટેક્સ્ટ બૉક્સ પસંદ �
 msgid "select a text box linked to another first"
 msgstr "પહેલાં બીજા સાથે જોડાયેલું ટેક્સ્ટ બૉક્સ પસંદ કરો"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr "કૅનવાસનો ભાગ પસંદ કરો"
 
@@ -6656,6 +7932,9 @@ msgstr "પહેલાં બે કે વધુ ચિત્રો કે આ
 msgid "Select Word"
 msgstr "શબ્દ પસંદ કરો"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "પ્રાપ્તકર્તાઓ\nપસંદ કરો"
 
@@ -6710,6 +7989,9 @@ msgstr "શ્રેણીનું નામ"
 msgid "Series {n}"
 msgstr "શ્રેણી {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "ડિફૉલ્ટ તરીકે સેટ કરો"
 
@@ -6752,11 +8034,17 @@ msgstr "ફકરાનું ફૉર્મેટિંગ સેટ કરો
 msgid "Set Proofing Language…"
 msgstr "પ્રૂફિંગ ભાષા સેટ કરો…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr "કસ્ટમ રંગો વાપરવા માટે લખાણ ફલકમાં રંગો સેટ કરો."
 
 msgid "set your name in File › Options"
 msgstr "ફાઇલ › વિકલ્પોમાં તમારું નામ સેટ કરો"
+
+msgid "Set {row} as History Brush Source"
+msgstr ""
 
 msgid "Setting:"
 msgstr "સેટિંગ:"
@@ -6803,6 +8091,9 @@ msgstr "શૉર્ટકટ કી:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "ચિત્રો અને આકારો ખસેડતી વખતે ગોઠવણી માર્ગદર્શક બતાવો"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "બધાં ફૉર્મેટિંગ ચિહ્નો બતાવો"
 
@@ -6827,11 +8118,26 @@ msgstr "દૃશ્ય › મોડ બદલો ની જેમ, દસ્�
 msgid "Show every bibliography field"
 msgstr "ગ્રંથસૂચિનું દરેક ફીલ્ડ બતાવો"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "માત્ર પહેલી લીટી બતાવો"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "શૈલીઓની ગૅલેરીમાં બતાવો"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "તેનો યાદી નંબર બતાવો"
@@ -6844,6 +8150,9 @@ msgstr "બધાં ઉપલાં સ્તરો સાથે તેનો �
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "કી-સૂચનો બતાવો (Alt કે F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "સ્તર બતાવો"
@@ -6878,6 +8187,9 @@ msgstr "સ્તર 9 બતાવો"
 msgid "Show Markup"
 msgstr "માર્કઅપ બતાવો"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "નોંધો બતાવો"
 
@@ -6893,8 +8205,17 @@ msgstr "શૈલી બતાવો કે છુપાવો"
 msgid "Show Quick Access Toolbar"
 msgstr "ઝડપી ઍક્સેસ ટૂલબાર બતાવો"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "પુનરાવર્તનો બલૂનમાં બતાવો"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "લખાણનું ફૉર્મેટિંગ બતાવો"
@@ -6921,6 +8242,12 @@ msgid "Show the Start screen when WordCraft starts"
 msgstr "WordCraft શરૂ થાય ત્યારે શરૂઆતની સ્ક્રીન બતાવો"
 
 msgid "Show the tips you asked not to see again."
+msgstr ""
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
 msgstr ""
 
 msgid "Show {row}"
@@ -6988,6 +8315,9 @@ msgstr "કાટકોણ ત્રિકોણની બાજુઓ"
 
 msgid "Signature Line"
 msgstr "સહીની લીટી"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr "સાદી ફ્રેમ"
@@ -7076,11 +8406,23 @@ msgstr "આ શરતે રેકોર્ડ છોડો"
 msgid "Skip Record If…"
 msgstr "આ શરતે રેકોર્ડ છોડો…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "નીચે ઢાળ"
 
 msgid "Slant Up"
 msgstr "ઉપર ઢાળ"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "સ્લોવાક"
@@ -7088,11 +8430,17 @@ msgstr "સ્લોવાક"
 msgid "Slovenian"
 msgstr "સ્લોવેનિયન"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "નાના કૅપિટલ"
 
 msgid "Small change"
 msgstr "નાનો ફેરફાર"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "સીધાં અવતરણચિહ્નોને બદલે સ્માર્ટ અવતરણચિહ્નો"
@@ -7109,6 +8457,9 @@ msgstr "SmartArt શૈલીઓ"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "સરળ સ્ક્રોલિંગ અને ઝૂમિંગ, અને ધીમે ધીમે દેખાતાં મેનુ અને બટન. બંધ હોય ત્યારે દરેક ફેરફાર તરત દેખાય છે."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "નરમ કિનારી"
 
@@ -7117,6 +8468,12 @@ msgstr "નરમ કિનારી"
 
 msgid "Soft Glow"
 msgstr "હળવી ચમક"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "ઘન ઍક્સેન્ટ"
@@ -7127,11 +8484,17 @@ msgstr "ઘન ભરણ"
 msgid "Solid line"
 msgstr "સળંગ લીટી"
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "ક્યારેક"
 
 msgid "Sort by:"
 msgstr "આ મુજબ ક્રમ:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "ક્રમ:"
@@ -7163,11 +8526,17 @@ msgstr "જગ્યા"
 msgid "Space after"
 msgstr "પછી જગ્યા"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "પછી જગ્યા: {pt} pt"
 
 msgid "Space before"
 msgstr "પહેલાં જગ્યા"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr ""
@@ -7175,8 +8544,20 @@ msgstr ""
 msgid "Space before: {pt} pt"
 msgstr "પહેલાં જગ્યા: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "અંતર (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "સ્પેન"
@@ -7286,6 +8667,9 @@ msgstr "શરૂઆત"
 msgid "State"
 msgstr "રાજ્ય"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7297,6 +8681,9 @@ msgstr "સ્થિતિ પટ્ટીમાં ગણતરી:"
 
 msgid "Status count"
 msgstr "સ્થિતિ ગણતરી"
+
+msgid "Still rendering…"
+msgstr ""
 
 msgid "Still there? I can hear you thinking."
 msgstr ""
@@ -7346,6 +8733,10 @@ msgstr "સ્ટુડિયો મુખપૃષ્ઠ"
 msgid "Studio handbook"
 msgstr "સ્ટુડિયો હેન્ડબુક"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7385,11 +8776,17 @@ msgstr "શૈલીઓ:"
 msgid "Subentry:"
 msgstr "પેટા-પ્રવિષ્ટિ:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "છાપકામ મોકલો"
 
 msgid "Submitting print job…"
 msgstr "છાપકામ મોકલી રહ્યાં છીએ…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "સબસ્ક્રિપ્ટ-સુપરસ્ક્રિપ્ટ"
@@ -7405,6 +8802,9 @@ msgstr "હળવો ભાર"
 
 msgid "Subtle Reference"
 msgstr "હળવો સંદર્ભ"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "સૂચવેલા"
@@ -7463,6 +8863,9 @@ msgstr "સ્વાહિલી"
 msgid "Swap footnotes and endnotes"
 msgstr "ફૂટનોટ અને એન્ડનોટ અદલાબદલી કરો"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "સ્વીડિશ"
 
@@ -7480,6 +8883,9 @@ msgstr "વિન્ડો\nબદલો"
 
 msgid "Switzerland"
 msgstr "સ્વિટ્ઝર્લૅન્ડ"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr "ચિહ્ન…"
@@ -7563,6 +8969,9 @@ msgstr "કોષ્ટકના ગુણધર્મો"
 msgid "Table Properties…"
 msgstr "કોષ્ટકના ગુણધર્મો…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "કોષ્ટકની હરોળની ઊંચાઈ"
 
@@ -7571,6 +8980,9 @@ msgstr "કોષ્ટકનું કદ"
 
 msgid "Table Style Options"
 msgstr "કોષ્ટક શૈલીના વિકલ્પો"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "કોષ્ટક શૈલીઓ"
@@ -7623,6 +9035,9 @@ msgstr "ટેક્નોલૉજી"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr "દસ્તાવેજના ખૂટતા ફૉન્ટ ડાઉનલોડ થઈ શકે ત્યારે મને જણાવો"
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr "ટેમ્પ્લેટ"
 
@@ -7631,6 +9046,9 @@ msgstr "ટેમ્પ્લેટ અને ઍડ-ઇન"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "તમારા ટેમ્પ્લેટ ફોલ્ડરમાં સાચવેલાં ટેમ્પ્લેટ અહીં દેખાય છે."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "ટેક્સ્ટ બૉક્સ"
@@ -7655,6 +9073,9 @@ msgstr "લખાણની દિશા"
 
 msgid "Text Effects"
 msgstr "લખાણની અસરો"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "લખાણની અસરો અને ટાઇપોગ્રાફી"
@@ -7710,6 +9131,12 @@ msgstr ""
 msgid "Text Wrapping"
 msgstr "લખાણ વીંટાળવું"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "ટેક્સ્ટ\nબૉક્સ"
 
@@ -7722,11 +9149,23 @@ msgstr "થાઈ"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "તે ફૉર્મેટ બધું જાળવતું નથી, તેથી દસ્તાવેજ હજી ખુલ્લો છે. આગળ વધવા માટે તેને Word દસ્તાવેજ (.docx) તરીકે સાચવો."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "તે પાસવર્ડ સાચો નથી. તપાસો (પાસવર્ડમાં કૅપિટલ-નાના અક્ષરનો ફરક પડે છે) અને ફરી પ્રયાસ કરો."
 
 msgid "That place is no longer in the document."
 msgstr "તે સ્થાન હવે દસ્તાવેજમાં નથી."
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
+msgstr ""
 
 msgid "The clipboard is empty."
 msgstr "ક્લિપબોર્ડ ખાલી છે."
@@ -7742,6 +9181,9 @@ msgstr "કર્સર કોષ્ટકમાં નથી"
 
 msgid "The date it is today"
 msgstr "આજની તારીખ"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "દસ્તાવેજમાં હજી કોઈ બુકમાર્ક નથી."
@@ -7761,6 +9203,21 @@ msgstr "દસ્તાવેજ પાસવર્ડ સાથે સચવા
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "તમે જે દસ્તાવેજ સંપાદિત કરો છો તેમાં નામ અને તારીખો રહે છે; માત્ર સાચવેલી ફાઇલમાંથી તે બાકાત રહે છે."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "આ કદના પાના પર હાંસિયા સમાતા નથી; પહેલાં હાંસિયા નાના કરો."
 
@@ -7769,6 +9226,9 @@ msgstr ""
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "નવી શૈલી હાલના ફકરાનું ફૉર્મેટિંગ લે છે."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Normal ટેમ્પ્લેટ વાંચી શકાયું નહીં, તેથી આ દસ્તાવેજ WordCraftનું પોતાનું ફૉર્મેટિંગ વાપરે છે."
@@ -7791,8 +9251,20 @@ msgstr "પાસવર્ડ વૈકલ્પિક છે; તેના વ�
 msgid "The password is removed. Save the document to keep the change."
 msgstr "પાસવર્ડ દૂર થયો. ફેરફાર જાળવવા માટે દસ્તાવેજ સાચવો."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr "ક્લિપબોર્ડ પરનું ચિત્ર વાંચી શકાયું નહીં: {error}"
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
+msgstr ""
 
 msgid "The preview could not be drawn"
 msgstr "પૂર્વાવલોકન દોરી શકાયું નહીં"
@@ -7802,6 +9274,9 @@ msgstr ""
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "પ્રાપ્તકર્તાઓની યાદીનું તે ફીલ્ડ જે સરનામા બ્લૉક અને અભિવાદનની લીટીનો દરેક ભાગ ભરે છે."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "જોડણી અને વ્યાકરણની તપાસ પૂર્ણ થઈ."
@@ -7821,8 +9296,20 @@ msgstr ""
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "દાખલ કરવાના સ્થાન પરનું લખાણ જોડણી કે વ્યાકરણ તપાસશો નહીં તરીકે ચિહ્નિત છે."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "અત્યારનો સમય"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7872,6 +9359,12 @@ msgstr "બતાવો/છુપાવો ¶ બંધ હોય ત્યા�
 msgid "These merge fields aren't in the recipient list:"
 msgstr "આ મર્જ ફીલ્ડ પ્રાપ્તકર્તાઓની યાદીમાં નથી:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "આ સેટિંગ્સ નવા દસ્તાવેજો માટે વપરાશે."
 
@@ -7914,14 +9407,29 @@ msgstr "માત્ર આ દસ્તાવેજ?"
 msgid "This field has no options."
 msgstr "આ ફીલ્ડના કોઈ વિકલ્પો નથી."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "આ ફોલ્ડર વાંચી શકાતું નથી: {error}"
 
 msgid "This font has no characters to show."
 msgstr "આ ફૉન્ટમાં બતાવવા માટે કોઈ અક્ષર નથી."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "આ આઇટમ પહેલેથી સૌથી ઉપલા સ્તરે છે"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "આ પાનું"
@@ -7947,6 +9455,9 @@ msgstr ""
 msgid "this text box is already linked: break the link first"
 msgstr "આ ટેક્સ્ટ બૉક્સ પહેલેથી જોડાયેલું છે: પહેલાં લિંક તોડો"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "ત્રણ"
 
@@ -7958,6 +9469,9 @@ msgstr "ચુસ્ત"
 
 msgid "Tilde"
 msgstr "ટિલ્ડ"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "સૂચન"
@@ -8014,6 +9528,9 @@ msgstr "ઉપર અને નીચે"
 msgid "Top Border"
 msgstr "ઉપરની બોર્ડર"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "ઉપરનો ડાબો કોષ"
 
@@ -8026,6 +9543,9 @@ msgstr "પાનાની ઉપર"
 msgid "Top of the Document"
 msgstr "દસ્તાવેજની શરૂઆત"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "ઉપરનો જમણો કોષ"
 
@@ -8034,6 +9554,9 @@ msgstr "સરવાળાની હરોળ"
 
 msgid "Touchpad scroll speed:"
 msgstr "ટચપૅડની સ્ક્રોલ ઝડપ:"
+
+msgid "trace, vectorize"
+msgstr ""
 
 msgid "Track Changes"
 msgstr "ફેરફારો ટ્રૅક કરો"
@@ -8188,6 +9711,9 @@ msgstr "યુક્રેન"
 msgid "Ukrainian"
 msgstr "યુક્રેનિયન"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "ચેક ન કરેલું ચિહ્ન"
 
@@ -8242,16 +9768,28 @@ msgstr "સબસ્ક્રિપ્ટ-સુપરસ્ક્રિપ્�
 msgid "Unions and Intersections"
 msgstr "યોગ અને છેદ"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "યુનાઇટેડ કિંગડમ"
 
 msgid "United States"
 msgstr "યુનાઇટેડ સ્ટેટ્સ"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "અજાણી સુશોભિત લખાણ શૈલી `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "ફીલ્ડની લિંક તોડો"
@@ -8262,14 +9800,35 @@ msgstr "ઉદ્ધરણોની\nલિંક તોડો"
 msgid "Unlock Fields"
 msgstr "ફીલ્ડ અનલૉક કરો"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "ઉપર તરફ ત્રાંસાં ટપકાં"
 
 msgid "Up one level"
 msgstr ""
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
 msgstr "વેબ બ્રાઉઝરમાં અપડેટની તપાસ સમર્થિત નથી."
+
+msgid "Update checks are turned off in {app}."
+msgstr ""
 
 msgid "Update Field"
 msgstr "ફીલ્ડ અપડેટ કરો"
@@ -8277,8 +9836,14 @@ msgstr "ફીલ્ડ અપડેટ કરો"
 msgid "Update fields before printing"
 msgstr "છાપતાં પહેલાં ફીલ્ડ અપડેટ કરો"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "સૂચિ અપડેટ કરો"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "શૈલીને પસંદગી મુજબ અપડેટ કરો"
@@ -8301,6 +9866,9 @@ msgstr "પસંદગી સાથે મેળ ખાય તેમ અપડ�
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr "આ વિન્ડોમાં અપડેટ બંધ છે: WordCraft બીજા પ્રોગ્રામનાં AppImage સેટિંગ્સ સાથે શરૂ થયું હતું. અપડેટ કરવા માટે WordCraftને તેની પોતાની મેનુ એન્ટ્રીમાંથી શરૂ કરો."
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "તાત્કાલિક"
 
@@ -8309,6 +9877,9 @@ msgstr ""
 
 msgid "Uruguay"
 msgstr "ઉરુગ્વે"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "વ્યંજન ધ્વનિ પહેલાં \"a\" વાપરો"
@@ -8349,6 +9920,12 @@ msgstr "વપરાશકર્તાનું નામ:"
 msgid "User templates:"
 msgstr "વપરાશકર્તાનાં ટેમ્પ્લેટ:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "સદિશ A"
 
@@ -8375,6 +9952,9 @@ msgstr "ઊભી રેખાઓ"
 
 msgid "Vertical Dots"
 msgstr "ઊભાં ટપકાં"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "વિયેતનામી"
@@ -8406,6 +9986,9 @@ msgstr ""
 msgid "Views"
 msgstr "દૃશ્યો"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "દૃશ્ય અસરો"
 
@@ -8424,6 +10007,9 @@ msgstr "સીમાઓ સાથે કદ સંકલ"
 msgid "Volume Integral with Stacked Limits"
 msgstr "ઉપર-નીચે સીમાઓ સાથે કદ સંકલ"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "બંધ કરતાં પહેલાં છાપકામ મોકલાઈ જાય ત્યાં સુધી રાહ જુઓ."
 
@@ -8432,6 +10018,9 @@ msgstr "સાચવવાનું પૂરું થાય તેની ર�
 
 msgid "Waiting for Zotero…"
 msgstr "Zoteroની રાહ જોઈ રહ્યાં છીએ…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "બાહ્ય રેખા સાથે ગરમ ગ્રેડિયન્ટ"
@@ -8463,6 +10052,9 @@ msgstr "વેલ્શ"
 msgid "West"
 msgstr "પશ્ચિમ"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "આ દસ્તાવેજ પહેલી વાર ક્યારે બન્યો"
 
@@ -8471,6 +10063,9 @@ msgstr "આ દસ્તાવેજ છેલ્લે ક્યારે છ�
 
 msgid "When this document was most recently saved"
 msgstr "આ દસ્તાવેજ છેલ્લે ક્યારે સચવાયો"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "ખાલી જગ્યા"
@@ -8492,6 +10087,9 @@ msgstr "આખું કોષ્ટક"
 
 msgid "Whole words"
 msgstr "આખા શબ્દો"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "પહોળું"
@@ -8559,6 +10157,9 @@ msgstr ""
 msgid "Words only"
 msgstr "માત્ર શબ્દો"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "લખાણ વીંટાળો"
 
@@ -8579,6 +10180,9 @@ msgstr ""
 
 msgid "x bar"
 msgstr "x બાર"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "વર્ષ"
@@ -8616,6 +10220,9 @@ msgstr "તમારી સિસ્ટમમાં ઍનિમેશન અસ
 msgid "Zoom to"
 msgstr "આટલું ઝૂમ કરો"
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr ""
 
@@ -8631,6 +10238,24 @@ msgstr "{added}; {count} વાંચી શકાયાં નહીં: {names
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} છોડી દીધાં (મર્યાદા {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr "{chars} અક્ષરો"
 
@@ -8640,7 +10265,13 @@ msgstr "{chars} અક્ષરો (જગ્યા વગર)"
 msgid "{cols}×{rows} Table"
 msgstr "{cols}×{rows} કોષ્ટક"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
+msgstr ""
+
+msgid "{count} is not a valid count"
 msgstr ""
 
 msgid "{count} items highlighted"
@@ -8651,6 +10282,30 @@ msgstr "{total}માંથી {count} પાનાં છપાશે"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total}માંથી {count} પ્રાપ્તકર્તાઓ મર્જ થશે."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, રેકોર્ડ {n}"
@@ -8686,6 +10341,12 @@ msgid "{key}+Click to follow link"
 msgstr "લિંક ખોલવા માટે {key}+ક્લિક કરો"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
+msgstr ""
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
 msgstr ""
 
 msgid "{language} (default)"
@@ -8727,17 +10388,47 @@ msgstr "{name}   {height} × {width} ઇંચ"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} મિમી"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
+msgstr ""
+
+msgid "{name} in degrees"
 msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr ""
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "{name}ના વિકલ્પો"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} મળ્યું નથી."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8747,6 +10438,15 @@ msgstr[1] "{n} દિવસ પહેલાં"
 
 msgid "{n} entries marked."
 msgstr "{n} પ્રવિષ્ટિઓ ચિહ્નિત થઈ."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} ft"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} h ago"
@@ -8760,13 +10460,31 @@ msgid_plural "{n} hours ago"
 msgstr[0] "{n} કલાક પહેલાં"
 msgstr[1] "{n} કલાક પહેલાં"
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} લીટીઓ"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 msgctxt "@plural"
@@ -8781,13 +10499,28 @@ msgid_plural "{n} minutes ago"
 msgstr[0] "{n} મિનિટ પહેલાં"
 msgstr[1] "{n} મિનિટ પહેલાં"
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] "{n} મહિના પહેલાં"
 msgstr[1] "{n} મહિના પહેલાં"
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
+msgstr ""
+
+msgid "{n} pt and above"
 msgstr ""
 
 msgctxt "@plural"
@@ -8796,11 +10529,17 @@ msgid_plural "{n} replies"
 msgstr[0] "{n} જવાબ"
 msgstr[1] "{n} જવાબ"
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] "{n} વર્ષ પહેલાં"
 msgstr[1] "{n} વર્ષ પહેલાં"
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8814,11 +10553,29 @@ msgstr "{chars}માંથી {selected} અક્ષરો (જગ્યા �
 msgid "{selected} of {words} words"
 msgstr "{words}માંથી {selected} શબ્દો"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr ""
 
 msgid "{status} (not compared: {items})"
 msgstr "{status} (સરખામણી નથી થઈ: {items})"
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr "{width} × {height} મિમી"
@@ -8838,8 +10595,23 @@ msgstr ""
 msgid "{words} words. That's {words} more than I've written today."
 msgstr ""
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "“{text}” ({row}, {series}) સંખ્યા નથી."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr ""

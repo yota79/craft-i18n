@@ -37,6 +37,30 @@ msgstr "32 bitů na pixel"
 msgid "8 bit"
 msgstr "8 bitů"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Právě se odebírá písmo ze zdroje {installed}. Až se odebrání dokončí, zkuste to znovu."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Písmo nainstalované mimo úložiště písem už má název rodiny {family} nebo některého z jejích stylů a úložiště písem ho nemůže nahradit. Chcete-li nainstalovat verzi ze zdroje {source}, nejdříve ono písmo odeberte nástroji pro písma ve vašem systému."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Tento název má písmo nainstalované mimo úložiště písem. Chcete-li nainstalovat toto písmo, nejdříve ono druhé odeberte nástroji pro písma ve vašem systému."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Novější seznam písem nebylo možné použít celý, proto zůstává ten dosavadní."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Novější seznam písem neprošel kontrolou, proto nebyl použit."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Novější seznam písem vyžaduje aktualizaci aplikace."
+
 msgid "About"
 msgstr "O aplikaci"
 
@@ -148,6 +172,14 @@ msgstr "Všechny stránky"
 msgid "All Slices"
 msgstr "Všechny řezy"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Povolit stahování"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Povolit stahování písem?"
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +209,10 @@ msgstr "Animace"
 
 msgid "Animation effects"
 msgstr "Animační efekty"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Nejdříve odpovězte na otázku o stahování."
 
 msgid "Anti-Alias"
 msgstr "Vyhlazování"
@@ -211,6 +247,14 @@ msgstr "Použít sadu dat"
 
 msgid "Apply to:"
 msgstr "Použít na:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Použít {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Použít {style}"
 
 msgid "Arc"
 msgstr "Oblouk"
@@ -455,8 +499,24 @@ msgstr "Pytlovina"
 msgid "Calculate"
 msgstr "Výpočet"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Seznam písem nelze otevřít"
+
 msgid "Cancel"
 msgstr "Zrušit"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Zrušit stahování"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Zrušit stahování rodiny {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Zrušit stahování stylu {style}"
 
 msgid "Canvas"
 msgstr "Plátno"
@@ -758,6 +818,14 @@ msgstr "Rohy"
 msgid "Correction"
 msgstr "Korekce"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Nepodařilo se ověřit, zda existuje novější seznam písem. Zobrazuje se vestavěný seznam."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Nepodařilo se ověřit, zda existuje novější seznam písem. Zobrazuje se seznam ze dne {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} nelze otevřít: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} nelze otevřít: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} nelze otevřít: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Kopie se nepodařilo odebrat ze systémové složky písem: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Nepodařilo se uložit, kde má být tato rodina k dispozici: {error}"
 
 msgid "Country"
 msgstr "Země"
@@ -777,6 +853,10 @@ msgstr "Hloubka prasklin"
 
 msgid "Crack Spacing"
 msgstr "Rozestup prasklin"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Aplikace Craft přestanou toto písmo používat. V dokumentech, které ho používají, se místo něj zobrazí jiné písmo."
 
 msgid "Create"
 msgstr "Vytvořit"
@@ -1054,6 +1134,10 @@ msgstr "Dolů"
 msgid "Download"
 msgstr "Stáhnout"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Stahování zrušeno."
+
 msgid "Draft"
 msgstr "Koncept"
 
@@ -1315,6 +1399,18 @@ msgstr "Výplň:"
 msgid "Filter"
 msgstr "Filtr"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Seznam zužují filtry. Chcete-li hledat ve všech písmech, vymažte je."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filtry: zapnut {n}"
+msgstr[1] "Filtry: zapnuty {n}"
+msgstr[2] "Filtry: zapnuto {n}"
+
 msgid "Find"
 msgstr "Najít"
 
@@ -1374,6 +1470,10 @@ msgstr "Složka"
 
 msgid "Font"
 msgstr "Písmo"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Seznam písem ze dne {date}"
 
 msgid "Font Size"
 msgstr "Velikost písma"
@@ -1603,6 +1703,10 @@ msgstr "Skrýt vše"
 msgid "Hide Grid"
 msgstr "Skrýt mřížku"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Skrýt nainstalovaná písma"
+
 msgid "Hide Others"
 msgstr "Skrýt ostatní"
 
@@ -1713,6 +1817,10 @@ msgstr "Uvnitř"
 
 msgid "Inspect Document"
 msgstr "Prozkoumat dokument"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Nainstalovat vše"
 
 msgid "Install Plug-in"
 msgstr "Nainstalovat zásuvný modul"
@@ -1870,6 +1978,10 @@ msgstr "Vlevo"
 msgid "Left Diagonal"
 msgstr "Levá diagonála"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Ponecháno v systémové složce písem, protože se kopie změnily: {files}"
+
 msgid "Left to Right"
 msgstr "Zleva doprava"
 
@@ -1920,6 +2032,10 @@ msgstr "Knihovny"
 
 msgid "Library"
 msgstr "Knihovna"
+
+#, fuzzy
+msgid "License text"
+msgstr "Text licence"
 
 msgid "Light"
 msgstr "Světlý"
@@ -2182,6 +2298,14 @@ msgstr "Jednobarevné"
 msgid "More"
 msgstr "Více"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Další možnosti pro Nainstalovat vše"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Další možnosti pro {family}"
+
 msgid "Mosaic"
 msgstr "Mozaika"
 
@@ -2302,6 +2426,10 @@ msgstr "Žádný dokument"
 msgid "No document open"
 msgstr "Není otevřen žádný dokument"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Hledání „{text}“ neodpovídá žádné písmo"
+
 msgid "No limit"
 msgstr "Bez omezení"
 
@@ -2379,6 +2507,10 @@ msgstr "Zapnuto"
 
 msgid "Only Web Colors"
 msgstr "Jen webové barvy"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Tuto změnu můžete provést jen vy sami, kliknutím nebo stiskem klávesy. Automatizační klient ji provést nemůže."
 
 msgid "Opacity"
 msgstr "Krytí"
@@ -2665,6 +2797,10 @@ msgstr "Tlak"
 msgid "Preview"
 msgstr "Náhled"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Náhled rodiny {family} není k dispozici"
+
 msgid "Previous"
 msgstr "Předchozí"
 
@@ -2836,6 +2972,10 @@ msgstr "Odstranit pozadí"
 msgid "Remove from favorites"
 msgstr "Odebrat z oblíbených"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Odebrat {family}?"
+
 msgid "Rename"
 msgstr "Přejmenovat"
 
@@ -2853,6 +2993,10 @@ msgstr "Opakovat"
 
 msgid "Replace"
 msgstr "Nahradit"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Nahradit {family}?"
 
 msgid "Replace:"
 msgstr "Nahradit:"
@@ -2968,8 +3112,16 @@ msgstr "Pravítka a mřížky"
 msgid "Russian"
 msgstr "Ruština"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Písmo se stejným názvem už je nainstalované"
+
 msgid "Sample Size"
 msgstr "Velikost vzorku"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Ukázky se načtou po obnovení připojení."
 
 msgid "Sandstone"
 msgstr "Pískovec"
@@ -3051,6 +3203,10 @@ msgstr "Segmenty"
 
 msgid "Select"
 msgstr "Výběr"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Vyberte písmo a zobrazí se jeho styly."
 
 msgid "Select All"
 msgstr "Vybrat vše"
@@ -3163,11 +3319,23 @@ msgstr "Zobrazit vodítka"
 msgid "Show in Folder"
 msgstr "Zobrazit ve složce"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Zobrazit nainstalovaná"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Zobrazit text licence"
+
 msgid "Show Mask"
 msgstr "Zobrazit masku"
 
 msgid "Show Mesh"
 msgstr "Zobrazit síť"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Zobrazit právní oznámení"
 
 msgid "Show Rulers"
 msgstr "Zobrazit pravítka"
@@ -3252,6 +3420,10 @@ msgstr "Měkkost"
 
 msgid "Solarize"
 msgstr "Solarizace"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Některé styly ještě nebyly zkopírovány do systémové složky písem"
 
 msgid "Sort"
 msgstr "Seřadit"
@@ -3475,17 +3647,41 @@ msgstr "Text:"
 msgid "Texture"
 msgstr "Textura"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Nabízený seznam písem je starší než ten používaný, proto nebyl použit."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Písma pro {families} se v systémové složce písem nepodařilo aktualizovat. Důvod zjistíte po otevření rodiny."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Seznam v tomto počítači je poškozený. Nainstalovaná písma fungují dál."
+
 msgid "The passwords don't match."
 msgstr "Hesla se neshodují."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Rodina tohoto názvu je nainstalovaná ze zdroje {source}. Tlačítko Nainstalovat nabídne její nahrazení."
+
 msgid "Theme"
 msgstr "Motiv"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Nejsou tu žádné soubory písem k odebrání."
 
 msgid "Thickness"
 msgstr "Tloušťka"
 
 msgid "This document has no bookmarks."
 msgstr "Tento dokument nemá žádné záložky."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Tato rodina pochází ze zdroje, který jste přidali ({url}). Craft jeho písma ani jejich licence neprověřuje."
 
 msgid "Threshold"
 msgstr "Práh"
@@ -3576,6 +3772,10 @@ msgstr "Přesah barev…"
 
 msgid "Triangle"
 msgstr "Trojúhelník"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Zkusit {family} znovu"
 
 msgid "Turbulent"
 msgstr "Turbulence"
@@ -3799,6 +3999,10 @@ msgstr "Ano"
 msgid "yesterday"
 msgstr "včera"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Jste bez připojení"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Pokud změny neuložíte, budou ztraceny."
 
@@ -3819,6 +4023,34 @@ msgstr "Oddálit"
 
 msgid "Zoom Tool"
 msgstr "Nástroj Lupa"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "Rodinu {family} nelze nainstalovat"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Rodinu {family} se nepodařilo odebrat: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "Rodina {family} ze zdroje {installed} se právě instaluje. Až se instalace dokončí, můžete ji nahradit verzí ze zdroje {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "Rodina {family} už je nainstalovaná ze zdroje {installed}. Nahradit ji verzí ze zdroje {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "Rodina {family} je nainstalovaná."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "Rodina {family} má velikost {size} a stahuje se z {host}, serveru zdroje {source}, který jste přidali. Vaše odpověď platí pro všechny aplikace ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "Rodina {family} má velikost {size} a pochází ze zdroje {source}. Vaše odpověď platí pro všechny aplikace ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3899,6 +4131,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "Rodiny: {shown} z {total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent} % z {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

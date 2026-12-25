@@ -37,6 +37,30 @@ msgstr "32 бита/пиксел"
 msgid "8 bit"
 msgstr "8 бита"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "В момента се премахва шрифт от {installed}. Опитайте отново, когато това приключи."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Шрифт, инсталиран извън хранилището за шрифтове, вече носи името на {family} или на някой от стиловете му и хранилището не може да го замени. За да инсталирате версията от {source}, първо премахнете този шрифт с инструментите за шрифтове на системата."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Шрифт, инсталиран извън хранилището за шрифтове, има това име. Премахнете го с инструментите за шрифтове на системата, за да инсталирате този."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "По-новият списък с шрифтове не можа да се използва изцяло, затова остава текущият."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "По-новият списък с шрифтове не премина проверката и затова не е използван."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "По-новият списък с шрифтове изисква актуализиране на приложението."
+
 msgid "About"
 msgstr "Относно"
 
@@ -148,6 +172,14 @@ msgstr "Всички страници"
 msgid "All Slices"
 msgstr "Всички отрязъци"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Разрешаване на изтеглянето"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Да се разреши ли изтеглянето на шрифтове?"
+
 msgid "Alpha"
 msgstr ""
 
@@ -177,6 +209,10 @@ msgstr "Анимация"
 
 msgid "Animation effects"
 msgstr "Анимационни ефекти"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Първо отговорете на въпроса за изтеглянето."
 
 msgid "Anti-Alias"
 msgstr "Заглаждане"
@@ -211,6 +247,14 @@ msgstr "Прилагане на набор от данни"
 
 msgid "Apply to:"
 msgstr "Прилагане към:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Прилагане на {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Прилагане на {style}"
 
 msgid "Arc"
 msgstr "Дъга"
@@ -455,8 +499,24 @@ msgstr "Чувалчище"
 msgid "Calculate"
 msgstr "Изчисляване"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Списъкът с шрифтове не може да бъде отворен"
+
 msgid "Cancel"
 msgstr "Отказ"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Отказ на изтеглянето"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Отказ на изтеглянето на {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Отказ на изтеглянето на {style}"
 
 msgid "Canvas"
 msgstr "Платно"
@@ -758,6 +818,14 @@ msgstr "Ъгли"
 msgid "Correction"
 msgstr ""
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Не можа да се провери за по-нов списък с шрифтове. Показва се вграденият списък."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Не можа да се провери за по-нов списък с шрифтове. Показва се списъкът от {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} не можа да бъде отворен: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} не можа да бъде отворен: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Неуспешно отваряне на {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Копията не можаха да бъдат премахнати от системната папка за шрифтове: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Не можа да се запази къде да е достъпно това семейство: {error}"
 
 msgid "Country"
 msgstr "Държава"
@@ -777,6 +853,10 @@ msgstr "Дълбочина на пукнатините"
 
 msgid "Crack Spacing"
 msgstr "Разстояние между пукнатините"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Приложенията Craft ще спрат да използват този шрифт. Документите, които го използват, ще показват друг шрифт на негово място."
 
 msgid "Create"
 msgstr "Създаване"
@@ -1054,6 +1134,10 @@ msgstr "Надолу"
 msgid "Download"
 msgstr "Изтегляне"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Изтеглянето е отменено."
+
 msgid "Draft"
 msgstr "Чернова"
 
@@ -1315,6 +1399,17 @@ msgstr "Запълване:"
 msgid "Filter"
 msgstr "Филтър"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Филтрите стесняват списъка. Изчистете ги, за да търсите във всички шрифтове."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Филтри: {n} включен"
+msgstr[1] "Филтри: {n} включени"
+
 msgid "Find"
 msgstr "Търсене"
 
@@ -1374,6 +1469,10 @@ msgstr "Папка"
 
 msgid "Font"
 msgstr "Шрифт"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Списък с шрифтове от {date}"
 
 msgid "Font Size"
 msgstr "Размер на шрифта"
@@ -1603,6 +1702,10 @@ msgstr ""
 msgid "Hide Grid"
 msgstr "Скриване на мрежата"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Скриване на инсталираните шрифтове"
+
 msgid "Hide Others"
 msgstr "Скриване на другите"
 
@@ -1713,6 +1816,10 @@ msgstr "От вътрешната страна"
 
 msgid "Inspect Document"
 msgstr "Инспектиране на документа"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Инсталиране на всички"
 
 msgid "Install Plug-in"
 msgstr "Инсталиране на приставка"
@@ -1870,6 +1977,10 @@ msgstr "Ляво"
 msgid "Left Diagonal"
 msgstr "Ляв диагонал"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Оставени в системната папка за шрифтове, защото копията са променени: {files}"
+
 msgid "Left to Right"
 msgstr "Отляво надясно"
 
@@ -1920,6 +2031,10 @@ msgstr "Библиотеки"
 
 msgid "Library"
 msgstr "Библиотека"
+
+#, fuzzy
+msgid "License text"
+msgstr "Текст на лиценза"
 
 msgid "Light"
 msgstr "Светла"
@@ -2182,6 +2297,14 @@ msgstr "Монохромно"
 msgid "More"
 msgstr "Още"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Още опции за „Инсталиране на всички“"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Още опции за {family}"
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2302,6 +2425,10 @@ msgstr "Няма документ"
 msgid "No document open"
 msgstr "Няма отворен документ"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Няма шрифтове, съответстващи на „{text}“"
+
 msgid "No limit"
 msgstr "Без ограничение"
 
@@ -2379,6 +2506,10 @@ msgstr "Включено"
 
 msgid "Only Web Colors"
 msgstr "Само уеб цветове"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Само вие можете да направите тази промяна, със собствено щракване или натискане на клавиш. Клиент за автоматизация не може."
 
 msgid "Opacity"
 msgstr "Непрозрачност"
@@ -2665,6 +2796,10 @@ msgstr "Натиск"
 msgid "Preview"
 msgstr "Визуализация"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Прегледът на {family} не е наличен"
+
 msgid "Previous"
 msgstr "Предишен"
 
@@ -2836,6 +2971,10 @@ msgstr "Премахване на фона"
 msgid "Remove from favorites"
 msgstr ""
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Да се премахне ли {family}?"
+
 msgid "Rename"
 msgstr "Преименуване"
 
@@ -2853,6 +2992,10 @@ msgstr "Повтаряне"
 
 msgid "Replace"
 msgstr "Замяна"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Да се замени ли {family}?"
 
 msgid "Replace:"
 msgstr "Замяна:"
@@ -2968,8 +3111,16 @@ msgstr "Линийки и мрежи"
 msgid "Russian"
 msgstr "Руски"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Инсталиран е шрифт със същото име"
+
 msgid "Sample Size"
 msgstr ""
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Мострите ще се заредят, когато се свържете отново."
 
 msgid "Sandstone"
 msgstr "Пясъчник"
@@ -3051,6 +3202,10 @@ msgstr "Сегменти"
 
 msgid "Select"
 msgstr "Избор"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Изберете шрифт, за да видите стиловете му."
 
 msgid "Select All"
 msgstr "Избиране на всичко"
@@ -3163,11 +3318,23 @@ msgstr "Показване на водачите"
 msgid "Show in Folder"
 msgstr "Показване в папка"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Показване на инсталираните"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Показване на текста на лиценза"
+
 msgid "Show Mask"
 msgstr ""
 
 msgid "Show Mesh"
 msgstr "Показване на мрежа"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Показване на правната бележка"
 
 msgid "Show Rulers"
 msgstr "Показване на линийките"
@@ -3252,6 +3419,10 @@ msgstr "Мекота"
 
 msgid "Solarize"
 msgstr ""
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Някои стилове още не са копирани в системната папка за шрифтове"
 
 msgid "Sort"
 msgstr "Сортиране"
@@ -3475,17 +3646,41 @@ msgstr "Текст:"
 msgid "Texture"
 msgstr "Текстура"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Предложеният списък с шрифтове е по-стар от текущия и затова не е използван."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Шрифтовете за {families} не можаха да бъдат актуализирани в системната папка за шрифтове. Отворете някое семейство, за да видите причината."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Списъкът на този компютър е повреден. Инсталираните шрифтове продължават да работят."
+
 msgid "The passwords don't match."
 msgstr "Паролите не съвпадат."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Семейството с това име е инсталирано от {source}. „Инсталиране“ ще предложи да го замени."
+
 msgid "Theme"
 msgstr ""
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Няма файлове на шрифтове за премахване."
 
 msgid "Thickness"
 msgstr "Дебелина"
 
 msgid "This document has no bookmarks."
 msgstr "Този документ няма отметки."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Това семейство идва от източник, който сте добавили вие ({url}). Craft не проверява шрифтовете му, нито техните лицензи."
 
 msgid "Threshold"
 msgstr "Праг"
@@ -3576,6 +3771,10 @@ msgstr "Застъпване…"
 
 msgid "Triangle"
 msgstr "Триъгълник"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Нов опит за {family}"
 
 msgid "Turbulent"
 msgstr ""
@@ -3799,6 +3998,10 @@ msgstr "Да"
 msgid "yesterday"
 msgstr "вчера"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Няма връзка с интернет"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Промените ви ще бъдат загубени, ако не ги запазите."
 
@@ -3819,6 +4022,34 @@ msgstr "Намали"
 
 msgid "Zoom Tool"
 msgstr "Инструмент „Мащаб“"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "Семейството {family} не може да бъде инсталирано"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Семейството {family} не можа да бъде премахнато: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "Семейството {family} от {installed} се инсталира в момента. Когато това приключи, можете да го замените с версията от {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "Семейството {family} вече е инсталирано от {installed}. Да се замени ли с версията от {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "Семейството {family} е инсталирано."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "Семейството {family} е с размер {size} и идва от {host}, сървъра на добавения от вас източник {source}. Отговорът ви важи за всички приложения ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "Семейството {family} е с размер {size} и идва от {source}. Отговорът ви важи за всички приложения ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "Семейства: {shown} от {total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% от {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

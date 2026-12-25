@@ -37,6 +37,30 @@ msgstr ""
 msgid "8 bit"
 msgstr ""
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "גופן מ-{installed} נמצא בתהליך הסרה. יש לנסות שוב לאחר סיומה."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "לגופן שהותקן מחוץ למאגר הגופנים כבר יש שם זהה לזה של {family} או של אחד מהסגנונות שלו, ומאגר הגופנים אינו יכול להחליף אותו. כדי להתקין את הגרסה של {source}, יש להסיר תחילה את אותו גופן באמצעות כלי הגופנים של המערכת."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "לגופן שהותקן מחוץ למאגר הגופנים יש שם זהה. כדי להתקין את הגופן הזה, יש להסיר את הגופן האחר באמצעות כלי הגופנים של המערכת."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "לא ניתן היה להשתמש ברשימת גופנים חדשה יותר במלואה, ולכן הרשימה הנוכחית נשארת בשימוש."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "רשימת גופנים חדשה יותר לא עברה את הבדיקה, ולכן לא נעשה בה שימוש."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "רשימת גופנים חדשה יותר דורשת עדכון של היישום."
+
 msgid "About"
 msgstr "אודות"
 
@@ -148,6 +172,14 @@ msgstr "כל העמודים"
 msgid "All Slices"
 msgstr ""
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "אישור הורדות"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "לאשר הורדת גופנים?"
+
 msgid "Alpha"
 msgstr ""
 
@@ -177,6 +209,10 @@ msgstr "הנפשה"
 
 msgid "Animation effects"
 msgstr ""
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "יש לענות קודם על השאלה לגבי ההורדות."
 
 msgid "Anti-Alias"
 msgstr ""
@@ -211,6 +247,14 @@ msgstr ""
 
 msgid "Apply to:"
 msgstr "החלה על:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "החלת {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "החלת {style}"
 
 msgid "Arc"
 msgstr ""
@@ -455,8 +499,24 @@ msgstr ""
 msgid "Calculate"
 msgstr ""
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "לא ניתן לפתוח את רשימת הגופנים"
+
 msgid "Cancel"
 msgstr "ביטול"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "ביטול ההורדה"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "ביטול ההורדה של {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "ביטול ההורדה של {style}"
 
 msgid "Canvas"
 msgstr ""
@@ -758,6 +818,14 @@ msgstr ""
 msgid "Correction"
 msgstr ""
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "לא ניתן היה לבדוק אם יש רשימת גופנים חדשה יותר. מוצגת הרשימה המובנית."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "לא ניתן היה לבדוק אם יש רשימת גופנים חדשה יותר. מוצגת הרשימה מתאריך {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
@@ -765,6 +833,14 @@ msgstr ""
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr ""
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "לא ניתן להסיר עותקים מתיקיית הגופנים של המערכת: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "לא ניתן לשמור היכן המשפחה הזו תהיה זמינה: {error}"
 
 msgid "Country"
 msgstr "מדינה"
@@ -777,6 +853,10 @@ msgstr ""
 
 msgid "Crack Spacing"
 msgstr ""
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "יישומי Craft יפסיקו להשתמש בגופן זה. מסמכים שמשתמשים בו יציגו במקומו גופן אחר."
 
 msgid "Create"
 msgstr "יצירה"
@@ -1054,6 +1134,10 @@ msgstr "למטה"
 msgid "Download"
 msgstr ""
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "ההורדה בוטלה."
+
 msgid "Draft"
 msgstr "טיוטה"
 
@@ -1315,6 +1399,18 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "המסננים מצמצמים את הרשימה. יש לנקות אותם כדי לחפש בכל הגופנים."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "מסננים פעילים: {n}"
+msgstr[1] "מסננים פעילים: {n}"
+msgstr[2] "מסננים פעילים: {n}"
+
 msgid "Find"
 msgstr "חיפוש"
 
@@ -1374,6 +1470,10 @@ msgstr ""
 
 msgid "Font"
 msgstr "גופן"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "רשימת הגופנים מתאריך {date}"
 
 msgid "Font Size"
 msgstr "גודל גופן"
@@ -1603,6 +1703,10 @@ msgstr ""
 msgid "Hide Grid"
 msgstr ""
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "הסתרת גופנים מותקנים"
+
 msgid "Hide Others"
 msgstr ""
 
@@ -1713,6 +1817,10 @@ msgstr ""
 
 msgid "Inspect Document"
 msgstr "בדיקת מסמך"
+
+#, fuzzy
+msgid "Install All"
+msgstr "התקנת הכול"
 
 msgid "Install Plug-in"
 msgstr ""
@@ -1870,6 +1978,10 @@ msgstr "שמאל"
 msgid "Left Diagonal"
 msgstr ""
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "נשארו בתיקיית הגופנים של המערכת כי העותקים השתנו: {files}"
+
 msgid "Left to Right"
 msgstr ""
 
@@ -1920,6 +2032,10 @@ msgstr ""
 
 msgid "Library"
 msgstr ""
+
+#, fuzzy
+msgid "License text"
+msgstr "טקסט הרישיון"
 
 msgid "Light"
 msgstr "בהיר"
@@ -2182,6 +2298,14 @@ msgstr ""
 msgid "More"
 msgstr ""
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "אפשרויות נוספות של 'התקנת הכול'"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "אפשרויות נוספות עבור {family}"
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2302,6 +2426,10 @@ msgstr ""
 msgid "No document open"
 msgstr ""
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "לא נמצאו גופנים שמתאימים ל-\"{text}\""
+
 msgid "No limit"
 msgstr "ללא הגבלה"
 
@@ -2379,6 +2507,10 @@ msgstr "מופעל"
 
 msgid "Only Web Colors"
 msgstr ""
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "רק לך יש אפשרות לבצע שינוי זה, בלחיצה או בהקשה שלך. לקוח אוטומציה אינו יכול לבצע אותו."
 
 msgid "Opacity"
 msgstr ""
@@ -2665,6 +2797,10 @@ msgstr ""
 msgid "Preview"
 msgstr "תצוגה מקדימה"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "התצוגה המקדימה של {family} אינה זמינה"
+
 msgid "Previous"
 msgstr "הקודם"
 
@@ -2836,6 +2972,10 @@ msgstr "הסרת רקע"
 msgid "Remove from favorites"
 msgstr ""
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "להסיר את {family}?"
+
 msgid "Rename"
 msgstr "שינוי שם"
 
@@ -2853,6 +2993,10 @@ msgstr "חזרה"
 
 msgid "Replace"
 msgstr "החלפה"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "להחליף את {family}?"
 
 msgid "Replace:"
 msgstr "החלפה:"
@@ -2968,8 +3112,16 @@ msgstr ""
 msgid "Russian"
 msgstr "רוסית"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "מותקן גופן באותו שם"
+
 msgid "Sample Size"
 msgstr ""
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "הדוגמאות ייטענו כשהחיבור יחודש."
 
 msgid "Sandstone"
 msgstr ""
@@ -3051,6 +3203,10 @@ msgstr ""
 
 msgid "Select"
 msgstr "בחירה"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "יש לבחור גופן כדי לראות את הסגנונות שלו."
 
 msgid "Select All"
 msgstr "בחירת הכול"
@@ -3163,11 +3319,23 @@ msgstr ""
 msgid "Show in Folder"
 msgstr ""
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "הצגת המותקנים"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "הצגת טקסט הרישיון"
+
 msgid "Show Mask"
 msgstr ""
 
 msgid "Show Mesh"
 msgstr ""
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "הצגת ההודעה המשפטית"
 
 msgid "Show Rulers"
 msgstr ""
@@ -3252,6 +3420,10 @@ msgstr ""
 
 msgid "Solarize"
 msgstr ""
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "חלק מהסגנונות עדיין לא הועתקו לתיקיית הגופנים של המערכת"
 
 msgid "Sort"
 msgstr "מיון"
@@ -3475,17 +3647,41 @@ msgstr "טקסט:"
 msgid "Texture"
 msgstr ""
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "רשימת הגופנים שהוצעה ישנה מזו שבשימוש, ולכן לא נעשה בה שימוש."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "לא ניתן לעדכן את הגופנים של {families} בתיקיית הגופנים של המערכת. יש לפתוח משפחה כדי לראות את הסיבה."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "הרשימה במחשב זה פגומה. הגופנים המותקנים שלך עדיין פועלים."
+
 msgid "The passwords don't match."
 msgstr "הסיסמאות אינן תואמות."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "המשפחה בשם זה מהמקור {source} מותקנת. 'התקנה' תציע להחליף אותה."
+
 msgid "Theme"
 msgstr ""
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "אין קובצי גופנים להסרה."
 
 msgid "Thickness"
 msgstr "עובי"
 
 msgid "This document has no bookmarks."
 msgstr "אין סימניות במסמך זה."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "משפחת גופנים זו מגיעה ממקור שהוספת ({url}). Craft אינה בודקת את הגופנים שלו או את הרישיונות שלהם."
 
 msgid "Threshold"
 msgstr ""
@@ -3576,6 +3772,10 @@ msgstr ""
 
 msgid "Triangle"
 msgstr "משולש"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "ניסיון חוזר עבור {family}"
 
 msgid "Turbulent"
 msgstr ""
@@ -3799,6 +3999,10 @@ msgstr "כן"
 msgid "yesterday"
 msgstr ""
 
+#, fuzzy
+msgid "You're offline"
+msgstr "אין חיבור לאינטרנט"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "השינויים יאבדו אם לא יישמרו."
 
@@ -3819,6 +4023,34 @@ msgstr ""
 
 msgid "Zoom Tool"
 msgstr ""
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "לא ניתן להתקין את {family}"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "לא ניתן להסיר את {family}: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "הגופן {family} מ-{installed} נמצא בתהליך התקנה. לאחר סיומה אפשר יהיה להחליף אותו בגרסה של {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "הגופן {family} כבר מותקן מ-{installed}. להחליף אותו בגרסה של {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "ההתקנה של {family} הושלמה."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "הגודל של {family} הוא {size}, מהשרת {host} של {source}, מקור שהוספת. התשובה שלך תחול על כל יישומי ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "הגודל של {family} הוא {size}, מהמקור {source}. התשובה שלך תחול על כל יישומי ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3899,6 +4131,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "משפחות: {shown} מתוך {total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% מתוך {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

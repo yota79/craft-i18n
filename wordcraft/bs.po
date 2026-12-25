@@ -28,8 +28,17 @@ msgstr "(slika ili objekat)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 ili više znakova"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Ograničenja oblikovanja"
@@ -37,10 +46,16 @@ msgstr "1. Ograničenja oblikovanja"
 msgid "1.5 Line Spacing"
 msgstr "Prored 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 širokog razmaka"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Pokretanje primjene"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Prazna matrica 3×1"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Ukloni"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Besplatan program za obradu teksta otvorenog koda, napisan od nule u Rus
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "grupa koja sadrži Word rukopis se još ne može razgrupisati"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Polje spajanja pošte"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Numerisani niz (slike, tabele…)"
@@ -141,11 +186,20 @@ msgstr "Numerisani niz (slike, tabele…)"
 msgid "A password is required to open this document."
 msgstr "Za otvaranje ovog dokumenta potrebna je lozinka."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Sadržaj"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "O WordCraftu"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Iznad grafikona"
@@ -210,6 +267,9 @@ msgstr "Prihvati i pređi na sljedeću"
 msgid "Accept This Change"
 msgstr "Prihvati ovu promjenu"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Pristupljeno"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr "Dodaj jezik…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "Dodaj numerisanje redova"
 
 msgid "Add New Source…"
 msgstr "Dodaj novi izvor…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Dodaj objekat u odabir"
@@ -315,6 +381,12 @@ msgstr "Dodaj u galeriju stilova"
 msgid "Add whether it is above or below"
 msgstr "Dodaj da li je iznad ili ispod"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Dodaj/uredi\nbibliografiju"
 
@@ -360,6 +432,12 @@ msgstr "Adresa:"
 msgid "Address\nBlock"
 msgstr "Blok\nadrese"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Napredna pretraga"
 
@@ -375,11 +453,29 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Poslije:"
 
 msgid "Agents"
 msgstr "Agenti"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "Ah, latinski. Jezik rokova."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ah, faza uređivanja. Moja omiljena. Vrlo odlučno."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "albanski"
@@ -441,11 +543,17 @@ msgstr "Svi okviri"
 msgid "All caps"
 msgstr "Sva velika slova"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Sve naredbe"
 
 msgid "All documents based on the Normal template?"
 msgstr "Svi dokumenti zasnovani na predlošku Normal?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Svi fontovi"
@@ -459,11 +567,20 @@ msgstr "Sve oznake"
 msgid "All pages in the range"
 msgstr "Sve stranice u rasponu"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Svi skupovi simbola"
 
 msgid "All system fonts are already available."
 msgstr "Svi sistemski fontovi su već dostupni."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Dozvoli viseću interpunkciju"
@@ -500,6 +617,15 @@ msgstr "agent"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Instalirani jezički paket koristi se nakon ovog foldera."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "I"
@@ -549,8 +675,17 @@ msgstr "Bilo koja cifra"
 msgid "Any field"
 msgstr "Bilo koje polje"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Bilo koje slovo"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Svako može otvoriti ovaj dokument. Šifrujte ga lozinkom da ostane privatan."
@@ -601,11 +736,17 @@ msgstr "Argentina"
 msgid "Armenian"
 msgstr "armenski"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr ""
 
 msgid "Arrange\nAll"
 msgstr "Rasporedi\nsve"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Član I."
@@ -628,11 +769,17 @@ msgstr "Font azijskog teksta:"
 msgid "Asian Typography"
 msgstr "Azijska tipografija"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Asistent"
 
 msgid "Assistant Suggestions"
 msgstr "Prijedlozi asistenta"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Najmanje"
@@ -660,6 +807,9 @@ msgstr "Austrija"
 
 msgid "Auto orientation"
 msgstr "Automatska orijentacija"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "Automatsko ispravljanje"
@@ -708,6 +858,12 @@ msgstr "Automatski prati jezik vašeg sistema. Meniji i naredbe se mijenjaju; va
 
 msgid "Automatic numbered lists"
 msgstr "Automatske numerisane liste"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automatska tabela 1 (3 nivoa)"
@@ -760,6 +916,18 @@ msgstr "B4 (JIS)   10,12\" × 14,33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7,17\" × 10,12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Oblačići"
 
@@ -808,6 +976,9 @@ msgstr "Bayesovo pravilo"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Prije:"
 
@@ -832,6 +1003,9 @@ msgstr "Ispod teksta"
 msgid "Below the item"
 msgstr "Ispod stavke"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Između"
 
@@ -850,6 +1024,9 @@ msgstr "Binomni koeficijent s ugaonim zagradama"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Binomni razvoj (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Prazno"
 
@@ -861,6 +1038,9 @@ msgstr "Prazan dokument"
 
 msgid "Blank Page"
 msgstr "Prazna stranica"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Blokiraj\nautore"
@@ -922,6 +1102,9 @@ msgstr "Okviri i sjenčenje"
 msgid "Borders and Shading…"
 msgstr "Okviri i sjenčenje…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosna i Hercegovina"
 
@@ -934,6 +1117,9 @@ msgstr "Obje strane"
 msgid "Bottom Border"
 msgstr "Donji okvir"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Donja lijeva ćelija"
 
@@ -942,6 +1128,9 @@ msgstr "Donja margina"
 
 msgid "Bottom of Page"
 msgstr "Dno stranice"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Donja desna ćelija"
@@ -975,6 +1164,9 @@ msgstr "Zagrade s razdjelnicima"
 
 msgid "Brazil"
 msgstr "Brazil"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Prelomi"
@@ -1024,8 +1216,14 @@ msgstr "Biblioteka oznaka nabrajanja"
 msgid "Bullets"
 msgstr "Oznake nabrajanja"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Po autoru"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Zelenortska Ostrva"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Član platna"
 
@@ -1075,6 +1279,9 @@ msgstr "Veliko početno slovo u nazivima dana"
 msgid "Capitalize the first word of a sentence"
 msgstr "Veliko prvo slovo prve riječi rečenice"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Numerisanje natpisa"
 
@@ -1093,8 +1300,14 @@ msgstr "Pažljivo, još malo unazad i poništit ćemo izum papira."
 msgid "Caret Character"
 msgstr "Znak kapice"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Promjene veličine slova"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Slučajevi (tri uslova)"
@@ -1135,8 +1348,20 @@ msgstr "Margine\nćelije"
 msgid "Center Glow"
 msgstr "Sjaj u središtu"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Centrirano kao grupa"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Promijeni vrstu grafikona"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Promijeni\nvrstu grafikona"
 
@@ -1233,6 +1461,9 @@ msgstr "Poglavlja počinju s:"
 
 msgid "Character Border"
 msgstr "Okvir znaka"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Kod znaka:"
@@ -1266,6 +1497,9 @@ msgstr "Znakovi (bez razmaka)"
 
 msgid "Characters (with spaces)"
 msgstr "Znakovi (s razmacima)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Znakova po redu:"
@@ -1315,14 +1549,23 @@ msgstr "Provjeri greške"
 msgid "Check for\nUpdates…"
 msgstr "Provjeri\nažuriranja…"
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Provjeravaj pravopis dok kucate"
 
 msgid "Check spelling as you type"
 msgstr "Provjeravaj pravopis dok kucate"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Provjeri\npristupačnost"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Označeni stilovi su dozvoljeni:"
@@ -1332,6 +1575,9 @@ msgstr "Simbol za označeno"
 
 msgid "Checking for updates…"
 msgstr "Provjera ažuriranja…"
+
+msgid "Checkmark"
+msgstr ""
 
 msgid "Chevron Down"
 msgstr "Strelica nadolje"
@@ -1360,6 +1606,12 @@ msgstr "Odaberite naredbu"
 msgid "Choose a shortcut"
 msgstr "Odaberite prečicu"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "Odaberi stavku liste"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Odaberite list koji sadrži primaoce."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Površina kruga iz poluprečnika"
@@ -1408,8 +1663,17 @@ msgstr "Očisti stil znakova"
 msgid "Clear Formatting Level"
 msgstr "Očisti nivo oblikovanja"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Očisti oblikovanje pasusa"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Kliknite granicu između dvije ćelije da ih spojite. Esc zaustavlja."
@@ -1423,6 +1687,9 @@ msgstr "Kliknite nivo za izmjenu:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Kliknite prazan okvir za tekst u kojem se tekst treba nastaviti (Esc otkazuje)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Kliknite da se vratite na umetanje"
 
@@ -1434,6 +1701,9 @@ msgstr "Stavke međuspremnika"
 
 msgid "Clipboard Pane"
 msgstr "Okno međuspremnika"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr "Zatvori dokument"
@@ -1450,6 +1720,18 @@ msgstr "Zatvori prikaz strukture"
 msgid "Close Outline\nView"
 msgstr "Zatvori prikaz\nstrukture"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Kol. br.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Skupi odabir"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Složi kopije"
@@ -1486,6 +1789,9 @@ msgstr "Model boja:"
 msgid "Color only"
 msgstr "Samo boja"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Boja: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "Kolona"
 
 msgid "Column Break"
 msgstr "Prelom kolone"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Odabir kolone"
@@ -1513,6 +1822,9 @@ msgstr "Kombinuj dokumente"
 msgid "Combo Box Content Control"
 msgstr "Kontrola sadržaja kombinovanog okvira"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Naredbe"
 
@@ -1527,6 +1839,9 @@ msgstr "Komentari pored svake stranice i praćene promjene u PDF-ovima, ispisima
 
 msgid "Comments Pane"
 msgstr "Okno komentara"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Uobičajeni objekti akcenata"
@@ -1579,8 +1894,20 @@ msgstr "Poređenje s drugom datotekom zahtijeva desktop aplikaciju."
 msgid "Comparison settings"
 msgstr "Postavke poređenja"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Komprimiraj slike"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Sažmi interpunkciju na početku reda"
@@ -1628,6 +1955,9 @@ msgstr "Kontekst"
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "Konturni integral sa složenim granicama"
 
 msgid "Contour Integrals"
 msgstr "Konturni integrali"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "Kontrole"
@@ -1709,6 +2042,9 @@ msgstr "Kopija teksta koji označava zabilješka"
 msgid "Copy Styles"
 msgstr "Kopiraj stilove"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Kopiraj u"
 
@@ -1757,17 +2093,32 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Nije moguće postaviti WordCraft kao zadani: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Nije moguće otvoriti {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Nije moguće sačuvati {name}, pa je i dalje otvoren i ništa nije izgubljeno: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr ""
@@ -1777,6 +2128,9 @@ msgstr "Broji po:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Broji riječi u okvirima za tekst i bilješkama"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Titula"
@@ -1799,11 +2153,20 @@ msgstr "Kreiraj grafiku"
 msgid "Create Link"
 msgstr "Kreiraj vezu"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Kreiraj novi stil"
 
 msgid "Create Source"
 msgstr "Kreiraj izvor"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Hrvatski"
@@ -1967,8 +2330,14 @@ msgstr "Kontrola sadržaja birača datuma"
 msgid "Day"
 msgstr "Dan"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Decimalno"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Ukrasni objekti samo dodaju vizuelni utisak: čitači ekrana ih preskaču."
@@ -1988,11 +2357,17 @@ msgstr "Duboko"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "Zadano oblikovanje"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "Zadani font pasusa"
@@ -2017,6 +2392,9 @@ msgstr "Definiši novi format broja"
 
 msgid "Deflate"
 msgstr "Ispuhni"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "Izbriši kolone"
 
 msgid "Delete Comment"
 msgstr "Izbriši komentar"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Izbriši u jednačini"
@@ -2096,6 +2477,9 @@ msgstr "Spusti nivo"
 msgid "Demote to Body Text"
 msgstr "Spusti na tekst tijela"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Derivacija kao granična vrijednost"
 
@@ -2116,6 +2500,9 @@ msgstr "Odvoji predložak"
 
 msgid "Detect language automatically"
 msgstr "Automatski otkrij jezik"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Programer"
@@ -2189,6 +2576,9 @@ msgstr "Odbaci…"
 msgid "Discord community"
 msgstr "Discord zajednica"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Prikaz za pregled"
 
@@ -2240,8 +2630,17 @@ msgstr "Usidri lijevo"
 msgid "Dock Right"
 msgstr "Usidri desno"
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Kraj dokumenta"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Oblikovanje dokumenta"
@@ -2255,11 +2654,20 @@ msgstr "Informacije o dokumentu"
 msgid "Document name"
 msgstr "Naziv dokumenta"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Svojstvo dokumenta"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Početak dokumenta"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Predložak dokumenta:"
@@ -2291,16 +2699,31 @@ msgstr "Ne dodaji razmak između pasusa istog stila"
 msgid "Don't capitalize after:"
 msgstr "Ne piši veliko slovo nakon:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Ne rastavljaj riječi"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Ne čitaj citate i bibliografije iz Zotera, Mendeleya ili EndNotea"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "Ne prikazuj mi više ovaj savjet"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "Preuzimanje je isključeno. Klik na „Dodaj jezik…“ ili „Instalir
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "NACRT"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Prevucite pravougaonik da nacrtate tabelu ili liniju preko ćelija da ih razdvojite. Esc zaustavlja."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Crtaj rukopisom"
@@ -2438,13 +2870,34 @@ msgstr "Spušteno"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Uklanja svo oblikovanje i lijepi običan tekst."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Holandski, Nederlands ili nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "E-mail poruke"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "Uredi podnožje"
 
 msgid "Edit Header"
 msgstr "Uredi zaglavlje"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Uredi pojedinačne dokumente…"
@@ -2531,10 +2987,16 @@ msgstr "Lomljeni spojnik sa strelicom"
 msgid "Elbow Connector"
 msgstr "Lomljeni spojnik"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Isticanje"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "Šifruj lozinkom"
 msgid "Encrypt with Password…"
 msgstr "Šifruj lozinkom…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Kraj dokumenta"
 
@@ -2560,6 +3025,9 @@ msgstr "Kraj odjeljka"
 
 msgid "End of Word"
 msgstr "Kraj riječi"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Referenca krajnje bilješke"
@@ -2690,8 +3158,17 @@ msgstr "Ekvatorijalna Gvineja"
 msgid "Erase Ink"
 msgstr "Briši rukopis"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Greške ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "esperanto"
@@ -2735,6 +3212,9 @@ msgstr "Izuzeci (neobavezno)"
 msgid "Exceptions…"
 msgstr "Izuzeci…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7,25\" × 10,50\""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Proširi ili skupi naslov"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Eksponencijalno"
@@ -2759,8 +3257,14 @@ msgstr "Eksponencijalni red"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Izvezi kopiju za dijeljenje (PDF, Word dokument)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Izvezi stranicu kao PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Proširi odabir"
@@ -2771,14 +3275,29 @@ msgstr "Proširi odabir po jedinicama"
 msgid "Extra space"
 msgstr "Dodatni razmak"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr "F4 ponavlja vašu posljednju radnju. Oblikovanje deset naslova odjednom je jedan klik i devet pritisaka."
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr "F7 provjerava pravopis i gramatiku cijelog dokumenta."
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Brže: {command} je {key} na tastaturi."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "Polje…"
 msgid "Figure"
 msgstr "Slika"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Lokacije datoteka"
 
@@ -2825,8 +3347,14 @@ msgstr "Naziv datoteke:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Datoteka › Novo ovdje navodi predloške .dotx i .dotm pod Lično; Sačuvaj kao Word predložak počinje ovdje."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Boja ispune:"
@@ -2840,8 +3368,20 @@ msgstr "Film"
 msgid "Filter and Sort"
 msgstr "Filtriraj i sortiraj"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Filtriraj primaoce"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Pronađi na listi:"
@@ -2849,11 +3389,17 @@ msgstr "Pronađi na listi:"
 msgid "Find Next Editable Region"
 msgstr "Pronađi sljedeće područje za uređivanje"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Pronađi prethodno"
 
 msgid "Find Recipient"
 msgstr "Pronađi primaoca"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Izraz za pretragu"
@@ -2863,6 +3409,9 @@ msgstr "Tekst za pretragu"
 
 msgid "Find what:"
 msgstr "Pronađi:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Pronađi „{text}” u dokumentu"
@@ -2890,6 +3439,9 @@ msgstr "Prva kolona"
 
 msgid "First line"
 msgstr "Prvi red"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Prvi red:"
@@ -2924,11 +3476,23 @@ msgstr "Plutajuće"
 msgid "Floor"
 msgstr "Donje zaokruživanje"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Iza broja stavi:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Boja fonta"
@@ -2942,6 +3506,21 @@ msgstr "Boja fonta:"
 msgid "Font Dialog"
 msgstr "Dijalog fonta"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Font: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "Font…"
 msgid "Footer"
 msgstr "Podnožje"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Fusnote i krajnje bilješke"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Referenca fusnote"
@@ -3032,8 +3617,14 @@ msgstr "Razlomak"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Razlomke (1/2) kao znakove razlomaka (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
 msgstr "Okviri i efekti"
+
+msgid "Frames/Second"
+msgstr ""
 
 msgid "France"
 msgstr "Francuska"
@@ -3067,6 +3658,9 @@ msgstr "Od {name}"
 
 msgid "From:"
 msgstr "Od:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Cijela stranica iste naljepnice"
@@ -3104,6 +3698,9 @@ msgstr "Njemački (Njemačka)"
 msgid "Germany"
 msgstr "Njemačka"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Dohvaća popis jezičkih paketa, zatim paket ovog jezika ako ga ima."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr "Gravis"
 msgid "Gray 0%"
 msgstr "Siva 0%"
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr "Gvatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "V:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Viseća uvlaka"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3259,6 +3883,9 @@ msgstr "Zaglavlje"
 
 msgid "Header & Footer"
 msgstr "Zaglavlje i podnožje"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Red zaglavlja"
@@ -3293,8 +3920,14 @@ msgstr "Tekst naslova"
 msgid "Heading {n}"
 msgstr "Naslov {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Hebrejski"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3305,11 +3938,20 @@ msgstr "Zdravo! Ja sam Nib, vaš asistent za pisanje. Nudim savjete, prečice i 
 msgid "Hidden bookmarks"
 msgstr "Skrivene zabilješke"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "Sakrij kodove"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Sakrij s lista stilova"
@@ -3319,6 +3961,9 @@ msgstr "Sakrij rukopis"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Sakrij traku za brzi pristup"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Sakrij prazan prostor"
@@ -3332,6 +3977,12 @@ msgstr "Hijerarhija"
 msgid "Highlight"
 msgstr "Istakni"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Istakni polja spajanja"
 
@@ -3341,9 +3992,24 @@ msgstr "Istakni\npolja spajanja"
 msgid "Highlighter"
 msgstr "Marker"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "Hindi"
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
 
 msgid "Home folder"
 msgstr "Početni folder"
@@ -3353,6 +4019,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "Hongkong SAR"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Vodoravna linija"
@@ -3417,6 +4086,9 @@ msgstr "Opcije rastavljanja riječi…"
 msgid "Hyphenation zone:"
 msgstr "Zona rastavljanja:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Crtice (--) kao duge crte (—)"
 
@@ -3450,6 +4122,9 @@ msgstr "Jedinične matrice"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Ako…Onda…Inače"
 
@@ -3476,6 +4151,9 @@ msgstr "Zanemari riječi s brojevima"
 
 msgid "Illustrations"
 msgstr "Ilustracije"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Imerzivno"
@@ -3561,6 +4239,12 @@ msgstr "Indeks {n}"
 msgid "India"
 msgstr "Indija"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indonezijski"
 
@@ -3573,8 +4257,14 @@ msgstr "Inicijali:"
 msgid "Ink"
 msgstr "Rukopis"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Ponavljanje rukopisa"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Rukopis u oblik"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3812,6 +4505,15 @@ msgstr "Presjek s donjom granicom"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Presjek s granicama u indeksu i eksponentu"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "Časopis"
 msgid "Journal article"
 msgstr "Članak u časopisu"
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Poravnanje izdvojene jednačine"
 
 msgid "Justified"
 msgstr "Obostrano poravnato"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazahstan"
@@ -3954,6 +4665,9 @@ msgstr "Zadrži sa sljedećim"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Zadržava fontove i oblikovanje kopiranog teksta."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Podrezivanje za fontove:"
 
@@ -3962,6 +4676,9 @@ msgstr "Prečice na tastaturi:"
 
 msgid "Keys for this command:"
 msgstr "Tipke za ovu naredbu:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuvajt"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Veliki\noperator"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Samo najveće"
 
@@ -4021,11 +4741,17 @@ msgstr "Posljednja izmjena"
 msgid "Last Name"
 msgstr "Prezime"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Posljednji zapis"
 
 msgid "Last, First; Last, First"
 msgstr "Prezime, Ime; Prezime, Ime"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Font latiničnog teksta:"
@@ -4084,6 +4810,9 @@ msgstr "Dvostruka lijeva zagrada"
 msgid "Left indent"
 msgstr "Lijeva uvlaka"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Lijeva margina"
 
@@ -4117,6 +4846,9 @@ msgstr "Harpun ulijevo iznad"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8,50\" × 14,00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Numerisanje pravnog stila"
 
@@ -4132,12 +4864,18 @@ msgstr "Manje od"
 msgid "Less than or equal"
 msgstr "Manje ili jednako"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "Pismo"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8,50\" × 11,00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Naslovi pisma"
@@ -4175,8 +4913,17 @@ msgstr "Nivoi:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "Lihtenštajn"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Svijetle varijacije"
@@ -4274,11 +5021,23 @@ msgstr "Redovi i znakovi"
 msgid "Lines only"
 msgstr "Samo redovi"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Redova po stranici:"
 
 msgid "Lines to drop:"
 msgstr "Broj redova spuštanja:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Poveži unose s njihovim naslovima"
@@ -4286,11 +5045,17 @@ msgstr "Poveži unose s njihovim naslovima"
 msgid "Link level to style:"
 msgstr "Poveži nivo sa stilom:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Poveži s prethodnim"
 
 msgid "Link to:"
 msgstr "Poveži s:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Povezani stil (pasus i znakovi)"
@@ -4309,6 +5074,9 @@ msgstr "Definicija liste"
 
 msgid "List entries"
 msgstr "Unosi liste"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Pasus liste"
@@ -4340,6 +5108,9 @@ msgstr "Učitaj fontove instalirane u sistemu…"
 msgid "Loaded {count} system fonts."
 msgstr "Učitano sistemskih fontova: {count}."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Vaš preglednik ne podržava pristup lokalnim fontovima."
 
@@ -4357,6 +5128,9 @@ msgstr "Zaključaj omjer stranica"
 
 msgid "Lock Fields"
 msgstr "Zaključaj polja"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Log"
@@ -4378,6 +5152,9 @@ msgstr "Logičko ILI"
 
 msgid "Logical OR with Limits"
 msgstr "Logičko ILI s granicama"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: jer su prave riječi još u kafiću."
@@ -4421,6 +5198,9 @@ msgstr "Postavi WordCraft kao zadani za Word dokumente…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Povećava ili smanjuje traku, menije i dijaloge. Automatski prati skaliranje prikaza vašeg sistema; 100% je jedan piksel ekrana po tački. Zumiranje dokumenta je zasebno."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malezija"
 
@@ -4432,6 +5212,9 @@ msgstr "Upravljaj stilovima"
 
 msgid "Manage Styles…"
 msgstr "Upravljaj stilovima…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Ručno rastavljanje riječi"
@@ -4481,11 +5264,17 @@ msgstr "Označi odabrani tekst kao:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Označi\ncitat"
 
 msgid "Mark\nEntry"
 msgstr "Označi\nunos"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "Matrice sa zagradama"
 msgid "Matrix"
 msgstr "Matrica"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Primjer maksimuma"
 
@@ -4528,6 +5326,12 @@ msgstr "Mjereno od"
 
 msgid "Measurement units:"
 msgstr "Mjerne jedinice:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Spoji ćelije prije razdvajanja"
@@ -4538,8 +5342,17 @@ msgstr "Spoji oblikovanje"
 msgid "Merge Record #"
 msgstr "Broj zapisa spajanja"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mezosfera"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Meksiko"
@@ -4547,8 +5360,17 @@ msgstr "Meksiko"
 msgid "Midline Dots"
 msgstr "Tačke na sredini reda"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Minus jednako"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Zrcalne uvlake"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft tim i saradnici WordCrafta."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4595,14 +5420,23 @@ msgstr "pon"
 msgid "Monaco"
 msgstr "Monako"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Crna Gora"
 
 msgid "Month"
 msgstr "Mjesec"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Više >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Više boja…"
@@ -4643,6 +5477,9 @@ msgstr "Maroko"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Pomjeri u jednačini"
 
@@ -4651,6 +5488,15 @@ msgstr "Pomjeri ili promijeni veličinu"
 
 msgid "Move Pane: {title}"
 msgstr "Pomjeri okno: {title}"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
 
 msgid "Move Paragraph Down"
 msgstr "Pomakni pasus dolje"
@@ -4666,6 +5512,9 @@ msgstr "Pređi preko\ncitata"
 
 msgid "Move Selected Ink"
 msgstr "Pomjeri odabrani rukopis"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Pomjeri tabelu prevlačenjem"
@@ -4699,6 +5548,9 @@ msgstr "Lista s više nivoa"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteka lista s više nivoa"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Više stranica"
@@ -4823,6 +5675,12 @@ msgstr "Sljedeća fusnota"
 msgid "Next Record"
 msgstr "Sljedeći zapis"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Sljedeći odjeljak"
 
@@ -4853,6 +5711,15 @@ msgstr "Bez okvira"
 msgid "No changes (read only)"
 msgstr "Nema promjena (samo za čitanje)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "U ovu kopiju nisu ugrađeni podaci o saradnicima."
 
@@ -4862,14 +5729,29 @@ msgstr "Nijedan dokument nije otvoren. Prvo kreirajte ili otvorite dokument."
 msgid "no equation at the caret"
 msgstr "nema jednačine na mjestu kursora"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Nisu pronađene greške: svako polje spajanja je na listi primalaca."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Bez ispune"
 
 msgid "No fill"
 msgstr "Bez ispune"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Bez sjaja"
@@ -4883,8 +5765,14 @@ msgstr "Bez mreže"
 msgid "No header row"
 msgstr "Bez reda zaglavlja"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Nijedna ikona ne odgovara pretrazi."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Nema stavki za prikaz."
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "Bez oznaka"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "U ovu kopiju nisu ugrađene zasluge za modele."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr "Nema novih izvora u toj datoteci"
@@ -4919,6 +5819,9 @@ msgstr "Bez razmaka pasusa"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Nisu pronađeni štampači. Podesite sistemski štampač ili izvezite PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr "Nema kopija za oporavak."
 
@@ -4930,6 +5833,9 @@ msgstr "Bez skaliranja"
 
 msgid "No Shadow"
 msgstr "Bez sjene"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Bez mekih ivica"
@@ -5015,7 +5921,16 @@ msgstr "ne uređuje se jednačina"
 msgid "Not equal to"
 msgstr "Nije jednako"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5036,17 +5951,29 @@ msgstr "Još nije sačuvano"
 msgid "Not set"
 msgstr "Nije postavljeno"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Nije postavljeno: uobičajena sistemska mjesta"
 
 msgid "Not used by any command"
 msgstr "Ne koristi ga nijedna naredba"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Nije {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Ništa"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Još ništa nije prikupljeno. Stavke koje kopirate ili izrežete pojavljuju se ovdje."
@@ -5056,6 +5983,24 @@ msgstr "ništa nije odabrano"
 
 msgid "Nothing of this type in the document."
 msgstr "U dokumentu nema ničeg ove vrste."
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
+msgstr ""
 
 msgid "Now used by {command}"
 msgstr "Sada je koristi {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Broj kolona:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "Neparni naizmjenični redovi"
 msgid "Odd Page"
 msgstr "Neparna stranica"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Office"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Stare tipke menija: Alt, {keys}. Nastavite kucati ili pritisnite Esc za otkazivanje."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "Uključeno: kursor klizi na novo mjesto kad kucate ili koristite tipke s
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Uključeno: WordCraft se otvara na Datoteka › Početna, s praznim dokumentom, predlošcima i nedavnim dokumentima. Isključeno: otvara prazan dokument."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Jedan"
@@ -5201,17 +6161,32 @@ msgstr "Jedna stranica"
 msgid "One-sided"
 msgstr "Jednostrano"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Dozvoli samo ovu vrstu uređivanja:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Mogu se dodavati samo komentari, osim u područjima označenim za uređivanje."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Samo za odabrani tekst"
 
 msgid "Only form fields can be filled in."
 msgstr "Mogu se popunjavati samo polja obrasca."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "samo u prikazu strukture"
@@ -5237,6 +6212,9 @@ msgstr "Mogu se pratiti samo web (http, https) i e-mail (mailto) veze"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr "Otvoreno"
@@ -5247,14 +6225,38 @@ msgstr "Prvo otvorite dokument"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Otvorite datoteku pomoću vlastitog preglednika WordCrafta kad se sistemski dijalog za datoteke ne pojavi."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument tekst (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Otvaranje dijaloga za štampanje…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Od sada otvara .docx, .doc, .rtf i .odt datoteke i Word predloške pomoću WordCrafta."
@@ -5318,6 +6320,9 @@ msgstr "Ostalo:"
 
 msgid "Otherwise insert:"
 msgstr "U suprotnom umetni:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Nivo strukture"
@@ -5430,6 +6435,9 @@ msgstr "Stranica na kojoj se nalazi označeni odlomak"
 msgid "Page Setup"
 msgstr "Postavke stranice"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Naslov stranice"
 
@@ -5445,8 +6453,17 @@ msgstr "Širina stranice"
 msgid "Page X of Y"
 msgstr "Stranica X od Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Stranica {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Okviri\nstranice"
@@ -5474,6 +6491,15 @@ msgstr "Panama"
 
 msgid "Pane Options"
 msgstr "Opcije okna"
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
+msgstr ""
 
 msgid "Paper size:"
 msgstr "Veličina papira:"
@@ -5526,6 +6552,9 @@ msgstr "Oble zagrade"
 msgid "Parentheses with Separator"
 msgstr "Oble zagrade s razdjelnikom"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Parcijalni diferencijal"
 
@@ -5562,11 +6591,17 @@ msgstr "Zalijepi: zadrži samo tekst"
 msgid "Paste: Merge Formatting"
 msgstr "Zalijepi: spoji oblikovanje"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Lijepi sliku iz međuspremnika."
 
 msgid "Paused"
 msgstr "Pauzirano"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF dokument (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "Pera"
 
 msgid "People"
 msgstr "Osobe"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Periodika"
@@ -5610,13 +6648,25 @@ msgstr "Pi kroz 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Odaberite prilagođenu grupu (Nova grupa je kreira)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Odaberite polje s liste"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "Kontrola sadržaja slike"
 msgid "Picture Format"
 msgstr "Format slike"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "Slike"
 
 msgid "Pie"
 msgstr "Pita"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Mjesto u ovom dokumentu"
@@ -5679,6 +6753,10 @@ msgstr "Plus jednako"
 msgid "Points and above"
 msgstr "Tačke i više"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Poljski"
 
@@ -5694,11 +6772,29 @@ msgstr "Portugalski (Portugal)"
 msgid "Possible spelling mistake"
 msgstr "Moguća pravopisna greška"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Poštanski broj"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Stepeni red od (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6810,12 @@ msgstr "Unaprijed postavljeni gradijenti"
 
 msgid "Press a key combination"
 msgstr "Pritisnite kombinaciju tipki"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Pregled rezultata"
@@ -5732,6 +6834,12 @@ msgstr "Prethodno polje"
 
 msgid "Previous Record"
 msgstr "Prethodni zapis"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Prethodni odjeljak"
@@ -5898,8 +7006,17 @@ msgstr "Korijen sa stepenom"
 msgid "Radicals"
 msgstr "Korijeni"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Podignuto/spušteno"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Čitaj naglas"
@@ -5949,6 +7066,9 @@ msgstr "Čita web sadržaj iz međuspremnika i zadržava njegovo oblikovanje."
 msgid "Recent documents to show:"
 msgstr "Broj nedavnih dokumenata za prikaz:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Nedavno korišteni fontovi"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "Primaoci: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Ponovo oboji jednobojnu sliku, npr. ikonu"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Snimi makro"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr "Vrsta reference:"
 msgid "References"
 msgstr "Reference"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Odraz"
 
 msgid "Refresh printers"
 msgstr "Osvježi štampače"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Regija:"
@@ -6042,14 +7180,26 @@ msgstr "Odbij i pređi na sljedeću"
 msgid "Reject Change"
 msgstr "Odbij promjenu"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Odnos"
 
 msgid "Relative to original picture size"
 msgstr "U odnosu na originalnu veličinu slike"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Ukloni dodani font"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Ukloni uslov"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Ukloni moje ime iz komentara, promjena i svojstava datoteke pri čuvanju"
 
@@ -6132,6 +7285,12 @@ msgstr "Ukloni razmak prije interpunkcije"
 msgid "Remove Watermark"
 msgstr "Ukloni vodeni žig"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Preimenuj dokument"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Ponovo otvori"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Kontrola sadržaja ponavljajućeg odjeljka"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Zamijeni sve"
 
@@ -6168,11 +7333,20 @@ msgstr "Zamjenjuj dok kucate"
 msgid "Replace Document Text"
 msgstr "Zamijeni tekst dokumenta"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Zamjenjuj tekst dok kucate"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Zamijeni sa:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Ponovi reprodukciju"
@@ -6189,6 +7363,9 @@ msgstr "Istraživaču je potrebna mrežna usluga; WordCraft drži vaše dokument
 msgid "Reset All…"
 msgstr "Vrati sve na početno…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Vrati oblikovanje znakova na početno"
 
@@ -6201,14 +7378,26 @@ msgstr "Vrati zadano oblikovanje na početno"
 msgid "Reset Graphic"
 msgstr "Vrati grafiku na početno"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Vrati oblikovanje pasusa na početno"
 
 msgid "Reset Picture"
 msgstr "Vrati sliku na početno"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Vrati savjete na početno"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Vrati na Normal"
@@ -6239,6 +7428,12 @@ msgstr "Ponovo počni u svakom odjeljku"
 
 msgid "Restart list after:"
 msgstr "Ponovo pokreni listu nakon:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "Vraćanje otvara nesačuvanu kopiju. Vaša originalna datoteka ostaje nepromijenjena."
@@ -6282,6 +7477,9 @@ msgstr "Traka"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Traka i traka za brzi pristup:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "Kartice trake"
 
@@ -6315,6 +7513,9 @@ msgstr "Dvostruka desna zagrada"
 msgid "Right indent"
 msgstr "Desna uvlaka"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Desna margina"
 
@@ -6329,6 +7530,9 @@ msgstr "Odjeljak s desna nalijevo"
 
 msgid "Right-to-Left Table"
 msgstr "Tabela s desna nalijevo"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Smjer teksta s desna nalijevo"
@@ -6359,6 +7563,9 @@ msgstr "Rotiraj desno za 90°"
 
 msgid "Rotate with shape"
 msgstr "Rotiraj s oblikom"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr "Zaobljeno"
@@ -6396,6 +7603,15 @@ msgstr "Biografija"
 msgid "SAMPLE"
 msgstr "UZORAK"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Zas.:"
 
@@ -6405,11 +7621,20 @@ msgstr "Zasićenje i ponovno bojenje"
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Sačuvajte kopiju u drugom formatu. Štampanje ide preko PDF-a koji možete odštampati iz bilo kojeg preglednika."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Sačuvaj kao Word predložak…"
 
 msgid "Save documents"
 msgstr "Sačuvaj dokumente"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Sačuvajte dokument da uključite automatsko čuvanje"
@@ -6420,6 +7645,9 @@ msgstr "Sačuvajte dokument da uključite automatsko čuvanje (datoteka koju ste
 msgid "Save these pages as PDF…"
 msgstr "Sačuvaj ove stranice kao PDF…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "Sačuvano. Opet sačuvano. I dalje sačuvano. Vrlo je sačuvano."
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Sprema .dotx predložak u vaš folder predložaka. Pojavljuje se u Datoteka › Novo pod Lično."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Čuvanje dokumenta {name} je otkazano, pa je i dalje otvoren i ništa nije izgubljeno."
@@ -6446,6 +7677,9 @@ msgstr "Skaliraj veličine fonta"
 
 msgid "Scale to paper size"
 msgstr "Skaliraj na veličinu papira"
+
+msgid "scale, resize"
+msgstr ""
 
 msgid "Scatter"
 msgstr "Raspršeni"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Pismo"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Pomjeri traku ulijevo"
@@ -6480,11 +7723,26 @@ msgstr "Pomjeri traku udesno"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Pretraži naredbe"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Pretraži naredbe i pomoć"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Pretraži dokument"
@@ -6495,14 +7753,26 @@ msgstr "Traži predloške"
 msgid "Search icons"
 msgstr "Traži ikone"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Opcije pretrage"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Traži:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Funkcija sekans"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "Odjeljak 1.01"
@@ -6515,6 +7785,9 @@ msgstr "Prelomi odjeljka"
 
 msgid "Section Character"
 msgstr "Znak odjeljka"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Smjer odjeljka:"
@@ -6591,6 +7864,9 @@ msgstr "prvo odaberite okvir za tekst"
 msgid "select a text box linked to another first"
 msgstr "prvo odaberite okvir za tekst povezan s drugim"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "prvo odaberite dvije ili više slika ili oblika (Shift+klik)"
 msgid "Select Word"
 msgstr "Odaberi riječ"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Odaberi\nprimaoce"
 
@@ -6711,6 +7990,9 @@ msgstr "Naziv niza podataka"
 msgid "Series {n}"
 msgstr "Niz {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Postavi kao zadano"
 
@@ -6753,10 +8035,16 @@ msgstr "Postavi oblikovanje pasusa"
 msgid "Set Proofing Language…"
 msgstr "Postavi jezik lektorisanja…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "Tipka prečice:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Prikaži vodilice za poravnanje pri pomjeranju slika i oblika"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Prikaži sve oznake oblikovanja"
 
@@ -6828,11 +8119,26 @@ msgstr "Prikaži dokumente s obrnutim bojama, kao Prikaz › Promijeni načine. 
 msgid "Show every bibliography field"
 msgstr "Prikaži svako polje bibliografije"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Prikaži samo prvi red"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Prikaži u galeriji stilova"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Prikaži njen broj na listi"
@@ -6845,6 +8151,9 @@ msgstr "Prikaži njen broj sa svim višim nivoima"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Prikaži savjete za tipke (Alt ili F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Prikaži nivo"
@@ -6879,6 +8188,9 @@ msgstr "Prikaži nivo 9"
 msgid "Show Markup"
 msgstr "Prikaži oznake"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Prikaži bilješke"
 
@@ -6894,8 +8206,17 @@ msgstr "Prikaži ili sakrij stil"
 msgid "Show Quick Access Toolbar"
 msgstr "Prikaži traku za brzi pristup"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Prikaži revizije u oblačićima"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Prikaži oblikovanje teksta"
@@ -6923,6 +8244,12 @@ msgstr "Prikaži početni ekran kad se WordCraft pokrene"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Prikaži savjete za koje ste tražili da se više ne prikazuju."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr "Stranice pravouglog trougla"
 
 msgid "Signature Line"
 msgstr "Linija za potpis"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr "Jednostavan okvir"
@@ -7077,11 +8407,23 @@ msgstr "Preskoči zapis ako"
 msgid "Skip Record If…"
 msgstr "Preskoči zapis ako…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Nagib nadolje"
 
 msgid "Slant Up"
 msgstr "Nagib nagore"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "slovački"
@@ -7089,11 +8431,17 @@ msgstr "slovački"
 msgid "Slovenian"
 msgstr "slovenski"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Mala velika slova"
 
 msgid "Small change"
 msgstr "Mala promjena"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Pametni navodnici umjesto ravnih"
@@ -7110,6 +8458,9 @@ msgstr "SmartArt stilovi"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Glatko pomjeranje i zumiranje te meniji i dugmad koji se postepeno pojavljuju. Isključeno prikazuje svaku promjenu odjednom."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "Meka ivica"
 
@@ -7118,6 +8469,12 @@ msgstr "Meke ivice"
 
 msgid "Soft Glow"
 msgstr "Meki sjaj"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Puni naglasak"
@@ -7128,11 +8485,17 @@ msgstr "Puna ispuna"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Ponekad"
 
 msgid "Sort by:"
 msgstr "Sortiraj po:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Redoslijed sortiranja:"
@@ -7164,11 +8527,17 @@ msgstr "Razmak"
 msgid "Space after"
 msgstr "Razmak poslije"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Razmak poslije: {pt} pt"
 
 msgid "Space before"
 msgstr "Razmak prije"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Razmak prije/poslije:"
@@ -7176,8 +8545,20 @@ msgstr "Razmak prije/poslije:"
 msgid "Space before: {pt} pt"
 msgstr "Razmak prije: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Razmak (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španija"
@@ -7287,6 +8668,9 @@ msgstr "Pokretanje"
 msgid "State"
 msgstr "Savezna država"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "Studijska naslovnica"
 msgid "Studio handbook"
 msgstr "Priručnik studija"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "Stilovi:"
 msgid "Subentry:"
 msgstr "Podunos:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Pošalji zadatak štampanja"
 
 msgid "Submitting print job…"
 msgstr "Slanje zadatka štampanja…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Indeks-eksponent"
@@ -7406,6 +8803,9 @@ msgstr "Suptilno isticanje"
 
 msgid "Subtle Reference"
 msgstr "Suptilna referenca"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Predloženo"
@@ -7464,6 +8864,9 @@ msgstr "svahili"
 msgid "Swap footnotes and endnotes"
 msgstr "Zamijeni fusnote i krajnje bilješke"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Švedski"
 
@@ -7481,6 +8884,9 @@ msgstr "Promijeni\nprozore"
 
 msgid "Switzerland"
 msgstr "Švicarska"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "Svojstva tabele"
 msgid "Table Properties…"
 msgstr "Svojstva tabele…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Visina reda tabele"
 
@@ -7572,6 +8981,9 @@ msgstr "Veličina tabele"
 
 msgid "Table Style Options"
 msgstr "Opcije stila tabele"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Stilovi tabele"
@@ -7624,6 +9036,9 @@ msgstr "Tehnologija"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "Predlošci i dodaci"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "Predlošci koje sačuvate u folderu predložaka pojavljuju se ovdje."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "Okvir za tekst"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Efekti teksta"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Efekti teksta i tipografija"
@@ -7711,6 +9132,12 @@ msgstr "Tekstualni vodeni žig"
 msgid "Text Wrapping"
 msgstr "Prelamanje teksta"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Okvir\nza tekst"
 
@@ -7723,10 +9150,22 @@ msgstr "tajlandski"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Taj format ne zadržava sve, pa je dokument i dalje otvoren. Sačuvajte ga kao Word dokument (.docx) da nastavite."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Lozinka nije tačna. Provjerite je (lozinke razlikuju velika i mala slova) i pokušajte ponovo."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "kursor nije u tabeli"
 
 msgid "The date it is today"
 msgstr "Današnji datum"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Dokument još nema zabilješki."
@@ -7762,6 +9204,21 @@ msgstr "Dokument će biti sačuvan s lozinkom. Sačuvajte ga da ga zaštitite."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Dokument koji uređujete zadržava imena i datume; samo ih sačuvana datoteka izostavlja."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Margine ne staju na stranicu ove veličine; prvo smanjite margine."
 
@@ -7770,6 +9227,9 @@ msgstr "Mjera mora biti između {min} i {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Novi stil preuzima oblikovanje trenutnog pasusa."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Predložak Normal nije moguće pročitati, pa ovaj dokument koristi ugrađeno oblikovanje WordCrafta."
@@ -7792,7 +9252,19 @@ msgstr "Lozinka je neobavezna; bez nje svako može zaustaviti zaštitu."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Lozinka je uklonjena. Sačuvajte dokument da zadržite promjenu."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "Štampač, obostrano štampanje i broj stranica po listu biraju se u tom
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Polje liste primalaca koje popunjava svaki dio bloka adrese i linije pozdrava."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Provjera pravopisa i gramatike je završena."
@@ -7822,8 +9297,20 @@ msgstr "Sistemski dijalog za datoteke nije dostupan, pa WordCraft prikazuje vlas
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Tekst na mjestu umetanja označen je s Ne provjeravaj pravopis ni gramatiku."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Trenutno vrijeme"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "Ove oznake se prikazuju čak i kad je Prikaži/sakrij ¶ isključeno."
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Ova polja spajanja nisu na listi primalaca:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Ove postavke će se koristiti za nove dokumente."
 
@@ -7915,14 +9408,29 @@ msgstr "Samo ovaj dokument?"
 msgid "This field has no options."
 msgstr "Ovo polje nema opcija."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Ovaj folder nije moguće pročitati: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Ovaj font nema znakova za prikaz."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "ova stavka je već na najvišem nivou"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Ova stranica"
@@ -7948,6 +9456,9 @@ msgstr "ovaj SmartArt je napravljen u drugom programu: WordCraft ga prikazuje, a
 msgid "this text box is already linked: break the link first"
 msgstr "ovaj okvir za tekst je već povezan: prvo prekinite vezu"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Tri"
 
@@ -7959,6 +9470,9 @@ msgstr "Zbijeno"
 
 msgid "Tilde"
 msgstr "Tilda"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Savjet"
@@ -8015,6 +9529,9 @@ msgstr "Gore i dolje"
 msgid "Top Border"
 msgstr "Gornji okvir"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Gornja lijeva ćelija"
 
@@ -8027,6 +9544,9 @@ msgstr "Vrh stranice"
 msgid "Top of the Document"
 msgstr "Vrh dokumenta"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Gornja desna ćelija"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "Red ukupnog zbira"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "Ukrajina"
 msgid "Ukrainian"
 msgstr "Ukrajinski"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Simbol za neoznačeno"
 
@@ -8243,15 +9769,27 @@ msgstr "Unija s granicama u indeksu i eksponentu"
 msgid "Unions and Intersections"
 msgstr "Unije i presjeci"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Ujedinjeno Kraljevstvo"
 
 msgid "United States"
 msgstr "Sjedinjene Američke Države"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Citations"
 msgstr ""
 
 msgid "Unlink Fields"
@@ -8263,13 +9801,34 @@ msgstr "Prekini vezu\ncitata"
 msgid "Unlock Fields"
 msgstr "Otključaj polja"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Dijagonalne tačke nagore"
 
 msgid "Up one level"
 msgstr "Jedan nivo gore"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9837,14 @@ msgstr "Ažuriraj polje"
 msgid "Update fields before printing"
 msgstr "Ažuriraj polja prije štampanja"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Ažuriraj indeks"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Ažuriraj stil da odgovara odabiru"
@@ -8302,6 +9867,9 @@ msgstr "Ažuriraj da odgovara odabiru"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "HITNO"
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Urugvaj"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Koristi \"a\" ispred suglasničkog glasa"
@@ -8350,6 +9921,12 @@ msgstr "Korisničko ime:"
 msgid "User templates:"
 msgstr "Korisnički predlošci:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vektor A"
 
@@ -8376,6 +9953,9 @@ msgstr "Okomite crte"
 
 msgid "Vertical Dots"
 msgstr "Okomite tačke"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "vijetnamski"
@@ -8407,6 +9987,9 @@ msgstr ""
 msgid "Views"
 msgstr "Prikazi"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Vizuelni efekti"
 
@@ -8425,6 +10008,9 @@ msgstr "Zapreminski integral s granicama"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Zapreminski integral sa složenim granicama"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "Prije zatvaranja sačekajte da se zadatak štampanja pošalje."
 
@@ -8433,6 +10019,9 @@ msgstr "Čeka se završetak čuvanja…"
 
 msgid "Waiting for Zotero…"
 msgstr "Čeka se Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Topli gradijent s obrisom"
@@ -8464,6 +10053,9 @@ msgstr "velški"
 msgid "West"
 msgstr "Zapad"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Kada je ovaj dokument prvi put kreiran"
 
@@ -8472,6 +10064,9 @@ msgstr "Kada je ovaj dokument posljednji put štampan"
 
 msgid "When this document was most recently saved"
 msgstr "Kada je ovaj dokument posljednji put sačuvan"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Prazan prostor"
@@ -8493,6 +10088,9 @@ msgstr "Cijela tabela"
 
 msgid "Whole words"
 msgstr "Cijele riječi"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Široko"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Samo riječi"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Prelamanje teksta"
 
@@ -8580,6 +10181,9 @@ msgstr "Blokada pisca? Meni pomaže da buljim u kursor. Trepće mi godinama."
 
 msgid "x bar"
 msgstr "x s crtom"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Godina"
@@ -8617,6 +10221,9 @@ msgstr "Vaš sistem ima uključene animacijske efekte."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; nije moguće pročitati {count}: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; preskočeno {n} (ograničenje {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Tabela {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "Saradnika: {contributors} · commitova: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "Istaknuto stavki: {count}"
@@ -8652,6 +10283,30 @@ msgstr "Štampat će se {count} od {total} stranica"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Bit će spojeno {count} od {total} primalaca."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10343,12 @@ msgstr "{key}+klik za praćenje veze"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (zadano)"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} in"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} već postoji. Ponovo odaberite Sačuvaj da ga zamijenite."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} je zaštićen lozinkom."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Opcije: {name}"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} nije pronađen."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8749,6 +10440,16 @@ msgstr[2] ""
 
 msgid "{n} entries marked."
 msgstr "Označeno unosa: {n}."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8765,13 +10466,31 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "Redova: {n}"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8789,6 +10508,9 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
@@ -8796,8 +10518,20 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8806,12 +10540,18 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
@@ -8825,10 +10565,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} od {words} riječi"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8849,8 +10607,24 @@ msgstr "Riječi: {words}! Bacio bih konfete, ali bih ih morao čistiti."
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "Riječi: {words}. To je {words} više nego što sam ja danas napisao."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}” ({row}, {series}) nije broj."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Ništa"

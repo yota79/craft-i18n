@@ -28,8 +28,17 @@ msgstr "(зображення або об'єкт)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 або більше символів"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Обмеження форматування"
@@ -37,10 +46,16 @@ msgstr "1. Обмеження форматування"
 msgid "1.5 Line Spacing"
 msgstr "Міжрядковий інтервал 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Пробіл 1/4 кегля"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "Об'ємна"
 msgid "3. Start enforcement"
 msgstr "3. Увімкнення захисту"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr ""
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Видалити"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Безкоштовний текстовий процесор із від
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "групу з рукописним введенням Word поки не можна розгрупувати"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Поле злиття"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Нумерована послідовність (рисунки, таблиці…)"
@@ -141,11 +186,20 @@ msgstr "Нумерована послідовність (рисунки, таб�
 msgid "A password is required to open this document."
 msgstr "Щоб відкрити цей документ, потрібен пароль."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Зміст"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz ЄєЇї"
 
 msgid "About WordCraft"
 msgstr "Про WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Над діаграмою"
@@ -210,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "Прийняти цю зміну"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Дата звернення"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr "Додати мову…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "Додати нумерацію рядків"
 
 msgid "Add New Source…"
 msgstr "Додати нове джерело…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Додати об'єкт до виділення"
@@ -315,6 +381,12 @@ msgstr "Додати до колекції стилів"
 msgid "Add whether it is above or below"
 msgstr "Додавати, вище він чи нижче"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Додати/змінити\nбібліографію"
 
@@ -360,6 +432,12 @@ msgstr "Адреса:"
 msgid "Address\nBlock"
 msgstr "Блок\nадреси"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Розширений пошук"
 
@@ -375,11 +453,29 @@ msgstr "Африкаанс"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Після:"
 
 msgid "Agents"
 msgstr "Агенти"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "А, латина. Мертва мова — рідна мова дедл
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "А, етап редагування. Мій улюблений. Дуже рішучий."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "Албанська"
@@ -441,11 +543,17 @@ msgstr "Усі межі"
 msgid "All caps"
 msgstr "Усі великі літери"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Усі команди"
 
 msgid "All documents based on the Normal template?"
 msgstr "Усіх документів на основі шаблону «Звичайний»?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Усі шрифти"
@@ -459,11 +567,20 @@ msgstr "Усі позначки"
 msgid "All pages in the range"
 msgstr "Усі сторінки діапазону"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Усі набори символів"
 
 msgid "All system fonts are already available."
 msgstr "Усі системні шрифти вже доступні."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Дозволити висячу пунктуацію"
@@ -500,6 +617,15 @@ msgstr "агент"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Установлений мовний пакет використовується після цієї папки."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "І"
@@ -549,8 +675,17 @@ msgstr "Будь-яка цифра"
 msgid "Any field"
 msgstr "Будь-яке поле"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Будь-яка літера"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Цей документ може відкрити будь-хто. Зашифруйте його паролем, щоб захистити."
@@ -601,11 +736,17 @@ msgstr "Аргентина"
 msgid "Armenian"
 msgstr "Вірменська"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "Упорядкувати все"
 
 msgid "Arrange\nAll"
 msgstr "Упорядкувати\nвсі"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Стаття I."
@@ -628,11 +769,17 @@ msgstr "Шрифт азійського тексту:"
 msgid "Asian Typography"
 msgstr "Азійська типографіка"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Помічник"
 
 msgid "Assistant Suggestions"
 msgstr "Підказки помічника"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Принаймні"
@@ -659,6 +806,9 @@ msgid "Austria"
 msgstr "Австрія"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -708,6 +858,12 @@ msgstr "Автоматичний режим використовує мову в
 
 msgid "Automatic numbered lists"
 msgstr "Автоматичні нумеровані списки"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Автоматичний зміст 1 (3 рівні)"
@@ -760,6 +916,18 @@ msgstr ""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr ""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Виноски"
 
@@ -808,6 +976,9 @@ msgstr ""
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Перед:"
 
@@ -832,6 +1003,9 @@ msgstr "Під текстом"
 msgid "Below the item"
 msgstr "Під елементом"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Між абзацами"
 
@@ -850,6 +1024,9 @@ msgstr ""
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr ""
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Порожній"
 
@@ -861,6 +1038,9 @@ msgstr "Порожній документ"
 
 msgid "Blank Page"
 msgstr "Порожня сторінка"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Блокувати\nавторів"
@@ -922,6 +1102,9 @@ msgstr "Межі й заливка"
 msgid "Borders and Shading…"
 msgstr "Межі й заливка…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Боснія і Герцеговина"
 
@@ -934,6 +1117,9 @@ msgstr "З обох боків"
 msgid "Bottom Border"
 msgstr "Нижня межа"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Ліва нижня клітинка"
 
@@ -942,6 +1128,9 @@ msgstr "Нижнє поле"
 
 msgid "Bottom of Page"
 msgstr "Унизу сторінки"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Права нижня клітинка"
@@ -975,6 +1164,9 @@ msgstr ""
 
 msgid "Brazil"
 msgstr "Бразилія"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Розриви"
@@ -1024,8 +1216,14 @@ msgstr "Колекція маркерів"
 msgid "Bullets"
 msgstr "Маркери"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "За автором"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Кабо-Верде"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Об’єкт полотна"
 
@@ -1075,6 +1279,9 @@ msgstr "Назви днів із великої літери"
 msgid "Capitalize the first word of a sentence"
 msgstr ""
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Нумерація підписів"
 
@@ -1093,8 +1300,14 @@ msgstr "Обережно, ще трохи назад — і ми скасуєм�
 msgid "Caret Character"
 msgstr "Символ каретки"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Зміни регістру"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr ""
@@ -1135,7 +1348,19 @@ msgstr "Поля\nклітинки"
 msgid "Center Glow"
 msgstr "Сяйво з центру"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
+msgstr ""
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
 msgstr ""
 
 msgid "Change Chart Type"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Змінити тип\nдіаграми"
 
@@ -1233,6 +1461,9 @@ msgstr "Розділи починаються з:"
 
 msgid "Character Border"
 msgstr "Межа символу"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Код символу:"
@@ -1266,6 +1497,9 @@ msgstr "Символи (без пробілів)"
 
 msgid "Characters (with spaces)"
 msgstr "Символи (з пробілами)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Символів у рядку:"
@@ -1315,14 +1549,23 @@ msgstr "Перевірити наявність помилок"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Перевіряти правопис під час введення"
 
 msgid "Check spelling as you type"
 msgstr "Перевіряти правопис під час введення"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Перевірити\nдоступність"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Позначені стилі дозволено:"
@@ -1331,6 +1574,9 @@ msgid "Checked symbol"
 msgstr "Символ увімкненого стану"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1360,6 +1606,12 @@ msgstr "Виберіть команду"
 msgid "Choose a shortcut"
 msgstr "Виберіть сполучення клавіш"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "Вибрати елемент списку"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Виберіть аркуш з одержувачами."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr ""
@@ -1408,8 +1663,17 @@ msgstr "Очистити стиль символів"
 msgid "Clear Formatting Level"
 msgstr "Очистити рівень форматування"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Очистити форматування абзацу"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Клацніть межу між двома клітинками, щоб об'єднати їх. Esc завершує."
@@ -1423,6 +1687,9 @@ msgstr "Виберіть рівень для змінення:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Клацніть порожнє текстове поле, у якому має продовжитися текст (Esc — скасувати)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Клацніть, щоб повернутися до вставлення"
 
@@ -1434,6 +1701,9 @@ msgstr "Елементи буфера обміну"
 
 msgid "Clipboard Pane"
 msgstr "Панель буфера обміну"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1450,6 +1720,18 @@ msgstr "Закрити режим плану"
 msgid "Close Outline\nView"
 msgstr "Закрити\nрежим плану"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "см"
 msgid "Col #:"
 msgstr "Стовпець:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Зняти виділення"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Розсортувати копії"
@@ -1486,6 +1789,9 @@ msgstr "Колірна модель:"
 msgid "Color only"
 msgstr "Лише колір"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Колір: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "Стовпець"
 
 msgid "Column Break"
 msgstr "Розрив стовпця"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Виділення стовпця"
@@ -1513,6 +1822,9 @@ msgstr "Об'єднання документів"
 msgid "Combo Box Content Control"
 msgstr "Елемент керування вмістом «Поле зі списком»"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Команди"
 
@@ -1527,6 +1839,9 @@ msgstr "Коментарі біля кожної сторінки й відст�
 
 msgid "Comments Pane"
 msgstr "Панель коментарів"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr ""
@@ -1579,8 +1894,20 @@ msgstr "Для порівняння з іншим файлом потрібна 
 msgid "Comparison settings"
 msgstr "Параметри порівняння"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Стиснути зображення"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Стискати розділові знаки на початку рядка"
@@ -1628,6 +1955,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1653,6 +1983,9 @@ msgid "Contour Integral with Stacked Limits"
 msgstr ""
 
 msgid "Contour Integrals"
+msgstr ""
+
+msgid "Control Port"
 msgstr ""
 
 msgid "Controls"
@@ -1709,6 +2042,9 @@ msgstr "Текст закладки"
 msgid "Copy Styles"
 msgstr "Копіювати стилі"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Копіювати до"
 
@@ -1757,16 +2093,31 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Не вдалося зробити WordCraft типовою програмою: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Не вдалося відкрити {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr ""
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -1777,6 +2128,9 @@ msgstr "Крок:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Рахувати слова в текстових полях і виносках"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Звертання"
@@ -1799,11 +2153,20 @@ msgstr "Створення графіки"
 msgid "Create Link"
 msgstr "Створити зв'язок"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Створити новий стиль"
 
 msgid "Create Source"
 msgstr "Створити джерело"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Хорватська"
@@ -1967,8 +2330,14 @@ msgstr "Елемент керування вмістом «Вибір дати»
 msgid "Day"
 msgstr "День"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Десяткова"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Декоративні об’єкти лише прикрашають документ: засоби читання з екрана їх пропускають."
@@ -1988,11 +2357,17 @@ msgstr "Глибокий"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "Типове форматування"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr ""
@@ -2017,6 +2392,9 @@ msgstr "Визначити новий формат номера"
 
 msgid "Deflate"
 msgstr "Стиснення"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "Видалити стовпці"
 
 msgid "Delete Comment"
 msgstr "Видалити коментар"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Видалити в рівнянні"
@@ -2096,6 +2477,9 @@ msgstr "Понизити рівень"
 msgid "Demote to Body Text"
 msgstr "Понизити до основного тексту"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr ""
 
@@ -2116,6 +2500,9 @@ msgstr "Від'єднати шаблон"
 
 msgid "Detect language automatically"
 msgstr "Визначати мову автоматично"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Розробник"
@@ -2189,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Спільнота Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Відображення для рецензування"
 
@@ -2240,8 +2630,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Кінець документа"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Форматування документа"
@@ -2255,11 +2654,20 @@ msgstr "Відомості про документ"
 msgid "Document name"
 msgstr "Ім’я документа"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Властивість документа"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Початок документа"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Шаблон документа:"
@@ -2291,16 +2699,31 @@ msgstr "Не додавати інтервал між абзацами одно�
 msgid "Don't capitalize after:"
 msgstr "Не робити великої літери після:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Без перенесення слів"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Не читати цитати й бібліографії Zotero, Mendeley чи EndNote"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "Більше не показувати цю пораду"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "Завантаження вимкнено. Клацання «Додат
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr ""
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Перетягніть прямокутник, щоб намалювати таблицю, або лінію через клітинки, щоб їх розділити. Esc завершує."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Малювати чорнилом"
@@ -2438,13 +2870,34 @@ msgstr "У тексті"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Відкидає все форматування й вставляє звичайний текст."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Нідерландська, Nederlands або nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "Повідомлення електронної пошти"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "Редагувати нижній колонтитул"
 
 msgid "Edit Header"
 msgstr "Редагувати верхній колонтитул"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Редагувати окремі документи…"
@@ -2531,10 +2987,16 @@ msgstr "Ламаний з'єднувач зі стрілкою"
 msgid "Elbow Connector"
 msgstr "Ламаний з'єднувач"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr ""
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "Зашифрувати паролем"
 msgid "Encrypt with Password…"
 msgstr "Зашифрувати паролем…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Кінець документа"
 
@@ -2560,6 +3025,9 @@ msgstr "Кінець розділу"
 
 msgid "End of Word"
 msgstr "Кінець слова"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr ""
@@ -2690,8 +3158,17 @@ msgstr "Екваторіальна Гвінея"
 msgid "Erase Ink"
 msgstr "Стерти чорнило"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Помилки ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "Есперанто"
@@ -2735,6 +3212,9 @@ msgstr "Винятки (необов'язково)"
 msgid "Exceptions…"
 msgstr "Винятки…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Розгорнути або згорнути заголовок"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr ""
@@ -2759,8 +3257,14 @@ msgstr ""
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Експортувати копію для спільного доступу (PDF, документ Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Експортувати сторінку у PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Розширити виділення"
@@ -2771,14 +3275,29 @@ msgstr "Розширити виділення за одиницями"
 msgid "Extra space"
 msgstr ""
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Швидше: {command} — це {key} на клавіатурі."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "Поле…"
 msgid "Figure"
 msgstr "Рисунок"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Розташування файлів"
 
@@ -2825,8 +3347,14 @@ msgstr "Ім'я файлу:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Файл › Новий показує звідси шаблони .dotx і .dotm у групі «Особисті»; «Зберегти як шаблон Word» починає тут."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Колір заливки:"
@@ -2840,8 +3368,20 @@ msgstr "Фільм"
 msgid "Filter and Sort"
 msgstr "Фільтр і сортування"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Фільтр одержувачів"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Знайти в списку:"
@@ -2849,11 +3389,17 @@ msgstr "Знайти в списку:"
 msgid "Find Next Editable Region"
 msgstr "Знайти наступну область для редагування"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Знайти попереднє"
 
 msgid "Find Recipient"
 msgstr "Знайти одержувача"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Знайдений вираз"
@@ -2863,6 +3409,9 @@ msgstr "Знайдений текст"
 
 msgid "Find what:"
 msgstr "Знайти:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr ""
@@ -2890,6 +3439,9 @@ msgstr "Перший стовпець"
 
 msgid "First line"
 msgstr "Перший рядок"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Перший рядок:"
@@ -2924,11 +3476,23 @@ msgstr ""
 msgid "Floor"
 msgstr ""
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Після номера:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Колір шрифту"
@@ -2942,6 +3506,21 @@ msgstr "Колір шрифту:"
 msgid "Font Dialog"
 msgstr "Діалог шрифту"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Шрифт: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "Шрифт…"
 msgid "Footer"
 msgstr "Нижній колонтитул"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Виноски й кінцеві виноски"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr ""
@@ -3032,7 +3617,13 @@ msgstr "Дріб"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Дроби (1/2) як символи дробів (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3067,6 +3658,9 @@ msgstr "Від: {name}"
 
 msgid "From:"
 msgstr "З:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Ціла сторінка однакових етикеток"
@@ -3104,6 +3698,9 @@ msgstr "Німецька (Німеччина)"
 msgid "Germany"
 msgstr "Німеччина"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Отримує список мовних пакетів, а потім пакет цієї мови, якщо він є."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr ""
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr "Гватемала"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "В:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Виступ першого рядка"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr ""
@@ -3259,6 +3883,9 @@ msgstr "Верхній колонтитул"
 
 msgid "Header & Footer"
 msgstr "Колонтитули"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Рядок заголовка"
@@ -3293,8 +3920,14 @@ msgstr ""
 msgid "Heading {n}"
 msgstr "Заголовок {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Іврит"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3305,11 +3938,20 @@ msgstr "Привіт! Я Nib, ваш помічник з письма. Я даю
 msgid "Hidden bookmarks"
 msgstr "Приховані закладки"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "Сховати коди"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Сховати зі списків стилів"
@@ -3319,6 +3961,9 @@ msgstr "Сховати чорнило"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Приховати панель швидкого доступу"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Приховати порожній простір"
@@ -3332,6 +3977,12 @@ msgstr "Ієрархія"
 msgid "Highlight"
 msgstr "Виділення кольором"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Виділити поля злиття"
 
@@ -3341,8 +3992,23 @@ msgstr "Виділити\nполя злиття"
 msgid "Highlighter"
 msgstr "Маркер виділення"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
 msgstr ""
 
 msgid "Home folder"
@@ -3353,6 +4019,9 @@ msgstr "Гондурас"
 
 msgid "Hong Kong SAR"
 msgstr "САР Гонконг"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Горизонтальна лінія"
@@ -3417,6 +4086,9 @@ msgstr "Параметри перенесення слів…"
 msgid "Hyphenation zone:"
 msgstr "Зона перенесення:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Дефіси (--) як тире (—)"
 
@@ -3450,6 +4122,9 @@ msgstr ""
 msgid "IEEE"
 msgstr ""
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Якщо…То…Інакше"
 
@@ -3476,6 +4151,9 @@ msgstr "Пропускати слова з цифрами"
 
 msgid "Illustrations"
 msgstr "Ілюстрації"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Зосереджений"
@@ -3561,6 +4239,12 @@ msgstr ""
 msgid "India"
 msgstr "Індія"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Індонезійська"
 
@@ -3573,8 +4257,14 @@ msgstr "Ініціали:"
 msgid "Ink"
 msgstr "Рукописні примітки"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Відтворити рукопис"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Рукопис у фігуру"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3811,6 +4504,15 @@ msgid "Intersection with Lower Limit"
 msgstr ""
 
 msgid "Intersection with Subscript-Superscript Limits"
+msgstr ""
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
 msgstr ""
 
 msgid "Inverse"
@@ -3921,11 +4623,20 @@ msgstr "Журнал"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr ""
 
 msgid "Justified"
 msgstr "За шириною"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Казахстан"
@@ -3954,6 +4665,9 @@ msgstr "Не відривати від наступного"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Зберігає шрифти й форматування скопійованого тексту."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Кернінг шрифтів:"
 
@@ -3962,6 +4676,9 @@ msgstr "Сполучення клавіш:"
 
 msgid "Keys for this command:"
 msgstr "Клавіші цієї команди:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Кувейт"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Великий\nоператор"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Лише з ширшого боку"
 
@@ -4021,11 +4741,17 @@ msgstr "Остання зміна"
 msgid "Last Name"
 msgstr "Прізвище"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Останній запис"
 
 msgid "Last, First; Last, First"
 msgstr "Прізвище, Ім’я; Прізвище, Ім’я"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Шрифт латинського тексту:"
@@ -4084,6 +4810,9 @@ msgstr ""
 msgid "Left indent"
 msgstr "Відступ ліворуч"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Ліве поле"
 
@@ -4117,6 +4846,9 @@ msgstr ""
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Юридична нумерація"
 
@@ -4132,11 +4864,17 @@ msgstr "Менше"
 msgid "Less than or equal"
 msgstr "Менше або дорівнює"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr ""
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4175,8 +4913,17 @@ msgstr "Рівні:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "Ліхтенштейн"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Світлі варіанти"
@@ -4274,11 +5021,23 @@ msgstr "Рядки й символи"
 msgid "Lines only"
 msgstr "Лише рядки"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Рядків на сторінці:"
 
 msgid "Lines to drop:"
 msgstr "Висота в рядках:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Пов’язати елементи із заголовками"
@@ -4286,11 +5045,17 @@ msgstr "Пов’язати елементи із заголовками"
 msgid "Link level to style:"
 msgstr "Зв'язати рівень зі стилем:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Як у попередньому"
 
 msgid "Link to:"
 msgstr "Зв'язати з:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Зв’язаний стиль (абзац і символи)"
@@ -4309,6 +5074,9 @@ msgstr "Визначення списку"
 
 msgid "List entries"
 msgstr "Елементи списку"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr ""
@@ -4340,6 +5108,9 @@ msgstr "Завантажити встановлені системні шриф�
 msgid "Loaded {count} system fonts."
 msgstr "Завантажено системних шрифтів: {count}."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Ваш браузер не підтримує доступ до локальних шрифтів."
 
@@ -4357,6 +5128,9 @@ msgstr "Зберігати пропорції"
 
 msgid "Lock Fields"
 msgstr "Заблокувати поля"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr ""
@@ -4377,6 +5151,9 @@ msgid "Logical OR"
 msgstr ""
 
 msgid "Logical OR with Limits"
+msgstr ""
+
+msgid "Looking for files…"
 msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
@@ -4421,6 +5198,9 @@ msgstr "Зробити WordCraft типовою програмою для док
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Збільшує або зменшує стрічку, меню й діалогові вікна. «Авто» відповідає системному масштабуванню екрана; 100% — один піксель екрана на точку. Масштаб документа налаштовується окремо."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Малайзія"
 
@@ -4432,6 +5212,9 @@ msgstr "Керування стилями"
 
 msgid "Manage Styles…"
 msgstr "Керування стилями…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Ручне перенесення слів"
@@ -4481,11 +5264,17 @@ msgstr "Позначити виділений текст як:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Позначити\nцитату"
 
 msgid "Mark\nEntry"
 msgstr "Позначити\nелемент"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr ""
 msgid "Matrix"
 msgstr "Матриця"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr ""
 
@@ -4528,6 +5326,12 @@ msgstr ""
 
 msgid "Measurement units:"
 msgstr "Одиниці виміру:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Об'єднати клітинки перед розділенням"
@@ -4538,8 +5342,17 @@ msgstr "Об'єднати форматування"
 msgid "Merge Record #"
 msgstr "Номер запису злиття"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Мезосфера"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Мексика"
@@ -4547,7 +5360,16 @@ msgstr "Мексика"
 msgid "Midline Dots"
 msgstr ""
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
+msgstr ""
+
+msgid "Minutes"
 msgstr ""
 
 msgid "Mirror indents"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Авторські права (c) 2026 команди ArtCraft і учасників WordCraft."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr ""
@@ -4595,14 +5420,23 @@ msgstr "Пн"
 msgid "Monaco"
 msgstr "Монако"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Чорногорія"
 
 msgid "Month"
 msgstr "Місяць"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Більше >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Інші кольори…"
@@ -4643,6 +5477,9 @@ msgstr "Марокко"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Переміщення в рівнянні"
 
@@ -4650,6 +5487,15 @@ msgid "Move or Resize"
 msgstr "Перемістити або змінити розмір"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4666,6 +5512,9 @@ msgstr "Перейти\nза цитату"
 
 msgid "Move Selected Ink"
 msgstr "Перемістити виділений рукопис"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Перемістити таблицю перетягуванням"
@@ -4699,6 +5548,9 @@ msgstr "Багаторівневий список"
 
 msgid "Multilevel List Library"
 msgstr "Бібліотека багаторівневих списків"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Кілька сторінок"
@@ -4823,6 +5675,12 @@ msgstr "Наступна виноска"
 msgid "Next Record"
 msgstr "Наступний запис"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Наступний розділ"
 
@@ -4853,6 +5711,15 @@ msgstr "Без меж"
 msgid "No changes (read only)"
 msgstr "Без змін (лише читання)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Ця збірка не містить даних про учасників."
 
@@ -4862,14 +5729,29 @@ msgstr "Немає відкритого документа. Спочатку с�
 msgid "no equation at the caret"
 msgstr "біля курсора немає рівняння"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Помилок не знайдено: усі поля злиття є в списку одержувачів."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Без заливки"
 
 msgid "No fill"
 msgstr "Без заливки"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Без світіння"
@@ -4883,8 +5765,14 @@ msgstr "Без сітки"
 msgid "No header row"
 msgstr "Без рядка заголовка"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Немає піктограм, що відповідають пошуку."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr ""
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "Без позначок"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Ця збірка не містить відомостей про моделі."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr ""
@@ -4919,6 +5819,9 @@ msgstr "Без інтервалу між абзацами"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Принтерів не знайдено. Налаштуйте системний принтер або експортуйте PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4930,6 +5833,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Без тіні"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Без м'яких країв"
@@ -5015,7 +5921,16 @@ msgstr "рівняння не редагується"
 msgid "Not equal to"
 msgstr "Не дорівнює"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5036,17 +5951,29 @@ msgstr "Ще не збережено"
 msgid "Not set"
 msgstr "Не задано"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Не задано: стандартні розташування в системі"
 
 msgid "Not used by any command"
 msgstr "Не використовується жодною командою"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Без: {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Нічого"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Поки що порожньо. Тут з'являться елементи, які ви скопіюєте або виріжете."
@@ -5055,6 +5982,24 @@ msgid "nothing is selected"
 msgstr "нічого не виділено"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Кількість стовпців:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "Непарні смугасті рядки"
 msgid "Odd Page"
 msgstr "Непарна сторінка"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Офіс"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Старі клавіші меню: Alt, {keys}. Продовжуйте вводити або натисніть Esc, щоб скасувати."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "Увімкнено: каретка плавно переходить н�
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Увімкнено: WordCraft відкривається на сторінці Файл › Основне з порожнім документом, шаблонами та нещодавніми документами. Вимкнено: відкривається порожній документ."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Один"
@@ -5201,17 +6161,32 @@ msgstr "Одна сторінка"
 msgid "One-sided"
 msgstr "Односторонній"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Дозволити лише такий тип редагування:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Можна лише додавати коментарі, крім областей, позначених для редагування."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Лише для виділеного тексту"
 
 msgid "Only form fields can be filled in."
 msgstr "Можна заповнювати лише поля форми."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "лише в поданні «План»"
@@ -5237,6 +6212,9 @@ msgstr "Можна переходити лише за вебпосиланням
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5247,14 +6225,38 @@ msgstr "Спочатку відкрийте документ"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Відкрити файл власним оглядачем WordCraft, коли системне діалогове вікно файлів не з'являється."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "Текст OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Відкриття діалогу друку…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Відтепер файли .docx, .doc, .rtf, .odt і шаблони Word відкриватимуться у WordCraft."
@@ -5318,6 +6320,9 @@ msgstr "Інше:"
 
 msgid "Otherwise insert:"
 msgstr "Інакше вставити:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Рівень плану"
@@ -5430,6 +6435,9 @@ msgstr "Номер сторінки закладки"
 msgid "Page Setup"
 msgstr "Параметри сторінки"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Назва сторінки"
 
@@ -5445,8 +6453,17 @@ msgstr "Ширина сторінки"
 msgid "Page X of Y"
 msgstr "Сторінка X із Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Сторінка {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Межі\nсторінки"
@@ -5473,6 +6490,15 @@ msgid "Panama"
 msgstr "Панама"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5526,6 +6552,9 @@ msgstr ""
 msgid "Parentheses with Separator"
 msgstr ""
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr ""
 
@@ -5562,11 +6591,17 @@ msgstr "Вставлення: зберегти лише текст"
 msgid "Paste: Merge Formatting"
 msgstr "Вставлення: об'єднати форматування"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Вставляє зображення з буфера обміну."
 
 msgid "Paused"
 msgstr "Призупинено"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Документ PDF (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "Пера"
 
 msgid "People"
 msgstr "Люди"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Періодичне видання"
@@ -5610,13 +6648,25 @@ msgstr ""
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Виберіть користувацьку групу (її створює «Нова група»)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Виберіть поле"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "Елемент керування вмістом «Зображення�
 msgid "Picture Format"
 msgstr "Формат зображення"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "Зображення"
 
 msgid "Pie"
 msgstr "Кругова"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Місце в документі"
@@ -5679,6 +6753,10 @@ msgstr ""
 msgid "Points and above"
 msgstr "пт і більше"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Польська"
 
@@ -5694,10 +6772,28 @@ msgstr "Португальська (Португалія)"
 msgid "Possible spelling mistake"
 msgstr "Можлива орфографічна помилка"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Поштовий індекс"
 
 msgid "Power series of (1+x)ⁿ"
+msgstr ""
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
 msgstr ""
 
 msgid "Preferred width"
@@ -5714,6 +6810,12 @@ msgstr "Готові градієнти"
 
 msgid "Press a key combination"
 msgstr "Натисніть сполучення клавіш"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Переглянути результати"
@@ -5732,6 +6834,12 @@ msgstr "Попереднє поле"
 
 msgid "Previous Record"
 msgstr "Попередній запис"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Попередній розділ"
@@ -5898,8 +7006,17 @@ msgstr ""
 msgid "Radicals"
 msgstr ""
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Піднято/опущено"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Читати вголос"
@@ -5949,6 +7066,9 @@ msgstr "Читає вебвміст із буфера обміну та збер
 msgid "Recent documents to show:"
 msgstr "Кількість останніх документів:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Нещодавно використані шрифти"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "Одержувачів: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Змінити колір одноколірного зображення, наприклад піктограми"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Записати макрос"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr ""
 msgid "References"
 msgstr "Посилання"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Відбиття"
 
 msgid "Refresh printers"
 msgstr "Оновити принтери"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Регіон:"
@@ -6042,14 +7180,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Відхилити зміну"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Зв’язок"
 
 msgid "Relative to original picture size"
 msgstr "Відносно початкового розміру зображення"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Видалити доданий шрифт"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Видалити умову"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Вилучати моє ім’я з приміток, змін і властивостей файлу під час збереження"
 
@@ -6132,6 +7285,12 @@ msgstr ""
 msgid "Remove Watermark"
 msgstr "Видалити водяний знак"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Перейменувати документ"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Відкрити знову"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Елемент керування вмістом «Розділ, що повторюється»"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Замінити все"
 
@@ -6168,11 +7333,20 @@ msgstr "Замінювати під час введення"
 msgid "Replace Document Text"
 msgstr "Замінити текст документа"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Замінювати текст під час введення"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Замінити на:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Відтворити"
@@ -6189,6 +7363,9 @@ msgstr "Досліднику потрібна онлайн-служба, а Word
 msgid "Reset All…"
 msgstr "Скинути все…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Скинути форматування символів"
 
@@ -6201,14 +7378,26 @@ msgstr "Скидання типового форматування"
 msgid "Reset Graphic"
 msgstr "Скинути графіку"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Скинути форматування абзацу"
 
 msgid "Reset Picture"
 msgstr "Скинути зображення"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Скинути поради"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Скинути до звичайного"
@@ -6239,6 +7428,12 @@ msgstr "Починати в кожному розділі"
 
 msgid "Restart list after:"
 msgstr "Почати список знову після:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6282,6 +7477,9 @@ msgstr "Стрічка"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Стрічка й панель швидкого доступу:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "Вкладки стрічки"
 
@@ -6315,6 +7513,9 @@ msgstr ""
 msgid "Right indent"
 msgstr "Відступ праворуч"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Праве поле"
 
@@ -6329,6 +7530,9 @@ msgstr "Розділ справа наліво"
 
 msgid "Right-to-Left Table"
 msgstr "Таблиця справа наліво"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Напрямок тексту справа наліво"
@@ -6359,6 +7563,9 @@ msgstr "Повернути праворуч на 90°"
 
 msgid "Rotate with shape"
 msgstr "Обертати разом із фігурою"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr ""
@@ -6396,6 +7603,15 @@ msgstr "Резюме"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Насиченість:"
 
@@ -6405,11 +7621,20 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Збережіть копію в іншому форматі. Для друку створюється PDF, який можна надрукувати з будь-якої програми перегляду."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Зберегти як шаблон Word…"
 
 msgid "Save documents"
 msgstr "Збереження документів"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Збережіть документ, щоб увімкнути автозбереження"
@@ -6420,6 +7645,9 @@ msgstr "Збережіть документ, щоб увімкнути авто�
 msgid "Save these pages as PDF…"
 msgstr "Зберегти ці сторінки як PDF…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "Збережено. Знову збережено. Досі збереж
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Зберігає шаблон .dotx у вашій теці шаблонів. Він з’являється в розділі Файл › Новий, у групі «Особисті»."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Збереження {name} скасовано. Документ досі відкритий, нічого не втрачено."
@@ -6445,6 +7676,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Індекс"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Прокрутити стрічку ліворуч"
@@ -6480,11 +7723,26 @@ msgstr "Прокрутити стрічку праворуч"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Пошук команд"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Пошук команд і довідки"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Пошук у документі"
@@ -6495,13 +7753,25 @@ msgstr "Пошук шаблонів"
 msgid "Search icons"
 msgstr "Пошук піктограм"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Параметри пошуку"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Пошук:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
+msgstr ""
+
+msgid "Seconds"
 msgstr ""
 
 msgid "Section 1.01"
@@ -6515,6 +7785,9 @@ msgstr "Розриви розділів"
 
 msgid "Section Character"
 msgstr "Знак параграфа"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Напрямок розділу:"
@@ -6591,6 +7864,9 @@ msgstr "спочатку виділіть текстове поле"
 msgid "select a text box linked to another first"
 msgstr "спочатку виділіть текстове поле, зв’язане з іншим"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "спочатку виділіть два або більше зобра�
 msgid "Select Word"
 msgstr "Виділити слово"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Вибрати\nодержувачів"
 
@@ -6711,6 +7990,9 @@ msgstr "Назва ряду"
 msgid "Series {n}"
 msgstr "Ряд {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Зробити типовою"
 
@@ -6753,10 +8035,16 @@ msgstr "Установити форматування абзацу"
 msgid "Set Proofing Language…"
 msgstr "Вибрати мову перевірки правопису…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "Сполучення клавіш:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Показувати напрямні вирівнювання під час переміщення зображень і фігур"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Показати всі знаки форматування"
 
@@ -6828,11 +8119,26 @@ msgstr "Показує документи з інвертованими коль
 msgid "Show every bibliography field"
 msgstr "Показати всі поля бібліографії"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Лише перший рядок"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Показувати в колекції стилів"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Показувати його номер у списку"
@@ -6845,6 +8151,9 @@ msgstr "Показувати його номер з усіма вищими рі
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Показувати підказки клавіш (Alt або F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Показати рівень"
@@ -6879,6 +8188,9 @@ msgstr "Показати рівень 9"
 msgid "Show Markup"
 msgstr "Показати позначки"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Показати примітки"
 
@@ -6894,8 +8206,17 @@ msgstr "Показати або сховати стиль"
 msgid "Show Quick Access Toolbar"
 msgstr "Показати панель швидкого доступу"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Показувати виправлення у виносках"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Показати форматування тексту"
@@ -6923,6 +8244,12 @@ msgstr "Показувати початковий екран під час за�
 
 msgid "Show the tips you asked not to see again."
 msgstr "Знову показує поради, які ви приховали."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr ""
 
 msgid "Signature Line"
 msgstr "Рядок підпису"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7077,11 +8407,23 @@ msgstr "Пропустити запис, якщо"
 msgid "Skip Record If…"
 msgstr "Пропустити запис, якщо…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Нахил униз"
 
 msgid "Slant Up"
 msgstr "Нахил угору"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "Словацька"
@@ -7089,10 +8431,16 @@ msgstr "Словацька"
 msgid "Slovenian"
 msgstr "Словенська"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Малі великі літери"
 
 msgid "Small change"
+msgstr ""
+
+msgid "Smaller Thumbnails"
 msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
@@ -7110,6 +8458,9 @@ msgstr "Стилі SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Плавне прокручування й масштабування, а також поступова поява меню та кнопок. Якщо вибрано «Вимкнено», усі зміни відображаються одразу."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -7118,6 +8469,12 @@ msgstr "М'які краї"
 
 msgid "Soft Glow"
 msgstr "М'яке світіння"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Суцільний акцент"
@@ -7128,11 +8485,17 @@ msgstr "Суцільна заливка"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Іноді"
 
 msgid "Sort by:"
 msgstr "Сортувати за:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Порядок сортування:"
@@ -7164,11 +8527,17 @@ msgstr "Пробіл"
 msgid "Space after"
 msgstr "Інтервал після"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Інтервал після: {pt} пт"
 
 msgid "Space before"
 msgstr "Інтервал перед"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Інтервал перед/після:"
@@ -7176,8 +8545,20 @@ msgstr "Інтервал перед/після:"
 msgid "Space before: {pt} pt"
 msgstr "Інтервал перед: {pt} пт"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Інтервал (пункти):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Іспанія"
@@ -7287,6 +8668,9 @@ msgstr "Запуск"
 msgid "State"
 msgstr "Область"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "Обкладинка студії"
 msgid "Studio handbook"
 msgstr "Посібник студії"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "Стилі:"
 msgid "Subentry:"
 msgstr "Піделемент:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Надіслати завдання на друк"
 
 msgid "Submitting print job…"
 msgstr "Надсилання завдання на друк…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr ""
@@ -7405,6 +8802,9 @@ msgid "Subtle Emphasis"
 msgstr ""
 
 msgid "Subtle Reference"
+msgstr ""
+
+msgid "Success"
 msgstr ""
 
 msgid "Suggested"
@@ -7464,6 +8864,9 @@ msgstr "Суахілі"
 msgid "Swap footnotes and endnotes"
 msgstr "Поміняти виноски й кінцеві виноски"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Шведська"
 
@@ -7481,6 +8884,9 @@ msgstr "Перемкнути\nвікна"
 
 msgid "Switzerland"
 msgstr "Швейцарія"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "Властивості таблиці"
 msgid "Table Properties…"
 msgstr "Властивості таблиці…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Висота рядка таблиці"
 
@@ -7572,6 +8981,9 @@ msgstr "Розмір таблиці"
 
 msgid "Table Style Options"
 msgstr "Параметри стилю таблиці"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Стилі таблиць"
@@ -7624,6 +9036,9 @@ msgstr "Технології"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "Шаблони й надбудови"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "Тут з’являються шаблони, які ви зберігаєте в теці шаблонів."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "Текстове поле"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Текстові ефекти"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Текстові ефекти й типографіка"
@@ -7711,6 +9132,12 @@ msgstr "Текстовий водяний знак"
 msgid "Text Wrapping"
 msgstr "Обтікання текстом"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Текстове\nполе"
 
@@ -7723,10 +9150,22 @@ msgstr "Тайська"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Цей формат зберігає не все, тому документ залишається відкритим. Щоб продовжити, збережіть його як документ Word (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Пароль неправильний. Перевірте його (паролі враховують регістр) і спробуйте ще раз."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "курсор не в таблиці"
 
 msgid "The date it is today"
 msgstr "Сьогоднішня дата"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "У документі ще немає закладок."
@@ -7762,6 +9204,21 @@ msgstr "Документ буде збережено з паролем. Збер
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Документ, який ви редагуєте, зберігає імена й дати; їх не буде лише у збереженому файлі."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Поля не вміщуються на сторінці такого розміру; спершу зменште поля."
 
@@ -7770,6 +9227,9 @@ msgstr "Розмір має бути від {min} до {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Новий стиль використовує форматування поточного абзацу."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Не вдалося прочитати шаблон «Звичайний», тому цей документ використовує вбудоване форматування WordCraft."
@@ -7792,7 +9252,19 @@ msgstr "Пароль необов'язковий; без нього будь-х�
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Пароль видалено. Збережіть документ, щоб зберегти зміну."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "Принтер, двобічний друк і кількість сто
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Поле списку одержувачів, яке заповнює кожну частину блоку адреси та рядка привітання."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr ""
@@ -7822,8 +9297,20 @@ msgstr "Системне діалогове вікно файлів недост
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Текст у точці вставлення позначено: Не перевіряти правопис і граматику."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Поточний час"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "Ці знаки відображаються, навіть коли «П
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Цих полів злиття немає в списку одержувачів:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Ці параметри використовуватимуться для нових документів."
 
@@ -7915,14 +9408,29 @@ msgstr "Лише цього документа?"
 msgid "This field has no options."
 msgstr "Це поле не має параметрів."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Не вдається прочитати цю теку: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Цей шрифт не має символів для показу."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "цей елемент уже на верхньому рівні"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Ця сторінка"
@@ -7948,6 +9456,9 @@ msgstr "цей SmartArt створено в іншій програмі: WordCra
 msgid "this text box is already linked: break the link first"
 msgstr "це текстове поле вже зв’язане: спочатку розірвіть зв’язок"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Три"
 
@@ -7958,6 +9469,9 @@ msgid "Tight"
 msgstr "Щільний"
 
 msgid "Tilde"
+msgstr ""
+
+msgid "Times"
 msgstr ""
 
 msgid "Tip"
@@ -8015,6 +9529,9 @@ msgstr "Зверху і знизу"
 msgid "Top Border"
 msgstr "Верхня межа"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Ліва верхня клітинка"
 
@@ -8027,6 +9544,9 @@ msgstr "Угорі сторінки"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Права верхня клітинка"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "Рядок підсумків"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "Україна"
 msgid "Ukrainian"
 msgstr "Українська"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Символ вимкненого стану"
 
@@ -8243,16 +9769,28 @@ msgstr ""
 msgid "Unions and Intersections"
 msgstr ""
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Велика Британія"
 
 msgid "United States"
 msgstr "Сполучені Штати"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "невідомий стиль декоративного тексту `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "Від’єднати поля"
@@ -8263,13 +9801,34 @@ msgstr "Від'єднати\nцитати"
 msgid "Unlock Fields"
 msgstr "Розблокувати поля"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr ""
 
 msgid "Up one level"
 msgstr "На рівень вище"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9837,14 @@ msgstr "Оновити поле"
 msgid "Update fields before printing"
 msgstr "Оновлювати поля перед друком"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Оновити покажчик"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Оновити стиль за виділенням"
@@ -8302,6 +9867,9 @@ msgstr "Оновити за виділенням"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr ""
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Уругвай"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr ""
@@ -8350,6 +9921,12 @@ msgstr "Ім'я користувача:"
 msgid "User templates:"
 msgstr "Шаблони користувача:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr ""
 
@@ -8375,6 +9952,9 @@ msgid "Vertical Bars"
 msgstr ""
 
 msgid "Vertical Dots"
+msgstr ""
+
+msgid "Vertical guide"
 msgstr ""
 
 msgid "Vietnamese"
@@ -8407,6 +9987,9 @@ msgstr ""
 msgid "Views"
 msgstr "Вигляди"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Візуальні ефекти"
 
@@ -8425,6 +10008,9 @@ msgstr ""
 msgid "Volume Integral with Stacked Limits"
 msgstr ""
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr ""
 
@@ -8433,6 +10019,9 @@ msgstr "Очікування завершення збереження…"
 
 msgid "Waiting for Zotero…"
 msgstr "Очікування Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Теплий градієнт із контуром"
@@ -8464,6 +10053,9 @@ msgstr "Валлійська"
 msgid "West"
 msgstr "Захід"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Дата створення документа"
 
@@ -8472,6 +10064,9 @@ msgstr "Дата останнього друку документа"
 
 msgid "When this document was most recently saved"
 msgstr "Дата останнього збереження документа"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Пробіл"
@@ -8493,6 +10088,9 @@ msgstr "Уся таблиця"
 
 msgid "Whole words"
 msgstr "Цілі слова"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Широкі"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Лише слова"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Обтікання текстом"
 
@@ -8579,6 +10180,9 @@ msgid "Writer's block? I find staring at the cursor helps. It's been blinking at
 msgstr "Творча криза? Мені допомагає дивитися на курсор. Він блимає мені вже багато років."
 
 msgid "x bar"
+msgstr ""
+
+msgid "Yards"
 msgstr ""
 
 msgid "Year"
@@ -8617,6 +10221,9 @@ msgstr "У вашій системі ефекти анімації ввімкн�
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; не вдалося прочитати ({count}): {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; пропущено: {n} (ліміт {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Таблиця {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "Учасників: {contributors} · комітів: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "Виділено елементів: {count}"
@@ -8652,6 +10283,30 @@ msgstr "Буде надруковано {count} зі сторінок: {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Одержувачів для злиття: {count} з {total}."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10343,12 @@ msgstr "{key}+клацання, щоб перейти за посиланням"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (типово)"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} дюйма"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} мм"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} уже існує. Щоб замінити файл, виберіть «Зберегти» ще раз."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} захищено паролем."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
+msgstr ""
+
+msgid "{name} vertical"
 msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} не знайдено."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8749,6 +10440,16 @@ msgstr[2] ""
 
 msgid "{n} entries marked."
 msgstr "Позначено елементів: {n}."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8765,13 +10466,31 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "Рядків: {n}"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8789,6 +10508,9 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
@@ -8796,8 +10518,20 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} пт"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8806,12 +10540,18 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8825,10 +10565,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "Слів: {words}; виділено: {selected}"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} пт"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8849,8 +10607,24 @@ msgstr "Слів: {words}! Я б кинув конфеті, але ж потім
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "Слів: {words}. Це на {words} більше, ніж я написав сьогодні."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "«{text}» ({row}, {series}) — не число."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr ""

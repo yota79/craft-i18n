@@ -37,6 +37,24 @@ msgstr "৩২ বিট/পিক্সেল"
 msgid "8 bit"
 msgstr "৮ বিট"
 
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
 msgid "About"
 msgstr "সম্পর্কে"
 
@@ -148,6 +166,12 @@ msgstr "সব পৃষ্ঠা"
 msgid "All Slices"
 msgstr "সব স্লাইস"
 
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
 msgid "Alpha"
 msgstr "আলফা"
 
@@ -177,6 +201,9 @@ msgstr "অ্যানিমেশন"
 
 msgid "Animation effects"
 msgstr "অ্যানিমেশন প্রভাব"
+
+msgid "Answer the question about downloads first."
+msgstr ""
 
 msgid "Anti-Alias"
 msgstr "অ্যান্টি-অ্যালিয়াস"
@@ -211,6 +238,12 @@ msgstr "ডেটা সেট প্রয়োগ"
 
 msgid "Apply to:"
 msgstr "প্রয়োগ:"
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
+msgstr ""
 
 msgid "Arc"
 msgstr "চাপ"
@@ -284,8 +317,9 @@ msgstr "স্বয়ংক্রিয়"
 msgid "Automatically"
 msgstr "স্বয়ংক্রিয়ভাবে"
 
+#, fuzzy
 msgid "AutoSave"
-msgstr ""
+msgstr "স্বয়ংক্রিয় সংরক্ষণ"
 
 msgid "Available"
 msgstr "উপলব্ধ"
@@ -455,8 +489,20 @@ msgstr "চট"
 msgid "Calculate"
 msgstr "গণনা"
 
+msgid "Can't open the font list"
+msgstr ""
+
 msgid "Cancel"
 msgstr "বাতিল"
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
 
 msgid "Canvas"
 msgstr "ক্যানভাস"
@@ -758,6 +804,12 @@ msgstr "কোণা"
 msgid "Correction"
 msgstr "সংশোধন"
 
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} খোলা যায়নি: {e}"
 
@@ -765,6 +817,12 @@ msgstr "{name} খোলা যায়নি: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} খোলা যায়নি: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
 
 msgid "Country"
 msgstr "দেশ"
@@ -777,6 +835,9 @@ msgstr "ফাটল গভীরতা"
 
 msgid "Crack Spacing"
 msgstr "ফাটল ব্যবধান"
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr ""
 
 msgid "Create"
 msgstr "তৈরি"
@@ -1054,6 +1115,9 @@ msgstr "নিচে"
 msgid "Download"
 msgstr "ডাউনলোড"
 
+msgid "Download canceled."
+msgstr ""
+
 msgid "Draft"
 msgstr "খসড়া"
 
@@ -1147,8 +1211,9 @@ msgstr "উপবৃত্ত"
 msgid "Ellipse Tool"
 msgstr "উপবৃত্ত টুল"
 
+#, fuzzy
 msgid "Ellipsis"
-msgstr "উপবৃত্তাকার"
+msgstr "এলিপসিস"
 
 msgid "Em Dash"
 msgstr "এম ড্যাশ"
@@ -1315,6 +1380,15 @@ msgstr "পূরণ:"
 msgid "Filter"
 msgstr "ফিল্টার"
 
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Find"
 msgstr "খুঁজুন"
 
@@ -1374,6 +1448,9 @@ msgstr "ফোল্ডার"
 
 msgid "Font"
 msgstr "ফন্ট"
+
+msgid "Font list from {date}"
+msgstr ""
 
 msgid "Font Size"
 msgstr "ফন্ট সাইজ"
@@ -1603,6 +1680,9 @@ msgstr "সব লুকান"
 msgid "Hide Grid"
 msgstr "গ্রিড লুকান"
 
+msgid "Hide installed fonts"
+msgstr ""
+
 msgid "Hide Others"
 msgstr "অন্যগুলো লুকান"
 
@@ -1713,6 +1793,9 @@ msgstr "ভেতরে"
 
 msgid "Inspect Document"
 msgstr "নথি পরিদর্শন"
+
+msgid "Install All"
+msgstr ""
 
 msgid "Install Plug-in"
 msgstr "প্লাগইন ইনস্টল"
@@ -1870,6 +1953,9 @@ msgstr "বামে"
 msgid "Left Diagonal"
 msgstr "বাম তির্যক"
 
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
 msgid "Left to Right"
 msgstr "বাম থেকে ডান"
 
@@ -1920,6 +2006,9 @@ msgstr "লাইব্রেরি"
 
 msgid "Library"
 msgstr "লাইব্রেরি"
+
+msgid "License text"
+msgstr ""
 
 msgid "Light"
 msgstr "হালকা"
@@ -2065,8 +2154,9 @@ msgstr "মাস্ক"
 msgid "Matte"
 msgstr "ম্যাট"
 
+#, fuzzy
 msgid "Maximize"
-msgstr "সর্বোচ্চ"
+msgstr "বড় করুন"
 
 msgid "Maximum"
 msgstr "সর্বোচ্চ"
@@ -2134,8 +2224,9 @@ msgstr "মিডটোন"
 msgid "Millimeters"
 msgstr "মিলিমিটার"
 
+#, fuzzy
 msgid "Minimize"
-msgstr "ন্যূনতম"
+msgstr "ছোট করুন"
 
 msgid "Minimum"
 msgstr "ন্যূনতম"
@@ -2181,6 +2272,12 @@ msgstr "মনোক্রোম"
 
 msgid "More"
 msgstr "আরও"
+
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
 
 msgid "Mosaic"
 msgstr "মোজাইক"
@@ -2302,6 +2399,9 @@ msgstr "কোনো নথি নেই"
 msgid "No document open"
 msgstr "খোলা নথি নেই"
 
+msgid "No fonts match “{text}”"
+msgstr ""
+
 msgid "No limit"
 msgstr "সীমাহীন"
 
@@ -2379,6 +2479,9 @@ msgstr "চালু"
 
 msgid "Only Web Colors"
 msgstr "শুধু ওয়েব রঙ"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr ""
 
 msgid "Opacity"
 msgstr "অস্বচ্ছতা"
@@ -2665,6 +2768,9 @@ msgstr "চাপ"
 msgid "Preview"
 msgstr "প্রিভিউ"
 
+msgid "Preview of {family} unavailable"
+msgstr ""
+
 msgid "Previous"
 msgstr "আগের"
 
@@ -2836,6 +2942,9 @@ msgstr "পটভূমি সরান"
 msgid "Remove from favorites"
 msgstr "প্রিয় হতে সরান"
 
+msgid "Remove {family}?"
+msgstr ""
+
 msgid "Rename"
 msgstr "নাম বদল"
 
@@ -2853,6 +2962,9 @@ msgstr "পুনরাবৃত্তি"
 
 msgid "Replace"
 msgstr "প্রতিস্থাপন"
+
+msgid "Replace {family}?"
+msgstr ""
 
 msgid "Replace:"
 msgstr "প্রতিস্থাপন:"
@@ -2968,8 +3080,14 @@ msgstr "রুলার ও গ্রিড"
 msgid "Russian"
 msgstr "রুশ"
 
+msgid "Same name installed"
+msgstr ""
+
 msgid "Sample Size"
 msgstr "নমুনার আকার"
+
+msgid "Samples load when you reconnect."
+msgstr ""
 
 msgid "Sandstone"
 msgstr "বেলেপাথর"
@@ -3051,6 +3169,9 @@ msgstr "অংশ"
 
 msgid "Select"
 msgstr "নির্বাচন"
+
+msgid "Select a font to see its styles."
+msgstr ""
 
 msgid "Select All"
 msgstr "সব নির্বাচন"
@@ -3163,11 +3284,20 @@ msgstr "গাইড দেখান"
 msgid "Show in Folder"
 msgstr "ফোল্ডারে দেখান"
 
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
 msgid "Show Mask"
 msgstr "মাস্ক দেখান"
 
 msgid "Show Mesh"
 msgstr "মেশ দেখান"
+
+msgid "Show Notice"
+msgstr ""
 
 msgid "Show Rulers"
 msgstr "রুলার দেখান"
@@ -3252,6 +3382,9 @@ msgstr "নমনীয়তা"
 
 msgid "Solarize"
 msgstr "সোলারাইজ"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr ""
 
 msgid "Sort"
 msgstr "সাজান"
@@ -3475,17 +3608,35 @@ msgstr "টেক্সট:"
 msgid "Texture"
 msgstr "টেক্সচার"
 
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
 msgid "The passwords don't match."
 msgstr "পাসওয়ার্ড মিলছে না।"
 
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
+
 msgid "Theme"
 msgstr "থিম"
+
+msgid "There are no font files to remove."
+msgstr ""
 
 msgid "Thickness"
 msgstr "পুরুত্ব"
 
 msgid "This document has no bookmarks."
 msgstr "এই নথিতে কোনো বুকমার্ক নেই।"
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr ""
 
 msgid "Threshold"
 msgstr "সীমা"
@@ -3576,6 +3727,9 @@ msgstr "ট্র্যাপ…"
 
 msgid "Triangle"
 msgstr "ত্রিভুজ"
+
+msgid "Try {family} again"
+msgstr ""
 
 msgid "Turbulent"
 msgstr "উত্তাল"
@@ -3799,6 +3953,9 @@ msgstr "হ্যাঁ"
 msgid "yesterday"
 msgstr "গতকাল"
 
+msgid "You're offline"
+msgstr ""
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "সংরক্ষণ না করলে পরিবর্তন মুছে যাবে।"
 
@@ -3820,15 +3977,37 @@ msgstr "জুম আউট"
 msgid "Zoom Tool"
 msgstr "জুম টুল"
 
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr ""
+
 msgctxt "unit"
 msgid "{n} B"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} বাইট"
+msgstr[1] "{n} বাইট"
 
 msgctxt "@plural"
 msgid "{n} commit"
@@ -3893,6 +4072,18 @@ msgstr ""
 
 msgctxt "unit"
 msgid "{n} TiB"
+msgstr ""
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
 msgstr ""
 
 msgid "−Bin"

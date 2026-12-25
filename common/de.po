@@ -37,6 +37,30 @@ msgstr "32 Bit/Pixel"
 msgid "8 bit"
 msgstr "8 Bit"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Eine Schrift aus {installed} wird gerade entfernt. Versuchen Sie es erneut, sobald der Vorgang abgeschlossen ist."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Eine außerhalb des Schriftenspeichers installierte Schrift trägt bereits den Namen von {family} oder von einem der Schriftschnitte dieser Familie, und der Schriftenspeicher kann sie nicht ersetzen. Um die Version aus {source} zu installieren, entfernen Sie zuerst jene Schrift mit den Schriftwerkzeugen Ihres Systems."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Eine außerhalb des Schriftenspeichers installierte Schrift hat diesen Namen. Entfernen Sie sie mit den Schriftwerkzeugen Ihres Systems, um die hier angebotene Schrift zu installieren."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Eine neuere Schriftenliste konnte nicht vollständig verwendet werden, daher bleibt die aktuelle Liste in Gebrauch."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Eine neuere Schriftenliste hat die Prüfung nicht bestanden und wurde daher nicht verwendet."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Für eine neuere Schriftenliste ist ein App-Update erforderlich."
+
 msgid "About"
 msgstr "Über"
 
@@ -148,6 +172,14 @@ msgstr "Alle Seiten"
 msgid "All Slices"
 msgstr "Alle Slices"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Downloads erlauben"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Schrift-Downloads erlauben?"
+
 msgid "Alpha"
 msgstr "Alpha"
 
@@ -177,6 +209,10 @@ msgstr "Animation"
 
 msgid "Animation effects"
 msgstr "Animationseffekte"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Beantworten Sie zuerst die Frage zu Downloads."
 
 msgid "Anti-Alias"
 msgstr "Glätten"
@@ -211,6 +247,14 @@ msgstr "Datensatz anwenden"
 
 msgid "Apply to:"
 msgstr "Übernehmen für:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} anwenden"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} anwenden"
 
 msgid "Arc"
 msgstr "Bogen"
@@ -455,8 +499,24 @@ msgstr ""
 msgid "Calculate"
 msgstr "Berechnen"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Schriftenliste kann nicht geöffnet werden"
+
 msgid "Cancel"
 msgstr "Abbrechen"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Download abbrechen"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Download von {family} abbrechen"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Download von {style} abbrechen"
 
 msgid "Canvas"
 msgstr "Leinwand"
@@ -758,6 +818,14 @@ msgstr "Ecken"
 msgid "Correction"
 msgstr "Korrektur"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Es konnte nicht nach einer neueren Schriftenliste gesucht werden. Die integrierte Liste wird angezeigt."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Es konnte nicht nach einer neueren Schriftenliste gesucht werden. Die Liste vom {date} wird angezeigt."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} konnte nicht geöffnet werden: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} konnte nicht geöffnet werden: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} konnte nicht geöffnet werden: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Kopien konnten nicht aus dem System-Schriftenordner entfernt werden: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Es konnte nicht gespeichert werden, wo diese Familie verfügbar sein soll: {error}"
 
 msgid "Country"
 msgstr "Land"
@@ -777,6 +853,10 @@ msgstr ""
 
 msgid "Crack Spacing"
 msgstr ""
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft-Apps verwenden diese Schrift dann nicht mehr. Dokumente, die sie verwenden, zeigen stattdessen eine andere Schrift."
 
 msgid "Create"
 msgstr "Erstellen"
@@ -1054,6 +1134,10 @@ msgstr "Nach unten"
 msgid "Download"
 msgstr "Herunterladen"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Download abgebrochen."
+
 msgid "Draft"
 msgstr "Entwurf"
 
@@ -1315,6 +1399,17 @@ msgstr "Fläche:"
 msgid "Filter"
 msgstr "Filter"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Filter schränken die Liste ein. Setzen Sie sie zurück, um alle Schriften zu durchsuchen."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filter: {n} aktiv"
+msgstr[1] "Filter: {n} aktiv"
+
 msgid "Find"
 msgstr "Suchen"
 
@@ -1374,6 +1469,10 @@ msgstr "Ordner"
 
 msgid "Font"
 msgstr "Schriftart"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Schriftenliste vom {date}"
 
 msgid "Font Size"
 msgstr "Schriftgrad"
@@ -1603,6 +1702,10 @@ msgstr "Alles ausblenden"
 msgid "Hide Grid"
 msgstr "Raster ausblenden"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Installierte Schriften ausblenden"
+
 msgid "Hide Others"
 msgstr "Andere ausblenden"
 
@@ -1713,6 +1816,10 @@ msgstr "Innen"
 
 msgid "Inspect Document"
 msgstr "Dokument untersuchen"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Alle installieren"
 
 msgid "Install Plug-in"
 msgstr "Plug-in installieren"
@@ -1870,6 +1977,10 @@ msgstr "Links"
 msgid "Left Diagonal"
 msgstr "Diagonal nach links"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Im System-Schriftenordner belassen, weil die Kopien geändert wurden: {files}"
+
 msgid "Left to Right"
 msgstr "Von links nach rechts"
 
@@ -1920,6 +2031,10 @@ msgstr "Bibliotheken"
 
 msgid "Library"
 msgstr "Bibliothek"
+
+#, fuzzy
+msgid "License text"
+msgstr "Lizenztext"
 
 msgid "Light"
 msgstr "Hell"
@@ -2182,6 +2297,14 @@ msgstr "Monochrom"
 msgid "More"
 msgstr "Mehr"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Weitere Optionen für „Alle installieren“"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Weitere Optionen für {family}"
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2302,6 +2425,10 @@ msgstr "Kein Dokument"
 msgid "No document open"
 msgstr "Kein Dokument geöffnet"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Keine passenden Schriften für „{text}“"
+
 msgid "No limit"
 msgstr "Keine Grenze"
 
@@ -2379,6 +2506,10 @@ msgstr "Ein"
 
 msgid "Only Web Colors"
 msgstr "Nur Webfarben"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Nur Sie selbst können diese Änderung vornehmen, per Mausklick oder Tastendruck. Ein Automatisierungs-Client kann das nicht."
 
 msgid "Opacity"
 msgstr "Deckkraft"
@@ -2665,6 +2796,10 @@ msgstr "Druck"
 msgid "Preview"
 msgstr "Vorschau"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Vorschau von {family} nicht verfügbar"
+
 msgid "Previous"
 msgstr "Zurück"
 
@@ -2836,6 +2971,10 @@ msgstr "Hintergrund entfernen"
 msgid "Remove from favorites"
 msgstr "Aus Favoriten entfernen"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "{family} entfernen?"
+
 msgid "Rename"
 msgstr "Umbenennen"
 
@@ -2853,6 +2992,10 @@ msgstr "Wiederholen"
 
 msgid "Replace"
 msgstr "Ersetzen"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "{family} ersetzen?"
 
 msgid "Replace:"
 msgstr "Ersetzen:"
@@ -2968,8 +3111,16 @@ msgstr "Lineale und Raster"
 msgid "Russian"
 msgstr "Russisch"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Gleicher Name installiert"
+
 msgid "Sample Size"
 msgstr ""
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Muster werden geladen, sobald Sie wieder verbunden sind."
 
 msgid "Sandstone"
 msgstr ""
@@ -3051,6 +3202,10 @@ msgstr "Segmente"
 
 msgid "Select"
 msgstr "Auswählen"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Wählen Sie eine Schrift aus, um ihre Schriftschnitte zu sehen."
 
 msgid "Select All"
 msgstr "Alles auswählen"
@@ -3163,11 +3318,23 @@ msgstr "Hilfslinien anzeigen"
 msgid "Show in Folder"
 msgstr "Im Ordner anzeigen"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Installierte anzeigen"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Lizenztext anzeigen"
+
 msgid "Show Mask"
 msgstr "Maske anzeigen"
 
 msgid "Show Mesh"
 msgstr "Gitter einblenden"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Rechtlichen Hinweis anzeigen"
 
 msgid "Show Rulers"
 msgstr "Lineale einblenden"
@@ -3252,6 +3419,10 @@ msgstr "Weichheit"
 
 msgid "Solarize"
 msgstr "Solarisieren"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Einige Schriftschnitte wurden noch nicht in den System-Schriftenordner kopiert"
 
 msgid "Sort"
 msgstr "Sortieren"
@@ -3475,17 +3646,41 @@ msgstr "Text:"
 msgid "Texture"
 msgstr "Struktur"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Die angebotene Schriftenliste ist älter als die aktuell verwendete und wurde daher nicht übernommen."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Die Schriften für {families} konnten im System-Schriftenordner nicht aktualisiert werden. Öffnen Sie eine Familie, um den Grund zu sehen."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Die Liste auf diesem Computer ist beschädigt. Ihre installierten Schriften funktionieren weiterhin."
+
 msgid "The passwords don't match."
 msgstr "Die Passwörter stimmen nicht überein."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Die gleichnamige Familie aus {source} ist installiert. „Installieren“ bietet an, sie zu ersetzen."
+
 msgid "Theme"
 msgstr "Design"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Es sind keine Schriftdateien zum Entfernen vorhanden."
 
 msgid "Thickness"
 msgstr "Stärke"
 
 msgid "This document has no bookmarks."
 msgstr "Dieses Dokument hat keine Lesezeichen."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Diese Familie stammt aus einer von Ihnen hinzugefügten Quelle ({url}). Craft prüft weder deren Schriften noch die zugehörigen Lizenzen."
 
 msgid "Threshold"
 msgstr "Schwellenwert"
@@ -3576,6 +3771,10 @@ msgstr "Überfüllen…"
 
 msgid "Triangle"
 msgstr "Dreieck"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "{family} erneut versuchen"
 
 msgid "Turbulent"
 msgstr ""
@@ -3799,6 +3998,10 @@ msgstr "Ja"
 msgid "yesterday"
 msgstr "gestern"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Sie sind offline"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Ihre Änderungen gehen verloren, wenn Sie sie nicht speichern."
 
@@ -3819,6 +4022,34 @@ msgstr "Verkleinern"
 
 msgid "Zoom Tool"
 msgstr "Zoom-Werkzeug"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} kann nicht installiert werden"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} konnte nicht entfernt werden: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{family} aus {installed} wird gerade installiert. Danach können Sie die Schrift durch die Version aus {source} ersetzen."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} ist bereits aus {installed} installiert. Durch die Version aus {source} ersetzen?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} ist installiert."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} ist {size} groß und kommt von {host}, dem Server der von Ihnen hinzugefügten Quelle {source}. Ihre Antwort gilt für alle ArtCraft-Apps."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} ist {size} groß und kommt von {source}. Ihre Antwort gilt für alle ArtCraft-Apps."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} von {total} Familien"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent} % von {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

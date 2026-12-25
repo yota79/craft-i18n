@@ -37,6 +37,30 @@ msgstr "32 bits/pixel"
 msgid "8 bit"
 msgstr "8 bit"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "En skrifttype fra {installed} er ved at blive fjernet. Prøv igen, når det er færdigt."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "En skrifttype, der er installeret uden for skrifttypelageret, har allerede samme navn som {family} eller en af familiens stile, og skrifttypelageret kan ikke erstatte den. Hvis du vil installere versionen fra {source}, skal du først fjerne den anden skrifttype med systemets skrifttypeværktøjer."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "En skrifttype, der er installeret uden for skrifttypelageret, har dette navn. Fjern den med systemets skrifttypeværktøjer for at installere denne."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "En nyere skrifttypeliste kunne ikke bruges fuldt ud, så den nuværende liste bruges fortsat."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "En nyere skrifttypeliste bestod ikke kontrollen og blev derfor ikke brugt."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "En nyere skrifttypeliste kræver en opdatering af appen."
+
 msgid "About"
 msgstr "Om"
 
@@ -148,6 +172,14 @@ msgstr ""
 msgid "All Slices"
 msgstr "Alle udsnit"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Tillad downloads"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Tillad download af skrifttyper?"
+
 msgid "Alpha"
 msgstr ""
 
@@ -177,6 +209,10 @@ msgstr ""
 
 msgid "Animation effects"
 msgstr ""
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Besvar først spørgsmålet om downloads."
 
 msgid "Anti-Alias"
 msgstr "Antialias"
@@ -211,6 +247,14 @@ msgstr "Anvend datasæt"
 
 msgid "Apply to:"
 msgstr ""
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Anvend {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Anvend {style}"
 
 msgid "Arc"
 msgstr "Bue"
@@ -455,8 +499,24 @@ msgstr "Sækkevæv"
 msgid "Calculate"
 msgstr ""
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Kan ikke åbne skrifttypelisten"
+
 msgid "Cancel"
 msgstr "Annullér"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Annullér download"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Annullér download af {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Annullér download af {style}"
 
 msgid "Canvas"
 msgstr "Lærred"
@@ -758,6 +818,14 @@ msgstr "Hjørner"
 msgid "Correction"
 msgstr ""
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Kunne ikke søge efter en nyere skrifttypeliste. Viser den indbyggede liste."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Kunne ikke søge efter en nyere skrifttypeliste. Viser listen fra {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
@@ -765,6 +833,14 @@ msgstr ""
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Kunne ikke åbne {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Kunne ikke fjerne kopier fra systemets skrifttypemappe: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Kunne ikke gemme, hvor denne familie skal være tilgængelig: {error}"
 
 msgid "Country"
 msgstr ""
@@ -777,6 +853,10 @@ msgstr "Revnedybde"
 
 msgid "Crack Spacing"
 msgstr "Revneafstand"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft-apps holder op med at bruge denne skrifttype. Dokumenter, der bruger den, viser en anden skrifttype i stedet."
 
 msgid "Create"
 msgstr "Opret"
@@ -1054,6 +1134,10 @@ msgstr ""
 msgid "Download"
 msgstr "Download"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Download annulleret."
+
 msgid "Draft"
 msgstr "Udkast"
 
@@ -1315,6 +1399,17 @@ msgstr "Fyld:"
 msgid "Filter"
 msgstr "Filter"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Filtre begrænser listen. Ryd dem for at søge i alle skrifttyper."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filtre: {n} slået til"
+msgstr[1] "Filtre: {n} slået til"
+
 msgid "Find"
 msgstr "Find"
 
@@ -1374,6 +1469,10 @@ msgstr "Mappe"
 
 msgid "Font"
 msgstr "Skrifttype"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Skrifttypeliste fra {date}"
 
 msgid "Font Size"
 msgstr "Skriftstørrelse"
@@ -1603,6 +1702,10 @@ msgstr ""
 msgid "Hide Grid"
 msgstr "Skjul gitter"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Skjul installerede skrifttyper"
+
 msgid "Hide Others"
 msgstr "Skjul andre"
 
@@ -1713,6 +1816,10 @@ msgstr "Indvendig"
 
 msgid "Inspect Document"
 msgstr "Inspicér dokument"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Installér alle"
 
 msgid "Install Plug-in"
 msgstr "Installér plug-in"
@@ -1870,6 +1977,10 @@ msgstr "Venstre"
 msgid "Left Diagonal"
 msgstr "Venstre diagonal"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Efterladt i systemets skrifttypemappe, fordi kopierne er ændret: {files}"
+
 msgid "Left to Right"
 msgstr "Venstre til højre"
 
@@ -1920,6 +2031,10 @@ msgstr "Biblioteker"
 
 msgid "Library"
 msgstr "Bibliotek"
+
+#, fuzzy
+msgid "License text"
+msgstr "Licenstekst"
 
 msgid "Light"
 msgstr "Lys"
@@ -2182,6 +2297,14 @@ msgstr "Monokrom"
 msgid "More"
 msgstr "Mere"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Flere indstillinger for »Installér alle«"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Flere indstillinger for {family}"
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2302,6 +2425,10 @@ msgstr "Intet dokument"
 msgid "No document open"
 msgstr "Intet åbent dokument"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Ingen skrifttyper matcher »{text}«"
+
 msgid "No limit"
 msgstr ""
 
@@ -2379,6 +2506,10 @@ msgstr "Slået til"
 
 msgid "Only Web Colors"
 msgstr "Kun webfarver"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Kun du kan foretage denne ændring med dit eget klik eller tastetryk. Det kan en automatiseringsklient ikke."
 
 msgid "Opacity"
 msgstr "Opacitet"
@@ -2665,6 +2796,10 @@ msgstr "Tryk"
 msgid "Preview"
 msgstr "Forhåndsvisning"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Forhåndsvisning af {family} er ikke tilgængelig"
+
 msgid "Previous"
 msgstr "Forrige"
 
@@ -2836,6 +2971,10 @@ msgstr ""
 msgid "Remove from favorites"
 msgstr ""
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Fjern {family}?"
+
 msgid "Rename"
 msgstr "Omdøb"
 
@@ -2853,6 +2992,10 @@ msgstr "Gentag"
 
 msgid "Replace"
 msgstr "Erstat"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Erstat {family}?"
 
 msgid "Replace:"
 msgstr ""
@@ -2968,8 +3111,16 @@ msgstr "Linealer og gitre"
 msgid "Russian"
 msgstr ""
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Samme navn er installeret"
+
 msgid "Sample Size"
 msgstr ""
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Prøverne indlæses, når du får forbindelse igen."
 
 msgid "Sandstone"
 msgstr "Sandsten"
@@ -3051,6 +3202,10 @@ msgstr "Segmenter"
 
 msgid "Select"
 msgstr "Markér"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Vælg en skrifttype for at se dens stile."
 
 msgid "Select All"
 msgstr "Markér alt"
@@ -3163,11 +3318,23 @@ msgstr "Vis hjælpelinjer"
 msgid "Show in Folder"
 msgstr "Vis i mappe"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Vis installerede"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Vis licenstekst"
+
 msgid "Show Mask"
 msgstr ""
 
 msgid "Show Mesh"
 msgstr "Vis mesh"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Vis juridisk meddelelse"
 
 msgid "Show Rulers"
 msgstr "Vis linealer"
@@ -3252,6 +3419,10 @@ msgstr "Blødhed"
 
 msgid "Solarize"
 msgstr ""
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Nogle stile er endnu ikke kopieret til systemets skrifttypemappe"
 
 msgid "Sort"
 msgstr "Sortér"
@@ -3475,17 +3646,41 @@ msgstr "Tekst:"
 msgid "Texture"
 msgstr "Tekstur"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Den tilbudte skrifttypeliste er ældre end den, der er i brug, og blev derfor ikke brugt."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Skrifttyperne til {families} kunne ikke opdateres i systemets skrifttypemappe. Åbn en familie for at se hvorfor."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Listen på denne computer er beskadiget. Dine installerede skrifttyper virker stadig."
+
 msgid "The passwords don't match."
 msgstr ""
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Familien med dette navn fra {source} er installeret. »Installér« giver mulighed for at erstatte den."
+
 msgid "Theme"
 msgstr ""
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Der er ingen skrifttypefiler at fjerne."
 
 msgid "Thickness"
 msgstr ""
 
 msgid "This document has no bookmarks."
 msgstr ""
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Denne familie kommer fra en kilde, du har tilføjet ({url}). Craft gennemgår hverken kildens skrifttyper eller deres licenser."
 
 msgid "Threshold"
 msgstr "Tærskel"
@@ -3576,6 +3771,10 @@ msgstr "Trap…"
 
 msgid "Triangle"
 msgstr "Trekant"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Prøv {family} igen"
 
 msgid "Turbulent"
 msgstr ""
@@ -3799,6 +3998,10 @@ msgstr ""
 msgid "yesterday"
 msgstr ""
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Du er offline"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Dine ændringer går tabt, hvis du ikke gemmer dem."
 
@@ -3819,6 +4022,34 @@ msgstr ""
 
 msgid "Zoom Tool"
 msgstr "Zoomværktøj"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} kan ikke installeres"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Kunne ikke fjerne {family}: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{family} fra {installed} er ved at blive installeret. Når det er færdigt, kan du erstatte den med versionen fra {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} er allerede installeret fra {installed}. Vil du erstatte den med versionen fra {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} er installeret."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} fylder {size} og kommer fra {host}, serveren for {source}, en kilde, du har tilføjet. Dit svar gælder for alle ArtCraft-apps."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} fylder {size} og kommer fra {source}. Dit svar gælder for alle ArtCraft-apps."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} af {total} familier"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent} % af {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

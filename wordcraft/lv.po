@@ -28,8 +28,17 @@ msgstr "(attēls vai objekts)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr "*Treknraksts* un _slīpraksts_ kā īsts formatējums"
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 vai vairāk rakstzīmju"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Formatēšanas ierobežojumi"
@@ -37,10 +46,16 @@ msgstr "1. Formatēšanas ierobežojumi"
 msgid "1.5 Line Spacing"
 msgstr "1,5 rindstarpa"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 Em atstarpe"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Sākt piemērošanu"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "3×1 tukša matrica"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Noņemt"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Bezmaksas atvērtā koda teksta procesors, kas no nulles rakstīts Rust 
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "grupu ar Word tinti vēl nevar atgrupēt"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Pasta sapludināšanas lauks"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Numurēta secība (attēli, tabulas…)"
@@ -141,11 +186,20 @@ msgstr "Numurēta secība (attēli, tabulas…)"
 msgid "A password is required to open this document."
 msgstr "Lai atvērtu šo dokumentu, nepieciešama parole."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Satura rādītājs"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "Par WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Virs diagrammas"
@@ -210,6 +267,9 @@ msgstr "Pieņemt un pāriet uz nākamo"
 msgid "Accept This Change"
 msgstr "Pieņemt šīs izmaiņas"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Skatīts"
 
@@ -236,6 +296,9 @@ msgstr "Pievienot valodu…"
 
 msgid "Add a period with double-space"
 msgstr "Pievienot punktu ar dubultatstarpi"
+
+msgid "Add a reply"
+msgstr ""
 
 msgid "Add a Table"
 msgstr "Pievienot tabulu"
@@ -266,6 +329,9 @@ msgstr "Pievienot rindu numerāciju"
 
 msgid "Add New Source…"
 msgstr "Pievienot jaunu avotu…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Pievienot objektu atlasei"
@@ -315,6 +381,12 @@ msgstr "Pievienot stilu galerijai"
 msgid "Add whether it is above or below"
 msgstr "Pievienot, vai tas ir virs vai zem"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Pievienot/rediģēt\nbibliogrāfiju"
 
@@ -360,6 +432,12 @@ msgstr "Adrese:"
 msgid "Address\nBlock"
 msgstr "Adreses\nbloks"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Papildu meklēšana"
 
@@ -375,11 +453,29 @@ msgstr "Afrikandu"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Pēc:"
 
 msgid "Agents"
 msgstr "Aģenti"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "Ā, latīņu valoda. Termiņu valoda."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ā, rediģēšanas posms. Mans mīļākais. Ļoti izlēmīgs."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "Albāņu"
@@ -441,11 +543,17 @@ msgstr "Visas apmales"
 msgid "All caps"
 msgstr "Lielie burti"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Visas komandas"
 
 msgid "All documents based on the Normal template?"
 msgstr "Visus dokumentus, kas balstīti uz veidni Normal?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Visi fonti"
@@ -459,11 +567,20 @@ msgstr "Visi iezīmējumi"
 msgid "All pages in the range"
 msgstr "Visas lapas diapazonā"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Visas simbolu kopas"
 
 msgid "All system fonts are already available."
 msgstr "Visi sistēmas fonti jau ir pieejami."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Atļaut pieturzīmju izvirzīšanu"
@@ -500,6 +617,15 @@ msgstr "aģents"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Pēc šīs mapes tiek izmantota instalēta valodas pakotne."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "Un"
@@ -549,8 +675,17 @@ msgstr "Jebkurš cipars"
 msgid "Any field"
 msgstr "Jebkurš lauks"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Jebkurš burts"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Šo dokumentu var atvērt ikviens. Šifrējiet to ar paroli, lai saglabātu privātu."
@@ -601,11 +736,17 @@ msgstr "Argentīna"
 msgid "Armenian"
 msgstr "Armēņu"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr ""
 
 msgid "Arrange\nAll"
 msgstr "Sakārtot\nvisu"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "I pants."
@@ -628,11 +769,17 @@ msgstr "Āzijas teksta fonts:"
 msgid "Asian Typography"
 msgstr "Āzijas tipogrāfija"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Palīgs"
 
 msgid "Assistant Suggestions"
 msgstr "Palīga ieteikumi"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Vismaz"
@@ -660,6 +807,9 @@ msgstr "Austrija"
 
 msgid "Auto orientation"
 msgstr "Automātiska orientācija"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "Automātiskā labošana"
@@ -708,6 +858,12 @@ msgstr "Automātiskais režīms seko sistēmas valodai. Mainās izvēlnes un kom
 
 msgid "Automatic numbered lists"
 msgstr "Automātiski numurēti saraksti"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automātiskā tabula 1 (3 līmeņi)"
@@ -760,6 +916,18 @@ msgstr "B4 (JIS)   10.12\" × 14.33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7.17\" × 10.12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Baloni"
 
@@ -808,6 +976,9 @@ msgstr "Beijesa likums"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Pirms:"
 
@@ -832,6 +1003,9 @@ msgstr "Zem teksta"
 msgid "Below the item"
 msgstr "Zem vienuma"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Starp"
 
@@ -850,6 +1024,9 @@ msgstr "Binomiālais koeficients stūra iekavās"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "(x+a)ⁿ binomiālā izvirzījums"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Tukšs"
 
@@ -861,6 +1038,9 @@ msgstr "Tukšs dokuments"
 
 msgid "Blank Page"
 msgstr "Tukša lapa"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Bloķēt\nautorus"
@@ -922,6 +1102,9 @@ msgstr "Apmales un ēnojums"
 msgid "Borders and Shading…"
 msgstr "Apmales un ēnojums…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosnija un Hercegovina"
 
@@ -934,6 +1117,9 @@ msgstr "Abas puses"
 msgid "Bottom Border"
 msgstr "Apakšējā apmale"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Apakšējā kreisā šūna"
 
@@ -942,6 +1128,9 @@ msgstr "Apakšējā piemale"
 
 msgid "Bottom of Page"
 msgstr "Lapas apakša"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Apakšējā labā šūna"
@@ -975,6 +1164,9 @@ msgstr "Iekavas ar atdalītājiem"
 
 msgid "Brazil"
 msgstr "Brazīlija"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Pārtraukumi"
@@ -1024,8 +1216,14 @@ msgstr "Aizzīmju bibliotēka"
 msgid "Bullets"
 msgstr "Aizzīmes"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Pēc autora"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Kaboverde"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Audekla dalībnieks"
 
@@ -1075,6 +1279,9 @@ msgstr "Dienu nosaukumi ar lielo burtu"
 msgid "Capitalize the first word of a sentence"
 msgstr "Teikuma pirmais vārds ar lielo burtu"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Parakstu numerācija"
 
@@ -1093,8 +1300,14 @@ msgstr "Uzmanīgi, vēl tālāk atpakaļ un atsauksim papīra izgudrošanu."
 msgid "Caret Character"
 msgstr "Jumtiņa rakstzīme"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Reģistra izmaiņas"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Gadījumi (trīs nosacījumi)"
@@ -1135,8 +1348,20 @@ msgstr "Šūnu\npiemales"
 msgid "Center Glow"
 msgstr "Mirdzums centrā"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Centrēts kā grupa"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Mainīt diagrammas veidu"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr "Mainīt uz:"
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Mainīt\ndiagrammas veidu"
 
@@ -1233,6 +1461,9 @@ msgstr "Nodaļas sākas:"
 
 msgid "Character Border"
 msgstr "Rakstzīmju apmale"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Rakstzīmes kods:"
@@ -1266,6 +1497,9 @@ msgstr "Rakstzīmes (bez atstarpēm)"
 
 msgid "Characters (with spaces)"
 msgstr "Rakstzīmes (ar atstarpēm)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Rakstzīmes rindā:"
@@ -1315,14 +1549,23 @@ msgstr "Pārbaudīt kļūdas"
 msgid "Check for\nUpdates…"
 msgstr "Pārbaudīt\natjauninājumus…"
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Pārbaudīt pareizrakstību rakstīšanas laikā"
 
 msgid "Check spelling as you type"
 msgstr "Pārbaudīt pareizrakstību rakstīšanas laikā"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Pārbaudīt\npieejamību"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Atļautie atzīmētie stili:"
@@ -1332,6 +1575,9 @@ msgstr "Atzīmēts simbols"
 
 msgid "Checking for updates…"
 msgstr "Pārbauda atjauninājumus…"
+
+msgid "Checkmark"
+msgstr ""
 
 msgid "Chevron Down"
 msgstr "Ševrons uz leju"
@@ -1360,6 +1606,12 @@ msgstr "Izvēlieties komandu"
 msgid "Choose a shortcut"
 msgstr "Izvēlieties saīsni"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "Izvēlieties saraksta vienumu"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Izvēlieties lapu, kurā ir adresāti."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Riņķa laukums no rādiusa"
@@ -1408,8 +1663,17 @@ msgstr "Notīrīt rakstzīmju stilu"
 msgid "Clear Formatting Level"
 msgstr "Notīrīt formatējuma līmeni"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Notīrīt rindkopas formatējumu"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Noklikšķiniet uz apmales starp divām šūnām, lai tās sapludinātu. Esc aptur."
@@ -1423,6 +1687,9 @@ msgstr "Noklikšķiniet uz maināmā līmeņa:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Noklikšķiniet uz tukšā teksta lodziņa, kurā jāturpinās tekstam (Esc atceļ)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Noklikšķiniet, lai atgrieztos pie ievietošanas"
 
@@ -1434,6 +1701,9 @@ msgstr "Starpliktuves vienumi"
 
 msgid "Clipboard Pane"
 msgstr "Starpliktuves rūts"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr "Aizvērt dokumentu"
@@ -1450,6 +1720,18 @@ msgstr "Aizvērt struktūrskatu"
 msgid "Close Outline\nView"
 msgstr "Aizvērt\nstruktūrskatu"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Kol. nr.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Sakļaut atlasi"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Salikt eksemplārus"
@@ -1486,6 +1789,9 @@ msgstr "Krāsu modelis:"
 msgid "Color only"
 msgstr "Tikai krāsa"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Krāsa: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "Kolonna"
 
 msgid "Column Break"
 msgstr "Kolonnas pārtraukums"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Kolonnas atlase"
@@ -1513,6 +1822,9 @@ msgstr "Apvienot dokumentus"
 msgid "Combo Box Content Control"
 msgstr "Kombinētā lodziņa satura vadīkla"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Komandas"
 
@@ -1527,6 +1839,9 @@ msgstr "Komentāri blakus katrai lapai un izsekotās izmaiņas PDF failos, izdru
 
 msgid "Comments Pane"
 msgstr "Komentāru rūts"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Biežie akcentu objekti"
@@ -1579,8 +1894,20 @@ msgstr "Salīdzināšanai ar citu failu nepieciešama datora lietotne."
 msgid "Comparison settings"
 msgstr "Salīdzināšanas iestatījumi"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Saspiest attēlus"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Saspiest pieturzīmes rindas sākumā"
@@ -1628,6 +1955,9 @@ msgstr "Kontekstuāli"
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "Kontūrintegrālis ar robežām virs un zem"
 
 msgid "Contour Integrals"
 msgstr "Kontūrintegrāļi"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "Vadīklas"
@@ -1709,6 +2042,9 @@ msgstr "Grāmatzīmes iezīmētā teksta kopija"
 msgid "Copy Styles"
 msgstr "Kopēt stilus"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Kopēt uz"
 
@@ -1757,17 +2093,32 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Neizdevās iestatīt WordCraft kā noklusējumu: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Neizdevās atvērt {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Neizdevās saglabāt {name}, tāpēc tas joprojām ir atvērts un nekas nav zaudēts: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr ""
@@ -1777,6 +2128,9 @@ msgstr "Skaitīt pa:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Skaitīt vārdus teksta lodziņos un piezīmēs"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Uzruna"
@@ -1799,11 +2153,20 @@ msgstr "Izveidot grafiku"
 msgid "Create Link"
 msgstr "Izveidot saiti"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Izveidot jaunu stilu"
 
 msgid "Create Source"
 msgstr "Izveidot avotu"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Horvātu"
@@ -1967,8 +2330,14 @@ msgstr "Datuma atlasītāja satura vadīkla"
 msgid "Day"
 msgstr "Diena"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Decimāls"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Dekoratīvie objekti tikai papildina izskatu: ekrāna lasītāji tos izlaiž."
@@ -1988,11 +2357,17 @@ msgstr "Dziļš"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "Noklusējuma formatējums"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "Noklusējuma rindkopas fonts"
@@ -2017,6 +2392,9 @@ msgstr "Definēt jaunu numura formātu"
 
 msgid "Deflate"
 msgstr "Saspiest"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "Dzēst kolonnas"
 
 msgid "Delete Comment"
 msgstr "Dzēst komentāru"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Dzēst vienādojumā"
@@ -2096,6 +2477,9 @@ msgstr "Pazemināt"
 msgid "Demote to Body Text"
 msgstr "Pazemināt līdz pamattekstam"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Atvasinājums kā robeža"
 
@@ -2116,6 +2500,9 @@ msgstr "Atvienot veidni"
 
 msgid "Detect language automatically"
 msgstr "Automātiski noteikt valodu"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Izstrādātājs"
@@ -2189,6 +2576,9 @@ msgstr "Atmest…"
 msgid "Discord community"
 msgstr "Discord kopiena"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Rādījums pārskatīšanai"
 
@@ -2240,8 +2630,17 @@ msgstr "Piestiprināt pa kreisi"
 msgid "Dock Right"
 msgstr "Piestiprināt pa labi"
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Dokumenta beigas"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Dokumenta formatējums"
@@ -2255,11 +2654,20 @@ msgstr "Dokumenta informācija"
 msgid "Document name"
 msgstr "Dokumenta nosaukums"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Dokumenta rekvizīts"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Dokumenta sākums"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Dokumenta veidne:"
@@ -2291,16 +2699,31 @@ msgstr "Nepievienot atstarpi starp viena stila rindkopām"
 msgid "Don't capitalize after:"
 msgstr "Nesākt ar lielo burtu pēc:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Nepārnest"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Nelasīt Zotero, Mendeley vai EndNote atsauces un bibliogrāfijas"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "Vairs nerādīt šo padomu"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "Lejupielāde ir izslēgta. Noklikšķinot uz Pievienot valodu… vai Ins
 msgid "Downloading the {language} dictionary…"
 msgstr "Lejupielādē vārdnīcu: {language}…"
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr "Lejupielādē…"
 
@@ -2398,6 +2824,12 @@ msgstr "MELNRAKSTS"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Velciet taisnstūri, lai uzzīmētu tabulu, vai līniju pāri šūnām, lai tās sadalītu. Esc aptur."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Zīmēt ar tinti"
@@ -2438,14 +2870,35 @@ msgstr "Iegremdēts"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Noņem visu formatējumu un ielīmē vienkāršu tekstu."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Nīderlandiešu, Nederlands vai nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "E-pasta ziņojumi"
 
 msgid "East"
 msgstr "Austrumi"
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
+msgstr ""
 
 msgid "Ecuador"
 msgstr "Ekvadora"
@@ -2473,6 +2926,9 @@ msgstr "Rediģēt kājeni"
 
 msgid "Edit Header"
 msgstr "Rediģēt galveni"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Rediģēt atsevišķus dokumentus…"
@@ -2531,10 +2987,16 @@ msgstr "Lauzts bultas savienotājs"
 msgid "Elbow Connector"
 msgstr "Lauzts savienotājs"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Uzsvars"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "Šifrēt ar paroli"
 msgid "Encrypt with Password…"
 msgstr "Šifrēt ar paroli…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Dokumenta beigas"
 
@@ -2560,6 +3025,9 @@ msgstr "Sadaļas beigas"
 
 msgid "End of Word"
 msgstr "Vārda beigas"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Beigu vēres atsauce"
@@ -2690,8 +3158,17 @@ msgstr "Ekvatoriālā Gvineja"
 msgid "Erase Ink"
 msgstr "Dzēst tinti"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Kļūdas ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "Esperanto"
@@ -2735,6 +3212,9 @@ msgstr "Izņēmumi (neobligāti)"
 msgid "Exceptions…"
 msgstr "Izņēmumi…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7.25\" × 10.50\""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Izvērst vai sakļaut virsrakstu"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Eksponenciāls"
@@ -2759,8 +3257,14 @@ msgstr "Eksponenciālā rinda"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Eksportēt kopiju kopīgošanai (PDF, Word dokuments)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Eksportēt lapu kā PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Paplašināt atlasi"
@@ -2771,14 +3275,29 @@ msgstr "Paplašināt atlasi pa vienībām"
 msgid "Extra space"
 msgstr "Papildu atstarpe"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr "F4 atkārto pēdējo darbību. Desmit virsrakstu formatēšana pēkšņi ir viens klikšķis un deviņi pieskārieni."
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr "F7 pārbauda visa dokumenta pareizrakstību un gramatiku."
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Ātrāk: {command} uz tastatūras ir {key}."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "Lauks…"
 msgid "Figure"
 msgstr "Attēls"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Failu atrašanās vietas"
 
@@ -2825,8 +3347,14 @@ msgstr "Faila nosaukums:"
 msgid "File type"
 msgstr "Faila veids"
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Fails › Jauns šeit parāda .dotx un .dotm veidnes sadaļā Personīgās; Saglabāt kā Word veidni sākas šeit."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Aizpildījuma krāsa:"
@@ -2840,8 +3368,20 @@ msgstr "Filma"
 msgid "Filter and Sort"
 msgstr "Filtrēt un kārtot"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Filtrēt adresātus"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Atrast sarakstā:"
@@ -2849,11 +3389,17 @@ msgstr "Atrast sarakstā:"
 msgid "Find Next Editable Region"
 msgstr "Atrast nākamo rediģējamo apgabalu"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Atrast iepriekšējo"
 
 msgid "Find Recipient"
 msgstr "Atrast adresātu"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Meklējamā izteiksme"
@@ -2863,6 +3409,9 @@ msgstr "Meklējamais teksts"
 
 msgid "Find what:"
 msgstr "Atrast:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Atrast „{text}” dokumentā"
@@ -2890,6 +3439,9 @@ msgstr "Pirmā kolonna"
 
 msgid "First line"
 msgstr "Pirmā rinda"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Pirmā rinda:"
@@ -2924,11 +3476,23 @@ msgstr "Peldošs"
 msgid "Floor"
 msgstr "Grīda"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
 msgstr "Mapes ceļš"
 
+msgid "Folder unavailable"
+msgstr ""
+
 msgid "Follow number with:"
 msgstr "Aiz numura likt:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Fonta krāsa"
@@ -2942,6 +3506,21 @@ msgstr "Fonta krāsa:"
 msgid "Font Dialog"
 msgstr "Fonta dialoglodziņš"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Fonts: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "Fonts…"
 msgid "Footer"
 msgstr "Kājene"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Vēre un beigu vēre"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Vēres atsauce"
@@ -3032,8 +3617,14 @@ msgstr "Daļa"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Daļskaitļi (1/2) kā daļskaitļu rakstzīmes (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
 msgstr "Rāmji un efekti"
+
+msgid "Frames/Second"
+msgstr ""
 
 msgid "France"
 msgstr "Francija"
@@ -3067,6 +3658,9 @@ msgstr "No {name}"
 
 msgid "From:"
 msgstr "No:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Visa lapa ar vienu etiķeti"
@@ -3104,6 +3698,9 @@ msgstr "Vācu (Vācija)"
 msgid "Germany"
 msgstr "Vācija"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Iegūst valodu pakotņu sarakstu un pēc tam šīs valodas pakotni, ja tāda ir."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,11 +3782,17 @@ msgstr "Gravis"
 msgid "Gray 0%"
 msgstr "Pelēks 0%"
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr "Pelēks 25%"
 
 msgid "Gray-50%"
 msgstr "Pelēks 50%"
+
+msgid "grayscale, greyscale"
+msgstr ""
 
 msgid "Greater than"
 msgstr "Lielāks par"
@@ -3242,11 +3848,29 @@ msgstr "Gvatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "A:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Izkārta atkāpe"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3259,6 +3883,9 @@ msgstr "Galvene"
 
 msgid "Header & Footer"
 msgstr "Galvene un kājene"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Galvenes rinda"
@@ -3293,8 +3920,14 @@ msgstr "Virsraksta teksts"
 msgid "Heading {n}"
 msgstr "{n}. virsraksts"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Ivrits"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3305,11 +3938,20 @@ msgstr "Sveiki! Es esmu Nib, jūsu rakstīšanas palīgs. Piedāvāju padomus, s
 msgid "Hidden bookmarks"
 msgstr "Paslēptās grāmatzīmes"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "Paslēpt kodus"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Paslēpt no stilu sarakstiem"
@@ -3319,6 +3961,9 @@ msgstr "Paslēpt tinti"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Paslēpt ātrās piekļuves rīkjoslu"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Paslēpt tukšo vietu"
@@ -3332,6 +3977,12 @@ msgstr "Hierarhija"
 msgid "Highlight"
 msgstr "Izcēlums"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Izcelt sapludināšanas laukus"
 
@@ -3341,9 +3992,24 @@ msgstr "Izcelt\nsapludināšanas laukus"
 msgid "Highlighter"
 msgstr "Marķieris"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "Hindi"
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
 
 msgid "Home folder"
 msgstr "Sākuma mape"
@@ -3353,6 +4019,9 @@ msgstr "Hondurasa"
 
 msgid "Hong Kong SAR"
 msgstr "Honkongas ĪPR"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Horizontāla līnija"
@@ -3417,6 +4086,9 @@ msgstr "Vārdu pārnešanas opcijas…"
 msgid "Hyphenation zone:"
 msgstr "Pārneses zona:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Defises (--) kā domuzīmes (—)"
 
@@ -3450,6 +4122,9 @@ msgstr "Vienības matricas"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Ja…Tad…Citādi"
 
@@ -3476,6 +4151,9 @@ msgstr "Ignorēt vārdus ar cipariem"
 
 msgid "Illustrations"
 msgstr "Ilustrācijas"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Iegremdējošs"
@@ -3561,6 +4239,12 @@ msgstr "{n}. rādītājs"
 msgid "India"
 msgstr "Indija"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indonēziešu"
 
@@ -3573,8 +4257,14 @@ msgstr "Iniciāļi:"
 msgid "Ink"
 msgstr "Tinte"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Tintes atskaņošana"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Tinte par figūru"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3812,6 +4505,15 @@ msgstr "Šķēlums ar apakšējo robežu"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Šķēlums ar apakšraksta un augšraksta robežām"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "Žurnāls"
 msgid "Journal article"
 msgstr "Žurnāla raksts"
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Atsevišķa vienādojuma izlīdzinājums"
 
 msgid "Justified"
 msgstr "Izlīdzināts abās malās"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazahstāna"
@@ -3954,6 +4665,9 @@ msgstr "Paturēt ar nākamo"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Saglabā kopētā teksta fontus un formatējumu."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Kerninga fontiem:"
 
@@ -3962,6 +4676,9 @@ msgstr "Īsinājumtaustiņi:"
 
 msgid "Keys for this command:"
 msgstr "Šīs komandas taustiņi:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuveita"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Liels\noperators"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Tikai lielākais"
 
@@ -4021,11 +4741,17 @@ msgstr "Pēdējās izmaiņas"
 msgid "Last Name"
 msgstr "Uzvārds"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Pēdējais ieraksts"
 
 msgid "Last, First; Last, First"
 msgstr "Uzvārds, vārds; uzvārds, vārds"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Latīņu teksta fonts:"
@@ -4084,6 +4810,9 @@ msgstr "Divreiz kreisā iekava"
 msgid "Left indent"
 msgstr "Kreisā atkāpe"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Kreisā piemale"
 
@@ -4117,6 +4846,9 @@ msgstr "Harpūna pa kreisi virs"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8.50\" × 14.00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Juridiskā stila numerācija"
 
@@ -4132,12 +4864,18 @@ msgstr "Mazāks par"
 msgid "Less than or equal"
 msgstr "Mazāks vai vienāds"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "Vēstule"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8.50\" × 11.00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Vēstuļu virsraksti"
@@ -4175,8 +4913,17 @@ msgstr "Līmeņi:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "Lihtenšteina"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Gaišās variācijas"
@@ -4274,11 +5021,23 @@ msgstr "Rindas un rakstzīmes"
 msgid "Lines only"
 msgstr "Tikai līnijas"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Rindas lapā:"
 
 msgid "Lines to drop:"
 msgstr "Rindas nolaišanai:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Saistīt ierakstus ar to virsrakstiem"
@@ -4286,11 +5045,17 @@ msgstr "Saistīt ierakstus ar to virsrakstiem"
 msgid "Link level to style:"
 msgstr "Saistīt līmeni ar stilu:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Saistīt ar iepriekšējo"
 
 msgid "Link to:"
 msgstr "Saistīt ar:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Saistīts stils (rindkopas un rakstzīmju)"
@@ -4309,6 +5074,9 @@ msgstr "Saraksta definīcija"
 
 msgid "List entries"
 msgstr "Saraksta ieraksti"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Saraksta rindkopa"
@@ -4340,6 +5108,9 @@ msgstr "Ielādēt sistēmā instalētos fontus…"
 msgid "Loaded {count} system fonts."
 msgstr "Ielādēti {count} sistēmas fonti."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Jūsu pārlūks neatbalsta piekļuvi lokāliem fontiem."
 
@@ -4357,6 +5128,9 @@ msgstr "Bloķēt malu attiecību"
 
 msgid "Lock Fields"
 msgstr "Bloķēt laukus"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Log"
@@ -4378,6 +5152,9 @@ msgstr "Loģiskais VAI"
 
 msgid "Logical OR with Limits"
 msgstr "Loģiskais VAI ar robežām"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: jo īstie vārdi vēl ir kafejnīcā."
@@ -4421,6 +5198,9 @@ msgstr "Iestatīt WordCraft kā noklusējumu Word dokumentiem…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Palielina vai samazina lenti, izvēlnes un dialoglodziņus. Automātiskais režīms seko sistēmas displeja mērogam; 100% ir viens ekrāna pikselis punktā. Dokumenta tālummaiņa ir atsevišķa."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malaizija"
 
@@ -4432,6 +5212,9 @@ msgstr "Pārvaldīt stilus"
 
 msgid "Manage Styles…"
 msgstr "Pārvaldīt stilus…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Manuāla vārdu pārnešana"
@@ -4481,11 +5264,17 @@ msgstr "Atzīmēt atlasīto tekstu kā:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Atzīmēt\natsauci"
 
 msgid "Mark\nEntry"
 msgstr "Atzīmēt\nierakstu"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "Matricas ar iekavām"
 msgid "Matrix"
 msgstr "Matrica"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Maksimuma piemērs"
 
@@ -4528,6 +5326,12 @@ msgstr "Mērīts pēc"
 
 msgid "Measurement units:"
 msgstr "Mērvienības:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Sapludināt šūnas pirms sadalīšanas"
@@ -4538,8 +5342,17 @@ msgstr "Sapludināt formatējumu"
 msgid "Merge Record #"
 msgstr "Sapludināšanas ieraksta nr."
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mezosfēra"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Meksika"
@@ -4547,8 +5360,17 @@ msgstr "Meksika"
 msgid "Midline Dots"
 msgstr "Punkti līnijas vidū"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Mīnus vienāds"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Spoguļot atkāpes"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Autortiesības (c) 2026 ArtCraft Team un WordCraft līdzdalībnieki."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4595,14 +5420,23 @@ msgstr "Pr"
 msgid "Monaco"
 msgstr "Monako"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Melnkalne"
 
 msgid "Month"
 msgstr "Mēnesis"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Vairāk >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Citas krāsas…"
@@ -4643,6 +5477,9 @@ msgstr "Maroka"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Pārvietoties vienādojumā"
 
@@ -4651,6 +5488,15 @@ msgstr "Pārvietot vai mainīt izmēru"
 
 msgid "Move Pane: {title}"
 msgstr "Pārvietot rūti: {title}"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
 
 msgid "Move Paragraph Down"
 msgstr "Pārvietot rindkopu uz leju"
@@ -4666,6 +5512,9 @@ msgstr "Pārvietoties\naiz atsauces"
 
 msgid "Move Selected Ink"
 msgstr "Pārvietot atlasīto tinti"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Pārvietot tabulu velkot"
@@ -4699,6 +5548,9 @@ msgstr "Vairāklīmeņu saraksts"
 
 msgid "Multilevel List Library"
 msgstr "Vairāklīmeņu sarakstu bibliotēka"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Vairākas lapas"
@@ -4823,6 +5675,12 @@ msgstr "Nākamā vēre"
 msgid "Next Record"
 msgstr "Nākamais ieraksts"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Nākamā sadaļa"
 
@@ -4853,6 +5711,15 @@ msgstr "Bez apmales"
 msgid "No changes (read only)"
 msgstr "Bez izmaiņām (tikai lasīšana)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Šajā kopijā nav iekļauti līdzdalībnieku dati."
 
@@ -4862,14 +5729,29 @@ msgstr "Nav atvērta dokumenta. Vispirms izveidojiet vai atveriet dokumentu."
 msgid "no equation at the caret"
 msgstr "pie kursora nav vienādojuma"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Kļūdas nav atrastas: katrs sapludināšanas lauks ir adresātu sarakstā."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Bez aizpildījuma"
 
 msgid "No fill"
 msgstr "Bez aizpildījuma"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Bez mirdzuma"
@@ -4883,8 +5765,14 @@ msgstr "Bez režģa"
 msgid "No header row"
 msgstr "Bez galvenes rindas"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Meklējumam neatbilst neviena ikona."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Nav rādāmu vienumu."
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "Bez iezīmējumiem"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Šajā kopijā nav iekļauta informācija par modeļu autoriem."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr "Šajā failā nav jaunu avotu"
@@ -4919,6 +5819,9 @@ msgstr "Bez rindkopu atstatuma"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Printeri nav atrasti. Konfigurējiet sistēmas printeri vai eksportējiet PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr "Nav atkopšanas kopiju."
 
@@ -4930,6 +5833,9 @@ msgstr "Bez mērogošanas"
 
 msgid "No Shadow"
 msgstr "Bez ēnas"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Bez mīkstām malām"
@@ -5015,8 +5921,17 @@ msgstr "vienādojums netiek rediģēts"
 msgid "Not equal to"
 msgstr "Nav vienāds ar"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
 msgstr "Nav vārdnīcā"
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
 
 msgid "Not installed — shown as"
 msgstr ""
@@ -5036,17 +5951,29 @@ msgstr "Vēl nav saglabāts"
 msgid "Not set"
 msgstr "Nav iestatīts"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Nav iestatīts: parastās sistēmas vietas"
 
 msgid "Not used by any command"
 msgstr "Neizmanto neviena komanda"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Nav {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Nekas"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Vēl nekas nav savākts. Šeit parādās kopētie vai izgrieztie vienumi."
@@ -5056,6 +5983,24 @@ msgstr "nekas nav atlasīts"
 
 msgid "Nothing of this type in the document."
 msgstr "Dokumentā nav šāda veida vienumu."
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
+msgstr ""
 
 msgid "Now used by {command}"
 msgstr "Tagad izmanto {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Kolonnu skaits:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "Nepāra joslotas rindas"
 msgid "Odd Page"
 msgstr "Nepāra lapa"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Birojs"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Vecie izvēlnes taustiņi: Alt, {keys}. Turpiniet rakstīt vai nospiediet Esc, lai atceltu."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "Ieslēgts: kursors slīd uz jauno vietu, rakstot vai izmantojot bulttaus
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Ieslēgts: WordCraft atveras sadaļā Fails › Sākums ar tukšu dokumentu, veidnēm un nesenajiem dokumentiem. Izslēgts: atveras tukšs dokuments."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Viens"
@@ -5201,17 +6161,32 @@ msgstr "Viena lapa"
 msgid "One-sided"
 msgstr "Vienpusēji"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Atļaut tikai šāda veida rediģēšanu:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Var pievienot tikai komentārus, izņemot apgabalos, kas atzīmēti kā rediģējami."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Tikai atlasītajam tekstam"
 
 msgid "Only form fields can be filled in."
 msgstr "Var aizpildīt tikai veidlapu laukus."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "tikai struktūrskatā"
@@ -5237,6 +6212,9 @@ msgstr "Var sekot tikai tīmekļa (http, https) un e-pasta (mailto) saitēm"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr "Atvērts"
@@ -5247,14 +6225,38 @@ msgstr "Vispirms atveriet dokumentu"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Atvērt failu ar WordCraft pārlūku, ja sistēmas failu dialoglodziņš neparādās."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument teksts (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Atver drukas dialoglodziņu…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Turpmāk atver .docx, .doc, .rtf un .odt failus un Word veidnes ar WordCraft."
@@ -5318,6 +6320,9 @@ msgstr "Cits:"
 
 msgid "Otherwise insert:"
 msgstr "Citādi ievietot:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Struktūras līmenis"
@@ -5430,6 +6435,9 @@ msgstr "Lapa, kurā atrodas ar grāmatzīmi atzīmētais fragments"
 msgid "Page Setup"
 msgstr "Lapas iestatīšana"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Lapas nosaukums"
 
@@ -5445,8 +6453,17 @@ msgstr "Lapas platums"
 msgid "Page X of Y"
 msgstr "X. lapa no Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "{page}. lapa"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Lapas\napmales"
@@ -5474,6 +6491,15 @@ msgstr "Panama"
 
 msgid "Pane Options"
 msgstr "Rūts opcijas"
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
+msgstr ""
 
 msgid "Paper size:"
 msgstr "Papīra izmērs:"
@@ -5526,6 +6552,9 @@ msgstr "Apaļās iekavas"
 msgid "Parentheses with Separator"
 msgstr "Apaļās iekavas ar atdalītāju"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Parciālais diferenciālis"
 
@@ -5562,11 +6591,17 @@ msgstr "Ielīmēt: saglabāt tikai tekstu"
 msgid "Paste: Merge Formatting"
 msgstr "Ielīmēt: sapludināt formatējumu"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Ielīmē starpliktuves attēlu."
 
 msgid "Paused"
 msgstr "Pauzēts"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF dokuments (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "Pildspalvas"
 
 msgid "People"
 msgstr "Cilvēki"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Periodisks izdevums"
@@ -5610,13 +6648,25 @@ msgstr "Pi dalīts ar 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Izvēlieties pielāgotu grupu (Jauna grupa to izveido)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Izvēlieties lauku no saraksta"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "Attēla satura vadīkla"
 msgid "Picture Format"
 msgstr "Attēla formāts"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "Attēli"
 
 msgid "Pie"
 msgstr "Sektoru diagramma"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Vieta šajā dokumentā"
@@ -5679,6 +6753,10 @@ msgstr "Plus vienāds"
 msgid "Points and above"
 msgstr "Punkti un vairāk"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Poļu"
 
@@ -5694,11 +6772,29 @@ msgstr "Portugāļu (Portugāle)"
 msgid "Possible spelling mistake"
 msgstr "Iespējama pareizrakstības kļūda"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Pasta indekss"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "(1+x)ⁿ pakāpju rinda"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6810,12 @@ msgstr "Iepriekš iestatīti gradienti"
 
 msgid "Press a key combination"
 msgstr "Nospiediet taustiņu kombināciju"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Priekšskatīt rezultātus"
@@ -5732,6 +6834,12 @@ msgstr "Iepriekšējais lauks"
 
 msgid "Previous Record"
 msgstr "Iepriekšējais ieraksts"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Iepriekšējā sadaļa"
@@ -5898,8 +7006,17 @@ msgstr "Sakne ar pakāpi"
 msgid "Radicals"
 msgstr "Saknes"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Pacelts/nolaists"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Lasīt skaļi"
@@ -5949,6 +7066,9 @@ msgstr "Nolasa starpliktuves tīmekļa saturu un saglabā tā formatējumu."
 msgid "Recent documents to show:"
 msgstr "Rādāmie nesenie dokumenti:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Nesen izmantotie fonti"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "Adresāti: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Pārkrāsot vienkrāsainu attēlu, piemēram, ikonu"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Ierakstīt makro"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr "Atsauces veids:"
 msgid "References"
 msgstr "Atsauces"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Atspulgs"
 
 msgid "Refresh printers"
 msgstr "Atsvaidzināt printerus"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Reģions:"
@@ -6042,14 +7180,26 @@ msgstr "Noraidīt un pāriet uz nākamo"
 msgid "Reject Change"
 msgstr "Noraidīt izmaiņas"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Saistība"
 
 msgid "Relative to original picture size"
 msgstr "Attiecībā pret attēla sākotnējo izmēru"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Noņemt pievienoto fontu"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Noņemt nosacījumu"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Saglabājot noņemt manu vārdu no komentāriem, izmaiņām un faila rekvizītiem"
 
@@ -6132,6 +7285,12 @@ msgstr "Noņemt atstarpi pirms pieturzīmes"
 msgid "Remove Watermark"
 msgstr "Noņemt ūdenszīmi"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Pārdēvēt dokumentu"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Atvērt atkārtoti"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Atkārtotas sadaļas satura vadīkla"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Aizstāt visu"
 
@@ -6168,11 +7333,20 @@ msgstr "Aizstāt rakstīšanas laikā"
 msgid "Replace Document Text"
 msgstr "Aizstāt dokumenta tekstu"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Aizstāt tekstu rakstīšanas laikā"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Aizstāt ar:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Atskaņot vēlreiz"
@@ -6189,6 +7363,9 @@ msgstr "Pētniekam nepieciešams tiešsaistes pakalpojums; WordCraft saglabā j�
 msgid "Reset All…"
 msgstr "Atiestatīt visu…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Atiestatīt rakstzīmju formatējumu"
 
@@ -6201,14 +7378,26 @@ msgstr "Atiestatīt noklusējuma formatējumu"
 msgid "Reset Graphic"
 msgstr "Atiestatīt grafiku"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Atiestatīt rindkopas formatējumu"
 
 msgid "Reset Picture"
 msgstr "Atiestatīt attēlu"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Atiestatīt padomus"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Atiestatīt uz parasto"
@@ -6239,6 +7428,12 @@ msgstr "Sākt no jauna katrā sadaļā"
 
 msgid "Restart list after:"
 msgstr "Sākt sarakstu no jauna pēc:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "Atjaunot atver nesaglabātu kopiju. Oriģinālais fails paliek nemainīts."
@@ -6282,6 +7477,9 @@ msgstr "Lente"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Lente un ātrās piekļuves rīkjosla:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "Lentes cilnes"
 
@@ -6315,6 +7513,9 @@ msgstr "Divreiz labā iekava"
 msgid "Right indent"
 msgstr "Labā atkāpe"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Labā piemale"
 
@@ -6329,6 +7530,9 @@ msgstr "Sadaļa no labās uz kreiso"
 
 msgid "Right-to-Left Table"
 msgstr "Tabula no labās uz kreiso"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Teksta virziens no labās uz kreiso"
@@ -6359,6 +7563,9 @@ msgstr "Pagriezt pa labi par 90°"
 
 msgid "Rotate with shape"
 msgstr "Pagriezt kopā ar figūru"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr "Noapaļots"
@@ -6396,6 +7603,15 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "PARAUGS"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Piesāt.:"
 
@@ -6405,11 +7621,20 @@ msgstr "Piesātinājums un pārkrāsošana"
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Saglabājiet kopiju citā formātā. Drukāšana notiek caur PDF, ko varat izdrukāt no jebkura skatītāja."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Saglabāt kā Word veidni…"
 
 msgid "Save documents"
 msgstr "Saglabāt dokumentus"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Saglabājiet dokumentu, lai ieslēgtu automātisko saglabāšanu"
@@ -6420,6 +7645,9 @@ msgstr "Saglabājiet dokumentu, lai ieslēgtu automātisko saglabāšanu (tikai 
 msgid "Save these pages as PDF…"
 msgstr "Saglabāt šīs lapas kā PDF…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "Saglabāts. Atkal saglabāts. Joprojām saglabāts. Ļoti saglabāts."
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Saglabā .dotx veidni jūsu veidņu mapē. Tā parādās sadaļā Fails › Jauns zem Personīgās."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "{name} saglabāšana tika atcelta, tāpēc tas joprojām ir atvērts un nekas nav zaudēts."
@@ -6446,6 +7677,9 @@ msgstr "Mērogot fontu lielumus"
 
 msgid "Scale to paper size"
 msgstr "Mērogot atbilstoši papīra izmēram"
+
+msgid "scale, resize"
+msgstr ""
 
 msgid "Scatter"
 msgstr "Izkliedes diagramma"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Skripts"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Ritināt lenti pa kreisi"
@@ -6480,11 +7723,26 @@ msgstr "Ritināt lenti pa labi"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Meklēt komandas"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Meklēt komandas un palīdzību"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Meklēt dokumentā"
@@ -6495,14 +7753,26 @@ msgstr "Meklēt veidnes"
 msgid "Search icons"
 msgstr "Meklēt ikonas"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Meklēšanas opcijas"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Meklēt:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Sekanta funkcija"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "1.01. sadaļa"
@@ -6515,6 +7785,9 @@ msgstr "Sadaļu pārtraukumi"
 
 msgid "Section Character"
 msgstr "Sadaļas rakstzīme"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Sadaļas virziens:"
@@ -6591,6 +7864,9 @@ msgstr "vispirms atlasiet teksta lodziņu"
 msgid "select a text box linked to another first"
 msgstr "vispirms atlasiet teksta lodziņu, kas saistīts ar citu"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "vispirms atlasiet divus vai vairākus attēlus vai figūras (Shift+klik�
 msgid "Select Word"
 msgstr "Atlasīt vārdu"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Atlasīt\nadresātus"
 
@@ -6711,6 +7990,9 @@ msgstr "Sērijas nosaukums"
 msgid "Series {n}"
 msgstr "{n}. sērija"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Iestatīt kā noklusējumu"
 
@@ -6753,10 +8035,16 @@ msgstr "Iestatīt rindkopas formatējumu"
 msgid "Set Proofing Language…"
 msgstr "Iestatīt korektūras valodu…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "Saīsnes taustiņš:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Rādīt līdzināšanas palīglīnijas, pārvietojot attēlus un figūras"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Rādīt visas formatējuma zīmes"
 
@@ -6828,11 +8119,26 @@ msgstr "Rādīt dokumentus ar invertētām krāsām, kā Skats › Pārslēgt re
 msgid "Show every bibliography field"
 msgstr "Rādīt visus bibliogrāfijas laukus"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Rādīt tikai pirmo rindu"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Rādīt stilu galerijā"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Rādīt tā saraksta numuru"
@@ -6845,6 +8151,9 @@ msgstr "Rādīt tā numuru ar visiem augstākajiem līmeņiem"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Rādīt taustiņu padomus (Alt vai F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Rādīt līmeni"
@@ -6879,6 +8188,9 @@ msgstr "Rādīt 9. līmeni"
 msgid "Show Markup"
 msgstr "Rādīt iezīmējumus"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Rādīt piezīmes"
 
@@ -6894,8 +8206,17 @@ msgstr "Rādīt vai paslēpt stilu"
 msgid "Show Quick Access Toolbar"
 msgstr "Rādīt ātrās piekļuves rīkjoslu"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Rādīt labojumus balonos"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Rādīt teksta formatējumu"
@@ -6923,6 +8244,12 @@ msgstr "Rādīt sākuma ekrānu, kad WordCraft tiek palaists"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Rādīt padomus, kurus lūdzāt vairs nerādīt."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr "Taisnleņķa trijstūra malas"
 
 msgid "Signature Line"
 msgstr "Paraksta rinda"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr "Vienkāršs rāmis"
@@ -7077,11 +8407,23 @@ msgstr "Izlaist ierakstu, ja"
 msgid "Skip Record If…"
 msgstr "Izlaist ierakstu, ja…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Slīpi uz leju"
 
 msgid "Slant Up"
 msgstr "Slīpi uz augšu"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "Slovāku"
@@ -7089,11 +8431,17 @@ msgstr "Slovāku"
 msgid "Slovenian"
 msgstr "Slovēņu"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Kapiteļi"
 
 msgid "Small change"
 msgstr "Neliela izmaiņa"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Viedās pēdiņas taisno pēdiņu vietā"
@@ -7110,6 +8458,9 @@ msgstr "SmartArt stili"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Plūdena ritināšana un tālummaiņa, kā arī izvēlnes un pogas, kas parādās pakāpeniski. Izslēgts rāda katru izmaiņu uzreiz."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "Mīksta mala"
 
@@ -7118,6 +8469,12 @@ msgstr "Mīkstas malas"
 
 msgid "Soft Glow"
 msgstr "Maigs mirdzums"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Vienlaidu akcents"
@@ -7128,11 +8485,17 @@ msgstr "Vienlaidu aizpildījums"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Dažreiz"
 
 msgid "Sort by:"
 msgstr "Kārtot pēc:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Kārtošanas secība:"
@@ -7164,11 +8527,17 @@ msgstr "Atstarpe"
 msgid "Space after"
 msgstr "Atstarpe pēc"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Atstarpe pēc: {pt} pt"
 
 msgid "Space before"
 msgstr "Atstarpe pirms"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Atstarpe pirms/pēc:"
@@ -7176,8 +8545,20 @@ msgstr "Atstarpe pirms/pēc:"
 msgid "Space before: {pt} pt"
 msgstr "Atstarpe pirms: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Atstatums (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spānija"
@@ -7287,6 +8668,9 @@ msgstr "Palaišana"
 msgid "State"
 msgstr "Štats"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5.50\" × 8.50\""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "Studijas vāks"
 msgid "Studio handbook"
 msgstr "Studijas rokasgrāmata"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "Stili:"
 msgid "Subentry:"
 msgstr "Apakšieraksts:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Iesniegt drukas darbu"
 
 msgid "Submitting print job…"
 msgstr "Iesniedz drukas darbu…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Apakšraksts un augšraksts"
@@ -7406,6 +8803,9 @@ msgstr "Smalks uzsvars"
 
 msgid "Subtle Reference"
 msgstr "Smalka atsauce"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Ieteicams"
@@ -7464,6 +8864,9 @@ msgstr "Svahili"
 msgid "Swap footnotes and endnotes"
 msgstr "Apmainīt vēres un beigu vēres"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Zviedru"
 
@@ -7481,6 +8884,9 @@ msgstr "Pārslēgt\nlogus"
 
 msgid "Switzerland"
 msgstr "Šveice"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "Tabulas rekvizīti"
 msgid "Table Properties…"
 msgstr "Tabulas rekvizīti…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Tabulas rindas augstums"
 
@@ -7572,6 +8981,9 @@ msgstr "Tabulas izmērs"
 
 msgid "Table Style Options"
 msgstr "Tabulas stila opcijas"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Tabulas stili"
@@ -7624,6 +9036,9 @@ msgstr "Tehnoloģijas"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "Veidnes un papildinājumi"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "Šeit parādās veidnes, ko saglabājat savā veidņu mapē."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "Teksta lodziņš"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Teksta efekti"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Teksta efekti un tipogrāfija"
@@ -7711,6 +9132,12 @@ msgstr ""
 msgid "Text Wrapping"
 msgstr "Teksta aplaušana"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Teksta\nlodziņš"
 
@@ -7723,10 +9150,22 @@ msgstr "Taju"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Šis formāts nesaglabā visu, tāpēc dokuments joprojām ir atvērts. Lai turpinātu, saglabājiet to kā Word dokumentu (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Parole nav pareiza. Pārbaudiet to (parolēs ir atšķirība starp lielajiem un mazajiem burtiem) un mēģiniet vēlreiz."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "kursors nav tabulā"
 
 msgid "The date it is today"
 msgstr "Šodienas datums"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Dokumentā vēl nav grāmatzīmju."
@@ -7762,6 +9204,21 @@ msgstr "Dokuments tiks saglabāts ar paroli. Saglabājiet to, lai aizsargātu."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Rediģējamais dokuments saglabā vārdus un datumus; tos izlaiž tikai saglabātais fails."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Piemales neietilpst šāda izmēra lapā; vispirms samaziniet piemales."
 
@@ -7770,6 +9227,9 @@ msgstr "Mēram jābūt no {min} līdz {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Jaunais stils pārņem pašreizējās rindkopas formatējumu."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Veidni Normal neizdevās nolasīt, tāpēc šis dokuments izmanto WordCraft iebūvēto formatējumu."
@@ -7792,7 +9252,19 @@ msgstr "Parole nav obligāta; bez tās ikviens var apturēt aizsardzību."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Parole ir noņemta. Saglabājiet dokumentu, lai paturētu izmaiņas."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "Printeri, abpusējo druku un lapas loksnē izvēlas šajā dialoglodziņ
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Adresātu saraksta lauks, kas aizpilda katru adreses bloka un sveiciena rindas daļu."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Pareizrakstības un gramatikas pārbaude ir pabeigta."
@@ -7822,8 +9297,20 @@ msgstr "Sistēmas failu dialoglodziņš nav pieejams, tāpēc WordCraft rāda sa
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Teksts ievietošanas vietā ir atzīmēts ar Nepārbaudīt pareizrakstību vai gramatiku."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Pašreizējais laiks"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr "Valodas {language} vārdnīcu neizdevās lejupielādēt: {error}"
@@ -7873,6 +9360,12 @@ msgstr "Šīs zīmes ir redzamas arī tad, ja Rādīt/paslēpt ¶ ir izslēgts."
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Šie sapludināšanas lauki nav adresātu sarakstā:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Šie iestatījumi tiks izmantoti jauniem dokumentiem."
 
@@ -7915,14 +9408,29 @@ msgstr "Tikai šo dokumentu?"
 msgid "This field has no options."
 msgstr "Šim laukam nav opciju."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Šo mapi nevar nolasīt: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Šajā fontā nav rādāmu rakstzīmju."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "šis vienums jau ir augšējā līmenī"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Šī lapa"
@@ -7948,6 +9456,9 @@ msgstr "šis SmartArt izveidots citā programmā: WordCraft to rāda, bet nevar 
 msgid "this text box is already linked: break the link first"
 msgstr "šis teksta lodziņš jau ir saistīts: vispirms pārtrauciet saiti"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Trīs"
 
@@ -7959,6 +9470,9 @@ msgstr "Cieši"
 
 msgid "Tilde"
 msgstr "Tilde"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Padoms"
@@ -8015,6 +9529,9 @@ msgstr "Augšā un apakšā"
 msgid "Top Border"
 msgstr "Augšējā apmale"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Augšējā kreisā šūna"
 
@@ -8027,6 +9544,9 @@ msgstr "Lapas augša"
 msgid "Top of the Document"
 msgstr "Dokumenta sākums"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Augšējā labā šūna"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "Kopsummas rinda"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "Ukraina"
 msgid "Ukrainian"
 msgstr "Ukraiņu"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Neatzīmēts simbols"
 
@@ -8243,15 +9769,27 @@ msgstr "Apvienojums ar apakšraksta un augšraksta robežām"
 msgid "Unions and Intersections"
 msgstr "Apvienojumi un šķēlumi"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Apvienotā Karaliste"
 
 msgid "United States"
 msgstr "Amerikas Savienotās Valstis"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Citations"
 msgstr ""
 
 msgid "Unlink Fields"
@@ -8263,14 +9801,35 @@ msgstr "Atsaistīt\natsauces"
 msgid "Unlock Fields"
 msgstr "Atbloķēt laukus"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Diagonāli punkti uz augšu"
 
 msgid "Up one level"
 msgstr "Vienu līmeni augstāk"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
 msgstr "Atjauninājumu pārbaude tīmekļa pārlūkā netiek atbalstīta."
+
+msgid "Update checks are turned off in {app}."
+msgstr ""
 
 msgid "Update Field"
 msgstr "Atjaunināt lauku"
@@ -8278,8 +9837,14 @@ msgstr "Atjaunināt lauku"
 msgid "Update fields before printing"
 msgstr "Atjaunināt laukus pirms drukāšanas"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Atjaunināt rādītāju"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Atjaunināt stilu atbilstoši atlasei"
@@ -8302,6 +9867,9 @@ msgstr "Atjaunināt atbilstoši atlasei"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "STEIDZAMI"
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Urugvaja"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Pirms līdzskaņa izrunas izmantojiet \"a\""
@@ -8350,6 +9921,12 @@ msgstr "Lietotājvārds:"
 msgid "User templates:"
 msgstr "Lietotāja veidnes:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vektors A"
 
@@ -8376,6 +9953,9 @@ msgstr "Vertikālas līnijas"
 
 msgid "Vertical Dots"
 msgstr "Vertikāli punkti"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "Vjetnamiešu"
@@ -8407,6 +9987,9 @@ msgstr "Skatīšana — skatīt failu, neko nemainot"
 msgid "Views"
 msgstr "Skati"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Vizuālie efekti"
 
@@ -8425,6 +10008,9 @@ msgstr "Tilpuma integrālis ar robežām"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Tilpuma integrālis ar robežām virs un zem"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "Pirms aizvēršanas pagaidiet, līdz drukas darba iesniegšana beidzas."
 
@@ -8433,6 +10019,9 @@ msgstr "Gaida saglabāšanas beigas…"
 
 msgid "Waiting for Zotero…"
 msgstr "Gaida Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Silts gradients ar kontūru"
@@ -8464,6 +10053,9 @@ msgstr "Velsiešu"
 msgid "West"
 msgstr "Rietumi"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Kad šis dokuments pirmoreiz izveidots"
 
@@ -8472,6 +10064,9 @@ msgstr "Kad šis dokuments pēdējoreiz drukāts"
 
 msgid "When this document was most recently saved"
 msgstr "Kad šis dokuments pēdējoreiz saglabāts"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Tukšā vieta"
@@ -8493,6 +10088,9 @@ msgstr "Visa tabula"
 
 msgid "Whole words"
 msgstr "Veseli vārdi"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Plats"
@@ -8560,6 +10158,9 @@ msgstr "WordCraft {version} pašlaik ir jaunākā pieejamā versija."
 msgid "Words only"
 msgstr "Tikai vārdi"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Aplauzt tekstu"
 
@@ -8580,6 +10181,9 @@ msgstr "Rakstītāja bloks? Man palīdz skatīšanās uz kursoru. Tas man mirkš
 
 msgid "x bar"
 msgstr "x ar svītru"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Gads"
@@ -8617,6 +10221,9 @@ msgstr "Jūsu sistēmā animācijas efekti ir ieslēgti."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; {count} neizdevās nolasīt: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} izlaisti (ierobežojums {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "{cols}×{rows} tabula"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "Līdzdalībnieki: {contributors} · iesūtījumi: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "Izcelti vienumi: {count}"
@@ -8652,6 +10283,30 @@ msgstr "Tiks drukātas {count} no {total} lapām"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Tiks sapludināti {count} no {total} adresātiem."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, ieraksts {n}"
@@ -8688,6 +10343,12 @@ msgstr "{key}+klikšķis, lai sekotu saitei"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (noklusējums)"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} collas"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} jau pastāv. Vēlreiz izvēlieties Saglabāt, lai to aizstātu."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} ir aizsargāts ar paroli."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "{name}: opcijas"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} netika atrasts."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8749,6 +10440,16 @@ msgstr[2] ""
 
 msgid "{n} entries marked."
 msgstr "Atzīmēti ieraksti: {n}."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8765,13 +10466,31 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} rindas"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8789,6 +10508,9 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
@@ -8796,8 +10518,20 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8806,12 +10540,18 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
@@ -8825,10 +10565,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} no {words} vārdiem"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8849,8 +10607,24 @@ msgstr "Vārdi: {words}! Mestu konfeti, bet tad būtu jāsakopj."
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "Vārdi: {words}. Tas ir par {words} vairāk nekā es šodien esmu uzrakstījis."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}” ({row}, {series}) nav skaitlis."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Nav"

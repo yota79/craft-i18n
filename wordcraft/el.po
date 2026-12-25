@@ -28,8 +28,17 @@ msgstr "(εικόνα ή αντικείμενο)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 ή περισσότεροι χαρακτήρες"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Περιορισμοί μορφοποίησης"
@@ -37,10 +46,16 @@ msgstr "1. Περιορισμοί μορφοποίησης"
 msgid "1.5 Line Spacing"
 msgstr "Διάστιχο 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Κενό 1/4 em"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Έναρξη επιβολής"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Κενός πίνακας 3×1"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Κατάργηση"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Ένας δωρεάν επεξεργαστής κειμένου ανοι
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "μια ομάδα που περιέχει μελάνι Word δεν μπορεί ακόμη να αποομαδοποιηθεί"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Ένα πεδίο συγχώνευσης αλληλογραφίας"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Μια αριθμημένη ακολουθία (σχήματα, πίνακες…)"
@@ -141,11 +186,20 @@ msgstr "Μια αριθμημένη ακολουθία (σχήματα, πίνα
 msgid "A password is required to open this document."
 msgstr "Απαιτείται κωδικός πρόσβασης για το άνοιγμα αυτού του εγγράφου."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Πίνακας περιεχομένων"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "Σχετικά με το WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Πάνω από το γράφημα"
@@ -210,6 +267,9 @@ msgstr "Αποδοχή και μετακίνηση στο επόμενο"
 msgid "Accept This Change"
 msgstr "Αποδοχή αυτής της αλλαγής"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Πρόσβαση στις"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr ""
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "Προσθήκη αρίθμησης γραμμών"
 
 msgid "Add New Source…"
 msgstr "Προσθήκη νέας πηγής…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Προσθήκη αντικειμένου στην επιλογή"
@@ -315,6 +381,12 @@ msgstr "Προσθήκη στη συλλογή στυλ"
 msgid "Add whether it is above or below"
 msgstr "Προσθήκη αν βρίσκεται πάνω ή κάτω"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Προσθήκη/επεξεργασία\nβιβλιογραφίας"
 
@@ -360,6 +432,12 @@ msgstr "Διεύθυνση:"
 msgid "Address\nBlock"
 msgstr "Μπλοκ\nδιευθύνσεων"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Σύνθετη εύρεση"
 
@@ -375,11 +453,29 @@ msgstr ""
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Μετά:"
 
 msgid "Agents"
 msgstr "Πράκτορες"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "Α, τα Λατινικά. Η γλώσσα των προθεσμιών."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Α, η φάση της επεξεργασίας. Η αγαπημένη μου. Πολύ αποφασιστική."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr ""
@@ -441,10 +543,16 @@ msgstr "Όλα τα περιγράμματα"
 msgid "All caps"
 msgstr "Όλα κεφαλαία"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Όλες οι εντολές"
 
 msgid "All documents based on the Normal template?"
+msgstr ""
+
+msgid "All done. We made {n} replacements."
 msgstr ""
 
 msgid "All Fonts"
@@ -459,11 +567,20 @@ msgstr "Όλες οι σημάνσεις"
 msgid "All pages in the range"
 msgstr "Όλες οι σελίδες στο εύρος"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Όλα τα σύνολα συμβόλων"
 
 msgid "All system fonts are already available."
 msgstr "Όλες οι γραμματοσειρές συστήματος είναι ήδη διαθέσιμες."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Να επιτρέπεται εκκρεμής στίξη"
@@ -499,6 +616,15 @@ msgid "an agent"
 msgstr "ένας πράκτορας"
 
 msgid "An installed Language pack is used after this folder."
+msgstr ""
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
 msgstr ""
 
 msgid "And"
@@ -549,8 +675,17 @@ msgstr "Οποιοδήποτε ψηφίο"
 msgid "Any field"
 msgstr "Οποιοδήποτε πεδίο"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Οποιοδήποτε γράμμα"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Οποιοσδήποτε μπορεί να ανοίξει αυτό το έγγραφο. Κρυπτογραφήστε το με κωδικό πρόσβασης για να το κρατήσετε ιδιωτικό."
@@ -601,11 +736,17 @@ msgstr ""
 msgid "Armenian"
 msgstr ""
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr ""
 
 msgid "Arrange\nAll"
 msgstr "Τακτοποίηση\nόλων"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Άρθρο I."
@@ -628,11 +769,17 @@ msgstr "Γραμματοσειρά ασιατικού κειμένου:"
 msgid "Asian Typography"
 msgstr "Ασιατική τυπογραφία"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Βοηθός"
 
 msgid "Assistant Suggestions"
 msgstr "Προτάσεις βοηθού"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Τουλάχιστον"
@@ -659,6 +806,9 @@ msgid "Austria"
 msgstr ""
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -708,6 +858,12 @@ msgstr "Το Αυτόματο ακολουθεί τη γλώσσα του συσ
 
 msgid "Automatic numbered lists"
 msgstr "Αυτόματες αριθμημένες λίστες"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Αυτόματος πίνακας 1 (3 επίπεδα)"
@@ -760,6 +916,18 @@ msgstr "B4 (JIS)   10,12\" × 14,33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7,17\" × 10,12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Φυσαλίδες"
 
@@ -808,6 +976,9 @@ msgstr "Κανόνας Bayes"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Πριν:"
 
@@ -832,6 +1003,9 @@ msgstr "Κάτω από το κείμενο"
 msgid "Below the item"
 msgstr "Κάτω από το στοιχείο"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Μεταξύ"
 
@@ -850,6 +1024,9 @@ msgstr "Διωνυμικός συντελεστής με γωνιακές αγκ
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Διωνυμική ανάπτυξη του (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Κενό"
 
@@ -861,6 +1038,9 @@ msgstr "Κενό έγγραφο"
 
 msgid "Blank Page"
 msgstr "Κενή σελίδα"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Αποκλεισμός\nσυγγραφέων"
@@ -922,6 +1102,9 @@ msgstr "Περιγράμματα και σκίαση"
 msgid "Borders and Shading…"
 msgstr "Περιγράμματα και σκίαση…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr ""
 
@@ -934,6 +1117,9 @@ msgstr "Και στις δύο πλευρές"
 msgid "Bottom Border"
 msgstr "Κάτω περίγραμμα"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Κάτω αριστερό κελί"
 
@@ -942,6 +1128,9 @@ msgstr "Κάτω περιθώριο"
 
 msgid "Bottom of Page"
 msgstr "Κάτω μέρος σελίδας"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Κάτω δεξί κελί"
@@ -974,6 +1163,9 @@ msgid "Brackets with Separators"
 msgstr "Αγκύλες με διαχωριστικά"
 
 msgid "Brazil"
+msgstr ""
+
+msgid "Break Latin words at line end"
 msgstr ""
 
 msgid "Breaks"
@@ -1024,8 +1216,14 @@ msgstr "Βιβλιοθήκη κουκκίδων"
 msgid "Bullets"
 msgstr "Κουκκίδες"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Ανά συγγραφέα"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr ""
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Μέλος καμβά"
 
@@ -1075,6 +1279,9 @@ msgstr "Κεφαλαίο σε ονόματα ημερών"
 msgid "Capitalize the first word of a sentence"
 msgstr "Κεφαλαίο στην πρώτη λέξη πρότασης"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Αρίθμηση λεζάντας"
 
@@ -1093,8 +1300,14 @@ msgstr "Προσοχή, λίγο ακόμη και θα αναιρέσουμε �
 msgid "Caret Character"
 msgstr "Χαρακτήρας περισπωμένης"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Αλλαγές πεζών/κεφαλαίων"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Περιπτώσεις (τρεις συνθήκες)"
@@ -1135,8 +1348,20 @@ msgstr "Περιθώρια\nκελιού"
 msgid "Center Glow"
 msgstr "Κεντρική λάμψη"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Στο κέντρο ως ομάδα"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Αλλαγή τύπου γραφήματος"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Αλλαγή τύπου\nγραφήματος"
 
@@ -1233,6 +1461,9 @@ msgstr "Τα κεφάλαια ξεκινούν από:"
 
 msgid "Character Border"
 msgstr "Περίγραμμα χαρακτήρα"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Κωδικός χαρακτήρα:"
@@ -1266,6 +1497,9 @@ msgstr "Χαρακτήρες (χωρίς κενά)"
 
 msgid "Characters (with spaces)"
 msgstr "Χαρακτήρες (με κενά)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Χαρακτήρες ανά γραμμή:"
@@ -1315,14 +1549,23 @@ msgstr "Έλεγχος για σφάλματα"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Ορθογραφικός έλεγχος κατά την πληκτρολόγηση"
 
 msgid "Check spelling as you type"
 msgstr "Ορθογραφικός έλεγχος κατά την πληκτρολόγηση"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Έλεγχος\nπροσβασιμότητας"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Επιτρέπονται τα επιλεγμένα στυλ:"
@@ -1331,6 +1574,9 @@ msgid "Checked symbol"
 msgstr "Επιλεγμένο σύμβολο"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1360,6 +1606,12 @@ msgstr "Επιλέξτε μια εντολή"
 msgid "Choose a shortcut"
 msgstr "Επιλέξτε συντόμευση"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "Επιλογή στοιχείου λίστας"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Επιλέξτε το φύλλο που περιέχει τους παραλήπτες."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Εμβαδόν κύκλου από την ακτίνα"
@@ -1408,8 +1663,17 @@ msgstr "Εκκαθάριση στυλ χαρακτήρα"
 msgid "Clear Formatting Level"
 msgstr "Εκκαθάριση επιπέδου μορφοποίησης"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Εκκαθάριση μορφοποίησης παραγράφου"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Κάντε κλικ σε ένα περίγραμμα μεταξύ δύο κελιών για να τα συγχωνεύσετε. Esc για έξοδο."
@@ -1423,6 +1687,9 @@ msgstr "Κάντε κλικ στο επίπεδο για τροποποίηση:
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Κάντε κλικ στο κενό πλαίσιο κειμένου όπου θα συνεχιστεί το κείμενο (Esc ακυρώνει)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Κάντε κλικ για επιστροφή στην εισαγωγή"
 
@@ -1434,6 +1701,9 @@ msgstr "Στοιχεία προχείρου"
 
 msgid "Clipboard Pane"
 msgstr "Παράθυρο προχείρου"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1450,6 +1720,18 @@ msgstr "Κλείσιμο προβολής διάρθρωσης"
 msgid "Close Outline\nView"
 msgstr "Κλείσιμο προβολής\nδιάρθρωσης"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Αρ. στήλης:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Σύμπτυξη επιλογής"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Συγκέντρωση αντιτύπων"
@@ -1486,6 +1789,9 @@ msgstr "Μοντέλο χρώματος:"
 msgid "Color only"
 msgstr "Μόνο χρώμα"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Χρώμα: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "Στήλη"
 
 msgid "Column Break"
 msgstr "Αλλαγή στήλης"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Επιλογή στήλης"
@@ -1513,6 +1822,9 @@ msgstr "Συνδυασμός εγγράφων"
 msgid "Combo Box Content Control"
 msgstr "Στοιχείο ελέγχου περιεχομένου σύνθετου πλαισίου"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Εντολές"
 
@@ -1527,6 +1839,9 @@ msgstr "Σχόλια δίπλα σε κάθε σελίδα και παρακολ
 
 msgid "Comments Pane"
 msgstr "Παράθυρο σχολίων"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Συνήθη αντικείμενα τόνου"
@@ -1579,8 +1894,20 @@ msgstr "Η σύγκριση με άλλο αρχείο απαιτεί την ε�
 msgid "Comparison settings"
 msgstr "Ρυθμίσεις σύγκρισης"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Συμπίεση εικόνων"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Συμπίεση στίξης στην αρχή γραμμής"
@@ -1628,6 +1955,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "Επικαμπύλιο ολοκλήρωμα με στοιβαγμένα 
 
 msgid "Contour Integrals"
 msgstr "Επικαμπύλια ολοκληρώματα"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "Στοιχεία ελέγχου"
@@ -1709,6 +2042,9 @@ msgstr "Αντίγραφο του κειμένου που επισημαίνει
 msgid "Copy Styles"
 msgstr "Αντιγραφή στυλ"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Αντιγραφή σε"
 
@@ -1757,16 +2093,31 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Δεν ήταν δυνατός ο ορισμός του WordCraft ως προεπιλογή: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Δεν ήταν δυνατό το άνοιγμα του {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr ""
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -1777,6 +2128,9 @@ msgstr "Μέτρηση ανά:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Μέτρηση λέξεων σε πλαίσια κειμένου και σημειώσεις"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Τίτλος ευγενείας"
@@ -1799,11 +2153,20 @@ msgstr "Δημιουργία γραφικού"
 msgid "Create Link"
 msgstr "Δημιουργία σύνδεσης"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Δημιουργία νέου στυλ"
 
 msgid "Create Source"
 msgstr "Δημιουργία πηγής"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Κροατικά"
@@ -1967,8 +2330,14 @@ msgstr "Στοιχείο ελέγχου περιεχομένου επιλογέ�
 msgid "Day"
 msgstr "Ημέρα"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Δεκαδικό"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Τα διακοσμητικά αντικείμενα προσθέτουν μόνο οπτικό ενδιαφέρον: οι αναγνώστες οθόνης τα παραλείπουν."
@@ -1988,10 +2357,16 @@ msgstr "Βαθύ"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
+msgstr ""
+
+msgid "Default local file location:"
 msgstr ""
 
 msgid "Default Paragraph Font"
@@ -2017,6 +2392,9 @@ msgstr "Ορισμός νέας μορφής αριθμού"
 
 msgid "Deflate"
 msgstr "Ξεφούσκωμα"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "Διαγραφή στηλών"
 
 msgid "Delete Comment"
 msgstr "Διαγραφή σχολίου"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Διαγραφή στην εξίσωση"
@@ -2096,6 +2477,9 @@ msgstr "Υποβιβασμός"
 msgid "Demote to Body Text"
 msgstr "Υποβιβασμός σε Κύριο κείμενο"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Παράγωγος ως όριο"
 
@@ -2116,6 +2500,9 @@ msgstr "Αποσύνδεση προτύπου"
 
 msgid "Detect language automatically"
 msgstr "Αυτόματος εντοπισμός γλώσσας"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Προγραμματιστής"
@@ -2189,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Κοινότητα Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Εμφάνιση για αναθεώρηση"
 
@@ -2240,8 +2630,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Τέλος εγγράφου"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Μορφοποίηση εγγράφου"
@@ -2255,11 +2654,20 @@ msgstr "Πληροφορίες εγγράφου"
 msgid "Document name"
 msgstr "Όνομα εγγράφου"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Ιδιότητα εγγράφου"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Αρχή εγγράφου"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Πρότυπο εγγράφου:"
@@ -2291,16 +2699,31 @@ msgstr "Να μην προστίθεται κενό μεταξύ παραγρά�
 msgid "Don't capitalize after:"
 msgstr "Να μη χρησιμοποιείται κεφαλαίο μετά από:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Χωρίς συλλαβισμό"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Να μην διαβάζονται παραπομπές και βιβλιογραφίες από Zotero, Mendeley ή EndNote"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "Να μην εμφανιστεί ξανά αυτή η συμβουλή"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr ""
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "ΠΡΟΧΕΙΡΟ"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Σύρετε ένα ορθογώνιο για να σχεδιάσετε πίνακα ή μια γραμμή κατά μήκος κελιών για να τα διαιρέσετε. Esc για έξοδο."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Σχεδίαση με μελάνι"
@@ -2438,13 +2870,34 @@ msgstr "Σε κείμενο"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Καταργεί όλη τη μορφοποίηση και επικολλά απλό κείμενο."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
+msgstr ""
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
 msgstr ""
 
 msgid "E-mail Messages"
 msgstr "Μηνύματα ηλεκτρονικού ταχυδρομείου"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "Επεξεργασία υποσέλιδου"
 
 msgid "Edit Header"
 msgstr "Επεξεργασία κεφαλίδας"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Επεξεργασία μεμονωμένων εγγράφων…"
@@ -2531,10 +2987,16 @@ msgstr "Γωνιακός συνδετήρας βέλους"
 msgid "Elbow Connector"
 msgstr "Γωνιακός συνδετήρας"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Έμφαση"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "Κρυπτογράφηση με κωδικό πρόσβασης"
 msgid "Encrypt with Password…"
 msgstr "Κρυπτογράφηση με κωδικό πρόσβασης…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Τέλος εγγράφου"
 
@@ -2560,6 +3025,9 @@ msgstr "Τέλος ενότητας"
 
 msgid "End of Word"
 msgstr "Τέλος λέξης"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Αναφορά σημείωσης τέλους"
@@ -2690,8 +3158,17 @@ msgstr ""
 msgid "Erase Ink"
 msgstr "Διαγραφή μελανιού"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Σφάλματα ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr ""
@@ -2735,6 +3212,9 @@ msgstr "Εξαιρέσεις (προαιρετικό)"
 msgid "Exceptions…"
 msgstr "Εξαιρέσεις…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7,25\" × 10,50\""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Ανάπτυξη ή σύμπτυξη επικεφαλίδας"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Εκθετικό"
@@ -2759,8 +3257,14 @@ msgstr "Εκθετική σειρά"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Εξαγωγή αντιγράφου για κοινή χρήση (PDF, έγγραφο Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Εξαγωγή σελίδας ως PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Επέκταση επιλογής"
@@ -2771,14 +3275,29 @@ msgstr "Επέκταση επιλογής ανά μονάδες"
 msgid "Extra space"
 msgstr "Επιπλέον κενό"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Πιο γρήγορα: το {command} είναι {key} στο πληκτρολόγιο."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "Πεδίο…"
 msgid "Figure"
 msgstr "Σχήμα"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Θέσεις αρχείων"
 
@@ -2825,8 +3347,14 @@ msgstr "Όνομα αρχείου:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Αρχείο › Νέο παραθέτει τα πρότυπα .dotx και .dotm εδώ στην ενότητα Προσωπικά· η Αποθήκευση ως πρότυπο Word ξεκινά εδώ."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Χρώμα γεμίσματος:"
@@ -2840,8 +3368,20 @@ msgstr "Φιλμ"
 msgid "Filter and Sort"
 msgstr "Φιλτράρισμα και ταξινόμηση"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Φιλτράρισμα παραληπτών"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Εύρεση στη λίστα:"
@@ -2849,11 +3389,17 @@ msgstr "Εύρεση στη λίστα:"
 msgid "Find Next Editable Region"
 msgstr "Εύρεση επόμενης περιοχής επεξεργασίας"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Εύρεση προηγούμενου"
 
 msgid "Find Recipient"
 msgstr "Εύρεση παραλήπτη"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Έκφραση προς εύρεση"
@@ -2863,6 +3409,9 @@ msgstr "Κείμενο προς εύρεση"
 
 msgid "Find what:"
 msgstr "Εύρεση:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Εύρεση του «{text}» στο έγγραφο"
@@ -2890,6 +3439,9 @@ msgstr "Πρώτη στήλη"
 
 msgid "First line"
 msgstr "Πρώτη γραμμή"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Πρώτη γραμμή:"
@@ -2924,11 +3476,23 @@ msgstr ""
 msgid "Floor"
 msgstr "Δάπεδο"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Ακολούθηση αριθμού με:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Χρώμα γραμματοσειράς"
@@ -2942,6 +3506,21 @@ msgstr "Χρώμα γραμματοσειράς:"
 msgid "Font Dialog"
 msgstr "Παράθυρο διαλόγου γραμματοσειράς"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Γραμματοσειρά: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "Γραμματοσειρά…"
 msgid "Footer"
 msgstr "Υποσέλιδο"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Υποσημείωση και σημείωση τέλους"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Αναφορά υποσημείωσης"
@@ -3032,7 +3617,13 @@ msgstr "Κλάσμα"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Κλάσματα (1/2) ως χαρακτήρες κλασμάτων (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3067,6 +3658,9 @@ msgstr "Από {name}"
 
 msgid "From:"
 msgstr "Από:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Πλήρης σελίδα ίδιας ετικέτας"
@@ -3104,6 +3698,9 @@ msgstr "Γερμανικά (Γερμανία)"
 msgid "Germany"
 msgstr ""
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr ""
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr "Βαρεία"
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr ""
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "Υ:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Εκκρεμής εσοχή"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3259,6 +3883,9 @@ msgstr "Κεφαλίδα"
 
 msgid "Header & Footer"
 msgstr "Κεφαλίδα και υποσέλιδο"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Γραμμή κεφαλίδας"
@@ -3293,8 +3920,14 @@ msgstr "Κείμενο επικεφαλίδας"
 msgid "Heading {n}"
 msgstr "Επικεφαλίδα {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Εβραϊκά"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Δεκαεξ.:"
@@ -3305,11 +3938,20 @@ msgstr "Γεια! Είμαι ο Nib, ο βοηθός γραφής σας. Προ
 msgid "Hidden bookmarks"
 msgstr "Κρυφοί σελιδοδείκτες"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "Απόκρυψη κωδικών"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Απόκρυψη από λίστες στυλ"
@@ -3319,6 +3961,9 @@ msgstr "Απόκρυψη μελανιού"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Απόκρυψη γραμμής γρήγορης πρόσβασης"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Απόκρυψη κενού χώρου"
@@ -3332,6 +3977,12 @@ msgstr "Ιεραρχία"
 msgid "Highlight"
 msgstr "Επισήμανση"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Επισήμανση πεδίων συγχώνευσης"
 
@@ -3341,8 +3992,23 @@ msgstr "Επισήμανση\nπεδίων συγχώνευσης"
 msgid "Highlighter"
 msgstr "Μαρκαδόρος"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
 msgstr ""
 
 msgid "Home folder"
@@ -3352,6 +4018,9 @@ msgid "Honduras"
 msgstr ""
 
 msgid "Hong Kong SAR"
+msgstr ""
+
+msgid "Horizontal guide"
 msgstr ""
 
 msgid "Horizontal Line"
@@ -3417,6 +4086,9 @@ msgstr "Επιλογές συλλαβισμού…"
 msgid "Hyphenation zone:"
 msgstr "Ζώνη συλλαβισμού:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Παύλες (--) ως παύλες (—)"
 
@@ -3450,6 +4122,9 @@ msgstr "Μοναδιαίοι πίνακες"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Αν…Τότε…Αλλιώς"
 
@@ -3476,6 +4151,9 @@ msgstr "Αγνόηση λέξεων με αριθμούς"
 
 msgid "Illustrations"
 msgstr "Εικονογραφήσεις"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Immersive"
@@ -3561,6 +4239,12 @@ msgstr "Ευρετήριο {n}"
 msgid "India"
 msgstr ""
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Ινδονησιακά"
 
@@ -3573,8 +4257,14 @@ msgstr "Αρχικά:"
 msgid "Ink"
 msgstr "Μελάνι"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Αναπαραγωγή μελανιού"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Μελάνι σε σχήμα"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3812,6 +4505,15 @@ msgstr "Τομή με κάτω όριο"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Τομή με όρια δείκτη-εκθέτη"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "Περιοδικό"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Στοίχιση εξίσωσης σε δική της γραμμή"
 
 msgid "Justified"
 msgstr "Πλήρης στοίχιση"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr ""
@@ -3954,6 +4665,9 @@ msgstr "Διατήρηση με το επόμενο"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Διατηρεί τις γραμματοσειρές και τη μορφοποίηση του αντιγραμμένου κειμένου."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Πύκνωση για γραμματοσειρές:"
 
@@ -3962,6 +4676,9 @@ msgstr "Συντομεύσεις πληκτρολογίου:"
 
 msgid "Keys for this command:"
 msgstr "Πλήκτρα για αυτή την εντολή:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr ""
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Μεγάλος\nτελεστής"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Μόνο η μεγαλύτερη πλευρά"
 
@@ -4021,11 +4741,17 @@ msgstr "Τελευταία τροποποίηση"
 msgid "Last Name"
 msgstr "Επώνυμο"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Τελευταία εγγραφή"
 
 msgid "Last, First; Last, First"
 msgstr "Επώνυμο, Όνομα· Επώνυμο, Όνομα"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Γραμματοσειρά λατινικού κειμένου:"
@@ -4084,6 +4810,9 @@ msgstr "Αριστερή αγκύλη εις διπλούν"
 msgid "Left indent"
 msgstr "Αριστερή εσοχή"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Αριστερό περιθώριο"
 
@@ -4117,6 +4846,9 @@ msgstr "Χαρπούνι προς αριστερά πάνω"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8,50\" × 14,00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Αρίθμηση νομικού στυλ"
 
@@ -4132,12 +4864,18 @@ msgstr "Μικρότερο από"
 msgid "Less than or equal"
 msgstr "Μικρότερο ή ίσο"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "Επιστολή"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8,50\" × 11,00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Επικεφαλίδες επιστολής"
@@ -4175,7 +4913,16 @@ msgstr "Επίπεδα:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
+msgstr ""
+
+msgid "Ligatures"
 msgstr ""
 
 msgid "Light Variations"
@@ -4274,11 +5021,23 @@ msgstr "Γραμμές και χαρακτήρες"
 msgid "Lines only"
 msgstr "Μόνο γραμμές"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Γραμμές ανά σελίδα:"
 
 msgid "Lines to drop:"
 msgstr "Γραμμές για πτώση:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Σύνδεση καταχωρήσεων με τις επικεφαλίδες τους"
@@ -4286,11 +5045,17 @@ msgstr "Σύνδεση καταχωρήσεων με τις επικεφαλίδ
 msgid "Link level to style:"
 msgstr "Σύνδεση επιπέδου με στυλ:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Σύνδεση με προηγούμενο"
 
 msgid "Link to:"
 msgstr "Σύνδεση με:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Συνδεδεμένο στυλ (παράγραφος και χαρακτήρας)"
@@ -4309,6 +5074,9 @@ msgstr "Ορισμός λίστας"
 
 msgid "List entries"
 msgstr "Καταχωρήσεις λίστας"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Παράγραφος λίστας"
@@ -4340,6 +5108,9 @@ msgstr "Φόρτωση εγκατεστημένων γραμματοσειρών
 msgid "Loaded {count} system fonts."
 msgstr "Φορτώθηκαν {count} γραμματοσειρές συστήματος."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Η πρόσβαση σε τοπικές γραμματοσειρές δεν υποστηρίζεται από το πρόγραμμα περιήγησής σας."
 
@@ -4357,6 +5128,9 @@ msgstr "Κλείδωμα αναλογίας διαστάσεων"
 
 msgid "Lock Fields"
 msgstr "Κλείδωμα πεδίων"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Λογάριθμος"
@@ -4378,6 +5152,9 @@ msgstr "Λογικό OR"
 
 msgid "Logical OR with Limits"
 msgstr "Λογικό OR με όρια"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: γιατί οι αληθινές λέξεις είναι ακόμα στο καφέ."
@@ -4421,6 +5198,9 @@ msgstr "Ορισμός του WordCraft ως προεπιλογής για έγ�
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Κάνει την κορδέλα, τα μενού και τα παράθυρα διαλόγου μεγαλύτερα ή μικρότερα. Το Αυτόματο ακολουθεί την κλιμάκωση οθόνης του συστήματός σας· 100% είναι ένα pixel οθόνης ανά σημείο. Το ζουμ εγγράφου είναι ξεχωριστό."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr ""
 
@@ -4432,6 +5212,9 @@ msgstr "Διαχείριση στυλ"
 
 msgid "Manage Styles…"
 msgstr "Διαχείριση στυλ…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Χειροκίνητος συλλαβισμός"
@@ -4481,11 +5264,17 @@ msgstr "Επισήμανση επιλεγμένου κειμένου ως:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Επισήμανση\nπαραπομπής"
 
 msgid "Mark\nEntry"
 msgstr "Επισήμανση\nκαταχώρησης"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "Πίνακες με αγκύλες"
 msgid "Matrix"
 msgstr "Πίνακας"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Παράδειγμα μεγίστου"
 
@@ -4528,6 +5326,12 @@ msgstr "Μετράται από"
 
 msgid "Measurement units:"
 msgstr "Μονάδες μέτρησης:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Συγχώνευση κελιών πριν από τη διαίρεση"
@@ -4538,8 +5342,17 @@ msgstr "Συγχώνευση μορφοποίησης"
 msgid "Merge Record #"
 msgstr "Εγγραφή # συγχώνευσης"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Μεσόσφαιρα"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr ""
@@ -4547,8 +5360,17 @@ msgstr ""
 msgid "Midline Dots"
 msgstr "Κουκκίδες μέσης γραμμής"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Μείον ίσον"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Κατοπτρικές εσοχές"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team και οι συνεισφέροντες του WordCraft."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4595,14 +5420,23 @@ msgstr "Δευ"
 msgid "Monaco"
 msgstr ""
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr ""
 
 msgid "Month"
 msgstr "Μήνας"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Περισσότερα >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Περισσότερα χρώματα…"
@@ -4643,6 +5477,9 @@ msgstr ""
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Μετακίνηση στην εξίσωση"
 
@@ -4650,6 +5487,15 @@ msgid "Move or Resize"
 msgstr "Μετακίνηση ή αλλαγή μεγέθους"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4666,6 +5512,9 @@ msgstr "Μετακίνηση μετά\nτην παραπομπή"
 
 msgid "Move Selected Ink"
 msgstr "Μετακίνηση επιλεγμένου μελανιού"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Μετακίνηση πίνακα με σύρσιμο"
@@ -4699,6 +5548,9 @@ msgstr "Λίστα πολλών επιπέδων"
 
 msgid "Multilevel List Library"
 msgstr "Βιβλιοθήκη λιστών πολλών επιπέδων"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Πολλές σελίδες"
@@ -4823,6 +5675,12 @@ msgstr "Επόμενη υποσημείωση"
 msgid "Next Record"
 msgstr "Επόμενη εγγραφή"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Επόμενη ενότητα"
 
@@ -4853,6 +5711,15 @@ msgstr "Χωρίς περίγραμμα"
 msgid "No changes (read only)"
 msgstr "Χωρίς αλλαγές (μόνο ανάγνωση)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Αυτό το αντίγραφο δεν περιλαμβάνει δεδομένα συνεισφερόντων."
 
@@ -4862,14 +5729,29 @@ msgstr "Κανένα έγγραφο δεν είναι ανοιχτό. Δημιο
 msgid "no equation at the caret"
 msgstr "καμία εξίσωση στον δρομέα"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Δεν βρέθηκαν σφάλματα: κάθε πεδίο συγχώνευσης βρίσκεται στη λίστα παραληπτών."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Χωρίς γέμισμα"
 
 msgid "No fill"
 msgstr "Χωρίς γέμισμα"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Χωρίς λάμψη"
@@ -4883,8 +5765,14 @@ msgstr "Χωρίς πλέγμα"
 msgid "No header row"
 msgstr "Χωρίς γραμμή κεφαλίδας"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Κανένα εικονίδιο δεν ταιριάζει με την αναζήτησή σας."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Κανένα στοιχείο για εμφάνιση."
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "Χωρίς αλλαγές"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Αυτό το αντίγραφο δεν περιλαμβάνει πιστώσεις μοντέλου."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr ""
@@ -4919,6 +5819,9 @@ msgstr "Χωρίς κενό παραγράφου"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Δεν βρέθηκαν εκτυπωτές. Διαμορφώστε εκτυπωτή συστήματος ή εξαγάγετε PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4930,6 +5833,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Χωρίς σκιά"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Χωρίς μαλακά άκρα"
@@ -5015,7 +5921,16 @@ msgstr "δεν γίνεται επεξεργασία εξίσωσης"
 msgid "Not equal to"
 msgstr "Δεν είναι ίσο με"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5036,17 +5951,29 @@ msgstr "Δεν έχει αποθηκευτεί ακόμη"
 msgid "Not set"
 msgstr "Μη ορισμένο"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Μη ορισμένο: οι συνήθεις θέσεις του συστήματος"
 
 msgid "Not used by any command"
 msgstr "Δεν χρησιμοποιείται από καμία εντολή"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Όχι {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Τίποτα"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Τίποτα δεν έχει συλλεχθεί ακόμη. Τα στοιχεία που αντιγράφετε ή αποκόπτετε εμφανίζονται εδώ."
@@ -5055,6 +5982,24 @@ msgid "nothing is selected"
 msgstr "δεν έχει επιλεγεί τίποτα"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Αριθμός στηλών:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "Μονές εναλλασσόμενες γραμμές"
 msgid "Odd Page"
 msgstr "Μονή σελίδα"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Γραφείο"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Παλιά πλήκτρα μενού: Alt, {keys}. Συνεχίστε να πληκτρολογείτε ή πατήστε Esc για ακύρωση."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "Ενεργό: ο δρομέας ολισθαίνει στη νέα θέ�
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Ενεργό: το WordCraft ανοίγει στο Αρχείο › Κεντρική, με κενό έγγραφο, τα πρότυπα και τα πρόσφατα έγγραφά σας. Ανενεργό: ανοίγει κενό έγγραφο."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Ένα"
@@ -5201,17 +6161,32 @@ msgstr "Μία σελίδα"
 msgid "One-sided"
 msgstr "Μονής όψης"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Να επιτρέπεται μόνο αυτού του είδους επεξεργασία:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Μπορούν να προστεθούν μόνο σχόλια, εκτός από περιοχές που έχουν επισημανθεί ως επεξεργάσιμες."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Μόνο για το επιλεγμένο κείμενο"
 
 msgid "Only form fields can be filled in."
 msgstr "Μπορούν να συμπληρωθούν μόνο πεδία φόρμας."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "μόνο στην προβολή διάρθρωσης"
@@ -5237,6 +6212,9 @@ msgstr "Μπορούν να ακολουθηθούν μόνο σύνδεσμοι
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5247,14 +6225,38 @@ msgstr "Ανοίξτε πρώτα ένα έγγραφο"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Ανοίξτε ένα αρχείο με το πρόγραμμα περιήγησης του WordCraft όταν δεν εμφανίζεται το παράθυρο διαλόγου αρχείου του συστήματος."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "Κείμενο OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Άνοιγμα παραθύρου διαλόγου εκτύπωσης…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Από εδώ και πέρα, τα αρχεία .docx, .doc, .rtf και .odt και τα πρότυπα Word ανοίγουν με το WordCraft."
@@ -5318,6 +6320,9 @@ msgstr "Άλλο:"
 
 msgid "Otherwise insert:"
 msgstr "Διαφορετικά εισάγετε:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Επίπεδο διάρθρωσης"
@@ -5430,6 +6435,9 @@ msgstr "Σελίδα στην οποία βρίσκεται απόσπασμα �
 msgid "Page Setup"
 msgstr "Διαμόρφωση σελίδας"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Τίτλος σελίδας"
 
@@ -5445,8 +6453,17 @@ msgstr "Πλάτος σελίδας"
 msgid "Page X of Y"
 msgstr "Σελίδα X από Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Σελίδα {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Περιγράμματα\nσελίδας"
@@ -5473,6 +6490,15 @@ msgid "Panama"
 msgstr ""
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5526,6 +6552,9 @@ msgstr "Παρενθέσεις"
 msgid "Parentheses with Separator"
 msgstr "Παρενθέσεις με διαχωριστικό"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Μερικό διαφορικό"
 
@@ -5562,11 +6591,17 @@ msgstr "Επικόλληση: Διατήρηση μόνο κειμένου"
 msgid "Paste: Merge Formatting"
 msgstr "Επικόλληση: Συγχώνευση μορφοποίησης"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Επικολλά την εικόνα του προχείρου."
 
 msgid "Paused"
 msgstr "Σε παύση"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Έγγραφο PDF (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "Στυλό"
 
 msgid "People"
 msgstr "Άτομα"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Περιοδικό"
@@ -5610,13 +6648,25 @@ msgstr "Πι διά 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Επιλέξτε προσαρμοσμένη ομάδα (η Νέα ομάδα δημιουργεί μία)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Επιλέξτε πεδίο από τη λίστα"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "Στοιχείο ελέγχου περιεχομένου εικόνας"
 msgid "Picture Format"
 msgstr "Μορφή εικόνας"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "Εικόνες"
 
 msgid "Pie"
 msgstr "Πίτα"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Θέση σε αυτό το έγγραφο"
@@ -5679,6 +6753,10 @@ msgstr "Συν ίσον"
 msgid "Points and above"
 msgstr "Στιγμές (points) και άνω"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Πολωνικά"
 
@@ -5694,11 +6772,29 @@ msgstr "Πορτογαλικά (Πορτογαλία)"
 msgid "Possible spelling mistake"
 msgstr "Πιθανό ορθογραφικό λάθος"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Ταχυδρομικός κώδικας"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Δυναμοσειρά του (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6810,12 @@ msgstr "Προκαθορισμένες διαβαθμίσεις"
 
 msgid "Press a key combination"
 msgstr "Πατήστε συνδυασμό πλήκτρων"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Προεπισκόπηση αποτελεσμάτων"
@@ -5732,6 +6834,12 @@ msgstr "Προηγούμενο πεδίο"
 
 msgid "Previous Record"
 msgstr "Προηγούμενη εγγραφή"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Προηγούμενη ενότητα"
@@ -5898,8 +7006,17 @@ msgstr "Ριζικό με δείκτη"
 msgid "Radicals"
 msgstr "Ριζικά"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Ανεβασμένο/κατεβασμένο"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Εκφώνηση"
@@ -5949,6 +7066,9 @@ msgstr "Διαβάζει το περιεχόμενο ιστού του προχ�
 msgid "Recent documents to show:"
 msgstr "Πρόσφατα έγγραφα για εμφάνιση:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Πρόσφατα χρησιμοποιημένες γραμματοσειρές"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "Παραλήπτες: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Επαναχρωματισμός μονόχρωμης εικόνας, όπως εικονιδίου"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Εγγραφή μακροεντολής"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr "Τύπος αναφοράς:"
 msgid "References"
 msgstr "Αναφορές"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Αντανάκλαση"
 
 msgid "Refresh printers"
 msgstr "Ανανέωση εκτυπωτών"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Περιοχή:"
@@ -6042,14 +7180,26 @@ msgstr "Απόρριψη και μετακίνηση στο επόμενο"
 msgid "Reject Change"
 msgstr "Απόρριψη αλλαγής"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Σχέση"
 
 msgid "Relative to original picture size"
 msgstr "Σε σχέση με το αρχικό μέγεθος εικόνας"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Κατάργηση προστιθέμενης γραμματοσειράς"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Κατάργηση συνθήκης"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Κατάργηση του ονόματός μου από σχόλια, αλλαγές και ιδιότητες αρχείου κατά την αποθήκευση"
 
@@ -6132,6 +7285,12 @@ msgstr "Κατάργηση του κενού πριν από τη στίξη"
 msgid "Remove Watermark"
 msgstr "Κατάργηση υδατογραφήματος"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Μετονομασία εγγράφου"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Επανάνοιγμα"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Στοιχείο ελέγχου περιεχομένου επαναλαμβανόμενης ενότητας"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Αντικατάσταση όλων"
 
@@ -6168,11 +7333,20 @@ msgstr "Αντικατάσταση κατά την πληκτρολόγηση"
 msgid "Replace Document Text"
 msgstr "Αντικατάσταση κειμένου εγγράφου"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Αντικατάσταση κειμένου κατά την πληκτρολόγηση"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Αντικατάσταση με:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Αναπαραγωγή"
@@ -6189,6 +7363,9 @@ msgstr "Ο Ερευνητής απαιτεί διαδικτυακή υπηρεσ
 msgid "Reset All…"
 msgstr "Επαναφορά όλων…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Επαναφορά μορφοποίησης χαρακτήρα"
 
@@ -6201,14 +7378,26 @@ msgstr "Επαναφορά προεπιλεγμένης μορφοποίησης
 msgid "Reset Graphic"
 msgstr "Επαναφορά γραφικού"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Επαναφορά μορφοποίησης παραγράφου"
 
 msgid "Reset Picture"
 msgstr "Επαναφορά εικόνας"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Επαναφορά συμβουλών"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Επαναφορά σε Κανονικό"
@@ -6239,6 +7428,12 @@ msgstr "Επανεκκίνηση σε κάθε ενότητα"
 
 msgid "Restart list after:"
 msgstr "Επανεκκίνηση λίστας μετά:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6282,6 +7477,9 @@ msgstr "Κορδέλα"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Κορδέλα και γραμμή γρήγορης πρόσβασης:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "Καρτέλες κορδέλας"
 
@@ -6315,6 +7513,9 @@ msgstr "Δεξιά αγκύλη εις διπλούν"
 msgid "Right indent"
 msgstr "Δεξιά εσοχή"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Δεξί περιθώριο"
 
@@ -6329,6 +7530,9 @@ msgstr "Ενότητα δεξιά προς αριστερά"
 
 msgid "Right-to-Left Table"
 msgstr "Πίνακας δεξιά προς αριστερά"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Κατεύθυνση κειμένου δεξιά προς αριστερά"
@@ -6359,6 +7563,9 @@ msgstr "Περιστροφή δεξιά 90°"
 
 msgid "Rotate with shape"
 msgstr "Περιστροφή με το σχήμα"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr ""
@@ -6396,6 +7603,15 @@ msgstr "Βιογραφικό"
 msgid "SAMPLE"
 msgstr "ΔΕΙΓΜΑ"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Σάβ:"
 
@@ -6405,11 +7621,20 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Αποθηκεύστε αντίγραφο σε άλλη μορφή. Η εκτύπωση γίνεται μέσω PDF που μπορείτε να εκτυπώσετε από οποιοδήποτε πρόγραμμα προβολής."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Αποθήκευση ως πρότυπο Word…"
 
 msgid "Save documents"
 msgstr "Αποθήκευση εγγράφων"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Αποθηκεύστε το έγγραφο για να ενεργοποιήσετε την αυτόματη αποθήκευση"
@@ -6420,6 +7645,9 @@ msgstr "Αποθηκεύστε το έγγραφο για να ενεργοπο�
 msgid "Save these pages as PDF…"
 msgstr "Αποθήκευση αυτών των σελίδων ως PDF…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "Αποθηκεύτηκε. Αποθηκεύτηκε ξανά. Ακόμη 
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Αποθηκεύει πρότυπο .dotx στον φάκελο προτύπων σας. Εμφανίζεται στο Αρχείο › Νέο στην ενότητα Προσωπικά."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Η αποθήκευση του {name} ακυρώθηκε, οπότε παραμένει ανοιχτό και δεν χάθηκε τίποτα."
@@ -6445,6 +7676,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Script"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Κύλιση κορδέλας αριστερά"
@@ -6480,11 +7723,26 @@ msgstr "Κύλιση κορδέλας δεξιά"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Αναζήτηση εντολών"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Αναζήτηση εντολών και βοήθειας"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Αναζήτηση εγγράφου"
@@ -6495,14 +7753,26 @@ msgstr "Αναζήτηση προτύπων"
 msgid "Search icons"
 msgstr "Αναζήτηση εικονιδίων"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Επιλογές αναζήτησης"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr ""
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Συνάρτηση τέμνουσας"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "Ενότητα 1.01"
@@ -6515,6 +7785,9 @@ msgstr "Αλλαγές ενότητας"
 
 msgid "Section Character"
 msgstr "Χαρακτήρας ενότητας"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Κατεύθυνση ενότητας:"
@@ -6591,6 +7864,9 @@ msgstr "επιλέξτε πρώτα πλαίσιο κειμένου"
 msgid "select a text box linked to another first"
 msgstr "επιλέξτε πρώτα πλαίσιο κειμένου συνδεδεμένο με άλλο"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "επιλέξτε πρώτα δύο ή περισσότερες εικό�
 msgid "Select Word"
 msgstr "Επιλογή λέξης"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Επιλογή\nπαραληπτών"
 
@@ -6711,6 +7990,9 @@ msgstr "Όνομα σειράς"
 msgid "Series {n}"
 msgstr "Σειρά {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Ορισμός ως προεπιλογή"
 
@@ -6753,10 +8035,16 @@ msgstr "Ορισμός μορφοποίησης παραγράφου"
 msgid "Set Proofing Language…"
 msgstr "Ορισμός γλώσσας ορθογραφικού ελέγχου…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "Πλήκτρο συντόμευσης:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Εμφάνιση οδηγών στοίχισης κατά τη μετακίνηση εικόνων και σχημάτων"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Εμφάνιση όλων των σημαδιών μορφοποίησης"
 
@@ -6828,11 +8119,26 @@ msgstr "Εμφάνιση εγγράφων με ανεστραμμένα χρώμ
 msgid "Show every bibliography field"
 msgstr "Εμφάνιση όλων των πεδίων βιβλιογραφίας"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Εμφάνιση μόνο πρώτης γραμμής"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Εμφάνιση στη συλλογή Στυλ"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Εμφάνιση του αριθμού λίστας του"
@@ -6845,6 +8151,9 @@ msgstr "Εμφάνιση του αριθμού του με όλα τα ανώτ�
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Εμφάνιση συμβουλών πλήκτρων (Alt ή F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Εμφάνιση επιπέδου"
@@ -6879,6 +8188,9 @@ msgstr "Εμφάνιση επιπέδου 9"
 msgid "Show Markup"
 msgstr "Εμφάνιση αλλαγών"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Εμφάνιση σημειώσεων"
 
@@ -6894,8 +8206,17 @@ msgstr "Εμφάνιση ή απόκρυψη στυλ"
 msgid "Show Quick Access Toolbar"
 msgstr "Εμφάνιση γραμμής γρήγορης πρόσβασης"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Εμφάνιση αλλαγών σε φυσαλίδες"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Εμφάνιση μορφοποίησης κειμένου"
@@ -6923,6 +8244,12 @@ msgstr "Εμφάνιση της κεντρικής οθόνης κατά την 
 
 msgid "Show the tips you asked not to see again."
 msgstr "Εμφάνιση των συμβουλών που ζητήσατε να μην ξαναδείτε."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr "Πλευρές ορθογωνίου τριγώνου"
 
 msgid "Signature Line"
 msgstr "Γραμμή υπογραφής"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7077,11 +8407,23 @@ msgstr "Παράλειψη εγγραφής αν"
 msgid "Skip Record If…"
 msgstr "Παράλειψη εγγραφής αν…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Κλίση προς τα κάτω"
 
 msgid "Slant Up"
 msgstr "Κλίση προς τα πάνω"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr ""
@@ -7089,11 +8431,17 @@ msgstr ""
 msgid "Slovenian"
 msgstr ""
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Μικρά κεφαλαία"
 
 msgid "Small change"
 msgstr "Μικρή αλλαγή"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Τυπογραφικά εισαγωγικά αντί για ευθέα"
@@ -7110,6 +8458,9 @@ msgstr "Στυλ SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Ομαλή κύλιση και ζουμ, και μενού και κουμπιά που εμφανίζονται με ξεθώριασμα. Ανενεργό εμφανίζει κάθε αλλαγή αμέσως."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -7118,6 +8469,12 @@ msgstr "Μαλακά άκρα"
 
 msgid "Soft Glow"
 msgstr "Απαλή λάμψη"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Συμπαγής τόνος"
@@ -7128,11 +8485,17 @@ msgstr "Συμπαγές γέμισμα"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Μερικές φορές"
 
 msgid "Sort by:"
 msgstr "Ταξινόμηση κατά:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Σειρά ταξινόμησης:"
@@ -7164,11 +8527,17 @@ msgstr "Διάστημα"
 msgid "Space after"
 msgstr "Διάστημα μετά"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Διάστημα μετά: {pt} pt"
 
 msgid "Space before"
 msgstr "Διάστημα πριν"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Διάστημα πριν/μετά:"
@@ -7176,8 +8545,20 @@ msgstr "Διάστημα πριν/μετά:"
 msgid "Space before: {pt} pt"
 msgstr "Διάστημα πριν: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Απόσταση (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr ""
@@ -7287,6 +8668,9 @@ msgstr "Εκκίνηση"
 msgid "State"
 msgstr "Πολιτεία"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "Εξώφυλλο Studio"
 msgid "Studio handbook"
 msgstr "Εγχειρίδιο Studio"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "Στυλ:"
 msgid "Subentry:"
 msgstr "Υποκαταχώρηση:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Υποβολή εργασίας εκτύπωσης"
 
 msgid "Submitting print job…"
 msgstr "Υποβολή εργασίας εκτύπωσης…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Δείκτης-εκθέτης"
@@ -7406,6 +8803,9 @@ msgstr "Διακριτική έμφαση"
 
 msgid "Subtle Reference"
 msgstr "Διακριτική αναφορά"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Προτεινόμενα"
@@ -7464,6 +8864,9 @@ msgstr ""
 msgid "Swap footnotes and endnotes"
 msgstr "Ανταλλαγή υποσημειώσεων και σημειώσεων τέλους"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Σουηδικά"
 
@@ -7480,6 +8883,9 @@ msgid "Switch\nWindows"
 msgstr ""
 
 msgid "Switzerland"
+msgstr ""
+
+msgid "Symbol font"
 msgstr ""
 
 msgid "Symbol…"
@@ -7564,6 +8970,9 @@ msgstr "Ιδιότητες πίνακα"
 msgid "Table Properties…"
 msgstr "Ιδιότητες πίνακα…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Ύψος γραμμής πίνακα"
 
@@ -7572,6 +8981,9 @@ msgstr "Μέγεθος πίνακα"
 
 msgid "Table Style Options"
 msgstr "Επιλογές στυλ πίνακα"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Στυλ πίνακα"
@@ -7624,6 +9036,9 @@ msgstr "Τεχνολογία"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "Πρότυπα και πρόσθετα"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "Τα πρότυπα που αποθηκεύετε στον φάκελο προτύπων σας εμφανίζονται εδώ."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "Πλαίσιο κειμένου"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Εφέ κειμένου"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Εφέ κειμένου και τυπογραφία"
@@ -7711,6 +9132,12 @@ msgstr ""
 msgid "Text Wrapping"
 msgstr "Αναδίπλωση κειμένου"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Πλαίσιο\nκειμένου"
 
@@ -7723,10 +9150,22 @@ msgstr ""
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Αυτή η μορφή δεν διατηρεί τα πάντα, οπότε το έγγραφο παραμένει ανοιχτό. Αποθηκεύστε το ως έγγραφο Word (.docx) για να συνεχίσετε."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Ο κωδικός πρόσβασης δεν είναι σωστός. Ελέγξτε τον (οι κωδικοί διάκριση πεζών/κεφαλαίων) και δοκιμάστε ξανά."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "ο δρομέας δεν βρίσκεται σε πίνακα"
 
 msgid "The date it is today"
 msgstr "Η σημερινή ημερομηνία"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Το έγγραφο δεν έχει ακόμη σελιδοδείκτες."
@@ -7762,6 +9204,21 @@ msgstr "Το έγγραφο θα αποθηκευτεί με κωδικό πρό
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Το έγγραφο που επεξεργάζεστε διατηρεί τα ονόματα και τις ημερομηνίες· μόνο το αποθηκευμένο αρχείο τα παραλείπει."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Τα περιθώρια δεν χωρούν σε σελίδα αυτού του μεγέθους· μειώστε πρώτα τα περιθώρια."
 
@@ -7770,6 +9227,9 @@ msgstr "Η μέτρηση πρέπει να είναι μεταξύ {min} και
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Το νέο στυλ λαμβάνει τη μορφοποίηση της τρέχουσας παραγράφου."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr ""
@@ -7792,7 +9252,19 @@ msgstr "Ο κωδικός πρόσβασης είναι προαιρετικός
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Ο κωδικός πρόσβασης αφαιρέθηκε. Αποθηκεύστε το έγγραφο για να διατηρήσετε την αλλαγή."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "Ο εκτυπωτής, η αμφίπλευρη εκτύπωση και �
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Το πεδίο λίστας παραληπτών που συμπληρώνει κάθε μέρος ενός μπλοκ διευθύνσεων και γραμμής χαιρετισμού."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Ο ορθογραφικός και γραμματικός έλεγχος ολοκληρώθηκε."
@@ -7822,8 +9297,20 @@ msgstr "Το παράθυρο διαλόγου αρχείου του συστή�
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Το κείμενο στο σημείο εισαγωγής είναι επισημασμένο ως Να μην γίνεται ορθογραφικός ή γραμματικός έλεγχος."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Η τρέχουσα ώρα"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "Αυτά τα σημάδια εμφανίζονται ακόμη και 
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Αυτά τα πεδία συγχώνευσης δεν βρίσκονται στη λίστα παραληπτών:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Αυτές οι ρυθμίσεις θα χρησιμοποιηθούν για νέα έγγραφα."
 
@@ -7915,14 +9408,29 @@ msgstr ""
 msgid "This field has no options."
 msgstr "Αυτό το πεδίο δεν έχει επιλογές."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Δεν είναι δυνατή η ανάγνωση αυτού του φακέλου: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Αυτή η γραμματοσειρά δεν έχει χαρακτήρες για εμφάνιση."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "αυτό το στοιχείο βρίσκεται ήδη στο ανώτατο επίπεδο"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Αυτή η σελίδα"
@@ -7948,6 +9456,9 @@ msgstr "αυτό το SmartArt δημιουργήθηκε σε άλλο πρόγ
 msgid "this text box is already linked: break the link first"
 msgstr "αυτό το πλαίσιο κειμένου είναι ήδη συνδεδεμένο: σπάστε πρώτα τη σύνδεση"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Τρία"
 
@@ -7959,6 +9470,9 @@ msgstr "Στενό"
 
 msgid "Tilde"
 msgstr "Tilde"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Συμβουλή"
@@ -8015,6 +9529,9 @@ msgstr "Πάνω και κάτω"
 msgid "Top Border"
 msgstr "Πάνω περίγραμμα"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Πάνω αριστερό κελί"
 
@@ -8027,6 +9544,9 @@ msgstr "Αρχή σελίδας"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Πάνω δεξί κελί"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "Γραμμή συνόλου"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr ""
 msgid "Ukrainian"
 msgstr "Ουκρανικά"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Μη επιλεγμένο σύμβολο"
 
@@ -8243,15 +9769,27 @@ msgstr "Ένωση με όρια δείκτη-εκθέτη"
 msgid "Unions and Intersections"
 msgstr "Ενώσεις και τομές"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr ""
 
 msgid "United States"
 msgstr ""
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Citations"
 msgstr ""
 
 msgid "Unlink Fields"
@@ -8263,13 +9801,34 @@ msgstr "Αποσύνδεση\nπαραπομπών"
 msgid "Unlock Fields"
 msgstr "Ξεκλείδωμα πεδίων"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Ανοδικές διαγώνιες κουκκίδες"
 
 msgid "Up one level"
 msgstr "Ένα επίπεδο πάνω"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9837,14 @@ msgstr "Ενημέρωση πεδίου"
 msgid "Update fields before printing"
 msgstr "Ενημέρωση πεδίων πριν από την εκτύπωση"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Ενημέρωση ευρετηρίου"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Ενημέρωση στυλ για αντιστοίχιση με την επιλογή"
@@ -8302,6 +9867,9 @@ msgstr "Ενημέρωση για αντιστοίχιση με την επιλ�
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "ΕΠΕΙΓΟΝ"
 
@@ -8309,6 +9877,9 @@ msgid "URL"
 msgstr "URL"
 
 msgid "Uruguay"
+msgstr ""
+
+msgid "US Business Card"
 msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
@@ -8350,6 +9921,12 @@ msgstr "Όνομα χρήστη:"
 msgid "User templates:"
 msgstr "Πρότυπα χρήστη:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Διάνυσμα A"
 
@@ -8376,6 +9953,9 @@ msgstr "Κάθετες μπάρες"
 
 msgid "Vertical Dots"
 msgstr "Κατακόρυφες κουκκίδες"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr ""
@@ -8407,6 +9987,9 @@ msgstr ""
 msgid "Views"
 msgstr "Προβολές"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Οπτικά εφέ"
 
@@ -8425,6 +10008,9 @@ msgstr "Ολοκλήρωμα όγκου με όρια"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Ολοκλήρωμα όγκου με στοιβαγμένα όρια"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "Περιμένετε να ολοκληρωθεί η υποβολή της εργασίας εκτύπωσης πριν κλείσετε."
 
@@ -8433,6 +10019,9 @@ msgstr "Αναμονή ολοκλήρωσης αποθήκευσης…"
 
 msgid "Waiting for Zotero…"
 msgstr "Αναμονή για Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Ζεστή διαβάθμιση με περίγραμμα"
@@ -8464,6 +10053,9 @@ msgstr ""
 msgid "West"
 msgstr "Δύση"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Όταν δημιουργήθηκε για πρώτη φορά αυτό το έγγραφο"
 
@@ -8472,6 +10064,9 @@ msgstr "Όταν εκτυπώθηκε τελευταία φορά αυτό το 
 
 msgid "When this document was most recently saved"
 msgstr "Όταν αποθηκεύτηκε τελευταία φορά αυτό το έγγραφο"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Κενός χώρος"
@@ -8493,6 +10088,9 @@ msgstr "Ολόκληρος πίνακας"
 
 msgid "Whole words"
 msgstr "Ολόκληρες λέξεις"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Πλατύ"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Μόνο λέξεις"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Αναδίπλωση κειμένου"
 
@@ -8580,6 +10181,9 @@ msgstr "Μπλοκάρισμα συγγραφέα; Εγώ βρίσκω ότι β
 
 msgid "x bar"
 msgstr "x με μπάρα"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Έτος"
@@ -8617,6 +10221,9 @@ msgstr "Το σύστημά σας έχει ενεργοποιημένα τα ε
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; {count} δεν ήταν δυνατή η ανάγνωση: {name
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} παραλείφθηκαν (όριο {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Πίνακας {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "Συνεισφέροντες: {contributors} · commits: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} στοιχεία επισημάνθηκαν"
@@ -8652,6 +10283,30 @@ msgstr "{count} από {total} σελίδες θα εκτυπωθούν"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} από {total} παραλήπτες θα συγχωνευτούν."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10343,12 @@ msgstr "{key}+κλικ για να ακολουθήσετε τον σύνδεσ�
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr ""
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} ίντσες"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "Το {name} υπάρχει ήδη. Επιλέξτε ξανά Αποθήκευση για αντικατάσταση."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "Το {name} είναι προστατευμένο με κωδικό πρόσβασης."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Επιλογές {name}"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "Το {name} δεν βρέθηκε."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8748,6 +10439,15 @@ msgstr[1] ""
 
 msgid "{n} entries marked."
 msgstr "{n} καταχωρήσεις επισημάνθηκαν."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8762,13 +10462,31 @@ msgid_plural "{n} hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} γραμμές"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8784,14 +10502,29 @@ msgid_plural "{n} minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8799,11 +10532,17 @@ msgid_plural "{n} replies"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8817,10 +10556,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} από {words} λέξεις"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8841,8 +10598,23 @@ msgstr "{words} λέξεις! Θα πετούσα κομφετί, αλλά θα 
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words} λέξεις. Αυτές είναι {words} περισσότερες από όσες έγραψα εγώ σήμερα."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "Το «{text}» ({row}, {series}) δεν είναι αριθμός."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Κανένα"

@@ -37,6 +37,30 @@ msgstr "32 位/像素"
 msgid "8 bit"
 msgstr "8 位"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "正在移除来自 {installed} 的字体。请在移除完成后重试。"
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "在字体存储区之外安装的一个字体已使用 {family} 或其某个样式的名称，字体存储区无法替换它。要安装 {source} 的版本，请先使用系统的字体工具移除那个字体。"
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "在字体存储区之外安装的一个字体已使用此名称。要安装此字体，请先使用系统的字体工具移除那个字体。"
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "较新的字体列表无法完整使用，因此继续使用当前列表。"
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "较新的字体列表未通过检查，因此未使用。"
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "需要更新应用才能使用较新的字体列表。"
+
 msgid "About"
 msgstr "关于"
 
@@ -148,6 +172,14 @@ msgstr "所有页面"
 msgid "All Slices"
 msgstr "所有切片"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "允许下载"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "允许下载字体吗？"
+
 msgid "Alpha"
 msgstr "Alpha"
 
@@ -177,6 +209,10 @@ msgstr "动画"
 
 msgid "Animation effects"
 msgstr "动画效果"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "请先回答有关下载的问题。"
 
 msgid "Anti-Alias"
 msgstr "消除锯齿"
@@ -211,6 +247,14 @@ msgstr "应用数据集"
 
 msgid "Apply to:"
 msgstr "应用于："
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "应用 {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "应用 {style}"
 
 msgid "Arc"
 msgstr "弧形"
@@ -455,8 +499,24 @@ msgstr "粗麻布"
 msgid "Calculate"
 msgstr "计算"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "无法打开字体列表"
+
 msgid "Cancel"
 msgstr "取消"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "取消下载"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "取消下载 {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "取消下载 {style}"
 
 msgid "Canvas"
 msgstr "画布"
@@ -758,6 +818,14 @@ msgstr "转角"
 msgid "Correction"
 msgstr "校正"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "无法检查是否有较新的字体列表。当前显示内置列表。"
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "无法检查是否有较新的字体列表。当前显示 {date} 的列表。"
+
 msgid "Couldn't open {name}: {e}"
 msgstr "无法打开{name}：{e}"
 
@@ -765,6 +833,14 @@ msgstr "无法打开{name}：{e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "无法打开 {name}：{e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "无法从系统的字体文件夹中移除副本：{error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "无法保存此字体系列的可用范围：{error}"
 
 msgid "Country"
 msgstr "国家/地区"
@@ -777,6 +853,10 @@ msgstr "裂缝深度"
 
 msgid "Crack Spacing"
 msgstr "裂缝间距"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft 应用将不再使用此字体。使用此字体的文档会改用其他字体显示。"
 
 msgid "Create"
 msgstr "创建"
@@ -1054,6 +1134,10 @@ msgstr "向下"
 msgid "Download"
 msgstr "下载"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "已取消下载。"
+
 msgid "Draft"
 msgstr "草稿"
 
@@ -1315,6 +1399,16 @@ msgstr "填色："
 msgid "Filter"
 msgstr "滤镜"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "筛选条件缩小了列表范围。清除筛选条件即可搜索所有字体。"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "筛选条件：已启用 {n} 个"
+
 msgid "Find"
 msgstr "查找"
 
@@ -1374,6 +1468,10 @@ msgstr "文件夹"
 
 msgid "Font"
 msgstr "字体"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "{date} 的字体列表"
 
 msgid "Font Size"
 msgstr "字号"
@@ -1603,6 +1701,10 @@ msgstr "隐藏全部"
 msgid "Hide Grid"
 msgstr "隐藏网格"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "隐藏已安装的字体"
+
 msgid "Hide Others"
 msgstr "隐藏其他"
 
@@ -1713,6 +1815,10 @@ msgstr "内部"
 
 msgid "Inspect Document"
 msgstr "检查文档"
+
+#, fuzzy
+msgid "Install All"
+msgstr "全部安装"
 
 msgid "Install Plug-in"
 msgstr "安装插件"
@@ -1870,6 +1976,10 @@ msgstr "左"
 msgid "Left Diagonal"
 msgstr "左对角线"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "副本已被更改，因此保留在系统的字体文件夹中：{files}"
+
 msgid "Left to Right"
 msgstr "从左到右"
 
@@ -1920,6 +2030,10 @@ msgstr "库"
 
 msgid "Library"
 msgstr "库"
+
+#, fuzzy
+msgid "License text"
+msgstr "许可证全文"
 
 msgid "Light"
 msgstr "浅色"
@@ -2182,6 +2296,14 @@ msgstr "单色"
 msgid "More"
 msgstr "较多"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "“全部安装”的更多选项"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "{family} 的更多选项"
+
 msgid "Mosaic"
 msgstr "马赛克"
 
@@ -2302,6 +2424,10 @@ msgstr "未打开文档"
 msgid "No document open"
 msgstr "未打开文档"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "没有与“{text}”匹配的字体"
+
 msgid "No limit"
 msgstr "无限制"
 
@@ -2379,6 +2505,10 @@ msgstr "开"
 
 msgid "Only Web Colors"
 msgstr "仅 Web 颜色"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "只有你本人通过点击或按键才能进行此更改，自动化客户端无法执行。"
 
 msgid "Opacity"
 msgstr "不透明度"
@@ -2665,6 +2795,10 @@ msgstr "压力"
 msgid "Preview"
 msgstr "预览"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "{family} 的预览不可用"
+
 msgid "Previous"
 msgstr "上一个"
 
@@ -2836,6 +2970,10 @@ msgstr "移除背景"
 msgid "Remove from favorites"
 msgstr "从收藏中移除"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "要移除 {family} 吗？"
+
 msgid "Rename"
 msgstr "重命名"
 
@@ -2853,6 +2991,10 @@ msgstr "重复"
 
 msgid "Replace"
 msgstr "替换"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "要替换 {family} 吗？"
 
 msgid "Replace:"
 msgstr "替换："
@@ -2968,8 +3110,16 @@ msgstr "标尺和网格"
 msgid "Russian"
 msgstr "俄语"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "已安装同名字体"
+
 msgid "Sample Size"
 msgstr "采样大小"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "重新连接网络后将加载示例。"
 
 msgid "Sandstone"
 msgstr "砂岩"
@@ -3051,6 +3201,10 @@ msgstr "分段数"
 
 msgid "Select"
 msgstr "选择"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "选择一种字体以查看其样式。"
 
 msgid "Select All"
 msgstr "全选"
@@ -3163,11 +3317,23 @@ msgstr "显示参考线"
 msgid "Show in Folder"
 msgstr "在文件夹中显示"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "显示已安装的字体"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "显示许可证全文"
+
 msgid "Show Mask"
 msgstr "显示蒙版"
 
 msgid "Show Mesh"
 msgstr "显示网格"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "显示声明"
 
 msgid "Show Rulers"
 msgstr "显示标尺"
@@ -3252,6 +3418,10 @@ msgstr "柔和度"
 
 msgid "Solarize"
 msgstr "日晒"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "部分样式尚未复制到系统的字体文件夹"
 
 msgid "Sort"
 msgstr "排序"
@@ -3475,17 +3645,41 @@ msgstr "文本："
 msgid "Texture"
 msgstr "纹理"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "所提供的字体列表比当前使用的列表更旧，因此未使用。"
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "无法在系统的字体文件夹中更新以下字体系列：{families}。打开相应的字体系列可查看原因。"
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "此计算机上的列表已损坏。已安装的字体仍可使用。"
+
 msgid "The passwords don't match."
 msgstr "两次输入的密码不一致。"
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "已安装来自 {source} 的同名字体系列。点击“安装”时会询问是否替换。"
+
 msgid "Theme"
 msgstr "主题"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "没有可移除的字体文件。"
 
 msgid "Thickness"
 msgstr "粗细"
 
 msgid "This document has no bookmarks."
 msgstr "本文档没有书签。"
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "此字体系列来自你添加的来源（{url}）。Craft 不会审核其中的字体或许可证。"
 
 msgid "Threshold"
 msgstr "阈值"
@@ -3576,6 +3770,10 @@ msgstr "陷印…"
 
 msgid "Triangle"
 msgstr "三角形"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "重试 {family}"
 
 msgid "Turbulent"
 msgstr "湍流"
@@ -3799,6 +3997,10 @@ msgstr "是"
 msgid "yesterday"
 msgstr "昨天"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "你处于脱机状态"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "如果不存储，你的更改将会丢失。"
 
@@ -3819,6 +4021,34 @@ msgstr "缩小"
 
 msgid "Zoom Tool"
 msgstr "缩放工具"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "无法安装 {family}"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "无法移除 {family}：{error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "正在安装来自 {installed} 的 {family}。安装完成后，你可以将其替换为 {source} 的版本。"
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "已从 {installed} 安装 {family}。要替换为 {source} 的版本吗？"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "已安装 {family}。"
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "将从 {host}（你添加的来源 {source} 的服务器）下载 {family}（{size}）。你的选择适用于所有 ArtCraft 应用。"
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "将从 {source} 下载 {family}（{size}）。你的选择适用于所有 ArtCraft 应用。"
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3889,6 +4119,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "显示 {shown} 个字体系列，共 {total} 个"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}，{size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}，已完成 {percent}%（共 {size}）"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}：{error}"
 
 msgid "−Bin"
 msgstr "删除资源"

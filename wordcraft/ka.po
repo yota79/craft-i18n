@@ -28,8 +28,17 @@ msgstr "(სურათი ან ობიექტი)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr "*მუქი* და _დახრილი_ ნამდვილი ფორმატირებით"
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 ან მეტი სიმბოლო"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. ფორმატირების შეზღუდვები"
@@ -37,10 +46,16 @@ msgstr "1. ფორმატირების შეზღუდვები"
 msgid "1.5 Line Spacing"
 msgstr "სტრიქონთა დაშორება 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "მეოთხედი შორისი"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. დაცვის ჩართვა"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "ცარიელი მატრიცა 3×1"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< წაშლა"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "უფასო, ღია კოდის ტექსტური რ�
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "Word-ის მელნის შემცველი ჯგუფის დაჯგუფების მოხსნა ჯერჯერობით შეუძლებელია"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "წერილების შერწყმის ველი"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "დანომრილი თანმიმდევრობა (ილუსტრაციები, ცხრილები…)"
@@ -141,11 +186,20 @@ msgstr "დანომრილი თანმიმდევრობა (ი
 msgid "A password is required to open this document."
 msgstr "ამ დოკუმენტის გასახსნელად საჭიროა პაროლი."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "სარჩევი"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz აბგდ"
 
 msgid "About WordCraft"
 msgstr "WordCraft-ის შესახებ"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "დიაგრამის ზემოთ"
@@ -210,6 +267,9 @@ msgstr "მიღება და შემდეგზე გადასვლ
 msgid "Accept This Change"
 msgstr "ამ ცვლილების მიღება"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "ნანახია"
 
@@ -236,6 +296,9 @@ msgstr "ენის დამატება…"
 
 msgid "Add a period with double-space"
 msgstr "წერტილის დასმა ორმაგი შორისით"
+
+msgid "Add a reply"
+msgstr ""
 
 msgid "Add a Table"
 msgstr "ცხრილის დამატება"
@@ -266,6 +329,9 @@ msgstr "სტრიქონების დანომვრის დამ�
 
 msgid "Add New Source…"
 msgstr "ახალი წყაროს დამატება…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "ობიექტის დამატება მონიშნულში"
@@ -315,6 +381,12 @@ msgstr "სტილების გალერეაში დამატე�
 msgid "Add whether it is above or below"
 msgstr "ზემოთ თუ ქვემოთ მდებარეობის დამატება"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "ბიბლიოგრაფიის\nდამატება/რედაქტირება"
 
@@ -360,6 +432,12 @@ msgstr "მისამართი:"
 msgid "Address\nBlock"
 msgstr "მისამართის\nბლოკი"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "გაფართოებული ძებნა"
 
@@ -375,11 +453,29 @@ msgstr "აფრიკაანსი"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "შემდეგ:"
 
 msgid "Agents"
 msgstr "აგენტები"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "აჰ, ლათინური. მკვდარი ენა — �
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "აჰ, რედაქტირების ეტაპი. ჩემი საყვარელი. ძალიან გადამწყვეტი."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "ალბანური"
@@ -441,11 +543,17 @@ msgstr "ყველა ჩარჩო"
 msgid "All caps"
 msgstr "მთავრული"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "ყველა ბრძანება"
 
 msgid "All documents based on the Normal template?"
 msgstr "ყველა დოკუმენტი, რომელიც „ძირითადი“ შაბლონს ეფუძნება?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "ყველა შრიფტი"
@@ -459,11 +567,20 @@ msgstr "ყველა მარკირება"
 msgid "All pages in the range"
 msgstr "დიაპაზონის ყველა გვერდი"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "სიმბოლოების ყველა ნაკრები"
 
 msgid "All system fonts are already available."
 msgstr "სისტემის ყველა შრიფტი უკვე ხელმისაწვდომია."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "გამოწეული პუნქტუაციის დაშვება"
@@ -500,6 +617,15 @@ msgstr "აგენტი"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "დაინსტალირებული ენის პაკეტი გამოიყენება ამ საქაღალდის შემდეგ."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "და"
@@ -549,8 +675,17 @@ msgstr "ნებისმიერი ციფრი"
 msgid "Any field"
 msgstr "ნებისმიერი ველი"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "ნებისმიერი ასო"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "ამ დოკუმენტის გახსნა ნებისმიერს შეუძლია. დაშიფრეთ პაროლით, რომ დაიცვათ."
@@ -601,11 +736,17 @@ msgstr "არგენტინა"
 msgid "Armenian"
 msgstr "სომხური"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr ""
 
 msgid "Arrange\nAll"
 msgstr "ყველას\nდალაგება"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "მუხლი I."
@@ -628,11 +769,17 @@ msgstr "აზიური ტექსტის შრიფტი:"
 msgid "Asian Typography"
 msgstr "აზიური ტიპოგრაფია"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "ასისტენტი"
 
 msgid "Assistant Suggestions"
 msgstr "ასისტენტის შეთავაზებები"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "მინიმუმ"
@@ -660,6 +807,9 @@ msgstr "ავსტრია"
 
 msgid "Auto orientation"
 msgstr "ავტომატური ორიენტაცია"
+
+msgid "Auto-Collapse Iconic Panels"
+msgstr ""
 
 msgid "AutoCorrect"
 msgstr "ავტოშესწორება"
@@ -708,6 +858,12 @@ msgstr "ავტომატური რეჟიმი მიჰყვებ�
 
 msgid "Automatic numbered lists"
 msgstr "ავტომატური დანომრილი სიები"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "ავტომატური სარჩევი 1 (3 დონე)"
@@ -760,6 +916,18 @@ msgstr "B4 (JIS)   10,12\" × 14,33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7,17\" × 10,12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "ბუშტები"
 
@@ -808,6 +976,9 @@ msgstr "ბაიესის წესი"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "წინ:"
 
@@ -832,6 +1003,9 @@ msgstr "ტექსტის ქვემოთ"
 msgid "Below the item"
 msgstr "ელემენტის ქვემოთ"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "შორის"
 
@@ -850,6 +1024,9 @@ msgstr "ბინომური კოეფიციენტი კუთხ�
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "(x+a)ⁿ-ის ბინომური გაშლა"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "ცარიელი"
 
@@ -861,6 +1038,9 @@ msgstr "ცარიელი დოკუმენტი"
 
 msgid "Blank Page"
 msgstr "ცარიელი გვერდი"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "ავტორების\nდაბლოკვა"
@@ -922,6 +1102,9 @@ msgstr "ჩარჩოები და ფონი"
 msgid "Borders and Shading…"
 msgstr "ჩარჩოები და ფონი…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "ბოსნია და ჰერცეგოვინა"
 
@@ -934,6 +1117,9 @@ msgstr "ორივე მხარე"
 msgid "Bottom Border"
 msgstr "ქვედა ჩარჩო"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "ქვედა მარცხენა უჯრა"
 
@@ -942,6 +1128,9 @@ msgstr "ქვედა ველი"
 
 msgid "Bottom of Page"
 msgstr "გვერდის ბოლოში"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "ქვედა მარჯვენა უჯრა"
@@ -975,6 +1164,9 @@ msgstr "კვადრატული ფრჩხილები გამყ�
 
 msgid "Brazil"
 msgstr "ბრაზილია"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "გამყოფები"
@@ -1024,8 +1216,14 @@ msgstr "ბურთულების ნაკრები"
 msgid "Bullets"
 msgstr "ბურთულები"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "ავტორის მიხედვით"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "კაბო-ვერდე"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "ტილოს ელემენტი"
 
@@ -1075,6 +1279,9 @@ msgstr "კვირის დღეების დიდი ასოთი �
 msgid "Capitalize the first word of a sentence"
 msgstr "წინადადების პირველი სიტყვა დაიწყეთ დიდი ასოთი"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "წარწერის დანომვრა"
 
@@ -1093,8 +1300,14 @@ msgstr "ფრთხილად: კიდევ ცოტა უკან დ�
 msgid "Caret Character"
 msgstr "„^“ სიმბოლო"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "რეგისტრის ცვლილებები"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "შემთხვევები (სამი პირობა)"
@@ -1135,8 +1348,20 @@ msgstr "უჯრის\nველები"
 msgid "Center Glow"
 msgstr "ცენტრალური ნათება"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "ცენტრში ჯგუფურად"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "დიაგრამის ტიპის შეცვლა"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr "ჩანაცვლება:"
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "დიაგრამის ტიპის\nშეცვლა"
 
@@ -1233,6 +1461,9 @@ msgstr "თავები იწყება:"
 
 msgid "Character Border"
 msgstr "სიმბოლოს ჩარჩო"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "სიმბოლოს კოდი:"
@@ -1266,6 +1497,9 @@ msgstr "სიმბოლოები (სივრცის გარეშე
 
 msgid "Characters (with spaces)"
 msgstr "სიმბოლოები (სივრცით)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "სიმბოლო სტრიქონში:"
@@ -1315,14 +1549,23 @@ msgstr "შეცდომების შემოწმება"
 msgid "Check for\nUpdates…"
 msgstr "განახლებების\nშემოწმება…"
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "მართლწერის შემოწმება აკრეფისას"
 
 msgid "Check spelling as you type"
 msgstr "მართლწერის შემოწმება აკრეფისას"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "ხელმისაწვდომობის\nშემოწმება"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "დაშვებულია მონიშნული სტილები:"
@@ -1332,6 +1575,9 @@ msgstr "მონიშნულის სიმბოლო"
 
 msgid "Checking for updates…"
 msgstr "განახლებების შემოწმება…"
+
+msgid "Checkmark"
+msgstr ""
 
 msgid "Chevron Down"
 msgstr "შევრონი ქვემოთ"
@@ -1360,6 +1606,12 @@ msgstr "აირჩიეთ ბრძანება"
 msgid "Choose a shortcut"
 msgstr "აირჩიეთ კლავიშების კომბინაცია"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "სიის ელემენტის არჩევა"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "აირჩიეთ ფურცელი, რომელშიც მიმღებები არიან."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "წრის ფართობი რადიუსით"
@@ -1408,8 +1663,17 @@ msgstr "სიმბოლოს სტილის გასუფთავე�
 msgid "Clear Formatting Level"
 msgstr "ფორმატირების დონის გასუფთავება"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "აბზაცის ფორმატირების გასუფთავება"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "ორი უჯრის შესაერთებლად დაწკაპეთ მათ შორის საზღვარზე. Esc — შეწყვეტა."
@@ -1423,6 +1687,9 @@ msgstr "აირჩიეთ შესაცვლელი დონე:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "დაწკაპეთ ცარიელ ტექსტურ ბლოკზე, სადაც ტექსტი უნდა გაგრძელდეს (Esc — გაუქმება)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "დაწკაპეთ ჩასმის რეჟიმზე დასაბრუნებლად"
 
@@ -1434,6 +1701,9 @@ msgstr "გაცვლის ბუფერის ელემენტებ�
 
 msgid "Clipboard Pane"
 msgstr "გაცვლის ბუფერის პანელი"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr "დოკუმენტის დახურვა"
@@ -1450,6 +1720,18 @@ msgstr "სტრუქტურის ხედის დახურვა"
 msgid "Close Outline\nView"
 msgstr "სტრუქტურის\nხედის დახურვა"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "სმ"
 msgid "Col #:"
 msgstr "სვეტი №:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "მონიშვნის მოხსნა"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "ასლების დაკომპლექტება"
@@ -1486,6 +1789,9 @@ msgstr "ფერის მოდელი:"
 msgid "Color only"
 msgstr "მხოლოდ ფერი"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "ფერი: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "სვეტი"
 
 msgid "Column Break"
 msgstr "სვეტის გამყოფი"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "სვეტის მონიშვნა"
@@ -1513,6 +1822,9 @@ msgstr "დოკუმენტების გაერთიანება"
 msgid "Combo Box Content Control"
 msgstr "კომბინირებული ველის შიგთავსის მართვის ელემენტი"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "ბრძანებები"
 
@@ -1527,6 +1839,9 @@ msgstr "კომენტარები ყოველი გვერდი�
 
 msgid "Comments Pane"
 msgstr "კომენტარების პანელი"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "ხშირი დიაკრიტიკული ობიექტები"
@@ -1579,8 +1894,20 @@ msgstr "სხვა ფაილთან შედარებისთვი�
 msgid "Comparison settings"
 msgstr "შედარების პარამეტრები"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "სურათების შეკუმშვა"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "სტრიქონის დასაწყისში პუნქტუაციის შეკუმშვა"
@@ -1628,6 +1955,9 @@ msgstr "კონტექსტური"
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "კონტურული ინტეგრალი დაწყო�
 
 msgid "Contour Integrals"
 msgstr "კონტურული ინტეგრალები"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "მართვის ელემენტები"
@@ -1709,6 +2042,9 @@ msgstr "სანიშნით აღნიშნული ტექსტი�
 msgid "Copy Styles"
 msgstr "სტილების კოპირება"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "კოპირება სხვა ადგილას"
 
@@ -1757,17 +2093,32 @@ msgstr "ენების სიის მიღება ვერ მოხ�
 msgid "Couldn't install: {error}"
 msgstr "დაინსტალირება ვერ მოხერხდა: {error}"
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft ნაგულისხმევ პროგრამად ვერ დაყენდა: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "{path} ვერ გაიხსნა: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr "წაშლა ვერ მოხერხდა: {error}"
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "{name} ვერ შეინახა, ამიტომ ის ისევ ღიაა და არაფერი დაკარგულა: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr "ჩამოტვირთვის ჩართვა ვერ მოხერხდა: {error}"
@@ -1777,6 +2128,9 @@ msgstr "დანომვრის ბიჯი:"
 
 msgid "Count words in text boxes and notes"
 msgstr "სიტყვების დათვლა ტექსტურ ბლოკებსა და სქოლიოებში"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "მიმართვა"
@@ -1799,11 +2153,20 @@ msgstr "გრაფიკის შექმნა"
 msgid "Create Link"
 msgstr "ბმულის შექმნა"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "ახალი სტილის შექმნა"
 
 msgid "Create Source"
 msgstr "წყაროს შექმნა"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "ხორვატული"
@@ -1967,8 +2330,14 @@ msgstr "თარიღის ამრჩევის შიგთავსი�
 msgid "Day"
 msgstr "დღე"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "ათწილადის მძიმეზე"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "დეკორატიული ობიექტები მხოლოდ ვიზუალურ ინტერესს მატებს: ეკრანის წამკითხველები მათ გამოტოვებს."
@@ -1988,11 +2357,17 @@ msgstr "ღრმა"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "ნაგულისხმევი ფორმატირება"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "აბზაცის ნაგულისხმევი შრიფტი"
@@ -2017,6 +2392,9 @@ msgstr "ახალი ნუმერაციის ფორმატის 
 
 msgid "Deflate"
 msgstr "შეკუმშვა"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "სვეტების წაშლა"
 
 msgid "Delete Comment"
 msgstr "კომენტარის წაშლა"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "წაშლა განტოლებაში"
@@ -2096,6 +2477,9 @@ msgstr "დონით დაწევა"
 msgid "Demote to Body Text"
 msgstr "ძირითად ტექსტად დაქვეითება"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "წარმოებული, როგორც ზღვარი"
 
@@ -2116,6 +2500,9 @@ msgstr "შაბლონის მოხსნა"
 
 msgid "Detect language automatically"
 msgstr "ენის ავტომატური ამოცნობა"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "დეველოპერი"
@@ -2189,6 +2576,9 @@ msgstr "უგულებელყოფა…"
 msgid "Discord community"
 msgstr "Discord საზოგადოება"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "ჩვენება განხილვისთვის"
 
@@ -2240,8 +2630,17 @@ msgstr "მარცხნივ მიმაგრება"
 msgid "Dock Right"
 msgstr "მარჯვნივ მიმაგრება"
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "დოკუმენტის ბოლო"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "დოკუმენტის ფორმატირება"
@@ -2255,11 +2654,20 @@ msgstr "დოკუმენტის ინფორმაცია"
 msgid "Document name"
 msgstr "დოკუმენტის სახელი"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "დოკუმენტის თვისება"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "დოკუმენტის დასაწყისი"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "დოკუმენტის შაბლონი:"
@@ -2291,16 +2699,31 @@ msgstr "ერთი სტილის აბზაცებს შორის
 msgid "Don't capitalize after:"
 msgstr "დიდი ასო არ დაიწეროს შემდეგის შემდეგ:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "სიტყვების გადატანის გარეშე"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Zotero-ს, Mendeley-ს ან EndNote-ის ციტატებისა და ბიბლიოგრაფიის არ წაკითხვა"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "ეს რჩევა აღარ მაჩვენო"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "ჩამოტვირთვა გამორთულია. „ე
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "მონახაზი"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "ცხრილის დასახატად გაავლეთ მართკუთხედი, უჯრების დასაყოფად კი — ხაზი მათზე. Esc — შეწყვეტა."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "მელნით ხატვა"
@@ -2438,14 +2870,35 @@ msgstr "ტექსტში"
 msgid "Drops all formatting and pastes plain text."
 msgstr "აშორებს მთელ ფორმატირებას და სვამს უბრალო ტექსტს."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "ნიდერლანდური, Nederlands ან nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "ელფოსტის შეტყობინებები"
 
 msgid "East"
 msgstr "აღმოსავლეთი"
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
+msgstr ""
 
 msgid "Ecuador"
 msgstr "ეკვადორი"
@@ -2473,6 +2926,9 @@ msgstr "ქვედა კოლონტიტულის რედაქტ�
 
 msgid "Edit Header"
 msgstr "ზედა კოლონტიტულის რედაქტირება"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "ცალკეული დოკუმენტების რედაქტირება…"
@@ -2531,10 +2987,16 @@ msgstr "მუხლისებრი ისრიანი შემაერ�
 msgid "Elbow Connector"
 msgstr "მუხლისებრი შემაერთებელი"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "აქცენტირება"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "პაროლით დაშიფვრა"
 msgid "Encrypt with Password…"
 msgstr "პაროლით დაშიფვრა…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "დოკუმენტის ბოლოს"
 
@@ -2560,6 +3025,9 @@ msgstr "სექციის ბოლოს"
 
 msgid "End of Word"
 msgstr "სიტყვის ბოლო"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "დოკუმენტის სქოლიოს მითითება"
@@ -2690,8 +3158,17 @@ msgstr "ეკვატორული გვინეა"
 msgid "Erase Ink"
 msgstr "მელნის წაშლა"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "შეცდომები ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "ესპერანტო"
@@ -2735,6 +3212,9 @@ msgstr "გამონაკლისები (არასავალდე�
 msgid "Exceptions…"
 msgstr "გამონაკლისები…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7,25\" × 10,50\""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "სათაურის გაშლა ან ჩაკეცვა"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "ექსპონენტა"
@@ -2759,8 +3257,14 @@ msgstr "ექსპონენციალური მწკრივი"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "ასლის ექსპორტირება გასაზიარებლად (PDF, Word დოკუმენტი)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "გვერდის PNG ფაილად ექსპორტირება"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "მონიშვნის გაფართოება"
@@ -2771,14 +3275,29 @@ msgstr "მონიშვნის გაფართოება ერთე�
 msgid "Extra space"
 msgstr "ზედმეტი სივრცე"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "უფრო სწრაფად: {command} — კლავიატურაზე {key}."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "ველი…"
 msgid "Figure"
 msgstr "ილუსტრაცია"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "ფაილების მდებარეობა"
 
@@ -2825,8 +3347,14 @@ msgstr "ფაილის სახელი:"
 msgid "File type"
 msgstr "ფაილის ტიპი"
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "ფაილი › ახალი აქ არსებულ .dotx და .dotm შაბლონებს „პირადში“ აჩვენებს; „Word-ის შაბლონად შენახვა“ აქედან იწყება."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "შევსების ფერი:"
@@ -2840,8 +3368,20 @@ msgstr "ფილმი"
 msgid "Filter and Sort"
 msgstr "ფილტრი და სორტირება"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "მიმღებთა ფილტრაცია"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "სიაში ძებნა:"
@@ -2849,11 +3389,17 @@ msgstr "სიაში ძებნა:"
 msgid "Find Next Editable Region"
 msgstr "შემდეგი რედაქტირებადი არის ძებნა"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "წინას ძებნა"
 
 msgid "Find Recipient"
 msgstr "მიმღების ძებნა"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "საძიებო გამოსახულება"
@@ -2863,6 +3409,9 @@ msgstr "საძიებო ტექსტი"
 
 msgid "Find what:"
 msgstr "რა მოიძებნოს:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "დოკუმენტში ძებნა: „{text}“"
@@ -2890,6 +3439,9 @@ msgstr "პირველი სვეტი"
 
 msgid "First line"
 msgstr "პირველი სტრიქონი"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "პირველი სტრიქონი:"
@@ -2924,11 +3476,23 @@ msgstr "მცურავი"
 msgid "Floor"
 msgstr "ქვედა მთელი ნაწილი"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
 msgstr "საქაღალდის მისამართი"
 
+msgid "Folder unavailable"
+msgstr ""
+
 msgid "Follow number with:"
 msgstr "ნომრის შემდეგ:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "შრიფტის ფერი"
@@ -2942,6 +3506,21 @@ msgstr "შრიფტის ფერი:"
 msgid "Font Dialog"
 msgstr "შრიფტის ფანჯარა"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "შრიფტი: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "შრიფტი…"
 msgid "Footer"
 msgstr "ქვედა კოლონტიტული"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "სქოლიო და დოკუმენტის სქოლიო"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "სქოლიოს მითითება"
@@ -3032,8 +3617,14 @@ msgstr "წილადი"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "წილადები (1/2) წილადის სიმბოლოებად (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
 msgstr "ჩარჩოები და ეფექტები"
+
+msgid "Frames/Second"
+msgstr ""
 
 msgid "France"
 msgstr "საფრანგეთი"
@@ -3067,6 +3658,9 @@ msgstr "გამომგზავნი: {name}"
 
 msgid "From:"
 msgstr "საიდან:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "მთელი გვერდი ერთნაირი იარლიყით"
@@ -3104,6 +3698,9 @@ msgstr "გერმანული (გერმანია)"
 msgid "Germany"
 msgstr "გერმანია"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr "ენების სიის ხელახლა მიღება"
 
@@ -3121,6 +3718,9 @@ msgstr "იღებს ენის პაკეტების სიას, �
 
 msgid "Getting the list of languages…"
 msgstr "ენების სიის მიღება…"
+
+msgid "GitHub's request limit was reached. Try again later."
+msgstr ""
 
 msgid "Glow Colors"
 msgstr "ნათების ფერები"
@@ -3182,11 +3782,17 @@ msgstr "გრავისი"
 msgid "Gray 0%"
 msgstr "ნაცრისფერი 0%"
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr "ნაცრისფერი 25%"
 
 msgid "Gray-50%"
 msgstr "ნაცრისფერი 50%"
+
+msgid "grayscale, greyscale"
+msgstr ""
 
 msgid "Greater than"
 msgstr "მეტია"
@@ -3242,11 +3848,29 @@ msgstr "გვატემალა"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "სიმ.:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "გამოწეული სტრიქონი"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3259,6 +3883,9 @@ msgstr "ზედა კოლონტიტული"
 
 msgid "Header & Footer"
 msgstr "კოლონტიტულები"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "სათაურის სტრიქონი"
@@ -3293,8 +3920,14 @@ msgstr "სათაურის ტექსტი"
 msgid "Heading {n}"
 msgstr "სათაური {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "ივრითი"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3305,11 +3938,20 @@ msgstr "გამარჯობა! მე ვარ ნიბი, თქვე
 msgid "Hidden bookmarks"
 msgstr "დამალული სანიშნეები"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "კოდების დამალვა"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "სტილების სიებიდან დამალვა"
@@ -3319,6 +3961,9 @@ msgstr "მელნის დამალვა"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "სწრაფი წვდომის პანელის დამალვა"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "ცარიელი სივრცის დამალვა"
@@ -3332,6 +3977,12 @@ msgstr "იერარქია"
 msgid "Highlight"
 msgstr "მარკერი"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "შერწყმის ველების გამოკვეთა"
 
@@ -3341,9 +3992,24 @@ msgstr "შერწყმის ველების\nმონიშვნა
 msgid "Highlighter"
 msgstr "მარკერი"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "ჰინდი"
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
 
 msgid "Home folder"
 msgstr "საწყისი საქაღალდე"
@@ -3353,6 +4019,9 @@ msgstr "ჰონდურასი"
 
 msgid "Hong Kong SAR"
 msgstr "ჰონკონგის სპეციალური ადმინისტრაციული რაიონი"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "ჰორიზონტალური ხაზი"
@@ -3417,6 +4086,9 @@ msgstr "სიტყვების გადატანის პარამ�
 msgid "Hyphenation zone:"
 msgstr "გადატანის ზონა:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "დეფისები (--) ტირეებად (—)"
 
@@ -3450,6 +4122,9 @@ msgstr "ერთეულოვანი მატრიცები"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "თუ…მაშინ…სხვა შემთხვევაში"
 
@@ -3476,6 +4151,9 @@ msgstr "ციფრებიანი სიტყვების გამო�
 
 msgid "Illustrations"
 msgstr "ილუსტრაციები"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "იმერსიული"
@@ -3561,6 +4239,12 @@ msgstr "ინდექსი {n}"
 msgid "India"
 msgstr "ინდოეთი"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "ინდონეზიური"
 
@@ -3573,8 +4257,14 @@ msgstr "ინიციალები:"
 msgid "Ink"
 msgstr "მელანი"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "მელნის დაკვრა"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "მელნიდან ფიგურა"
@@ -3759,6 +4449,9 @@ msgstr "დაინსტალირებულია"
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr "დაინსტალირება ჩართავს შრიფტებისა და ენის პაკეტების ჩამოტვირთვას GitHub-იდან."
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr "დაინსტალირება… {percent}%"
 
@@ -3812,6 +4505,15 @@ msgstr "გადაკვეთა ქვედა საზღვრით"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "გადაკვეთა ინდექსური ზღვრებით"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "ჟურნალი"
 msgid "Journal article"
 msgstr "ჟურნალის სტატია"
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "ცალკე სტრიქონზე მდგომი განტოლების სწორება"
 
 msgid "Justified"
 msgstr "ორმხრივი სწორება"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "ყაზახეთი"
@@ -3954,6 +4665,9 @@ msgstr "შემდეგთან ერთად"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "ინარჩუნებს დაკოპირებული ტექსტის შრიფტებსა და ფორმატირებას."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "შრიფტების კერნინგი:"
 
@@ -3962,6 +4676,9 @@ msgstr "კლავიშების კომბინაციები:"
 
 msgid "Keys for this command:"
 msgstr "ამ ბრძანების კლავიშები:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "ქუვეითი"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "დიდი\nოპერატორი"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "მხოლოდ უფრო ფართო მხარეს"
 
@@ -4021,11 +4741,17 @@ msgstr "ბოლო ცვლილება"
 msgid "Last Name"
 msgstr "გვარი"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "ბოლო ჩანაწერი"
 
 msgid "Last, First; Last, First"
 msgstr "გვარი, სახელი; გვარი, სახელი"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "ლათინური ტექსტის შრიფტი:"
@@ -4084,6 +4810,9 @@ msgstr "ორი მარცხენა კვადრატული ფრ
 msgid "Left indent"
 msgstr "მარცხენა შეწევა"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "მარცხენა ველი"
 
@@ -4117,6 +4846,9 @@ msgstr "მარცხნივ მიმართული ცალფრთ�
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8,50\" × 14,00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "იურიდიული სტილის დანომვრა"
 
@@ -4132,12 +4864,18 @@ msgstr "ნაკლებია"
 msgid "Less than or equal"
 msgstr "ნაკლებია ან ტოლი"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "წერილი"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8,50\" × 11,00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "ასოების სათაურები"
@@ -4175,8 +4913,17 @@ msgstr "დონეები:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr "ლიცენზია: {licence}. წყარო: {source}"
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "ლიხტენშტაინი"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "ღია ვარიაციები"
@@ -4274,11 +5021,23 @@ msgstr "სტრიქონები და სიმბოლოები"
 msgid "Lines only"
 msgstr "მხოლოდ სტრიქონები"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "სტრიქონი გვერდზე:"
 
 msgid "Lines to drop:"
 msgstr "სიმაღლე სტრიქონებში:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "ჩანაწერების დაკავშირება მათ სათაურებთან"
@@ -4286,11 +5045,17 @@ msgstr "ჩანაწერების დაკავშირება მ�
 msgid "Link level to style:"
 msgstr "დონის დაკავშირება სტილთან:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "წინასთან დაკავშირება"
 
 msgid "Link to:"
 msgstr "ბმული:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "დაკავშირებული სტილი (აბზაცი და სიმბოლო)"
@@ -4309,6 +5074,9 @@ msgstr "სიის განსაზღვრება"
 
 msgid "List entries"
 msgstr "სიის ჩანაწერები"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "სიის აბზაცი"
@@ -4340,6 +5108,9 @@ msgstr "სისტემაში დაყენებული შრიფ�
 msgid "Loaded {count} system fonts."
 msgstr "ჩაიტვირთა სისტემის შრიფტი: {count}."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "თქვენი ბრაუზერი ლოკალურ შრიფტებზე წვდომას მხარს არ უჭერს."
 
@@ -4357,6 +5128,9 @@ msgstr "თანაფარდობის ჩაკეტვა"
 
 msgid "Lock Fields"
 msgstr "ველების ჩაკეტვა"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "ლოგარითმი"
@@ -4378,6 +5152,9 @@ msgstr "ლოგიკური „ან“"
 
 msgid "Logical OR with Limits"
 msgstr "ლოგიკური „ან“ ზღვრებით"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: რადგან ნამდვილი სიტყვები ჯერ ისევ კაფეში სხედან."
@@ -4421,6 +5198,9 @@ msgstr "WordCraft-ის დაყენება Word დოკუმენტ�
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "ზრდის ან ამცირებს ლენტს, მენიუებსა და ფანჯრებს. „ავტომატური“ მიჰყვება სისტემის ეკრანის მასშტაბირებას; 100% ნიშნავს ეკრანის ერთ პიქსელს ერთ პუნქტზე. დოკუმენტის მასშტაბი ცალკე იცვლება."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "მალაიზია"
 
@@ -4432,6 +5212,9 @@ msgstr "სტილების მართვა"
 
 msgid "Manage Styles…"
 msgstr "სტილების მართვა…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "ხელით გადატანა"
@@ -4481,11 +5264,17 @@ msgstr "მონიშნული ტექსტის ენა:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "ციტატის\nმარკირება"
 
 msgid "Mark\nEntry"
 msgstr "ჩანაწერის\nმარკირება"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "მატრიცები ფრჩხილებით"
 msgid "Matrix"
 msgstr "მატრიცა"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "მაქსიმუმის მაგალითი"
 
@@ -4528,6 +5326,12 @@ msgstr "იზომება"
 
 msgid "Measurement units:"
 msgstr "საზომი ერთეულები:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "უჯრების შერწყმა დაყოფამდე"
@@ -4538,8 +5342,17 @@ msgstr "ფორმატირების შერწყმა"
 msgid "Merge Record #"
 msgstr "შერწყმის ჩანაწერის №"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "მეზოსფერო"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "მექსიკა"
@@ -4547,8 +5360,17 @@ msgstr "მექსიკა"
 msgid "Midline Dots"
 msgstr "შუა ხაზის წერტილები"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "მინუს-ტოლობა"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "სარკისებური შეწევები"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. საავტორო უფლება (c) 2026 ArtCraft Team და WordCraft-ის მონაწილეები."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4595,14 +5420,23 @@ msgstr "ორშ"
 msgid "Monaco"
 msgstr "მონაკო"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "მონტენეგრო"
 
 msgid "Month"
 msgstr "თვე"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "მეტი >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "სხვა ფერები…"
@@ -4643,6 +5477,9 @@ msgstr "მაროკო"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "გადაადგილება განტოლებაში"
 
@@ -4651,6 +5488,15 @@ msgstr "გადაადგილება ან ზომის შეცვ
 
 msgid "Move Pane: {title}"
 msgstr "პანელის გადაადგილება: {title}"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
 
 msgid "Move Paragraph Down"
 msgstr "აბზაცის ჩამოწევა"
@@ -4666,6 +5512,9 @@ msgstr "ციტატის\nგამოტოვება"
 
 msgid "Move Selected Ink"
 msgstr "მონიშნული მელნის გადატანა"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "ცხრილის გადაადგილება გადათრევით"
@@ -4699,6 +5548,9 @@ msgstr "მრავალდონიანი სია"
 
 msgid "Multilevel List Library"
 msgstr "მრავალდონიანი სიების ნაკრები"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "რამდენიმე გვერდი"
@@ -4823,6 +5675,12 @@ msgstr "შემდეგი სქოლიო"
 msgid "Next Record"
 msgstr "შემდეგი ჩანაწერი"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "შემდეგი სექცია"
 
@@ -4853,6 +5711,15 @@ msgstr "ჩარჩოს გარეშე"
 msgid "No changes (read only)"
 msgstr "ცვლილებების გარეშე (მხოლოდ წაკითხვა)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "ამ ასლში მონაწილეების მონაცემები არ არის ჩაშენებული."
 
@@ -4862,14 +5729,29 @@ msgstr "გახსნილი დოკუმენტი არ არის
 msgid "no equation at the caret"
 msgstr "კურსორთან განტოლება არ არის"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "შეცდომა არ მოიძებნა: შერწყმის ყველა ველი მიმღებთა სიაშია."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "შევსების გარეშე"
 
 msgid "No fill"
 msgstr "შევსების გარეშე"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "ნათების გარეშე"
@@ -4883,8 +5765,14 @@ msgstr "ბადის გარეშე"
 msgid "No header row"
 msgstr "სათაურის სტრიქონის გარეშე"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "ძიების შესაბამისი ხატულა არ მოიძებნა."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "საჩვენებელი არაფერია."
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "მარკირების გარეშე"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "ამ ასლში მოდელების მონაცემები არ არის ჩაშენებული."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr "იმ ფაილში ახალი წყაროები არ არის"
@@ -4919,6 +5819,9 @@ msgstr "აბზაცთაშორისი ინტერვალის �
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "პრინტერი ვერ მოიძებნა. დააყენეთ სისტემის პრინტერი ან გააკეთეთ PDF ექსპორტი."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr "აღდგენის ასლები არ არის."
 
@@ -4930,6 +5833,9 @@ msgstr "მასშტაბირების გარეშე"
 
 msgid "No Shadow"
 msgstr "ჩრდილის გარეშე"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "რბილი კიდეების გარეშე"
@@ -5015,8 +5921,17 @@ msgstr "განტოლების რედაქტირება არ 
 msgid "Not equal to"
 msgstr "არ არის ტოლი"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
 msgstr "ლექსიკონში არ არის"
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
+msgstr ""
 
 msgid "Not installed — shown as"
 msgstr ""
@@ -5036,17 +5951,29 @@ msgstr "ჯერ არ არის შენახული"
 msgid "Not set"
 msgstr "არ არის დაყენებული"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "მითითებული არ არის (სისტემის ადგილები)"
 
 msgid "Not used by any command"
 msgstr "არცერთი ბრძანება არ იყენებს"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "არა {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "არაფერი"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "ჯერ არაფერია შეგროვებული. აქ გამოჩნდება ის, რასაც დააკოპირებთ ან ამოჭრით."
@@ -5056,6 +5983,24 @@ msgstr "არაფერია მონიშნული"
 
 msgid "Nothing of this type in the document."
 msgstr "დოკუმენტში ამ ტიპის არაფერია."
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
+msgstr ""
 
 msgid "Now used by {command}"
 msgstr "ახლა იყენებს: {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "სვეტების რაოდენობა:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "კენტი ზოლიანი სტრიქონები"
 msgid "Odd Page"
 msgstr "კენტი გვერდი"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "ოფისი"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "ძველი მენიუს კლავიშები: Alt, {keys}. განაგრძეთ აკრეფა ან გასაუქმებლად დააჭირეთ Esc-ს."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "ჩართული: აკრეფისას ან ისრი�
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "ჩართული: WordCraft იხსნება ფაილი › მთავარი გვერდზე, ცარიელი დოკუმენტით, შაბლონებითა და ბოლოს გახსნილი დოკუმენტებით. გამორთული: იხსნება ცარიელი დოკუმენტი."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "ერთი"
@@ -5201,17 +6161,32 @@ msgstr "ერთი გვერდი"
 msgid "One-sided"
 msgstr "ცალმხრივი"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "დაშვებულია მხოლოდ ამგვარი რედაქტირება:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "შესაძლებელია მხოლოდ კომენტარების დამატება, გარდა რედაქტირებადად მონიშნული არეებისა."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "მხოლოდ მონიშნული ტექსტისთვის"
 
 msgid "Only form fields can be filled in."
 msgstr "შესაძლებელია მხოლოდ ფორმის ველების შევსება."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "მხოლოდ სტრუქტურის ხედში"
@@ -5237,6 +6212,9 @@ msgstr "გადასვლა შესაძლებელია მხო�
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr "ჩამოტვირთვის ჩართვა მხოლოდ თქვენ შეგიძლიათ: ღილაკს თავად დაწკაპეთ. ჩართვის შემდეგ აგენტებსაც შეეძლებათ დაინსტალირება."
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr "ფართო"
@@ -5247,14 +6225,38 @@ msgstr "ჯერ გახსენით დოკუმენტი"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "ფაილის გახსნა WordCraft-ის საკუთარი ბრაუზერით, როცა სისტემის ფაილის ფანჯარა არ ჩნდება."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument ტექსტი (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "ბეჭდვის ფანჯარა იხსნება…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "ამიერიდან .docx, .doc, .rtf და .odt ფაილები და Word შაბლონები WordCraft-ით გაიხსნება."
@@ -5318,6 +6320,9 @@ msgstr "სხვა:"
 
 msgid "Otherwise insert:"
 msgstr "სხვა შემთხვევაში ჩაისვას:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "სტრუქტურის დონე"
@@ -5430,6 +6435,9 @@ msgstr "გვერდი, სადაც სანიშნით აღნ�
 msgid "Page Setup"
 msgstr "გვერდის პარამეტრები"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "გვერდის სათაური"
 
@@ -5445,8 +6453,17 @@ msgstr "გვერდის სიგანე"
 msgid "Page X of Y"
 msgstr "გვერდი X / Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "გვერდი {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "გვერდის\nჩარჩოები"
@@ -5474,6 +6491,15 @@ msgstr "პანამა"
 
 msgid "Pane Options"
 msgstr "პანელის პარამეტრები"
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
+msgstr ""
 
 msgid "Paper size:"
 msgstr "ფურცლის ზომა:"
@@ -5526,6 +6552,9 @@ msgstr "მრგვალი ფრჩხილები"
 msgid "Parentheses with Separator"
 msgstr "მრგვალი ფრჩხილები გამყოფით"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "კერძო დიფერენციალი"
 
@@ -5562,11 +6591,17 @@ msgstr "ჩასმა: მხოლოდ ტექსტი"
 msgid "Paste: Merge Formatting"
 msgstr "ჩასმა: ფორმატირების შერწყმა"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "სვამს ბუფერში არსებულ სურათს."
 
 msgid "Paused"
 msgstr "შეჩერებულია"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF დოკუმენტი (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "კალმები"
 
 msgid "People"
 msgstr "ადამიანები"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "პერიოდული გამოცემა"
@@ -5610,13 +6648,25 @@ msgstr "პი გაყოფილი 2-ზე"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "აირჩიეთ მორგებული ჯგუფი (ახალს „ახალი ჯგუფი“ ქმნის)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "აირჩიეთ ველი სიიდან"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "სურათის შიგთავსის მართვის 
 msgid "Picture Format"
 msgstr "სურათის ფორმატი"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "სურათები"
 
 msgid "Pie"
 msgstr "წრიული"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "ადგილი ამ დოკუმენტში"
@@ -5679,6 +6753,10 @@ msgstr "პლუს-ტოლობა"
 msgid "Points and above"
 msgstr "პუნქტი და მეტი"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "პოლონური"
 
@@ -5694,11 +6772,29 @@ msgstr "პორტუგალიური (პორტუგალია)"
 msgid "Possible spelling mistake"
 msgstr "შესაძლო ორთოგრაფიული შეცდომა"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "საფოსტო ინდექსი"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "(1+x)ⁿ-ის ხარისხოვანი მწკრივი"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6810,12 @@ msgstr "გრადიენტების პრესეტები"
 
 msgid "Press a key combination"
 msgstr "დააჭირეთ კლავიშების კომბინაციას"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "შედეგების გადახედვა"
@@ -5732,6 +6834,12 @@ msgstr "წინა ველი"
 
 msgid "Previous Record"
 msgstr "წინა ჩანაწერი"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "წინა სექცია"
@@ -5898,8 +7006,17 @@ msgstr "ფესვი მაჩვენებლით"
 msgid "Radicals"
 msgstr "ფესვები"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "აწეული/დაწეული"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "ხმამაღლა წაკითხვა"
@@ -5949,6 +7066,9 @@ msgstr "კითხულობს ბუფერის ვებ-შიგთ
 msgid "Recent documents to show:"
 msgstr "საჩვენებელი ბოლოს გახსნილი დოკუმენტები:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "ბოლოს გამოყენებული შრიფტები"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "მიმღები: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "ერთფეროვანი სურათის, მაგალითად ხატულის, გადაფერადება"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "მაკროსის ჩაწერა"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr "ბმულის ტიპი:"
 msgid "References"
 msgstr "ცნობარები"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "არეკვლა"
 
 msgid "Refresh printers"
 msgstr "პრინტერების განახლება"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "რეგიონი:"
@@ -6042,14 +7180,26 @@ msgstr "უარყოფა და შემდეგზე გადასვ
 msgid "Reject Change"
 msgstr "ცვლილების უარყოფა"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "კავშირი"
 
 msgid "Relative to original picture size"
 msgstr "სურათის საწყის ზომასთან შეფარდებით"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "დამატებული შრიფტის წაშლა"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "პირობის წაშლა"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "შენახვისას ჩემი სახელის წაშლა კომენტარებიდან, ცვლილებებიდან და ფაილის თვისებებიდან"
 
@@ -6132,6 +7285,12 @@ msgstr "წაშალეთ სივრცე პუნქტუაციი�
 msgid "Remove Watermark"
 msgstr "ჭვირნიშნის წაშლა"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "დოკუმენტის სახელის შეცვლა"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "ხელახლა გახსნა"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "განმეორებადი სექციის შიგთავსის მართვის ელემენტი"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "ყველას ჩანაცვლება"
 
@@ -6168,11 +7333,20 @@ msgstr "ჩანაცვლება აკრეფისას"
 msgid "Replace Document Text"
 msgstr "დოკუმენტის ტექსტის ჩანაცვლება"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "ტექსტის ჩანაცვლება აკრეფისას"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "ჩანაცვლება:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "ხელახლა დაკვრა"
@@ -6189,6 +7363,9 @@ msgstr "მკვლევარს ონლაინ სერვისი ს
 msgid "Reset All…"
 msgstr "ყველაფრის ჩამოყრა…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "სიმბოლოს ფორმატირების ჩამოყრა"
 
@@ -6201,14 +7378,26 @@ msgstr "ნაგულისხმევი ფორმატირები�
 msgid "Reset Graphic"
 msgstr "გრაფიკის ჩამოყრა"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "აბზაცის ფორმატირების ჩამოყრა"
 
 msgid "Reset Picture"
 msgstr "სურათის ჩამოყრა"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "რჩევების ჩამოყრა"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "ძირითადზე დაბრუნება"
@@ -6239,6 +7428,12 @@ msgstr "თავიდან ყოველ სექციაში"
 
 msgid "Restart list after:"
 msgstr "სიის თავიდან დაწყება შემდეგის შემდეგ:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr "აღდგენა შეუნახავ ასლს ხსნის. თქვენი ორიგინალი ფაილი უცვლელი რჩება."
@@ -6282,6 +7477,9 @@ msgstr "ლენტი"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "ლენტი და სწრაფი წვდომის პანელი:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "ლენტის ჩანართები"
 
@@ -6315,6 +7513,9 @@ msgstr "ორი მარჯვენა კვადრატული ფრ
 msgid "Right indent"
 msgstr "მარჯვენა შეწევა"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "მარჯვენა ველი"
 
@@ -6329,6 +7530,9 @@ msgstr "სექცია მარჯვნიდან მარცხნი�
 
 msgid "Right-to-Left Table"
 msgstr "ცხრილი მარჯვნიდან მარცხნივ"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "ტექსტის მიმართულება მარჯვნიდან მარცხნივ"
@@ -6359,6 +7563,9 @@ msgstr "90°-ით მარჯვნივ შემობრუნება"
 
 msgid "Rotate with shape"
 msgstr "ფიგურასთან ერთად შემობრუნება"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr "მომრგვალებული"
@@ -6396,6 +7603,15 @@ msgstr "რეზიუმე"
 msgid "SAMPLE"
 msgstr "ნიმუში"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "გაჯერ.:"
 
@@ -6405,11 +7621,20 @@ msgstr "გაჯერება და გადაფერადება"
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "შეინახეთ ასლი სხვა ფორმატში. ბეჭდვა ხდება PDF-ის მეშვეობით, რომლის დაბეჭდვაც ნებისმიერი მნახველიდან შეიძლება."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Word-ის შაბლონად შენახვა…"
 
 msgid "Save documents"
 msgstr "დოკუმენტების შენახვა"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "ავტოშენახვის ჩასართავად შეინახეთ დოკუმენტი"
@@ -6420,6 +7645,9 @@ msgstr "ავტოშენახვის ჩასართავად შ�
 msgid "Save these pages as PDF…"
 msgstr "ამ გვერდების PDF-ად შენახვა…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "შენახულია. ისევ შენახულია. �
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "ინახავს .dotx შაბლონს თქვენი შაბლონების საქაღალდეში. ის გამოჩნდება ფაილი › ახალი-ში „პირადის“ ქვეშ."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "შენახვა გაუქმდა ({name}): დოკუმენტი ისევ ღიაა და არაფერი დაკარგულა."
@@ -6446,6 +7677,9 @@ msgstr "შრიფტის ზომების მასშტაბირ�
 
 msgid "Scale to paper size"
 msgstr "ფურცლის ზომაზე მასშტაბირება"
+
+msgid "scale, resize"
+msgstr ""
 
 msgid "Scatter"
 msgstr "წერტილოვანი"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "სკრიპტი"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "ლენტის მარცხნივ გადახვევა"
@@ -6480,11 +7723,26 @@ msgstr "ლენტის მარჯვნივ გადახვევა"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "ბრძანებების ძიება"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "ბრძანებებისა და დახმარების ძიება"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "დოკუმენტში ძიება"
@@ -6495,14 +7753,26 @@ msgstr "შაბლონების ძიება"
 msgid "Search icons"
 msgstr "ხატულების ძიება"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "ძებნის პარამეტრები"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "ძიება:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "სეკანსის ფუნქცია"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "განყოფილება 1.01"
@@ -6515,6 +7785,9 @@ msgstr "სექციის გამყოფები"
 
 msgid "Section Character"
 msgstr "სექციის სიმბოლო"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "სექციის მიმართულება:"
@@ -6591,6 +7864,9 @@ msgstr "ჯერ მონიშნეთ ტექსტური ბლოკ
 msgid "select a text box linked to another first"
 msgstr "ჯერ მონიშნეთ სხვა ბლოკთან დაკავშირებული ტექსტური ბლოკი"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "ჯერ მონიშნეთ ორი ან მეტი სუ�
 msgid "Select Word"
 msgstr "სიტყვის მონიშვნა"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "მიმღებთა\nარჩევა"
 
@@ -6711,6 +7990,9 @@ msgstr "სერიის სახელი"
 msgid "Series {n}"
 msgstr "სერია {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "ნაგულისხმევად დაყენება"
 
@@ -6753,10 +8035,16 @@ msgstr "აბზაცის ფორმატირების დაყე�
 msgid "Set Proofing Language…"
 msgstr "კორექტურის ენის არჩევა…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "კლავიშების კომბინაცია:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "გასწორების დამხმარე ხაზების ჩვენება სურათებისა და ფიგურების გადაადგილებისას"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "ფორმატირების ყველა ნიშნის ჩვენება"
 
@@ -6828,11 +8119,26 @@ msgstr "დოკუმენტების ჩვენება შებრ�
 msgid "Show every bibliography field"
 msgstr "ბიბლიოგრაფიის ყველა ველის ჩვენება"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "მხოლოდ პირველი სტრიქონის ჩვენება"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "სტილების გალერეაში ჩვენება"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "სიის ნომრის ჩვენება"
@@ -6845,6 +8151,9 @@ msgstr "ნომრის ჩვენება ყველა ზედა �
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "კლავიშების მინიშნებების ჩვენება (Alt ან F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "დონის ჩვენება"
@@ -6879,6 +8188,9 @@ msgstr "დონე 9-ის ჩვენება"
 msgid "Show Markup"
 msgstr "მარკირების ჩვენება"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "შენიშვნების ჩვენება"
 
@@ -6894,8 +8206,17 @@ msgstr "სტილის ჩვენება ან დამალვა"
 msgid "Show Quick Access Toolbar"
 msgstr "სწრაფი წვდომის პანელის ჩვენება"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "ცვლილებების ბუშტებში ჩვენება"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "ტექსტის ფორმატირების ჩვენება"
@@ -6923,6 +8244,12 @@ msgstr "საწყისი ეკრანის ჩვენება WordCr
 
 msgid "Show the tips you asked not to see again."
 msgstr "კვლავ აჩვენებს რჩევებს, რომლებიც დამალეთ."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr "მართკუთხა სამკუთხედის გვე�
 
 msgid "Signature Line"
 msgstr "ხელმოწერის სტრიქონი"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr "მარტივი ჩარჩო"
@@ -7077,11 +8407,23 @@ msgstr "ჩანაწერის გამოტოვება, თუ"
 msgid "Skip Record If…"
 msgstr "ჩანაწერის გამოტოვება, თუ…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "დახრა ქვემოთ"
 
 msgid "Slant Up"
 msgstr "დახრა ზემოთ"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "სლოვაკური"
@@ -7089,11 +8431,17 @@ msgstr "სლოვაკური"
 msgid "Slovenian"
 msgstr "სლოვენური"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "პატარა მთავრული"
 
 msgid "Small change"
 msgstr "მცირე ცვლილება"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "ტიპოგრაფიული ბრჭყალები სწორი ბრჭყალების ნაცვლად"
@@ -7110,6 +8458,9 @@ msgstr "SmartArt სტილები"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "გლუვი გადახვევა და მასშტაბირება, რბილად გამოჩენადი მენიუები და ღილაკები. გამორთვისას ყველა ცვლილება მყისიერად ჩანს."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "რბილი კიდე"
 
@@ -7118,6 +8469,12 @@ msgstr "რბილი კიდეები"
 
 msgid "Soft Glow"
 msgstr "რბილი ნათება"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "მთლიანი აქცენტი"
@@ -7128,11 +8485,17 @@ msgstr "ერთფეროვანი შევსება"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "ხანდახან"
 
 msgid "Sort by:"
 msgstr "სორტირება:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "სორტირების წესი:"
@@ -7164,11 +8527,17 @@ msgstr "სივრცე"
 msgid "Space after"
 msgstr "ინტერვალი შემდეგ"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "ინტერვალი შემდეგ: {pt} პტ"
 
 msgid "Space before"
 msgstr "ინტერვალი წინ"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "ინტერვალი წინ/შემდეგ:"
@@ -7176,8 +8545,20 @@ msgstr "ინტერვალი წინ/შემდეგ:"
 msgid "Space before: {pt} pt"
 msgstr "ინტერვალი წინ: {pt} პტ"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "ინტერვალი (პტ):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "ესპანეთი"
@@ -7287,6 +8668,9 @@ msgstr "გაშვება"
 msgid "State"
 msgstr "შტატი"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "სტუდიის ყდა"
 msgid "Studio handbook"
 msgstr ""
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr "სტუდიის სახელმძღვანელო (ნიმუში)"
 
@@ -7386,11 +8777,17 @@ msgstr "სტილები:"
 msgid "Subentry:"
 msgstr "ქვეჩანაწერი:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "ბეჭდვის დავალების გაგზავნა"
 
 msgid "Submitting print job…"
 msgstr "ბეჭდვის დავალება იგზავნება…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "ქვედა და ზედა ინდექსი"
@@ -7406,6 +8803,9 @@ msgstr "მსუბუქი აქცენტირება"
 
 msgid "Subtle Reference"
 msgstr "მსუბუქი მითითება"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "შემოთავაზებული"
@@ -7464,6 +8864,9 @@ msgstr "სუაჰილი"
 msgid "Swap footnotes and endnotes"
 msgstr "სქოლიოებისა და დოკუმენტის სქოლიოების ურთიერთშენაცვლება"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "შვედური"
 
@@ -7481,6 +8884,9 @@ msgstr "ფანჯრების\nგადართვა"
 
 msgid "Switzerland"
 msgstr "შვეიცარია"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "ცხრილის თვისებები"
 msgid "Table Properties…"
 msgstr "ცხრილის თვისებები…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "ცხრილის სტრიქონის სიმაღლე"
 
@@ -7572,6 +8981,9 @@ msgstr "ცხრილის ზომა"
 
 msgid "Table Style Options"
 msgstr "ცხრილის სტილის პარამეტრები"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "ცხრილის სტილები"
@@ -7624,6 +9036,9 @@ msgstr "ტექნოლოგია"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "შაბლონები და დანამატები"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "თქვენი შაბლონების საქაღალდეში შენახული შაბლონები აქ გამოჩნდება."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "ტექსტური ბლოკი"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "ტექსტის ეფექტები"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "ტექსტის ეფექტები და ტიპოგრაფია"
@@ -7711,6 +9132,12 @@ msgstr "ტექსტის ჭვირნიშანი"
 msgid "Text Wrapping"
 msgstr "ტექსტით გარშემოვლება"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "ტექსტური\nბლოკი"
 
@@ -7723,10 +9150,22 @@ msgstr "ტაილანდური"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "ეს ფორმატი ყველაფერს ვერ ინახავს, ამიტომ დოკუმენტი ისევ ღიაა. გასაგრძელებლად შეინახეთ Word დოკუმენტად (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "პაროლი არასწორია. შეამოწმეთ (პაროლში დიდი და პატარა ასოები განსხვავდება) და სცადეთ ხელახლა."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "კურსორი ცხრილში არ არის"
 
 msgid "The date it is today"
 msgstr "დღევანდელი თარიღი"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "დოკუმენტში ჯერ სანიშნეები არ არის."
@@ -7762,6 +9204,21 @@ msgstr "დოკუმენტი პაროლით შეინახე�
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "რედაქტირებად დოკუმენტში სახელები და თარიღები რჩება; მათ მხოლოდ შენახული ფაილი არ შეიცავს."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "ველები ამ ზომის გვერდზე არ ეტევა; ჯერ ველები შეამცირეთ."
 
@@ -7770,6 +9227,9 @@ msgstr "ზომა უნდა იყოს {min}–{max} შუალედ�
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "ახალი სტილი მიმდინარე აბზაცის ფორმატირებას იღებს."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "„ძირითადი“ შაბლონის წაკითხვა ვერ მოხერხდა, ამიტომ ეს დოკუმენტი WordCraft-ის ჩაშენებულ ფორმატირებას იყენებს."
@@ -7792,7 +9252,19 @@ msgstr "პაროლი არასავალდებულოა; მი
 msgid "The password is removed. Save the document to keep the change."
 msgstr "პაროლი მოხსნილია. ცვლილების შესანარჩუნებლად შეინახეთ დოკუმენტი."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "პრინტერი, ორმხრივი ბეჭდვა �
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "მიმღებთა სიის ველი, რომელიც ავსებს მისამართის ბლოკისა და მისალმების სტრიქონის თითოეულ ნაწილს."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "მართლწერისა და გრამატიკის შემოწმება დასრულდა."
@@ -7822,8 +9297,20 @@ msgstr "სისტემის ფაილის ფანჯარა მი
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "კურსორთან მდებარე ტექსტი მონიშნულია, როგორც „მართლწერისა და გრამატიკის შემოწმების გარეშე“."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "მიმდინარე დრო"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "ეს ნიშნები ჩანს მაშინაც, რო�
 msgid "These merge fields aren't in the recipient list:"
 msgstr "შერწყმის ეს ველები მიმღებთა სიაში არ არის:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "ეს პარამეტრები ახალი დოკუმენტებისთვის გამოიყენება."
 
@@ -7915,14 +9408,29 @@ msgstr "მხოლოდ ეს დოკუმენტი?"
 msgid "This field has no options."
 msgstr "ამ ველს პარამეტრები არ აქვს."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "ამ საქაღალდის წაკითხვა ვერ მოხერხდა: {error}"
 
 msgid "This font has no characters to show."
 msgstr "ამ შრიფტს საჩვენებელი სიმბოლოები არ აქვს."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "ეს ელემენტი უკვე ზედა დონეზეა"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "ეს გვერდი"
@@ -7948,6 +9456,9 @@ msgstr "ეს SmartArt სხვა პროგრამაშია შექ
 msgid "this text box is already linked: break the link first"
 msgstr "ეს ტექსტური ბლოკი უკვე დაკავშირებულია: ჯერ გაწყვიტეთ ბმული"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "სამი"
 
@@ -7959,6 +9470,9 @@ msgstr "მჭიდრო"
 
 msgid "Tilde"
 msgstr "ტილდა"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "რჩევა"
@@ -8015,6 +9529,9 @@ msgstr "ზემოთ და ქვემოთ"
 msgid "Top Border"
 msgstr "ზედა ჩარჩო"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "ზედა მარცხენა უჯრა"
 
@@ -8027,6 +9544,9 @@ msgstr "გვერდის თავში"
 msgid "Top of the Document"
 msgstr "დოკუმენტის დასაწყისი"
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "ზედა მარჯვენა უჯრა"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "ჯამის სტრიქონი"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "უკრაინა"
 msgid "Ukrainian"
 msgstr "უკრაინული"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "მოუნიშნავის სიმბოლო"
 
@@ -8243,15 +9769,27 @@ msgstr "გაერთიანება ინდექსური ზღვ�
 msgid "Unions and Intersections"
 msgstr "გაერთიანებები და გადაკვეთები"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "გაერთიანებული სამეფო"
 
 msgid "United States"
 msgstr "ამერიკის შეერთებული შტატები"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Citations"
 msgstr ""
 
 msgid "Unlink Fields"
@@ -8263,14 +9801,35 @@ msgstr "ციტატების\nგათიშვა"
 msgid "Unlock Fields"
 msgstr "ველების განბლოკვა"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "ზემოთ დიაგონალური წერტილები"
 
 msgid "Up one level"
 msgstr "ერთი დონით ზემოთ"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
 msgstr "განახლებების შემოწმება ვებბრაუზერში მხარდაჭერილი არ არის."
+
+msgid "Update checks are turned off in {app}."
+msgstr ""
 
 msgid "Update Field"
 msgstr "ველის განახლება"
@@ -8278,8 +9837,14 @@ msgstr "ველის განახლება"
 msgid "Update fields before printing"
 msgstr "ველების განახლება ბეჭდვამდე"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "ინდექსის განახლება"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "სტილის განახლება მონიშნულის მიხედვით"
@@ -8302,6 +9867,9 @@ msgstr "მონიშნულის მიხედვით განახ�
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "სასწრაფო"
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "ურუგვაი"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "თანხმოვანი ბგერის წინ გამოიყენეთ „a“"
@@ -8350,6 +9921,12 @@ msgstr "მომხმარებლის სახელი:"
 msgid "User templates:"
 msgstr "მომხმარებლის შაბლონები:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "ვექტორი A"
 
@@ -8376,6 +9953,9 @@ msgstr "ვერტიკალური ხაზები"
 
 msgid "Vertical Dots"
 msgstr "ვერტიკალური წერტილები"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "ვიეტნამური"
@@ -8407,6 +9987,9 @@ msgstr ""
 msgid "Views"
 msgstr "ხედები"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "ვიზუალური ეფექტები"
 
@@ -8425,6 +10008,9 @@ msgstr "მოცულობითი ინტეგრალი ზღვრ�
 msgid "Volume Integral with Stacked Limits"
 msgstr "მოცულობითი ინტეგრალი დაწყობილი ზღვრებით"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "დახურვამდე დაელოდეთ ბეჭდვის დავალების გაგზავნის დასრულებას."
 
@@ -8433,6 +10019,9 @@ msgstr "შენახვის დასრულების მოლოდ�
 
 msgid "Waiting for Zotero…"
 msgstr "Zotero-ს ლოდინი…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "თბილი გრადიენტი კონტურით"
@@ -8464,6 +10053,9 @@ msgstr "უელსური"
 msgid "West"
 msgstr "დასავლეთი"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "დოკუმენტის შექმნის დრო"
 
@@ -8472,6 +10064,9 @@ msgstr "დოკუმენტის ბოლო ბეჭდვის დრ
 
 msgid "When this document was most recently saved"
 msgstr "დოკუმენტის ბოლო შენახვის დრო"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "ცარიელი სივრცე"
@@ -8493,6 +10088,9 @@ msgstr "მთელი ცხრილი"
 
 msgid "Whole words"
 msgstr "მთლიანი სიტყვები"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "ფართო"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "მხოლოდ სიტყვები"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "ტექსტით გარშემოვლება"
 
@@ -8580,6 +10181,9 @@ msgstr "შემოქმედებითი კრიზისი? მე �
 
 msgid "x bar"
 msgstr "x ზედა ხაზით"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "წელი"
@@ -8617,6 +10221,9 @@ msgstr "თქვენს სისტემაში ანიმაციი�
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; ვერ წაიკითხა ({count}): {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; გამოტოვებულია {n} (ზღვარი: {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "ცხრილი {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "მონაწილე: {contributors} · კომიტი: {commits}"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "გამოკვეთილი ელემენტები: {count}"
@@ -8652,6 +10283,30 @@ msgstr "დაიბეჭდება გვერდი: {count} / {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "შეირწყმება მიმღები: {count} / {total}."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, ჩანაწერი {n}"
@@ -8688,6 +10343,12 @@ msgstr "{key}+დაწკაპუნება ბმულზე გადა�
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (ნაგულისხმევი)"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} დუიმი"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} მმ"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} უკვე არსებობს. ჩასანაცვლებლად კვლავ აირჩიეთ „შენახვა“."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} პაროლით არის დაცული."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "{name}: პარამეტრები"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} ვერ მოიძებნა."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8748,6 +10439,15 @@ msgstr[1] ""
 
 msgid "{n} entries marked."
 msgstr "მარკირებული ჩანაწერი: {n}."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8762,14 +10462,32 @@ msgid_plural "{n} hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
 msgstr "{n} KB"
+
+msgid "{n} letters"
+msgstr ""
 
 msgid "{n} lines"
 msgstr "სტრიქონი: {n}"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
 msgstr "{n} MB"
+
+msgid "{n} min"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8784,14 +10502,29 @@ msgid_plural "{n} minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} პტ"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8799,11 +10532,17 @@ msgid_plural "{n} replies"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr "{paper}   {width} × {height}"
@@ -8817,10 +10556,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "სიტყვა: {words}; მონიშნული: {selected}"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} პტ"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8841,8 +10598,23 @@ msgstr "სიტყვა: {words}! კონფეტს ავყრიდი
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "სიტყვა: {words}. ეს {words}-ით მეტია, ვიდრე მე დღეს დავწერე."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}“ ({row}, {series}) რიცხვი არ არის."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ არცერთი"

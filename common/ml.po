@@ -7,2412 +7,3275 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#, fuzzy
 msgid "% of all commits"
-msgstr ""
+msgstr "എല്ലാ കമിറ്റുകളുടെയും %"
 
+#, fuzzy
 msgid "(Custom)"
-msgstr ""
+msgstr "(ഇഷ്ടാനുസൃതം)"
 
+#, fuzzy
 msgid "(none)"
-msgstr ""
+msgstr "(ഒന്നുമില്ല)"
 
+#, fuzzy
 msgid "1 file"
-msgstr ""
+msgstr "1 ഫയൽ"
 
+#, fuzzy
 msgid "16 bit"
-msgstr ""
+msgstr "16 ബിറ്റ്"
 
+#, fuzzy
 msgid "24 bit"
-msgstr ""
+msgstr "24 ബിറ്റ്"
 
+#, fuzzy
 msgid "24 bits/pixel"
-msgstr ""
+msgstr "24 ബിറ്റ്/പിക്സൽ"
 
+#, fuzzy
 msgid "32 bit"
-msgstr ""
+msgstr "32 ബിറ്റ്"
 
+#, fuzzy
 msgid "32 bits/pixel"
-msgstr ""
+msgstr "32 ബിറ്റ്/പിക്സൽ"
 
+#, fuzzy
 msgid "8 bit"
+msgstr "8 ബിറ്റ്"
+
+msgid "A font from {installed} is being removed. Try again when that finishes."
 msgstr ""
 
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
+#, fuzzy
 msgid "About"
-msgstr ""
+msgstr "വിവരം"
 
+#, fuzzy
 msgid "Absolute"
-msgstr ""
+msgstr "കേവലം"
 
+#, fuzzy
 msgid "Absolute Colorimetric"
-msgstr ""
+msgstr "കേവല കളറിമെട്രിക്"
 
+#, fuzzy
 msgid "Accented Edges"
-msgstr ""
+msgstr "എടുത്തുകാട്ടിയ അരികുകൾ"
 
+#, fuzzy
 msgid "Accessibility"
-msgstr ""
+msgstr "പ്രവേശനക്ഷമത"
 
+#, fuzzy
 msgid "Accurate"
-msgstr ""
+msgstr "കൃത്യതയുള്ളത്"
 
+#, fuzzy
 msgid "Actions"
-msgstr ""
+msgstr "പ്രവർത്തനങ്ങൾ"
 
+#, fuzzy
 msgid "Activate Panel"
-msgstr ""
+msgstr "പാനൽ സജീവമാക്കുക"
 
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "സജീവം"
 
+#, fuzzy
 msgid "Actual Size"
-msgstr ""
+msgstr "യഥാർത്ഥ വലുപ്പം"
 
+#, fuzzy
 msgid "Adaptive"
-msgstr ""
+msgstr "അനുരൂപം"
 
+#, fuzzy
 msgid "Add"
-msgstr ""
+msgstr "ചേർക്കുക"
 
+#, fuzzy
 msgid "Add a comment"
-msgstr ""
+msgstr "അഭിപ്രായം ചേർക്കുക"
 
+#, fuzzy
 msgid "Add Guide"
-msgstr ""
+msgstr "ഗൈഡ് ചേർക്കുക"
 
+#, fuzzy
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "നിഘണ്ടുവിൽ ചേർക്കുക"
 
+#, fuzzy
 msgid "Add to favorites"
-msgstr ""
+msgstr "പ്രിയപ്പെട്ടവയിൽ ചേർക്കുക"
 
+#, fuzzy
 msgid "Add to Swatches"
-msgstr ""
+msgstr "സ്വാച്ചുകളിൽ ചേർക്കുക"
 
+#, fuzzy
 msgid "Adjust"
-msgstr ""
+msgstr "ക്രമീകരിക്കുക"
 
+#, fuzzy
 msgid "Adjustments"
-msgstr ""
+msgstr "ക്രമപ്പെടുത്തലുകൾ"
 
+#, fuzzy
 msgid "Advanced"
-msgstr ""
+msgstr "വിപുലമായത്"
 
+#, fuzzy
 msgid "Align"
-msgstr ""
+msgstr "വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align center"
-msgstr ""
+msgstr "മധ്യത്തിൽ വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align Left"
-msgstr ""
+msgstr "ഇടത്തേക്ക് വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align left"
-msgstr ""
+msgstr "ഇടത്തേക്ക് വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align Right"
-msgstr ""
+msgstr "വലത്തേക്ക് വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align right"
-msgstr ""
+msgstr "വലത്തേക്ക് വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align Text"
-msgstr ""
+msgstr "എഴുത്ത് വിന്യസിക്കുക"
 
+#, fuzzy
 msgid "Align to Selection"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തതിനൊത്ത് വിന്യസിക്കുക"
 
 #, fuzzy
 msgid "Alignment"
 msgstr "വിന്യാസം"
 
+#, fuzzy
 msgid "Alignment:"
-msgstr ""
+msgstr "വിന്യാസം:"
 
+#, fuzzy
 msgid "All"
-msgstr ""
+msgstr "എല്ലാം"
 
+#, fuzzy
 msgid "All Caps"
-msgstr ""
+msgstr "എല്ലാം വലിയക്ഷരം"
 
+#, fuzzy
 msgid "All Categories"
-msgstr ""
+msgstr "എല്ലാ വിഭാഗങ്ങളും"
 
+#, fuzzy
 msgid "All files"
-msgstr ""
+msgstr "എല്ലാ ഫയലുകളും"
 
+#, fuzzy
 msgid "All Layers"
-msgstr ""
+msgstr "എല്ലാ ലെയറുകളും"
 
+#, fuzzy
 msgid "All pages"
-msgstr ""
+msgstr "എല്ലാ പേജുകളും"
 
+#, fuzzy
 msgid "All Slices"
+msgstr "എല്ലാ സ്ലൈസുകളും"
+
+msgid "Allow Downloads"
 msgstr ""
 
-msgid "Alpha"
+msgid "Allow font downloads?"
 msgstr ""
+
+#, fuzzy
+msgid "Alpha"
+msgstr "ആൽഫ"
 
 msgid "Alt"
 msgstr ""
 
+#, fuzzy
 msgid "Always"
-msgstr ""
+msgstr "എപ്പോഴും"
 
+#, fuzzy
 msgid "Amount"
-msgstr ""
+msgstr "അളവ്"
 
+#, fuzzy
 msgid "Amount:"
-msgstr ""
+msgstr "അളവ്:"
 
+#, fuzzy
 msgid "Angle"
-msgstr ""
+msgstr "കോൺ"
 
+#, fuzzy
 msgid "Angle:"
-msgstr ""
+msgstr "കോൺ:"
 
+#, fuzzy
 msgid "Angular"
-msgstr ""
+msgstr "കോണീയം"
 
+#, fuzzy
 msgid "Animation"
-msgstr ""
+msgstr "ആനിമേഷൻ"
 
+#, fuzzy
 msgid "Animation effects"
+msgstr "ആനിമേഷൻ ഇഫക്റ്റുകൾ"
+
+msgid "Answer the question about downloads first."
 msgstr ""
 
+#, fuzzy
 msgid "Anti-Alias"
-msgstr ""
+msgstr "ആന്റി-ഏലിയാസ്"
 
+#, fuzzy
 msgid "Anti-alias"
-msgstr ""
+msgstr "ആന്റി-ഏലിയാസ്"
 
+#, fuzzy
 msgid "Any"
-msgstr ""
+msgstr "ഏതെങ്കിലും"
 
 #, fuzzy
 msgid "Appearance"
 msgstr "രൂപഭാവം"
 
+#, fuzzy
 msgctxt "theme"
 msgid "Appearance"
-msgstr ""
+msgstr "രൂപഭാവം"
 
+#, fuzzy
 msgid "Appearance Settings…"
-msgstr ""
+msgstr "രൂപഭാവ ക്രമീകരണങ്ങൾ…"
 
+#, fuzzy
 msgid "Application"
-msgstr ""
+msgstr "ആപ്ലിക്കേഷൻ"
 
+#, fuzzy
 msgid "Apply"
-msgstr ""
+msgstr "പ്രയോഗിക്കുക"
 
+#, fuzzy
 msgid "Apply Character Style"
-msgstr ""
+msgstr "അക്ഷര ശൈലി പ്രയോഗിക്കുക"
 
+#, fuzzy
 msgid "Apply Data Set"
-msgstr ""
+msgstr "ഡാറ്റ സെറ്റ് പ്രയോഗിക്കുക"
 
+#, fuzzy
 msgid "Apply to:"
+msgstr "പ്രയോഗിക്കേണ്ടത്:"
+
+msgid "Apply {family}"
 msgstr ""
 
+msgid "Apply {style}"
+msgstr ""
+
+#, fuzzy
 msgid "Arc"
-msgstr ""
+msgstr "ചാപം"
 
+#, fuzzy
 msgid "Area"
-msgstr ""
+msgstr "ഏരിയ"
 
+#, fuzzy
 msgid "Arrange"
-msgstr ""
+msgstr "ക്രമപ്പെടുത്തുക"
 
+#, fuzzy
 msgid "Arrow"
-msgstr ""
+msgstr "അമ്പ്"
 
+#, fuzzy
 msgid "Arrows"
-msgstr ""
+msgstr "അമ്പുകൾ"
 
+#, fuzzy
 msgid "Artboard"
-msgstr ""
+msgstr "ആർട്ട്ബോർഡ്"
 
+#, fuzzy
 msgid "Artboards"
-msgstr ""
+msgstr "ആർട്ട്ബോർഡുകൾ"
 
 msgid "ArtCraft"
 msgstr ""
 
+#, fuzzy
 msgid "ArtCraft Website"
-msgstr ""
+msgstr "ArtCraft വെബ്സൈറ്റ്"
 
+#, fuzzy
 msgid "ArtCraft website"
-msgstr ""
+msgstr "ArtCraft വെബ്സൈറ്റ്"
 
+#, fuzzy
 msgid "Artistic"
-msgstr ""
+msgstr "കലാപരം"
 
+#, fuzzy
 msgid "Ascending"
-msgstr ""
+msgstr "ആരോഹണക്രമം"
 
+#, fuzzy
 msgid "Aspect Ratio"
-msgstr ""
+msgstr "വീതി-ഉയര അനുപാതം"
 
+#, fuzzy
 msgid "Assign"
-msgstr ""
+msgstr "നൽകുക"
 
+#, fuzzy
 msgid "Assign Profile…"
-msgstr ""
+msgstr "പ്രൊഫൈൽ നൽകുക…"
 
+#, fuzzy
 msgid "Audio"
-msgstr ""
+msgstr "ഓഡിയോ"
 
+#, fuzzy
 msgid "Author"
-msgstr ""
+msgstr "രചയിതാവ്"
 
+#, fuzzy
 msgid "Author:"
-msgstr ""
+msgstr "രചയിതാവ്:"
 
+#, fuzzy
 msgid "Auto"
-msgstr ""
+msgstr "സ്വയമേവ"
 
+#, fuzzy
 msgid "Auto ({percent}%)"
-msgstr ""
+msgstr "സ്വയമേവ ({percent}%)"
 
+#, fuzzy
 msgid "Auto Color"
-msgstr ""
+msgstr "സ്വയമേവയുള്ള നിറം"
 
+#, fuzzy
 msgid "Automate"
-msgstr ""
+msgstr "സ്വയമേവയാക്കുക"
 
+#, fuzzy
 msgid "Automatic"
-msgstr ""
+msgstr "സ്വയമേവ"
 
+#, fuzzy
 msgid "Automatically"
-msgstr ""
+msgstr "സ്വയമേവ"
 
+#, fuzzy
 msgid "AutoSave"
-msgstr ""
+msgstr "സ്വയം സംരക്ഷിക്കൽ"
 
+#, fuzzy
 msgid "Available"
-msgstr ""
+msgstr "ലഭ്യമായത്"
 
+#, fuzzy
 msgid "Average"
-msgstr ""
+msgstr "ശരാശരി"
 
+#, fuzzy
 msgid "Background"
-msgstr ""
+msgstr "പശ്ചാത്തലം"
 
+#, fuzzy
 msgid "Background Color"
-msgstr ""
+msgstr "പശ്ചാത്തല നിറം"
 
+#, fuzzy
 msgid "Background Contents"
-msgstr ""
+msgstr "പശ്ചാത്തല ഉള്ളടക്കം"
 
+#, fuzzy
 msgid "Backspace"
-msgstr ""
+msgstr "ബാക്ക്സ്പേസ്"
 
+#, fuzzy
 msgid "Balance"
-msgstr ""
+msgstr "സന്തുലനം"
 
+#, fuzzy
 msgid "Bar"
-msgstr ""
+msgstr "ബാർ"
 
+#, fuzzy
 msgid "Baseline"
-msgstr ""
+msgstr "ആധാരരേഖ"
 
+#, fuzzy
 msgid "Baseline Shift"
-msgstr ""
+msgstr "ആധാരരേഖാ മാറ്റം"
 
+#, fuzzy
 msgid "Basic"
-msgstr ""
+msgstr "അടിസ്ഥാനം"
 
+#, fuzzy
 msgid "Basic Latin"
-msgstr ""
+msgstr "അടിസ്ഥാന ലാറ്റിൻ"
 
+#, fuzzy
 msgid "Batch"
-msgstr ""
+msgstr "ബാച്ച്"
 
+#, fuzzy
 msgid "Batch…"
-msgstr ""
+msgstr "ബാച്ച്…"
 
+#, fuzzy
 msgid "Bend:"
-msgstr ""
+msgstr "വളവ്:"
 
+#, fuzzy
 msgid "Bicubic"
-msgstr ""
+msgstr "ബൈക്യൂബിക്"
 
+#, fuzzy
 msgid "Binary assets added"
-msgstr ""
+msgstr "ചേർത്ത ബൈനറി ഫയലുകൾ"
 
+#, fuzzy
 msgid "Binary assets removed"
-msgstr ""
+msgstr "നീക്കം ചെയ്ത ബൈനറി ഫയലുകൾ"
 
+#, fuzzy
 msgid "Bitmap"
-msgstr ""
+msgstr "ബിറ്റ്മാപ്പ്"
 
+#, fuzzy
 msgid "Black"
-msgstr ""
+msgstr "കറുപ്പ്"
 
+#, fuzzy
 msgid "Black & White"
-msgstr ""
+msgstr "കറുപ്പും വെളുപ്പും"
 
+#, fuzzy
 msgid "Black and white"
-msgstr ""
+msgstr "കറുപ്പും വെളുപ്പും"
 
+#, fuzzy
 msgid "Black Intensity"
-msgstr ""
+msgstr "കറുപ്പിന്റെ തീവ്രത"
 
+#, fuzzy
 msgid "Blacks"
-msgstr ""
+msgstr "കറുത്ത ഭാഗങ്ങൾ"
 
+#, fuzzy
 msgid "Blend Mode"
-msgstr ""
+msgstr "മിശ്രണ മോഡ്"
 
+#, fuzzy
 msgid "Blending Mode"
-msgstr ""
+msgstr "മിശ്രണ മോഡ്"
 
+#, fuzzy
 msgid "Block"
-msgstr ""
+msgstr "ബ്ലോക്ക്"
 
+#, fuzzy
 msgid "Blocks"
-msgstr ""
+msgstr "ബ്ലോക്കുകൾ"
 
+#, fuzzy
 msgid "Blue"
-msgstr ""
+msgstr "നീല"
 
+#, fuzzy
 msgid "Blur"
-msgstr ""
+msgstr "മങ്ങൽ"
 
+#, fuzzy
 msgid "Blur Angle"
-msgstr ""
+msgstr "മങ്ങലിന്റെ കോൺ"
 
 #, fuzzy
 msgid "Bold"
 msgstr "കടുപ്പമുള്ളത്"
 
+#, fuzzy
 msgid "Border"
-msgstr ""
+msgstr "അതിര്"
 
+#, fuzzy
 msgid "Border Thickness"
-msgstr ""
+msgstr "അതിരിന്റെ കനം"
 
+#, fuzzy
 msgid "Borders"
-msgstr ""
+msgstr "അതിരുകൾ"
 
+#, fuzzy
 msgid "Both"
-msgstr ""
+msgstr "രണ്ടും"
 
+#, fuzzy
 msgid "Both sides"
-msgstr ""
+msgstr "ഇരുവശവും"
 
+#, fuzzy
 msgid "Bottom"
-msgstr ""
+msgstr "താഴെ"
 
+#, fuzzy
 msgid "Bottom Left"
-msgstr ""
+msgstr "താഴെ ഇടത്"
 
+#, fuzzy
 msgid "Bottom Right"
-msgstr ""
+msgstr "താഴെ വലത്"
 
+#, fuzzy
 msgid "Bottom:"
-msgstr ""
+msgstr "താഴെ:"
 
+#, fuzzy
 msgid "Break Link"
-msgstr ""
+msgstr "ലിങ്ക് വിച്ഛേദിക്കുക"
 
+#, fuzzy
 msgid "Brick"
-msgstr ""
+msgstr "ഇഷ്ടിക"
 
+#, fuzzy
 msgid "Brightness"
-msgstr ""
+msgstr "തെളിച്ചം"
 
+#, fuzzy
 msgid "Bring Forward"
-msgstr ""
+msgstr "മുന്നോട്ട് കൊണ്ടുവരിക"
 
+#, fuzzy
 msgid "Bring to Front"
-msgstr ""
+msgstr "ഏറ്റവും മുന്നിലെത്തിക്കുക"
 
+#, fuzzy
 msgid "Brown"
-msgstr ""
+msgstr "തവിട്ട്"
 
+#, fuzzy
 msgid "Browse"
-msgstr ""
+msgstr "ബ്രൗസ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Browse…"
-msgstr ""
+msgstr "ബ്രൗസ് ചെയ്യുക…"
 
+#, fuzzy
 msgid "Brush Size"
-msgstr ""
+msgstr "ബ്രഷ് വലുപ്പം"
 
+#, fuzzy
 msgid "Brush Strokes"
-msgstr ""
+msgstr "ബ്രഷ് വരകൾ"
 
+#, fuzzy
 msgid "Brushes"
-msgstr ""
+msgstr "ബ്രഷുകൾ"
 
+#, fuzzy
 msgid "Bulge"
-msgstr ""
+msgstr "വീർപ്പ്"
 
+#, fuzzy
 msgid "Bullet"
-msgstr ""
+msgstr "ബുള്ളറ്റ്"
 
+#, fuzzy
 msgid "Burlap"
-msgstr ""
+msgstr "ചണത്തുണി"
 
+#, fuzzy
 msgid "Calculate"
+msgstr "കണക്കാക്കുക"
+
+msgid "Can't open the font list"
 msgstr ""
 
+#, fuzzy
 msgid "Cancel"
+msgstr "റദ്ദാക്കുക"
+
+msgid "Cancel the download"
 msgstr ""
 
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
+
+#, fuzzy
 msgid "Canvas"
-msgstr ""
+msgstr "ക്യാൻവാസ്"
 
+#, fuzzy
 msgid "Caption"
-msgstr ""
+msgstr "ക്യാപ്ഷൻ"
 
+#, fuzzy
 msgid "Cascade"
-msgstr ""
+msgstr "ഒന്നിനുമേൽ ഒന്നായി അടുക്കുക"
 
+#, fuzzy
 msgid "Case Sensitive"
-msgstr ""
+msgstr "വലിയ-ചെറിയ അക്ഷരവ്യത്യാസം നോക്കുക"
 
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "വിഭാഗം"
 
+#, fuzzy
 msgid "Category:"
-msgstr ""
+msgstr "വിഭാഗം:"
 
+#, fuzzy
 msgid "Cell Size"
-msgstr ""
+msgstr "സെൽ വലുപ്പം"
 
+#, fuzzy
 msgid "Center"
-msgstr ""
+msgstr "മധ്യം"
 
+#, fuzzy
 msgid "Center X"
-msgstr ""
+msgstr "കേന്ദ്രം X"
 
+#, fuzzy
 msgid "Center Y"
-msgstr ""
+msgstr "കേന്ദ്രം Y"
 
+#, fuzzy
 msgid "Centered"
-msgstr ""
+msgstr "മധ്യത്തിലാക്കിയത്"
 
+#, fuzzy
 msgid "Centimeters"
-msgstr ""
+msgstr "സെന്റിമീറ്റർ"
 
+#, fuzzy
 msgid "Chamfer"
-msgstr ""
+msgstr "ചരിച്ചുമുറിച്ച മൂല"
 
+#, fuzzy
 msgid "Change"
-msgstr ""
+msgstr "മാറ്റുക"
 
+#, fuzzy
 msgid "Change All"
-msgstr ""
+msgstr "എല്ലാം മാറ്റുക"
 
+#, fuzzy
 msgid "Change Case"
-msgstr ""
+msgstr "വലിയ/ചെറിയ അക്ഷരം മാറ്റുക"
 
+#, fuzzy
 msgid "Change Panel Layout"
-msgstr ""
+msgstr "പാനൽ ലേഔട്ട് മാറ്റുക"
 
+#, fuzzy
 msgid "Channel"
-msgstr ""
+msgstr "ചാനൽ"
 
+#, fuzzy
 msgid "Channel Mixer"
-msgstr ""
+msgstr "ചാനൽ മിക്സർ"
 
+#, fuzzy
 msgid "Channels"
-msgstr ""
+msgstr "ചാനലുകൾ"
 
+#, fuzzy
 msgid "Character"
-msgstr ""
+msgstr "അക്ഷരം"
 
+#, fuzzy
 msgid "Character Styles"
-msgstr ""
+msgstr "അക്ഷര ശൈലികൾ"
 
+#, fuzzy
 msgid "Characters"
-msgstr ""
+msgstr "അക്ഷരങ്ങൾ"
 
+#, fuzzy
 msgid "Check for Updates"
-msgstr ""
+msgstr "അപ്ഡേറ്റുകൾ പരിശോധിക്കുക"
 
+#, fuzzy
 msgid "Check for updates"
-msgstr ""
+msgstr "അപ്ഡേറ്റുകൾ പരിശോധിക്കുക"
 
+#, fuzzy
 msgid "Check Spelling…"
-msgstr ""
+msgstr "അക്ഷരത്തെറ്റ് പരിശോധിക്കുക…"
 
+#, fuzzy
 msgid "Checkerboard"
-msgstr ""
+msgstr "ചതുരംഗക്കളം"
 
+#, fuzzy
 msgid "Choose…"
-msgstr ""
+msgstr "തിരഞ്ഞെടുക്കുക…"
 
+#, fuzzy
 msgid "Circle"
-msgstr ""
+msgstr "വൃത്തം"
 
+#, fuzzy
 msgid "City"
-msgstr ""
+msgstr "നഗരം"
 
+#, fuzzy
 msgid "Clarity"
-msgstr ""
+msgstr "വ്യക്തത"
 
+#, fuzzy
 msgid "Classic"
-msgstr ""
+msgstr "ക്ലാസിക്"
 
+#, fuzzy
 msgid "Clear"
-msgstr ""
+msgstr "മായ്ക്കുക"
 
+#, fuzzy
 msgid "Clear All"
-msgstr ""
+msgstr "എല്ലാം മായ്ക്കുക"
 
+#, fuzzy
 msgid "Clear Guides"
-msgstr ""
+msgstr "ഗൈഡുകൾ മായ്ക്കുക"
 
+#, fuzzy
 msgid "Clear History"
-msgstr ""
+msgstr "ചരിത്രം മായ്ക്കുക"
 
+#, fuzzy
 msgid "Clear Recent Files"
-msgstr ""
+msgstr "സമീപകാല ഫയലുകൾ മായ്ക്കുക"
 
+#, fuzzy
 msgid "Clipboard"
-msgstr ""
+msgstr "ക്ലിപ്പ്ബോർഡ്"
 
+#, fuzzy
 msgid "Clipping Mask"
-msgstr ""
+msgstr "ക്ലിപ്പിംഗ് മാസ്ക്"
 
+#, fuzzy
 msgid "Clone"
-msgstr ""
+msgstr "ക്ലോൺ"
 
 #, fuzzy
 msgid "Close"
 msgstr "അടയ്ക്കുക"
 
+#, fuzzy
 msgid "Close (Esc)"
-msgstr ""
+msgstr "അടയ്ക്കുക (Esc)"
 
+#, fuzzy
 msgid "Close All"
-msgstr ""
+msgstr "എല്ലാം അടയ്ക്കുക"
 
+#, fuzzy
 msgid "Close Panel"
-msgstr ""
+msgstr "പാനൽ അടയ്ക്കുക"
 
 msgid "Cmd"
 msgstr ""
 
+#, fuzzy
 msgid "CMYK Color"
-msgstr ""
+msgstr "CMYK നിറം"
 
 msgid "CMYK:"
 msgstr ""
 
+#, fuzzy
 msgid "Coarse Dots"
-msgstr ""
+msgstr "വലിയ കുത്തുകൾ"
 
+#, fuzzy
 msgid "Collapse"
-msgstr ""
+msgstr "ചുരുക്കുക"
 
+#, fuzzy
 msgid "Collate"
-msgstr ""
+msgstr "പകർപ്പുകൾ ക്രമത്തിലാക്കുക"
 
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "നിറം"
 
+#, fuzzy
 msgid "Color Balance"
-msgstr ""
+msgstr "നിറ സന്തുലനം"
 
+#, fuzzy
 msgid "Color Burn"
-msgstr ""
+msgstr "കളർ ബേൺ"
 
+#, fuzzy
 msgid "Color Dodge"
-msgstr ""
+msgstr "കളർ ഡോഡ്ജ്"
 
+#, fuzzy
 msgid "Color Management"
-msgstr ""
+msgstr "നിറ മാനേജ്മെന്റ്"
 
+#, fuzzy
 msgid "Color Mode"
-msgstr ""
+msgstr "നിറ മോഡ്"
 
+#, fuzzy
 msgid "Color Picker"
-msgstr ""
+msgstr "നിറം തിരഞ്ഞെടുക്കൽ"
 
+#, fuzzy
 msgid "Color Settings"
-msgstr ""
+msgstr "നിറ ക്രമീകരണങ്ങൾ"
 
+#, fuzzy
 msgid "Color Settings…"
-msgstr ""
+msgstr "നിറ ക്രമീകരണങ്ങൾ…"
 
+#, fuzzy
 msgid "Color Space"
-msgstr ""
+msgstr "കളർ സ്പേസ്"
 
+#, fuzzy
 msgid "Color Swatches"
-msgstr ""
+msgstr "നിറ സ്വാച്ചുകൾ"
 
+#, fuzzy
 msgid "Color Table"
-msgstr ""
+msgstr "നിറ പട്ടിക"
 
+#, fuzzy
 msgid "Color:"
-msgstr ""
+msgstr "നിറം:"
 
+#, fuzzy
 msgid "Colorize"
-msgstr ""
+msgstr "നിറം നൽകുക"
 
+#, fuzzy
 msgid "Colors"
-msgstr ""
+msgstr "നിറങ്ങൾ"
 
+#, fuzzy
 msgid "Colors:"
-msgstr ""
+msgstr "നിറങ്ങൾ:"
 
+#, fuzzy
 msgid "Color…"
-msgstr ""
+msgstr "നിറം…"
 
+#, fuzzy
 msgid "Colour"
-msgstr ""
+msgstr "നിറം"
 
+#, fuzzy
 msgid "Column width"
-msgstr ""
+msgstr "നിരയുടെ വീതി"
 
+#, fuzzy
 msgid "Columns"
-msgstr ""
+msgstr "നിരകൾ"
 
+#, fuzzy
 msgid "Columns:"
-msgstr ""
+msgstr "നിരകൾ:"
 
+#, fuzzy
 msgid "Combine"
-msgstr ""
+msgstr "സംയോജിപ്പിക്കുക"
 
+#, fuzzy
 msgid "Command"
-msgstr ""
+msgstr "കമാൻഡ്"
 
+#, fuzzy
 msgid "Commands:"
-msgstr ""
+msgstr "കമാൻഡുകൾ:"
 
+#, fuzzy
 msgid "Comment"
-msgstr ""
+msgstr "അഭിപ്രായം"
 
+#, fuzzy
 msgid "Comments"
-msgstr ""
+msgstr "അഭിപ്രായങ്ങൾ"
 
+#, fuzzy
 msgid "Commits"
-msgstr ""
+msgstr "കമിറ്റുകൾ"
 
+#, fuzzy
 msgid "Community"
-msgstr ""
+msgstr "കമ്മ്യൂണിറ്റി"
 
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "കമ്പനി"
 
+#, fuzzy
 msgid "Compare"
-msgstr ""
+msgstr "താരതമ്യം ചെയ്യുക"
 
+#, fuzzy
 msgid "Comparison"
-msgstr ""
+msgstr "താരതമ്യം"
 
+#, fuzzy
 msgid "Compatibility"
-msgstr ""
+msgstr "പൊരുത്തം"
 
+#, fuzzy
 msgid "Composite"
-msgstr ""
+msgstr "സംയുക്തം"
 
+#, fuzzy
 msgid "Compression"
-msgstr ""
+msgstr "കംപ്രഷൻ"
 
+#, fuzzy
 msgid "Cone"
-msgstr ""
+msgstr "വൃത്തസ്തൂപിക"
 
+#, fuzzy
 msgid "Contains"
-msgstr ""
+msgstr "അടങ്ങിയിരിക്കുന്നു"
 
+#, fuzzy
 msgid "Continue"
-msgstr ""
+msgstr "തുടരുക"
 
+#, fuzzy
 msgid "Contrast"
-msgstr ""
+msgstr "കോൺട്രാസ്റ്റ്"
 
+#, fuzzy
 msgid "Contributors"
-msgstr ""
+msgstr "സംഭാവന നൽകിയവർ"
 
+#, fuzzy
 msgid "Convert"
-msgstr ""
+msgstr "പരിവർത്തനം ചെയ്യുക"
 
+#, fuzzy
 msgid "Convert to Shape"
-msgstr ""
+msgstr "ആകൃതിയാക്കി മാറ്റുക"
 
+#, fuzzy
 msgid "Convert to sRGB"
-msgstr ""
+msgstr "sRGB ആക്കി മാറ്റുക"
 
+#, fuzzy
 msgid "Copies"
-msgstr ""
+msgstr "പകർപ്പുകൾ"
 
+#, fuzzy
 msgid "Copies:"
-msgstr ""
+msgstr "പകർപ്പുകൾ:"
 
 #, fuzzy
 msgid "Copy"
 msgstr "പകർത്തുക"
 
+#, fuzzy
 msgid "Copyright"
-msgstr ""
+msgstr "പകർപ്പവകാശം"
 
+#, fuzzy
 msgid "Copyrighted"
-msgstr ""
+msgstr "പകർപ്പവകാശമുള്ളത്"
 
+#, fuzzy
 msgid "Corner"
-msgstr ""
+msgstr "മൂല"
 
+#, fuzzy
 msgid "Corners"
-msgstr ""
+msgstr "മൂലകൾ"
 
+#, fuzzy
 msgid "Correction"
+msgstr "തിരുത്തൽ"
+
+msgid "Couldn't check for a newer font list. Showing the built-in list."
 msgstr ""
 
-msgid "Couldn't open {name}: {e}"
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
 msgstr ""
+
+#, fuzzy
+msgid "Couldn't open {name}: {e}"
+msgstr "{name} തുറക്കാനായില്ല: {e}"
 
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
+#, fuzzy
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
+msgstr "{name} തുറക്കാനായില്ല: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
 msgstr ""
 
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
+
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "രാജ്യം"
 
+#, fuzzy
 msgid "Crack Brightness"
-msgstr ""
+msgstr "വിള്ളലിന്റെ തെളിച്ചം"
 
+#, fuzzy
 msgid "Crack Depth"
-msgstr ""
+msgstr "വിള്ളലിന്റെ ആഴം"
 
+#, fuzzy
 msgid "Crack Spacing"
+msgstr "വിള്ളലുകളുടെ അകലം"
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
 msgstr ""
 
+#, fuzzy
 msgid "Create"
-msgstr ""
+msgstr "സൃഷ്ടിക്കുക"
 
+#, fuzzy
 msgid "Create Clipping Mask"
-msgstr ""
+msgstr "ക്ലിപ്പിംഗ് മാസ്ക് സൃഷ്ടിക്കുക"
 
+#, fuzzy
 msgid "Crop"
-msgstr ""
+msgstr "ക്രോപ്പ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Cross"
-msgstr ""
+msgstr "കുരിശ്"
 
+#, fuzzy
 msgid "Crosshatch"
-msgstr ""
+msgstr "കുറുകെയുള്ള വരകൾ"
 
+#, fuzzy
 msgid "Crystallize"
-msgstr ""
+msgstr "സ്ഫടികമാക്കുക"
 
+#, fuzzy
 msgid "Crystallize…"
-msgstr ""
+msgstr "സ്ഫടികമാക്കുക…"
 
 msgid "Ctrl"
 msgstr ""
 
+#, fuzzy
 msgid "Current"
-msgstr ""
+msgstr "നിലവിലുള്ളത്"
 
+#, fuzzy
 msgid "Current page"
-msgstr ""
+msgstr "നിലവിലെ പേജ്"
 
+#, fuzzy
 msgid "Current Time"
-msgstr ""
+msgstr "നിലവിലെ സമയം"
 
+#, fuzzy
 msgid "Curvature"
-msgstr ""
+msgstr "വക്രത"
 
+#, fuzzy
 msgid "Curve"
-msgstr ""
+msgstr "വക്രം"
 
+#, fuzzy
 msgid "Curves"
-msgstr ""
+msgstr "വക്രങ്ങൾ"
 
+#, fuzzy
 msgid "Curves…"
-msgstr ""
+msgstr "വക്രങ്ങൾ…"
 
+#, fuzzy
 msgid "Custom"
-msgstr ""
+msgstr "ഇഷ്ടാനുസൃതം"
 
+#, fuzzy
 msgid "Customize…"
-msgstr ""
+msgstr "ഇഷ്ടാനുസൃതമാക്കുക…"
 
 #, fuzzy
 msgid "Cut"
 msgstr "മുറിക്കുക"
 
+#, fuzzy
 msgid "Cyan"
-msgstr ""
+msgstr "സയൻ"
 
+#, fuzzy
 msgid "Dark"
-msgstr ""
+msgstr "ഇരുണ്ട"
 
+#, fuzzy
 msgid "Dark Gray"
-msgstr ""
+msgstr "കടും ചാരനിറം"
 
+#, fuzzy
 msgid "Dark gray"
-msgstr ""
+msgstr "കടും ചാരനിറം"
 
+#, fuzzy
 msgid "Dark Strokes"
-msgstr ""
+msgstr "ഇരുണ്ട വരകൾ"
 
+#, fuzzy
 msgid "Dark Theme"
-msgstr ""
+msgstr "ഇരുണ്ട തീം"
 
+#, fuzzy
 msgid "Darken"
-msgstr ""
+msgstr "ഇരുണ്ടതാക്കുക"
 
+#, fuzzy
 msgid "Darkness"
-msgstr ""
+msgstr "ഇരുട്ട്"
 
+#, fuzzy
 msgid "Dashed"
-msgstr ""
+msgstr "വരയിട്ടത്"
 
+#, fuzzy
 msgid "Data"
-msgstr ""
+msgstr "ഡാറ്റ"
 
+#, fuzzy
 msgid "Data Sets"
-msgstr ""
+msgstr "ഡാറ്റ സെറ്റുകൾ"
 
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "തീയതി"
 
+#, fuzzy
 msgid "Date and Time"
-msgstr ""
+msgstr "തീയതിയും സമയവും"
 
+#, fuzzy
 msgid "Date Created"
-msgstr ""
+msgstr "സൃഷ്ടിച്ച തീയതി"
 
+#, fuzzy
 msgid "Date format"
-msgstr ""
+msgstr "തീയതി ഫോർമാറ്റ്"
 
+#, fuzzy
 msgid "Dates"
-msgstr ""
+msgstr "തീയതികൾ"
 
+#, fuzzy
 msgid "De-Interlace"
-msgstr ""
+msgstr "ഡീ-ഇന്റർലേസ്"
 
+#, fuzzy
 msgid "Decrease Font Size"
-msgstr ""
+msgstr "അക്ഷരവലുപ്പം കുറയ്ക്കുക"
 
+#, fuzzy
 msgid "Default"
-msgstr ""
+msgstr "സ്വതേയുള്ളത്"
 
 #, fuzzy
 msgid "Delete"
 msgstr "നീക്കം ചെയ്യുക"
 
+#, fuzzy
 msgid "Delete Brush"
-msgstr ""
+msgstr "ബ്രഷ് ഇല്ലാതാക്കുക"
 
+#, fuzzy
 msgid "Delete Group"
-msgstr ""
+msgstr "ഗ്രൂപ്പ് ഇല്ലാതാക്കുക"
 
 #, fuzzy
 msgid "Delete Layer"
 msgstr "ലെയർ നീക്കം ചെയ്യുക"
 
+#, fuzzy
 msgid "Delete Mask"
-msgstr ""
+msgstr "മാസ്ക് ഇല്ലാതാക്കുക"
 
+#, fuzzy
 msgid "Delete Style"
-msgstr ""
+msgstr "ശൈലി ഇല്ലാതാക്കുക"
 
+#, fuzzy
 msgid "Delete Workspace"
-msgstr ""
+msgstr "വർക്ക്സ്പേസ് ഇല്ലാതാക്കുക"
 
+#, fuzzy
 msgid "Deleted"
-msgstr ""
+msgstr "ഇല്ലാതാക്കി"
 
+#, fuzzy
 msgid "Delete…"
-msgstr ""
+msgstr "ഇല്ലാതാക്കുക…"
 
+#, fuzzy
 msgid "Depth"
-msgstr ""
+msgstr "ആഴം"
 
+#, fuzzy
 msgid "Desaturate"
-msgstr ""
+msgstr "നിറപ്പൊലിമ കളയുക"
 
+#, fuzzy
 msgid "Descending"
-msgstr ""
+msgstr "അവരോഹണക്രമം"
 
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "വിവരണം"
 
+#, fuzzy
 msgid "Description:"
-msgstr ""
+msgstr "വിവരണം:"
 
+#, fuzzy
 msgid "Deselect"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തത് ഒഴിവാക്കുക"
 
+#, fuzzy
 msgid "Deselect All"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തതെല്ലാം ഒഴിവാക്കുക"
 
+#, fuzzy
 msgid "Destination"
-msgstr ""
+msgstr "ലക്ഷ്യസ്ഥാനം"
 
+#, fuzzy
 msgid "Destination:"
-msgstr ""
+msgstr "ലക്ഷ്യസ്ഥാനം:"
 
+#, fuzzy
 msgid "Details"
-msgstr ""
+msgstr "വിശദാംശങ്ങൾ"
 
+#, fuzzy
 msgid "Diagonal"
-msgstr ""
+msgstr "കോണോടുകോൺ"
 
+#, fuzzy
 msgid "Diameter"
-msgstr ""
+msgstr "വ്യാസം"
 
+#, fuzzy
 msgid "Diameter:"
-msgstr ""
+msgstr "വ്യാസം:"
 
+#, fuzzy
 msgid "Diamond"
-msgstr ""
+msgstr "ഡയമണ്ട്"
 
+#, fuzzy
 msgid "Difference"
-msgstr ""
+msgstr "വ്യത്യാസം"
 
+#, fuzzy
 msgid "Diffuse Glow"
-msgstr ""
+msgstr "പരന്ന തിളക്കം"
 
+#, fuzzy
 msgid "Diffusion"
-msgstr ""
+msgstr "വ്യാപനം"
 
+#, fuzzy
 msgid "Digits"
-msgstr ""
+msgstr "അക്കങ്ങൾ"
 
+#, fuzzy
 msgid "Dimensions"
-msgstr ""
+msgstr "അളവുകൾ"
 
+#, fuzzy
 msgid "Direct Selection Tool"
-msgstr ""
+msgstr "നേരിട്ടുള്ള തിരഞ്ഞെടുക്കൽ ഉപകരണം"
 
+#, fuzzy
 msgid "Direction"
-msgstr ""
+msgstr "ദിശ"
 
+#, fuzzy
 msgid "Direction Balance"
-msgstr ""
+msgstr "ദിശാ സന്തുലനം"
 
+#, fuzzy
 msgid "Direction:"
-msgstr ""
+msgstr "ദിശ:"
 
+#, fuzzy
 msgid "Discard"
-msgstr ""
+msgstr "ഉപേക്ഷിക്കുക"
 
 msgid "Discord"
 msgstr ""
 
+#, fuzzy
 msgid "Discretionary Ligatures"
-msgstr ""
+msgstr "ഐച്ഛിക കൂട്ടക്ഷരങ്ങൾ"
 
+#, fuzzy
 msgid "Dismiss"
-msgstr ""
+msgstr "ഒഴിവാക്കുക"
 
+#, fuzzy
 msgid "Display"
-msgstr ""
+msgstr "ഡിസ്‌പ്ലേ"
 
+#, fuzzy
 msgid "Display name"
-msgstr ""
+msgstr "പ്രദർശന നാമം"
 
+#, fuzzy
 msgid "Distance"
-msgstr ""
+msgstr "ദൂരം"
 
+#, fuzzy
 msgid "Distort"
-msgstr ""
+msgstr "വികലമാക്കുക"
 
+#, fuzzy
 msgid "Distortion"
-msgstr ""
+msgstr "വികലത"
 
+#, fuzzy
 msgid "Distribute"
-msgstr ""
+msgstr "തുല്യമായി വിതരണം ചെയ്യുക"
 
+#, fuzzy
 msgid "Divide"
-msgstr ""
+msgstr "ഹരിക്കുക"
 
+#, fuzzy
 msgid "Dock Panel"
-msgstr ""
+msgstr "പാനൽ ഡോക്ക് ചെയ്യുക"
 
+#, fuzzy
 msgid "Document"
-msgstr ""
+msgstr "ഡോക്യുമെന്റ്"
 
+#, fuzzy
 msgid "Document Title"
-msgstr ""
+msgstr "ഡോക്യുമെന്റ് ശീർഷകം"
 
+#, fuzzy
 msgid "Documents"
-msgstr ""
+msgstr "ഡോക്യുമെന്റുകൾ"
 
+#, fuzzy
 msgid "Don't Save"
-msgstr ""
+msgstr "സംരക്ഷിക്കേണ്ട"
 
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "പൂർത്തിയായി"
 
+#, fuzzy
 msgid "Dot"
-msgstr ""
+msgstr "കുത്ത്"
 
+#, fuzzy
 msgid "Dots"
-msgstr ""
+msgstr "കുത്തുകൾ"
 
+#, fuzzy
 msgid "Dotted"
-msgstr ""
+msgstr "കുത്തിട്ടത്"
 
+#, fuzzy
 msgid "Double-click"
-msgstr ""
+msgstr "ഡബിൾ-ക്ലിക്ക്"
 
+#, fuzzy
 msgid "Down"
-msgstr ""
+msgstr "താഴേക്ക്"
 
+#, fuzzy
 msgid "Download"
+msgstr "ഡൗൺലോഡ് ചെയ്യുക"
+
+msgid "Download canceled."
 msgstr ""
 
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "ഡ്രാഫ്റ്റ്"
 
+#, fuzzy
 msgid "Draw"
-msgstr ""
+msgstr "വരയ്ക്കുക"
 
+#, fuzzy
 msgid "Drop Shadow"
-msgstr ""
+msgstr "വീഴുന്ന നിഴൽ"
 
+#, fuzzy
 msgid "Drop Shadow…"
-msgstr ""
+msgstr "വീഴുന്ന നിഴൽ…"
 
 #, fuzzy
 msgid "Duplicate"
 msgstr "പകർപ്പ് ഉണ്ടാക്കുക"
 
+#, fuzzy
 msgid "Duplicate Layer"
-msgstr ""
+msgstr "ലെയറിന്റെ പകർപ്പ് ഉണ്ടാക്കുക"
 
+#, fuzzy
 msgid "Duplicate…"
-msgstr ""
+msgstr "പകർപ്പ് ഉണ്ടാക്കുക…"
 
+#, fuzzy
 msgid "Duplication"
-msgstr ""
+msgstr "പകർപ്പെടുക്കൽ"
 
+#, fuzzy
 msgid "Duration"
-msgstr ""
+msgstr "ദൈർഘ്യം"
 
+#, fuzzy
 msgid "Dutch"
-msgstr ""
+msgstr "ഡച്ച്"
 
+#, fuzzy
 msgid "Dynamic"
-msgstr ""
+msgstr "ചലനാത്മകം"
 
+#, fuzzy
 msgid "Dynamics"
-msgstr ""
+msgstr "ഡൈനാമിക്സ്"
 
+#, fuzzy
 msgid "Edge"
-msgstr ""
+msgstr "അരിക്"
 
+#, fuzzy
 msgid "Edge Brightness"
-msgstr ""
+msgstr "അരികിന്റെ തെളിച്ചം"
 
+#, fuzzy
 msgid "Edge Intensity"
-msgstr ""
+msgstr "അരികിന്റെ തീവ്രത"
 
+#, fuzzy
 msgid "Edge Only"
-msgstr ""
+msgstr "അരിക് മാത്രം"
 
+#, fuzzy
 msgid "Edge Simplicity"
-msgstr ""
+msgstr "അരികിന്റെ ലാളിത്യം"
 
+#, fuzzy
 msgid "Edge Thickness"
-msgstr ""
+msgstr "അരികിന്റെ കനം"
 
+#, fuzzy
 msgid "Edge Width"
-msgstr ""
+msgstr "അരികിന്റെ വീതി"
 
 #, fuzzy
 msgid "Edit"
 msgstr "തിരുത്തുക"
 
+#, fuzzy
 msgid "Edit Contents"
-msgstr ""
+msgstr "ഉള്ളടക്കം തിരുത്തുക"
 
+#, fuzzy
 msgid "Edit Original"
-msgstr ""
+msgstr "യഥാർത്ഥം തിരുത്തുക"
 
+#, fuzzy
 msgid "Edit Toolbar"
-msgstr ""
+msgstr "ടൂൾബാർ തിരുത്തുക"
 
+#, fuzzy
 msgid "Editing"
-msgstr ""
+msgstr "തിരുത്തൽ"
 
+#, fuzzy
 msgid "Edit…"
-msgstr ""
+msgstr "തിരുത്തുക…"
 
+#, fuzzy
 msgid "Effect"
-msgstr ""
+msgstr "ഇഫക്റ്റ്"
 
+#, fuzzy
 msgid "Effects"
-msgstr ""
+msgstr "ഇഫക്റ്റുകൾ"
 
+#, fuzzy
 msgid "Elevation"
-msgstr ""
+msgstr "ഉയർച്ച"
 
+#, fuzzy
 msgid "Eliminate"
-msgstr ""
+msgstr "ഒഴിവാക്കുക"
 
+#, fuzzy
 msgid "Ellipse"
-msgstr ""
+msgstr "ദീർഘവൃത്തം"
 
+#, fuzzy
 msgid "Ellipse Tool"
-msgstr ""
+msgstr "ദീർഘവൃത്ത ഉപകരണം"
 
+#, fuzzy
 msgid "Ellipsis"
-msgstr ""
+msgstr "എലിപ്സിസ്"
 
+#, fuzzy
 msgid "Em Dash"
-msgstr ""
+msgstr "എം ഡാഷ്"
 
+#, fuzzy
 msgid "Em Space"
-msgstr ""
+msgstr "എം സ്പേസ്"
 
+#, fuzzy
 msgid "Embed"
-msgstr ""
+msgstr "ഉൾച്ചേർക്കുക"
 
+#, fuzzy
 msgid "Emboss"
-msgstr ""
+msgstr "എംബോസ് ചെയ്യുക"
 
+#, fuzzy
 msgid "En Dash"
-msgstr ""
+msgstr "എൻ ഡാഷ്"
 
+#, fuzzy
 msgid "En Space"
-msgstr ""
+msgstr "എൻ സ്പേസ്"
 
+#, fuzzy
 msgid "Enable"
-msgstr ""
+msgstr "പ്രവർത്തനക്ഷമമാക്കുക"
 
+#, fuzzy
 msgid "Endpoint"
-msgstr ""
+msgstr "അന്ത്യബിന്ദു"
 
+#, fuzzy
 msgid "Enlarged"
-msgstr ""
+msgstr "വലുതാക്കിയത്"
 
+#, fuzzy
 msgid "Enter"
-msgstr ""
+msgstr "എന്റർ"
 
+#, fuzzy
 msgid "Entire Font"
-msgstr ""
+msgstr "മുഴുവൻ അക്ഷരരൂപം"
 
+#, fuzzy
 msgid "Envelope DL"
-msgstr ""
+msgstr "കവർ DL"
 
+#, fuzzy
 msgid "Erase"
-msgstr ""
+msgstr "മായ്ച്ചുകളയുക"
 
+#, fuzzy
 msgid "Eraser"
-msgstr ""
+msgstr "ഇറേസർ"
 
+#, fuzzy
 msgid "Eraser Tool"
-msgstr ""
+msgstr "ഇറേസർ ഉപകരണം"
 
+#, fuzzy
 msgid "Error"
-msgstr ""
+msgstr "പിശക്"
 
+#, fuzzy
 msgid "Even Fields"
-msgstr ""
+msgstr "ഇരട്ട ഫീൽഡുകൾ"
 
+#, fuzzy
 msgid "Even pages only"
-msgstr ""
+msgstr "ഇരട്ട പേജുകൾ മാത്രം"
 
+#, fuzzy
 msgid "Exact"
-msgstr ""
+msgstr "കൃത്യം"
 
+#, fuzzy
 msgid "Example: {sample}"
-msgstr ""
+msgstr "ഉദാഹരണം: {sample}"
 
+#, fuzzy
 msgid "Exclusion"
-msgstr ""
+msgstr "ഒഴിവാക്കൽ"
 
+#, fuzzy
 msgid "Exit"
-msgstr ""
+msgstr "പുറത്തുകടക്കുക"
 
+#, fuzzy
 msgid "Expand"
-msgstr ""
+msgstr "വികസിപ്പിക്കുക"
 
+#, fuzzy
 msgid "Export"
-msgstr ""
+msgstr "കയറ്റുമതി ചെയ്യുക"
 
+#, fuzzy
 msgid "Export As"
-msgstr ""
+msgstr "ഇങ്ങനെ കയറ്റുമതി ചെയ്യുക"
 
+#, fuzzy
 msgid "Export As…"
-msgstr ""
+msgstr "ഇങ്ങനെ കയറ്റുമതി ചെയ്യുക…"
 
+#, fuzzy
 msgid "Export Options"
-msgstr ""
+msgstr "കയറ്റുമതി ഓപ്ഷനുകൾ"
 
+#, fuzzy
 msgid "Export PDF"
-msgstr ""
+msgstr "PDF കയറ്റുമതി ചെയ്യുക"
 
+#, fuzzy
 msgid "Export to"
-msgstr ""
+msgstr "കയറ്റുമതി ചെയ്യേണ്ട ഇടം"
 
+#, fuzzy
 msgid "Exported to {path}"
-msgstr ""
+msgstr "{path} എന്നതിലേക്ക് കയറ്റുമതി ചെയ്തു"
 
+#, fuzzy
 msgid "Exported {path}"
-msgstr ""
+msgstr "{path} കയറ്റുമതി ചെയ്തു"
 
 #, fuzzy
 msgid "Export…"
 msgstr "കയറ്റുമതി ചെയ്യുക…"
 
+#, fuzzy
 msgid "Exposure"
-msgstr ""
+msgstr "എക്സ്പോഷർ"
 
+#, fuzzy
 msgid "Expression"
-msgstr ""
+msgstr "പദപ്രയോഗം"
 
+#, fuzzy
 msgid "Extract"
-msgstr ""
+msgstr "വേർതിരിച്ചെടുക്കുക"
 
+#, fuzzy
 msgid "Eyedropper"
-msgstr ""
+msgstr "ഐഡ്രോപ്പർ"
 
+#, fuzzy
 msgid "Eyedropper Tool"
-msgstr ""
+msgstr "ഐഡ്രോപ്പർ ഉപകരണം"
 
+#, fuzzy
 msgid "Faded Film"
-msgstr ""
+msgstr "മങ്ങിയ ഫിലിം"
 
+#, fuzzy
 msgid "Fast"
-msgstr ""
+msgstr "വേഗം"
 
+#, fuzzy
 msgid "Favorites"
-msgstr ""
+msgstr "പ്രിയപ്പെട്ടവ"
 
+#, fuzzy
 msgid "Feather"
-msgstr ""
+msgstr "ഫെതർ"
 
+#, fuzzy
 msgid "Field"
-msgstr ""
+msgstr "ഫീൽഡ്"
 
+#, fuzzy
 msgid "Field properties"
-msgstr ""
+msgstr "ഫീൽഡ് പ്രോപ്പർട്ടികൾ"
 
+#, fuzzy
 msgid "Fields"
-msgstr ""
+msgstr "ഫീൽഡുകൾ"
 
+#, fuzzy
 msgid "Fields:"
-msgstr ""
+msgstr "ഫീൽഡുകൾ:"
 
 #, fuzzy
 msgid "File"
 msgstr "ഫയൽ"
 
+#, fuzzy
 msgid "File Format"
-msgstr ""
+msgstr "ഫയൽ ഫോർമാറ്റ്"
 
+#, fuzzy
 msgid "File Handling"
-msgstr ""
+msgstr "ഫയൽ കൈകാര്യം ചെയ്യൽ"
 
+#, fuzzy
 msgid "File Info…"
-msgstr ""
+msgstr "ഫയൽ വിവരം…"
 
+#, fuzzy
 msgid "File Name"
-msgstr ""
+msgstr "ഫയൽ പേര്"
 
+#, fuzzy
 msgid "File Size"
-msgstr ""
+msgstr "ഫയൽ വലുപ്പം"
 
+#, fuzzy
 msgid "Files"
-msgstr ""
+msgstr "ഫയലുകൾ"
 
+#, fuzzy
 msgid "Fill"
-msgstr ""
+msgstr "നിറയ്ക്കുക"
 
+#, fuzzy
 msgid "Fill:"
-msgstr ""
+msgstr "നിറയ്ക്കൽ:"
 
+#, fuzzy
 msgid "Filter"
+msgstr "ഫിൽട്ടർ"
+
+msgid "Filters are narrowing the list. Clear them to search every font."
 msgstr ""
 
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+
+#, fuzzy
 msgid "Find"
-msgstr ""
+msgstr "കണ്ടെത്തുക"
 
+#, fuzzy
 msgid "Find and Replace"
-msgstr ""
+msgstr "കണ്ടെത്തി മാറ്റിസ്ഥാപിക്കുക"
 
+#, fuzzy
 msgid "Find Next"
-msgstr ""
+msgstr "അടുത്തത് കണ്ടെത്തുക"
 
+#, fuzzy
 msgid "Find:"
-msgstr ""
+msgstr "കണ്ടെത്തേണ്ടത്:"
 
+#, fuzzy
 msgid "Find…"
-msgstr ""
+msgstr "കണ്ടെത്തുക…"
 
+#, fuzzy
 msgid "Fine Dots"
-msgstr ""
+msgstr "ചെറിയ കുത്തുകൾ"
 
+#, fuzzy
 msgid "Finish"
-msgstr ""
+msgstr "പൂർത്തിയാക്കുക"
 
+#, fuzzy
 msgid "First"
-msgstr ""
+msgstr "ആദ്യത്തേത്"
 
+#, fuzzy
 msgid "First commit"
-msgstr ""
+msgstr "ആദ്യ കമിറ്റ്"
 
+#, fuzzy
 msgid "Fit"
-msgstr ""
+msgstr "പാകമാക്കുക"
 
+#, fuzzy
 msgid "Fit in View"
-msgstr ""
+msgstr "കാഴ്ചയിൽ പാകമാക്കുക"
 
+#, fuzzy
 msgid "Fixed"
-msgstr ""
+msgstr "സ്ഥിരം"
 
+#, fuzzy
 msgid "Flash"
-msgstr ""
+msgstr "ഫ്ലാഷ്"
 
+#, fuzzy
 msgid "Flatten"
-msgstr ""
+msgstr "പരത്തുക"
 
+#, fuzzy
 msgid "Flip"
-msgstr ""
+msgstr "മറിച്ചിടുക"
 
+#, fuzzy
 msgid "Flip Horizontal"
-msgstr ""
+msgstr "തിരശ്ചീനമായി മറിച്ചിടുക"
 
+#, fuzzy
 msgid "Flip Vertical"
-msgstr ""
+msgstr "ലംബമായി മറിച്ചിടുക"
 
+#, fuzzy
 msgid "Focus"
-msgstr ""
+msgstr "ഫോക്കസ്"
 
+#, fuzzy
 msgid "Folder"
-msgstr ""
+msgstr "ഫോൾഡർ"
 
 #, fuzzy
 msgid "Font"
 msgstr "അക്ഷരരൂപം"
 
+msgid "Font list from {date}"
+msgstr ""
+
 #, fuzzy
 msgid "Font Size"
 msgstr "അക്ഷരവലുപ്പം"
 
+#, fuzzy
 msgid "Font size"
-msgstr ""
+msgstr "അക്ഷരവലുപ്പം"
 
+#, fuzzy
 msgid "Font Size:"
-msgstr ""
+msgstr "അക്ഷരവലുപ്പം:"
 
+#, fuzzy
 msgid "Font:"
-msgstr ""
+msgstr "അക്ഷരരൂപം:"
 
+#, fuzzy
 msgid "Fonts"
-msgstr ""
+msgstr "അക്ഷരരൂപങ്ങൾ"
 
+#, fuzzy
 msgid "Format"
-msgstr ""
+msgstr "ഫോർമാറ്റ്"
 
+#, fuzzy
 msgid "Format:"
-msgstr ""
+msgstr "ഫോർമാറ്റ്:"
 
+#, fuzzy
 msgid "Fractions"
-msgstr ""
+msgstr "ഭിന്നസംഖ്യകൾ"
 
+#, fuzzy
 msgid "Frame"
-msgstr ""
+msgstr "ഫ്രെയിം"
 
+#, fuzzy
 msgid "Free"
-msgstr ""
+msgstr "സ്വതന്ത്രം"
 
+#, fuzzy
 msgid "Free Transform"
-msgstr ""
+msgstr "സ്വതന്ത്ര രൂപാന്തരം"
 
+#, fuzzy
 msgid "French"
-msgstr ""
+msgstr "ഫ്രഞ്ച്"
 
+#, fuzzy
 msgid "Frequency"
-msgstr ""
+msgstr "ആവൃത്തി"
 
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "മുതൽ"
 
+#, fuzzy
 msgid "Frosted"
-msgstr ""
+msgstr "മഞ്ഞുമൂടിയത്"
 
+#, fuzzy
 msgid "Full"
-msgstr ""
+msgstr "പൂർണ്ണം"
 
+#, fuzzy
 msgid "Full Screen"
-msgstr ""
+msgstr "പൂർണ്ണ സ്ക്രീൻ"
 
+#, fuzzy
 msgid "Full Screen Mode"
-msgstr ""
+msgstr "പൂർണ്ണ സ്ക്രീൻ മോഡ്"
 
+#, fuzzy
 msgid "Functions"
-msgstr ""
+msgstr "ഫംഗ്ഷനുകൾ"
 
+#, fuzzy
 msgid "Gamma"
-msgstr ""
+msgstr "ഗാമ"
 
+#, fuzzy
 msgid "Gamma Correction"
-msgstr ""
+msgstr "ഗാമ തിരുത്തൽ"
 
+#, fuzzy
 msgid "Gamut Warning"
-msgstr ""
+msgstr "ഗാമറ്റ് മുന്നറിയിപ്പ്"
 
+#, fuzzy
 msgid "Gaussian Blur"
-msgstr ""
+msgstr "ഗൗസിയൻ മങ്ങൽ"
 
+#, fuzzy
 msgid "Gaussian Blur…"
-msgstr ""
+msgstr "ഗൗസിയൻ മങ്ങൽ…"
 
 #, fuzzy
 msgid "General"
 msgstr "പൊതുവായത്"
 
+#, fuzzy
 msgid "General…"
-msgstr ""
+msgstr "പൊതുവായത്…"
 
+#, fuzzy
 msgid "Generate"
-msgstr ""
+msgstr "സൃഷ്ടിച്ചെടുക്കുക"
 
+#, fuzzy
 msgid "Geometry"
-msgstr ""
+msgstr "ജ്യാമിതി"
 
+#, fuzzy
 msgid "German"
-msgstr ""
+msgstr "ജർമ്മൻ"
 
 msgid "GitHub"
 msgstr ""
 
+#, fuzzy
 msgid "Glass"
-msgstr ""
+msgstr "ചില്ല്"
 
+#, fuzzy
 msgid "Global"
-msgstr ""
+msgstr "ആഗോളം"
 
+#, fuzzy
 msgid "Glow"
-msgstr ""
+msgstr "തിളക്കം"
 
+#, fuzzy
 msgid "Glow Brightness"
-msgstr ""
+msgstr "തിളക്കത്തിന്റെ തെളിച്ചം"
 
+#, fuzzy
 msgid "Glow Size"
-msgstr ""
+msgstr "തിളക്കത്തിന്റെ വലുപ്പം"
 
+#, fuzzy
 msgid "Glyphs"
-msgstr ""
+msgstr "ഗ്ലിഫുകൾ"
 
+#, fuzzy
 msgid "Good"
-msgstr ""
+msgstr "നല്ലത്"
 
+#, fuzzy
 msgid "Gradient"
-msgstr ""
+msgstr "ഗ്രേഡിയന്റ്"
 
+#, fuzzy
 msgid "Gradient Tool"
-msgstr ""
+msgstr "ഗ്രേഡിയന്റ് ഉപകരണം"
 
+#, fuzzy
 msgid "Gradients"
-msgstr ""
+msgstr "ഗ്രേഡിയന്റുകൾ"
 
+#, fuzzy
 msgid "Grain"
-msgstr ""
+msgstr "തരി"
 
+#, fuzzy
 msgid "Grain Type"
-msgstr ""
+msgstr "തരിയുടെ തരം"
 
+#, fuzzy
 msgid "Graininess"
-msgstr ""
+msgstr "തരിതരിപ്പ്"
 
+#, fuzzy
 msgid "Grainy Dots"
-msgstr ""
+msgstr "തരിതരിയായ കുത്തുകൾ"
 
+#, fuzzy
 msgid "Graphic"
-msgstr ""
+msgstr "ഗ്രാഫിക്"
 
+#, fuzzy
 msgid "Graphics"
-msgstr ""
+msgstr "ഗ്രാഫിക്സ്"
 
+#, fuzzy
 msgid "Gray"
-msgstr ""
+msgstr "ചാരനിറം"
 
+#, fuzzy
 msgid "Gray Gamma 2.2"
-msgstr ""
+msgstr "ഗ്രേ ഗാമ 2.2"
 
+#, fuzzy
 msgid "Grayscale"
-msgstr ""
+msgstr "ഗ്രേസ്കെയിൽ"
 
+#, fuzzy
 msgid "Green"
-msgstr ""
+msgstr "പച്ച"
 
+#, fuzzy
 msgid "Grid"
-msgstr ""
+msgstr "ഗ്രിഡ്"
 
+#, fuzzy
 msgid "Grid Size:"
-msgstr ""
+msgstr "ഗ്രിഡ് വലുപ്പം:"
 
+#, fuzzy
 msgid "Grid view"
-msgstr ""
+msgstr "ഗ്രിഡ് കാഴ്ച"
 
+#, fuzzy
 msgid "Gridline every"
-msgstr ""
+msgstr "ഗ്രിഡ്‌ലൈൻ അകലം"
 
+#, fuzzy
 msgid "Group"
-msgstr ""
+msgstr "ഗ്രൂപ്പ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Group with"
-msgstr ""
+msgstr "ഇതിനൊപ്പം ഗ്രൂപ്പ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Groups"
-msgstr ""
+msgstr "ഗ്രൂപ്പുകൾ"
 
+#, fuzzy
 msgid "Grout Width"
-msgstr ""
+msgstr "വിടവിന്റെ വീതി"
 
+#, fuzzy
 msgid "Guides"
-msgstr ""
+msgstr "ഗൈഡുകൾ"
 
+#, fuzzy
 msgid "Halftone Pattern"
-msgstr ""
+msgstr "ഹാഫ്ടോൺ പാറ്റേൺ"
 
+#, fuzzy
 msgid "Hand"
-msgstr ""
+msgstr "കൈ"
 
+#, fuzzy
 msgid "Hand Tool"
-msgstr ""
+msgstr "കൈ ഉപകരണം"
 
+#, fuzzy
 msgid "Hard"
-msgstr ""
+msgstr "കടുപ്പം"
 
+#, fuzzy
 msgid "Hard Light"
-msgstr ""
+msgstr "കടുത്ത പ്രകാശം"
 
+#, fuzzy
 msgid "Hard Mix"
-msgstr ""
+msgstr "കടുത്ത മിശ്രണം"
 
+#, fuzzy
 msgid "Headings"
-msgstr ""
+msgstr "തലക്കെട്ടുകൾ"
 
+#, fuzzy
 msgid "Heart"
-msgstr ""
+msgstr "ഹൃദയം"
 
+#, fuzzy
 msgid "Height"
-msgstr ""
+msgstr "ഉയരം"
 
+#, fuzzy
 msgid "Height:"
-msgstr ""
+msgstr "ഉയരം:"
 
+#, fuzzy
 msgid "Help"
-msgstr ""
+msgstr "സഹായം"
 
+#, fuzzy
 msgid "Hexagon"
-msgstr ""
+msgstr "ഷഡ്ഭുജം"
 
+#, fuzzy
 msgid "Hidden"
-msgstr ""
+msgstr "മറച്ചത്"
 
+#, fuzzy
 msgid "Hidden text"
-msgstr ""
+msgstr "മറച്ച എഴുത്ത്"
 
+#, fuzzy
 msgid "Hide"
-msgstr ""
+msgstr "മറയ്ക്കുക"
 
+#, fuzzy
 msgid "Hide All"
-msgstr ""
+msgstr "എല്ലാം മറയ്ക്കുക"
 
+#, fuzzy
 msgid "Hide Grid"
+msgstr "ഗ്രിഡ് മറയ്ക്കുക"
+
+msgid "Hide installed fonts"
 msgstr ""
 
+#, fuzzy
 msgid "Hide Others"
-msgstr ""
+msgstr "മറ്റുള്ളവ മറയ്ക്കുക"
 
+#, fuzzy
 msgid "High"
-msgstr ""
+msgstr "ഉയർന്നത്"
 
+#, fuzzy
 msgid "High Pass"
-msgstr ""
+msgstr "ഹൈ പാസ്"
 
+#, fuzzy
 msgid "High Resolution"
-msgstr ""
+msgstr "ഉയർന്ന റെസല്യൂഷൻ"
 
+#, fuzzy
 msgid "High resolution"
-msgstr ""
+msgstr "ഉയർന്ന റെസല്യൂഷൻ"
 
+#, fuzzy
 msgid "Highlight Area"
-msgstr ""
+msgstr "ഹൈലൈറ്റ് ഏരിയ"
 
+#, fuzzy
 msgid "Highlights"
-msgstr ""
+msgstr "തെളിഞ്ഞ ഭാഗങ്ങൾ"
 
+#, fuzzy
 msgid "Hindi"
-msgstr ""
+msgstr "ഹിന്ദി"
 
+#, fuzzy
 msgid "Histogram"
-msgstr ""
+msgstr "ഹിസ്റ്റോഗ്രാം"
 
+#, fuzzy
 msgid "History"
-msgstr ""
+msgstr "ചരിത്രം"
 
+#, fuzzy
 msgid "Hollow"
-msgstr ""
+msgstr "പൊള്ളയായത്"
 
+#, fuzzy
 msgid "Home"
-msgstr ""
+msgstr "ഹോം"
 
+#, fuzzy
 msgid "Horizontal"
-msgstr ""
+msgstr "തിരശ്ചീനം"
 
+#, fuzzy
 msgid "Horizontal scale"
-msgstr ""
+msgstr "തിരശ്ചീന സ്കെയിൽ"
 
+#, fuzzy
 msgid "Horizontally"
-msgstr ""
+msgstr "തിരശ്ചീനമായി"
 
+#, fuzzy
 msgid "Hue"
-msgstr ""
+msgstr "വർണ്ണഭേദം"
 
+#, fuzzy
 msgid "Hue Shift"
-msgstr ""
+msgstr "വർണ്ണഭേദ മാറ്റം"
 
+#, fuzzy
 msgid "Hue/Saturation…"
-msgstr ""
+msgstr "വർണ്ണഭേദം/പൂരിതത…"
 
+#, fuzzy
 msgid "Hyphenation"
-msgstr ""
+msgstr "ഹൈഫനേഷൻ"
 
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "ഐക്കൺ"
 
+#, fuzzy
 msgid "Ignore"
-msgstr ""
+msgstr "അവഗണിക്കുക"
 
+#, fuzzy
 msgid "Ignore All"
-msgstr ""
+msgstr "എല്ലാം അവഗണിക്കുക"
 
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "ചിത്രം"
 
+#, fuzzy
 msgid "Image Size"
-msgstr ""
+msgstr "ചിത്രത്തിന്റെ വലുപ്പം"
 
+#, fuzzy
 msgid "Images"
-msgstr ""
+msgstr "ചിത്രങ്ങൾ"
 
+#, fuzzy
 msgid "Import"
-msgstr ""
+msgstr "ഇറക്കുമതി ചെയ്യുക"
 
 #, fuzzy
 msgid "Import…"
 msgstr "ഇറക്കുമതി ചെയ്യുക…"
 
+#, fuzzy
 msgid "Inches"
-msgstr ""
+msgstr "ഇഞ്ച്"
 
+#, fuzzy
 msgid "Increase Font Size"
-msgstr ""
+msgstr "അക്ഷരവലുപ്പം കൂട്ടുക"
 
+#, fuzzy
 msgid "Index"
-msgstr ""
+msgstr "സൂചിക"
 
+#, fuzzy
 msgid "Inflate"
-msgstr ""
+msgstr "വീർപ്പിക്കുക"
 
+#, fuzzy
 msgid "Info"
-msgstr ""
+msgstr "വിവരം"
 
+#, fuzzy
 msgid "Inner Glow…"
-msgstr ""
+msgstr "അകത്തെ തിളക്കം…"
 
+#, fuzzy
 msgid "Input:"
-msgstr ""
+msgstr "ഇൻപുട്ട്:"
 
+#, fuzzy
 msgid "Insert"
-msgstr ""
+msgstr "ചേർക്കുക"
 
+#, fuzzy
 msgid "Inside"
-msgstr ""
+msgstr "അകത്ത്"
 
+#, fuzzy
 msgid "Inspect Document"
+msgstr "ഡോക്യുമെന്റ് പരിശോധിക്കുക"
+
+msgid "Install All"
 msgstr ""
 
+#, fuzzy
 msgid "Install Plug-in"
-msgstr ""
+msgstr "പ്ലഗ്-ഇൻ ഇൻസ്റ്റാൾ ചെയ്യുക"
 
+#, fuzzy
 msgid "Install Plug-in…"
-msgstr ""
+msgstr "പ്ലഗ്-ഇൻ ഇൻസ്റ്റാൾ ചെയ്യുക…"
 
+#, fuzzy
 msgid "Intensity"
-msgstr ""
+msgstr "തീവ്രത"
 
+#, fuzzy
 msgid "Interface"
-msgstr ""
+msgstr "ഇന്റർഫേസ്"
 
+#, fuzzy
 msgid "Interface Language"
-msgstr ""
+msgstr "ഇന്റർഫേസ് ഭാഷ"
 
+#, fuzzy
 msgid "Interface language"
-msgstr ""
+msgstr "ഇന്റർഫേസ് ഭാഷ"
 
+#, fuzzy
 msgid "Interface Theme"
-msgstr ""
+msgstr "ഇന്റർഫേസ് തീം"
 
+#, fuzzy
 msgid "Interlaced"
-msgstr ""
+msgstr "ഇന്റർലേസ് ചെയ്തത്"
 
+#, fuzzy
 msgid "Interpolation"
-msgstr ""
+msgstr "ഇന്റർപൊളേഷൻ"
 
+#, fuzzy
 msgid "Intersect"
-msgstr ""
+msgstr "പൊതുഭാഗം എടുക്കുക"
 
+#, fuzzy
 msgid "Intersection"
-msgstr ""
+msgstr "പൊതുഭാഗം"
 
+#, fuzzy
 msgid "Invert"
-msgstr ""
+msgstr "വിപരീതമാക്കുക"
 
+#, fuzzy
 msgid "Invert Mask"
-msgstr ""
+msgstr "മാസ്ക് വിപരീതമാക്കുക"
 
+#, fuzzy
 msgid "Isolate"
-msgstr ""
+msgstr "ഒറ്റപ്പെടുത്തുക"
 
+#, fuzzy
 msgid "Italian"
-msgstr ""
+msgstr "ഇറ്റാലിയൻ"
 
 #, fuzzy
 msgid "Italic"
 msgstr "ചരിഞ്ഞത്"
 
+#, fuzzy
 msgid "Japanese"
-msgstr ""
+msgstr "ജാപ്പനീസ്"
 
+#, fuzzy
 msgid "Join"
-msgstr ""
+msgstr "കൂട്ടിച്ചേർക്കുക"
 
+#, fuzzy
 msgid "Join our Discord"
-msgstr ""
+msgstr "ഞങ്ങളുടെ Discord-ൽ ചേരുക"
 
+#, fuzzy
 msgid "Join the ArtCraft Discord"
-msgstr ""
+msgstr "ArtCraft Discord-ൽ ചേരുക"
 
+#, fuzzy
 msgid "Join the ArtCraft Discord…"
-msgstr ""
+msgstr "ArtCraft Discord-ൽ ചേരുക…"
 
+#, fuzzy
 msgid "Join us on Discord"
-msgstr ""
+msgstr "Discord-ൽ ഞങ്ങളോടൊപ്പം ചേരുക"
 
+#, fuzzy
 msgid "just now"
-msgstr ""
+msgstr "ഇപ്പോൾ"
 
+#, fuzzy
 msgid "Justification"
-msgstr ""
+msgstr "ഇരുവശവും ഒപ്പിക്കൽ"
 
+#, fuzzy
 msgid "Justify"
-msgstr ""
+msgstr "ഇരുവശവും ഒപ്പിക്കുക"
 
+#, fuzzy
 msgid "Keep:"
-msgstr ""
+msgstr "നിലനിർത്തേണ്ടത്:"
 
+#, fuzzy
 msgid "Kerning"
-msgstr ""
+msgstr "കേണിംഗ്"
 
+#, fuzzy
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "കീബോർഡ് കുറുക്കുവഴികൾ"
 
+#, fuzzy
 msgid "Keyboard Shortcuts…"
-msgstr ""
+msgstr "കീബോർഡ് കുറുക്കുവഴികൾ…"
 
+#, fuzzy
 msgid "Keywords"
-msgstr ""
+msgstr "കീവേഡുകൾ"
 
+#, fuzzy
 msgid "Kind"
-msgstr ""
+msgstr "തരം"
 
+#, fuzzy
 msgid "Korean"
-msgstr ""
+msgstr "കൊറിയൻ"
 
 msgid "Lab"
 msgstr ""
 
+#, fuzzy
 msgid "Label"
-msgstr ""
+msgstr "ലേബൽ"
 
+#, fuzzy
 msgid "Labels"
-msgstr ""
+msgstr "ലേബലുകൾ"
 
+#, fuzzy
 msgid "Landscape"
-msgstr ""
+msgstr "ലാൻഡ്‌സ്‌കേപ്പ്"
 
 #, fuzzy
 msgid "Language"
 msgstr "ഭാഷ"
 
+#, fuzzy
 msgid "Language Options"
-msgstr ""
+msgstr "ഭാഷാ ഓപ്ഷനുകൾ"
 
+#, fuzzy
 msgid "Language:"
-msgstr ""
+msgstr "ഭാഷ:"
 
+#, fuzzy
 msgid "Large"
-msgstr ""
+msgstr "വലുത്"
 
+#, fuzzy
 msgid "Lasso"
-msgstr ""
+msgstr "ലാസോ"
 
+#, fuzzy
 msgid "Lasso Tool"
-msgstr ""
+msgstr "ലാസോ ഉപകരണം"
 
+#, fuzzy
 msgid "Last"
-msgstr ""
+msgstr "അവസാനത്തേത്"
 
+#, fuzzy
 msgid "Last commit"
-msgstr ""
+msgstr "അവസാന കമിറ്റ്"
 
+#, fuzzy
 msgid "Later"
-msgstr ""
+msgstr "പിന്നീട്"
 
 #, fuzzy
 msgid "Layer"
 msgstr "ലെയർ"
 
+#, fuzzy
 msgid "Layers"
-msgstr ""
+msgstr "ലെയറുകൾ"
 
+#, fuzzy
 msgid "Layout"
-msgstr ""
+msgstr "ലേഔട്ട്"
 
+#, fuzzy
 msgid "Layout:"
-msgstr ""
+msgstr "ലേഔട്ട്:"
 
+#, fuzzy
 msgid "Leading"
-msgstr ""
+msgstr "ലെഡിംഗ്"
 
+#, fuzzy
 msgid "Left"
-msgstr ""
+msgstr "ഇടത്"
 
+#, fuzzy
 msgid "Left Diagonal"
+msgstr "ഇടത് കോണോടുകോൺ"
+
+msgid "Left in your system's fonts folder because the copies changed: {files}"
 msgstr ""
 
+#, fuzzy
 msgid "Left to Right"
-msgstr ""
+msgstr "ഇടത്തുനിന്ന് വലത്തോട്ട്"
 
+#, fuzzy
 msgid "Left:"
-msgstr ""
+msgstr "ഇടത്:"
 
+#, fuzzy
 msgid "Legal"
-msgstr ""
+msgstr "ലീഗൽ"
 
+#, fuzzy
 msgid "Length"
-msgstr ""
+msgstr "നീളം"
 
+#, fuzzy
 msgid "Length:"
-msgstr ""
+msgstr "നീളം:"
 
+#, fuzzy
 msgid "Lens Flare"
-msgstr ""
+msgstr "ലെൻസ് ഫ്ലെയർ"
 
+#, fuzzy
 msgid "Less"
-msgstr ""
+msgstr "കുറവ്"
 
+#, fuzzy
 msgid "Letter"
-msgstr ""
+msgstr "ലെറ്റർ"
 
+#, fuzzy
 msgid "Level"
-msgstr ""
+msgstr "തലം"
 
+#, fuzzy
 msgid "Level 1"
-msgstr ""
+msgstr "തലം 1"
 
+#, fuzzy
 msgid "Level 2"
-msgstr ""
+msgstr "തലം 2"
 
+#, fuzzy
 msgid "Level 3"
-msgstr ""
+msgstr "തലം 3"
 
+#, fuzzy
 msgid "Level 4"
-msgstr ""
+msgstr "തലം 4"
 
+#, fuzzy
 msgid "Levels"
-msgstr ""
+msgstr "തലങ്ങൾ"
 
+#, fuzzy
 msgid "Levels…"
-msgstr ""
+msgstr "തലങ്ങൾ…"
 
+#, fuzzy
 msgid "Libraries"
-msgstr ""
+msgstr "ലൈബ്രറികൾ"
 
+#, fuzzy
 msgid "Library"
+msgstr "ലൈബ്രറി"
+
+msgid "License text"
 msgstr ""
 
+#, fuzzy
 msgid "Light"
-msgstr ""
+msgstr "ഇളം"
 
+#, fuzzy
 msgid "Light Blue"
-msgstr ""
+msgstr "ഇളം നീല"
 
+#, fuzzy
 msgid "Light Direction"
-msgstr ""
+msgstr "പ്രകാശത്തിന്റെ ദിശ"
 
+#, fuzzy
 msgid "Light Gray"
-msgstr ""
+msgstr "ഇളം ചാരനിറം"
 
+#, fuzzy
 msgid "Light gray"
-msgstr ""
+msgstr "ഇളം ചാരനിറം"
 
+#, fuzzy
 msgid "Light Intensity"
-msgstr ""
+msgstr "പ്രകാശത്തിന്റെ തീവ്രത"
 
+#, fuzzy
 msgid "Light Theme"
-msgstr ""
+msgstr "ഇളം തീം"
 
+#, fuzzy
 msgid "Light Type"
-msgstr ""
+msgstr "പ്രകാശത്തിന്റെ തരം"
 
+#, fuzzy
 msgid "Lighten"
-msgstr ""
+msgstr "ഇളം നിറമാക്കുക"
 
+#, fuzzy
 msgid "Lighter Color"
-msgstr ""
+msgstr "കൂടുതൽ ഇളം നിറം"
 
+#, fuzzy
 msgid "Lighting"
-msgstr ""
+msgstr "പ്രകാശക്രമീകരണം"
 
+#, fuzzy
 msgid "Lighting Effects"
-msgstr ""
+msgstr "പ്രകാശ ഇഫക്റ്റുകൾ"
 
+#, fuzzy
 msgid "Lightness"
-msgstr ""
+msgstr "ഇളംനില"
 
+#, fuzzy
 msgid "Line"
-msgstr ""
+msgstr "രേഖ"
 
+#, fuzzy
 msgid "Line delta"
-msgstr ""
+msgstr "വരി വ്യത്യാസം"
 
+#, fuzzy
 msgid "Line spacing"
-msgstr ""
+msgstr "വരി അകലം"
 
+#, fuzzy
 msgid "Linear"
-msgstr ""
+msgstr "രേഖീയം"
 
+#, fuzzy
 msgid "Linear Burn"
-msgstr ""
+msgstr "ലീനിയർ ബേൺ"
 
+#, fuzzy
 msgid "Linear Gradient"
-msgstr ""
+msgstr "രേഖീയ ഗ്രേഡിയന്റ്"
 
+#, fuzzy
 msgid "Linear Light"
-msgstr ""
+msgstr "രേഖീയ പ്രകാശം"
 
+#, fuzzy
 msgid "Lines"
-msgstr ""
+msgstr "രേഖകൾ"
 
+#, fuzzy
 msgid "Lines +/−"
-msgstr ""
+msgstr "വരികൾ +/−"
 
+#, fuzzy
 msgid "Lines added"
-msgstr ""
+msgstr "ചേർത്ത വരികൾ"
 
+#, fuzzy
 msgid "Lines deleted"
-msgstr ""
+msgstr "ഇല്ലാതാക്കിയ വരികൾ"
 
+#, fuzzy
 msgid "Link"
-msgstr ""
+msgstr "ലിങ്ക്"
 
+#, fuzzy
 msgid "Links"
-msgstr ""
+msgstr "ലിങ്കുകൾ"
 
+#, fuzzy
 msgid "List"
-msgstr ""
+msgstr "ലിസ്റ്റ്"
 
+#, fuzzy
 msgid "List View"
-msgstr ""
+msgstr "ലിസ്റ്റ് കാഴ്ച"
 
+#, fuzzy
 msgid "List view"
-msgstr ""
+msgstr "ലിസ്റ്റ് കാഴ്ച"
 
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "സ്ഥാനം"
 
+#, fuzzy
 msgid "Location:"
-msgstr ""
+msgstr "സ്ഥാനം:"
 
+#, fuzzy
 msgid "Lock"
-msgstr ""
+msgstr "ലോക്ക് ചെയ്യുക"
 
+#, fuzzy
 msgid "Lock Guides"
-msgstr ""
+msgstr "ഗൈഡുകൾ ലോക്ക് ചെയ്യുക"
 
+#, fuzzy
 msgid "Lock Slices"
-msgstr ""
+msgstr "സ്ലൈസുകൾ ലോക്ക് ചെയ്യുക"
 
+#, fuzzy
 msgid "Locked"
-msgstr ""
+msgstr "ലോക്ക് ചെയ്തത്"
 
+#, fuzzy
 msgid "Long Lines"
-msgstr ""
+msgstr "നീണ്ട രേഖകൾ"
 
+#, fuzzy
 msgid "Long Strokes"
-msgstr ""
+msgstr "നീണ്ട വരകൾ"
 
+#, fuzzy
 msgid "Low"
-msgstr ""
+msgstr "താഴ്ന്നത്"
 
+#, fuzzy
 msgid "lowercase"
-msgstr ""
+msgstr "ചെറിയക്ഷരം"
 
+#, fuzzy
 msgid "Luminance"
-msgstr ""
+msgstr "പ്രകാശമാനത"
 
+#, fuzzy
 msgid "Luminosity"
-msgstr ""
+msgstr "ദീപ്തി"
 
+#, fuzzy
 msgid "Magenta"
-msgstr ""
+msgstr "മജന്ത"
 
+#, fuzzy
 msgid "Magic Wand Tool"
-msgstr ""
+msgstr "മാന്ത്രികവടി ഉപകരണം"
 
+#, fuzzy
 msgid "Magnification"
-msgstr ""
+msgstr "വലുതാക്കൽ"
 
+#, fuzzy
 msgid "Margins"
-msgstr ""
+msgstr "മാർജിനുകൾ"
 
+#, fuzzy
 msgid "Mask"
-msgstr ""
+msgstr "മാസ്ക്"
 
+#, fuzzy
 msgid "Masks"
-msgstr ""
+msgstr "മാസ്കുകൾ"
 
+#, fuzzy
 msgid "Matte"
-msgstr ""
+msgstr "മാറ്റ്"
 
+#, fuzzy
 msgid "Maximize"
-msgstr ""
+msgstr "വലുതാക്കുക"
 
+#, fuzzy
 msgid "Maximum"
-msgstr ""
+msgstr "പരമാവധി"
 
+#, fuzzy
 msgid "Measure"
-msgstr ""
+msgstr "അളക്കുക"
 
+#, fuzzy
 msgid "Median"
-msgstr ""
+msgstr "മധ്യമം"
 
+#, fuzzy
 msgid "Medium"
-msgstr ""
+msgstr "ഇടത്തരം"
 
+#, fuzzy
 msgid "Medium Dots"
-msgstr ""
+msgstr "ഇടത്തരം കുത്തുകൾ"
 
+#, fuzzy
 msgid "Medium Gray"
-msgstr ""
+msgstr "ഇടത്തരം ചാരനിറം"
 
+#, fuzzy
 msgid "Medium Lines"
-msgstr ""
+msgstr "ഇടത്തരം രേഖകൾ"
 
+#, fuzzy
 msgid "Merge"
-msgstr ""
+msgstr "ഒന്നിപ്പിക്കുക"
 
+#, fuzzy
 msgid "Merge Cells"
-msgstr ""
+msgstr "സെല്ലുകൾ ഒന്നിപ്പിക്കുക"
 
 #, fuzzy
 msgid "Merge Layers"
 msgstr "ലെയറുകൾ ഒന്നിപ്പിക്കുക"
 
+#, fuzzy
 msgid "Merged PRs"
-msgstr ""
+msgstr "ലയിപ്പിച്ച PR-കൾ"
 
+#, fuzzy
 msgid "Mesh"
-msgstr ""
+msgstr "മെഷ്"
 
+#, fuzzy
 msgid "Message:"
-msgstr ""
+msgstr "സന്ദേശം:"
 
+#, fuzzy
 msgid "Metadata"
-msgstr ""
+msgstr "മെറ്റാഡാറ്റ"
 
+#, fuzzy
 msgid "Method"
-msgstr ""
+msgstr "രീതി"
 
+#, fuzzy
 msgid "Method:"
-msgstr ""
+msgstr "രീതി:"
 
+#, fuzzy
 msgid "Mezzotint"
-msgstr ""
+msgstr "മെസോടിന്റ്"
 
+#, fuzzy
 msgid "Mezzotint…"
-msgstr ""
+msgstr "മെസോടിന്റ്…"
 
+#, fuzzy
 msgid "Middle"
-msgstr ""
+msgstr "നടുവിൽ"
 
+#, fuzzy
 msgid "Midpoint"
-msgstr ""
+msgstr "മധ്യബിന്ദു"
 
+#, fuzzy
 msgid "Midtones"
-msgstr ""
+msgstr "മധ്യ ടോണുകൾ"
 
+#, fuzzy
 msgid "Millimeters"
-msgstr ""
+msgstr "മില്ലിമീറ്റർ"
 
+#, fuzzy
 msgid "Minimize"
-msgstr ""
+msgstr "ചെറുതാക്കുക"
 
+#, fuzzy
 msgid "Minimum"
-msgstr ""
+msgstr "കുറഞ്ഞത്"
 
+#, fuzzy
 msgid "Mirror"
-msgstr ""
+msgstr "പ്രതിബിംബമാക്കുക"
 
+#, fuzzy
 msgid "Missing"
-msgstr ""
+msgstr "കാണാനില്ല"
 
+#, fuzzy
 msgid "Mobile"
-msgstr ""
+msgstr "മൊബൈൽ"
 
+#, fuzzy
 msgid "Mode"
-msgstr ""
+msgstr "മോഡ്"
 
+#, fuzzy
 msgid "Mode:"
-msgstr ""
+msgstr "മോഡ്:"
 
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "മോഡൽ"
 
+#, fuzzy
 msgid "Models"
-msgstr ""
+msgstr "മോഡലുകൾ"
 
+#, fuzzy
 msgid "Modern"
-msgstr ""
+msgstr "ആധുനികം"
 
+#, fuzzy
 msgid "Modified"
-msgstr ""
+msgstr "പരിഷ്കരിച്ചത്"
 
+#, fuzzy
 msgid "Modify"
-msgstr ""
+msgstr "പരിഷ്കരിക്കുക"
 
+#, fuzzy
 msgid "Monitor RGB"
-msgstr ""
+msgstr "മോണിറ്റർ RGB"
 
+#, fuzzy
 msgid "Mono"
-msgstr ""
+msgstr "മോണോ"
 
+#, fuzzy
 msgid "Monochrome"
-msgstr ""
+msgstr "ഏകവർണ്ണം"
 
+#, fuzzy
 msgid "More"
+msgstr "കൂടുതൽ"
+
+msgid "More Install All options"
 msgstr ""
 
+msgid "More options for {family}"
+msgstr ""
+
+#, fuzzy
 msgid "Mosaic"
-msgstr ""
+msgstr "മൊസൈക്"
 
+#, fuzzy
 msgid "Mosaic Tiles"
-msgstr ""
+msgstr "മൊസൈക് ടൈലുകൾ"
 
+#, fuzzy
 msgid "Motion"
-msgstr ""
+msgstr "ചലനം"
 
+#, fuzzy
 msgid "Move"
-msgstr ""
+msgstr "നീക്കുക"
 
+#, fuzzy
 msgid "Move Down"
-msgstr ""
+msgstr "താഴേക്ക് നീക്കുക"
 
+#, fuzzy
 msgid "Move Panel"
-msgstr ""
+msgstr "പാനൽ നീക്കുക"
 
+#, fuzzy
 msgid "Move Up"
-msgstr ""
+msgstr "മുകളിലേക്ക് നീക്കുക"
 
+#, fuzzy
 msgid "Multiply"
-msgstr ""
+msgstr "ഗുണിക്കുക"
 
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "പേര്"
 
+#, fuzzy
 msgid "Name (A–Z)"
-msgstr ""
+msgstr "പേര് (A–Z)"
 
+#, fuzzy
 msgid "Name:"
-msgstr ""
+msgstr "പേര്:"
 
+#, fuzzy
 msgid "Navigation"
-msgstr ""
+msgstr "നാവിഗേഷൻ"
 
+#, fuzzy
 msgid "Navigator"
-msgstr ""
+msgstr "നാവിഗേറ്റർ"
 
+#, fuzzy
 msgid "Neon Glow"
-msgstr ""
+msgstr "നിയോൺ തിളക്കം"
 
+#, fuzzy
 msgid "Never"
-msgstr ""
+msgstr "ഒരിക്കലുമില്ല"
 
 #, fuzzy
 msgid "New"
 msgstr "പുതിയത്"
 
+#, fuzzy
 msgid "New Document"
-msgstr ""
+msgstr "പുതിയ ഡോക്യുമെന്റ്"
 
+#, fuzzy
 msgid "New document"
-msgstr ""
+msgstr "പുതിയ ഡോക്യുമെന്റ്"
 
+#, fuzzy
 msgid "New from Template"
-msgstr ""
+msgstr "ടെംപ്ലേറ്റിൽ നിന്ന് പുതിയത്"
 
+#, fuzzy
 msgid "New Group"
-msgstr ""
+msgstr "പുതിയ ഗ്രൂപ്പ്"
 
+#, fuzzy
 msgid "New Guide"
-msgstr ""
+msgstr "പുതിയ ഗൈഡ്"
 
 #, fuzzy
 msgid "New Layer"
 msgstr "പുതിയ ലെയർ"
 
+#, fuzzy
 msgid "New Layer…"
-msgstr ""
+msgstr "പുതിയ ലെയർ…"
 
+#, fuzzy
 msgid "New Style…"
-msgstr ""
+msgstr "പുതിയ ശൈലി…"
 
+#, fuzzy
 msgid "New Swatch…"
-msgstr ""
+msgstr "പുതിയ സ്വാച്ച്…"
 
+#, fuzzy
 msgid "New Window"
-msgstr ""
+msgstr "പുതിയ വിൻഡോ"
 
+#, fuzzy
 msgid "New Workspace"
-msgstr ""
+msgstr "പുതിയ വർക്ക്സ്പേസ്"
 
+#, fuzzy
 msgid "New Workspace…"
-msgstr ""
+msgstr "പുതിയ വർക്ക്സ്പേസ്…"
 
+#, fuzzy
 msgid "New…"
-msgstr ""
+msgstr "പുതിയത്…"
 
+#, fuzzy
 msgid "Next"
-msgstr ""
+msgstr "അടുത്തത്"
 
+#, fuzzy
 msgid "Next Appearance Mode"
-msgstr ""
+msgstr "അടുത്ത രൂപഭാവ മോഡ്"
 
+#, fuzzy
 msgid "Next Change"
-msgstr ""
+msgstr "അടുത്ത മാറ്റം"
 
+#, fuzzy
 msgid "Next Page"
-msgstr ""
+msgstr "അടുത്ത പേജ്"
 
+#, fuzzy
 msgid "Next page"
-msgstr ""
+msgstr "അടുത്ത പേജ്"
 
+#, fuzzy
 msgid "No"
-msgstr ""
+msgstr "ഇല്ല"
 
+#, fuzzy
 msgid "No Color"
-msgstr ""
+msgstr "നിറമില്ല"
 
+#, fuzzy
 msgid "No Dither"
-msgstr ""
+msgstr "ഡിതർ ഇല്ല"
 
+#, fuzzy
 msgid "No Document"
-msgstr ""
+msgstr "ഡോക്യുമെന്റ് ഇല്ല"
 
+#, fuzzy
 msgid "No document"
-msgstr ""
+msgstr "ഡോക്യുമെന്റ് ഇല്ല"
 
+#, fuzzy
 msgid "No document open"
+msgstr "ഡോക്യുമെന്റൊന്നും തുറന്നിട്ടില്ല"
+
+msgid "No fonts match “{text}”"
 msgstr ""
 
+#, fuzzy
 msgid "No limit"
-msgstr ""
+msgstr "പരിധിയില്ല"
 
+#, fuzzy
 msgid "No matches."
-msgstr ""
+msgstr "പൊരുത്തങ്ങളൊന്നുമില്ല."
 
+#, fuzzy
 msgid "No matching commands"
-msgstr ""
+msgstr "പൊരുത്തപ്പെടുന്ന കമാൻഡുകളില്ല"
 
+#, fuzzy
 msgid "No recent files"
-msgstr ""
+msgstr "സമീപകാല ഫയലുകളില്ല"
 
+#, fuzzy
 msgid "No results"
-msgstr ""
+msgstr "ഫലങ്ങളില്ല"
 
+#, fuzzy
 msgid "No Selection"
-msgstr ""
+msgstr "ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല"
 
+#, fuzzy
 msgid "No selection"
-msgstr ""
+msgstr "ഒന്നും തിരഞ്ഞെടുത്തിട്ടില്ല"
 
+#, fuzzy
 msgid "Noise"
-msgstr ""
+msgstr "നോയ്സ്"
 
+#, fuzzy
 msgid "Nonbreaking Space"
-msgstr ""
+msgstr "മുറിയാത്ത സ്പേസ്"
 
+#, fuzzy
 msgid "None"
-msgstr ""
+msgstr "ഒന്നുമില്ല"
 
+#, fuzzy
 msgid "Normal"
-msgstr ""
+msgstr "സാധാരണ"
 
+#, fuzzy
 msgid "Not available"
-msgstr ""
+msgstr "ലഭ്യമല്ല"
 
+#, fuzzy
 msgid "NTSC Colors"
-msgstr ""
+msgstr "NTSC നിറങ്ങൾ"
 
+#, fuzzy
 msgid "Number"
-msgstr ""
+msgstr "സംഖ്യ"
 
+#, fuzzy
 msgid "Object"
-msgstr ""
+msgstr "ഒബ്ജക്റ്റ്"
 
+#, fuzzy
 msgid "Octagon"
-msgstr ""
+msgstr "അഷ്ടഭുജം"
 
+#, fuzzy
 msgid "Odd Fields"
-msgstr ""
+msgstr "ഒറ്റ ഫീൽഡുകൾ"
 
+#, fuzzy
 msgid "Odd pages only"
-msgstr ""
+msgstr "ഒറ്റ പേജുകൾ മാത്രം"
 
+#, fuzzy
 msgid "Off"
-msgstr ""
+msgstr "ഓഫ്"
 
+#, fuzzy
 msgid "Offline"
-msgstr ""
+msgstr "ഓഫ്‌ലൈൻ"
 
+#, fuzzy
 msgid "Offset"
-msgstr ""
+msgstr "ഓഫ്സെറ്റ്"
 
+#, fuzzy
 msgid "Offset:"
-msgstr ""
+msgstr "ഓഫ്സെറ്റ്:"
 
+#, fuzzy
 msgid "OK"
-msgstr ""
+msgstr "ശരി"
 
+#, fuzzy
 msgid "Omit"
-msgstr ""
+msgstr "വിട്ടുകളയുക"
 
+#, fuzzy
 msgid "On"
-msgstr ""
+msgstr "ഓൺ"
 
+#, fuzzy
 msgid "Only Web Colors"
+msgstr "വെബ് നിറങ്ങൾ മാത്രം"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
 msgstr ""
 
+#, fuzzy
 msgid "Opacity"
-msgstr ""
+msgstr "അതാര്യത"
 
+#, fuzzy
 msgid "Opacity:"
-msgstr ""
+msgstr "അതാര്യത:"
 
+#, fuzzy
 msgid "Open"
-msgstr ""
+msgstr "തുറക്കുക"
 
+#, fuzzy
 msgid "Open link"
-msgstr ""
+msgstr "ലിങ്ക് തുറക്കുക"
 
 #, fuzzy
 msgid "Open Recent"
@@ -2425,1218 +3288,1656 @@ msgstr ""
 msgid "Open…"
 msgstr "തുറക്കുക…"
 
+#, fuzzy
 msgid "Optimized"
-msgstr ""
+msgstr "ഒപ്റ്റിമൈസ് ചെയ്തത്"
 
+#, fuzzy
 msgid "Options"
-msgstr ""
+msgstr "ഓപ്ഷനുകൾ"
 
+#, fuzzy
 msgid "Options…"
-msgstr ""
+msgstr "ഓപ്ഷനുകൾ…"
 
+#, fuzzy
 msgid "Orange"
-msgstr ""
+msgstr "ഓറഞ്ച്"
 
+#, fuzzy
 msgid "Ordinals"
-msgstr ""
+msgstr "ക്രമസംഖ്യകൾ"
 
+#, fuzzy
 msgid "Orientation"
-msgstr ""
+msgstr "ദിശ"
 
+#, fuzzy
 msgid "Orientation:"
-msgstr ""
+msgstr "ദിശ:"
 
+#, fuzzy
 msgid "Original"
-msgstr ""
+msgstr "യഥാർത്ഥം"
 
+#, fuzzy
 msgid "Other"
-msgstr ""
+msgstr "മറ്റുള്ളവ"
 
+#, fuzzy
 msgid "Outer Glow…"
-msgstr ""
+msgstr "പുറത്തെ തിളക്കം…"
 
+#, fuzzy
 msgid "Outline"
-msgstr ""
+msgstr "ബാഹ്യരേഖ"
 
+#, fuzzy
 msgid "Output"
-msgstr ""
+msgstr "ഔട്ട്പുട്ട്"
 
+#, fuzzy
 msgid "Output:"
-msgstr ""
+msgstr "ഔട്ട്പുട്ട്:"
 
+#, fuzzy
 msgid "Outside"
-msgstr ""
+msgstr "പുറത്ത്"
 
+#, fuzzy
 msgid "Oval"
-msgstr ""
+msgstr "ദീർഘവൃത്തം"
 
+#, fuzzy
 msgid "Overlap:"
-msgstr ""
+msgstr "അതിവ്യാപനം:"
 
+#, fuzzy
 msgid "Overlay"
-msgstr ""
+msgstr "ഓവർലേ"
 
+#, fuzzy
 msgid "Package…"
-msgstr ""
+msgstr "പാക്കേജ്…"
 
+#, fuzzy
 msgid "Page"
-msgstr ""
+msgstr "പേജ്"
 
+#, fuzzy
 msgid "Page {page} of {pages}"
-msgstr ""
+msgstr "പേജ് {page} / {pages}"
 
+#, fuzzy
 msgid "Pages"
-msgstr ""
+msgstr "പേജുകൾ"
 
+#, fuzzy
 msgid "Painting"
-msgstr ""
+msgstr "പെയിന്റിംഗ്"
 
+#, fuzzy
 msgid "Panel"
-msgstr ""
+msgstr "പാനൽ"
 
+#, fuzzy
 msgid "Panel menu"
-msgstr ""
+msgstr "പാനൽ മെനു"
 
+#, fuzzy
 msgid "Panel Options…"
-msgstr ""
+msgstr "പാനൽ ഓപ്ഷനുകൾ…"
 
+#, fuzzy
 msgid "Panels"
-msgstr ""
+msgstr "പാനലുകൾ"
 
+#, fuzzy
 msgid "Paper"
-msgstr ""
+msgstr "കടലാസ്"
 
+#, fuzzy
 msgid "Paragraph"
-msgstr ""
+msgstr "ഖണ്ഡിക"
 
+#, fuzzy
 msgid "Paragraph Styles"
-msgstr ""
+msgstr "ഖണ്ഡികാ ശൈലികൾ"
 
+#, fuzzy
 msgid "Password"
-msgstr ""
+msgstr "പാസ്‌വേഡ്"
 
 #, fuzzy
 msgid "Paste"
 msgstr "ഒട്ടിക്കുക"
 
+#, fuzzy
 msgid "Paste Special"
-msgstr ""
+msgstr "പ്രത്യേക ഒട്ടിക്കൽ"
 
+#, fuzzy
 msgid "Patchwork"
-msgstr ""
+msgstr "തുണ്ടുപണി"
 
+#, fuzzy
 msgid "Path"
-msgstr ""
+msgstr "പാത"
 
+#, fuzzy
 msgid "Path:"
-msgstr ""
+msgstr "പാത:"
 
+#, fuzzy
 msgid "Paths"
-msgstr ""
+msgstr "പാതകൾ"
 
+#, fuzzy
 msgid "Pattern"
-msgstr ""
+msgstr "പാറ്റേൺ"
 
+#, fuzzy
 msgid "Pattern Type"
-msgstr ""
+msgstr "പാറ്റേൺ തരം"
 
+#, fuzzy
 msgid "Pause"
-msgstr ""
+msgstr "താൽക്കാലികമായി നിർത്തുക"
 
+#, fuzzy
 msgid "Pen"
-msgstr ""
+msgstr "പേന"
 
+#, fuzzy
 msgid "Pen Tool"
-msgstr ""
+msgstr "പേന ഉപകരണം"
 
+#, fuzzy
 msgid "Pencil"
-msgstr ""
+msgstr "പെൻസിൽ"
 
+#, fuzzy
 msgid "Pencil Tool"
-msgstr ""
+msgstr "പെൻസിൽ ഉപകരണം"
 
+#, fuzzy
 msgid "Pentagon"
-msgstr ""
+msgstr "പഞ്ചഭുജം"
 
+#, fuzzy
 msgid "Percent"
-msgstr ""
+msgstr "ശതമാനം"
 
+#, fuzzy
 msgid "Percentage"
-msgstr ""
+msgstr "ശതമാനം"
 
+#, fuzzy
 msgid "Performance"
-msgstr ""
+msgstr "പ്രകടനം"
 
+#, fuzzy
 msgid "Perimeter"
-msgstr ""
+msgstr "ചുറ്റളവ്"
 
+#, fuzzy
 msgid "Perspective"
-msgstr ""
+msgstr "പരിപ്രേക്ഷ്യം"
 
+#, fuzzy
 msgid "Photo"
-msgstr ""
+msgstr "ഫോട്ടോ"
 
+#, fuzzy
 msgid "Photocopy"
-msgstr ""
+msgstr "ഫോട്ടോകോപ്പി"
 
+#, fuzzy
 msgid "Picas"
-msgstr ""
+msgstr "പൈക്ക"
 
+#, fuzzy
 msgid "Pin Light"
-msgstr ""
+msgstr "പിൻ ലൈറ്റ്"
 
+#, fuzzy
 msgid "Pink"
-msgstr ""
+msgstr "പിങ്ക്"
 
+#, fuzzy
 msgid "Pixel"
-msgstr ""
+msgstr "പിക്സൽ"
 
+#, fuzzy
 msgid "Pixelate"
-msgstr ""
+msgstr "പിക്സലേറ്റ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Pixels"
-msgstr ""
+msgstr "പിക്സലുകൾ"
 
+#, fuzzy
 msgid "Play"
-msgstr ""
+msgstr "പ്ലേ ചെയ്യുക"
 
+#, fuzzy
 msgid "Plug-ins"
-msgstr ""
+msgstr "പ്ലഗ്-ഇന്നുകൾ"
 
+#, fuzzy
 msgid "Point"
-msgstr ""
+msgstr "പോയിന്റ്"
 
+#, fuzzy
 msgid "Pointillize"
-msgstr ""
+msgstr "കുത്തുചിത്രമാക്കുക"
 
+#, fuzzy
 msgid "Pointillize…"
-msgstr ""
+msgstr "കുത്തുചിത്രമാക്കുക…"
 
+#, fuzzy
 msgid "Points"
-msgstr ""
+msgstr "പോയിന്റുകൾ"
 
+#, fuzzy
 msgid "Polygon"
-msgstr ""
+msgstr "ബഹുഭുജം"
 
+#, fuzzy
 msgid "Polygon Tool"
-msgstr ""
+msgstr "ബഹുഭുജ ഉപകരണം"
 
+#, fuzzy
 msgid "Polyline"
-msgstr ""
+msgstr "പോളിലൈൻ"
 
+#, fuzzy
 msgid "Portrait"
-msgstr ""
+msgstr "പോർട്രെയ്റ്റ്"
 
+#, fuzzy
 msgid "Portuguese"
-msgstr ""
+msgstr "പോർച്ചുഗീസ്"
 
+#, fuzzy
 msgid "Position"
-msgstr ""
+msgstr "സ്ഥാനം"
 
+#, fuzzy
 msgid "Position:"
-msgstr ""
+msgstr "സ്ഥാനം:"
 
+#, fuzzy
 msgid "Postcard"
-msgstr ""
+msgstr "പോസ്റ്റ്കാർഡ്"
 
+#, fuzzy
 msgid "Poster"
-msgstr ""
+msgstr "പോസ്റ്റർ"
 
+#, fuzzy
 msgid "Poster Edges"
-msgstr ""
+msgstr "പോസ്റ്റർ അരികുകൾ"
 
+#, fuzzy
 msgid "Posterization"
-msgstr ""
+msgstr "പോസ്റ്ററൈസേഷൻ"
 
+#, fuzzy
 msgid "Posterize"
-msgstr ""
+msgstr "പോസ്റ്ററൈസ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Preferences"
-msgstr ""
+msgstr "മുൻഗണനകൾ"
 
 #, fuzzy
 msgid "Preferences…"
 msgstr "മുൻഗണനകൾ…"
 
+#, fuzzy
 msgid "Prefix"
-msgstr ""
+msgstr "മുൻകുറി"
 
+#, fuzzy
 msgid "Preserve"
-msgstr ""
+msgstr "നിലനിർത്തുക"
 
+#, fuzzy
 msgid "Preserve Luminosity"
-msgstr ""
+msgstr "ദീപ്തി നിലനിർത്തുക"
 
+#, fuzzy
 msgid "Preset"
-msgstr ""
+msgstr "പ്രീസെറ്റ്"
 
+#, fuzzy
 msgid "Preset Manager"
-msgstr ""
+msgstr "പ്രീസെറ്റ് മാനേജർ"
 
+#, fuzzy
 msgid "Preset:"
-msgstr ""
+msgstr "പ്രീസെറ്റ്:"
 
+#, fuzzy
 msgid "Presets"
-msgstr ""
+msgstr "പ്രീസെറ്റുകൾ"
 
+#, fuzzy
 msgid "Presets:"
-msgstr ""
+msgstr "പ്രീസെറ്റുകൾ:"
 
+#, fuzzy
 msgid "Press keys…"
-msgstr ""
+msgstr "കീകൾ അമർത്തുക…"
 
+#, fuzzy
 msgid "Pressure"
-msgstr ""
+msgstr "മർദ്ദം"
 
+#, fuzzy
 msgid "Preview"
+msgstr "പ്രിവ്യൂ"
+
+msgid "Preview of {family} unavailable"
 msgstr ""
 
+#, fuzzy
 msgid "Previous"
-msgstr ""
+msgstr "മുമ്പത്തേത്"
 
+#, fuzzy
 msgid "Previous Change"
-msgstr ""
+msgstr "മുമ്പത്തെ മാറ്റം"
 
+#, fuzzy
 msgid "Previous Page"
-msgstr ""
+msgstr "മുമ്പത്തെ പേജ്"
 
+#, fuzzy
 msgid "Previous page"
-msgstr ""
+msgstr "മുമ്പത്തെ പേജ്"
 
+#, fuzzy
 msgid "Print"
-msgstr ""
+msgstr "അച്ചടിക്കുക"
 
+#, fuzzy
 msgid "Printer"
-msgstr ""
+msgstr "പ്രിന്റർ"
 
+#, fuzzy
 msgid "Printer:"
-msgstr ""
+msgstr "പ്രിന്റർ:"
 
+#, fuzzy
 msgid "Printing"
-msgstr ""
+msgstr "അച്ചടി"
 
 #, fuzzy
 msgid "Print…"
 msgstr "അച്ചടിക്കുക…"
 
+#, fuzzy
 msgid "Profile"
-msgstr ""
+msgstr "പ്രൊഫൈൽ"
 
+#, fuzzy
 msgid "Progressive"
-msgstr ""
+msgstr "പ്രോഗ്രസീവ്"
 
+#, fuzzy
 msgid "Proof Setup"
-msgstr ""
+msgstr "പ്രൂഫ് സജ്ജീകരണം"
 
+#, fuzzy
 msgid "Properties"
-msgstr ""
+msgstr "പ്രോപ്പർട്ടികൾ"
 
+#, fuzzy
 msgid "Protect"
-msgstr ""
+msgstr "പരിരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "PRs"
-msgstr ""
+msgstr "PR-കൾ"
 
+#, fuzzy
 msgid "Public Domain"
-msgstr ""
+msgstr "പൊതുസഞ്ചയം"
 
+#, fuzzy
 msgid "Punctuation"
-msgstr ""
+msgstr "ചിഹ്നനം"
 
+#, fuzzy
 msgid "Purple"
-msgstr ""
+msgstr "പർപ്പിൾ"
 
+#, fuzzy
 msgid "Pyramid"
-msgstr ""
+msgstr "പിരമിഡ്"
 
+#, fuzzy
 msgid "Quality"
-msgstr ""
+msgstr "ഗുണനിലവാരം"
 
+#, fuzzy
 msgid "Quick Actions"
-msgstr ""
+msgstr "ദ്രുത പ്രവർത്തനങ്ങൾ"
 
+#, fuzzy
 msgid "Radial"
-msgstr ""
+msgstr "റേഡിയൽ"
 
+#, fuzzy
 msgid "Radial Blur"
-msgstr ""
+msgstr "റേഡിയൽ മങ്ങൽ"
 
+#, fuzzy
 msgid "Radial Blur…"
-msgstr ""
+msgstr "റേഡിയൽ മങ്ങൽ…"
 
+#, fuzzy
 msgid "Radial Gradient"
-msgstr ""
+msgstr "റേഡിയൽ ഗ്രേഡിയന്റ്"
 
+#, fuzzy
 msgid "Radius"
-msgstr ""
+msgstr "ആരം"
 
+#, fuzzy
 msgid "Radius:"
-msgstr ""
+msgstr "ആരം:"
 
+#, fuzzy
 msgid "Random"
-msgstr ""
+msgstr "ക്രമരഹിതം"
 
+#, fuzzy
 msgid "Range"
-msgstr ""
+msgstr "ശ്രേണി"
 
+#, fuzzy
 msgid "Range:"
-msgstr ""
+msgstr "ശ്രേണി:"
 
+#, fuzzy
 msgid "Rasterize"
-msgstr ""
+msgstr "റാസ്റ്ററൈസ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Ratio"
-msgstr ""
+msgstr "അനുപാതം"
 
+#, fuzzy
 msgid "Rays"
-msgstr ""
+msgstr "കിരണങ്ങൾ"
 
+#, fuzzy
 msgid "Ready"
-msgstr ""
+msgstr "തയ്യാർ"
 
+#, fuzzy
 msgid "Real name"
-msgstr ""
+msgstr "യഥാർത്ഥ പേര്"
 
+#, fuzzy
 msgid "Recent"
-msgstr ""
+msgstr "അടുത്തിടെ ഉപയോഗിച്ചവ"
 
+#, fuzzy
 msgid "Recent Colors"
-msgstr ""
+msgstr "അടുത്തിടെ ഉപയോഗിച്ച നിറങ്ങൾ"
 
+#, fuzzy
 msgid "Recent Files"
-msgstr ""
+msgstr "സമീപകാല ഫയലുകൾ"
 
+#, fuzzy
 msgid "Recover"
-msgstr ""
+msgstr "വീണ്ടെടുക്കുക"
 
+#, fuzzy
 msgid "Rectangle"
-msgstr ""
+msgstr "ദീർഘചതുരം"
 
+#, fuzzy
 msgid "Rectangle Tool"
-msgstr ""
+msgstr "ദീർഘചതുര ഉപകരണം"
 
+#, fuzzy
 msgid "Rectangular"
-msgstr ""
+msgstr "ദീർഘചതുരാകൃതി"
 
+#, fuzzy
 msgid "Red"
-msgstr ""
+msgstr "ചുവപ്പ്"
 
 #, fuzzy
 msgid "Redo"
 msgstr "വീണ്ടും ചെയ്യുക"
 
+#, fuzzy
 msgid "Reduce Noise"
-msgstr ""
+msgstr "നോയ്സ് കുറയ്ക്കുക"
 
+#, fuzzy
 msgid "Refine"
-msgstr ""
+msgstr "മെച്ചപ്പെടുത്തുക"
 
+#, fuzzy
 msgid "Reflected"
-msgstr ""
+msgstr "പ്രതിഫലിച്ചത്"
 
+#, fuzzy
 msgid "Refresh"
-msgstr ""
+msgstr "പുതുക്കുക"
 
+#, fuzzy
 msgid "Regular"
-msgstr ""
+msgstr "റെഗുലർ"
 
+#, fuzzy
 msgid "Relative"
-msgstr ""
+msgstr "ആപേക്ഷികം"
 
+#, fuzzy
 msgid "Relative Colorimetric"
-msgstr ""
+msgstr "ആപേക്ഷിക കളറിമെട്രിക്"
 
+#, fuzzy
 msgid "Relaxed"
-msgstr ""
+msgstr "അയഞ്ഞത്"
 
+#, fuzzy
 msgid "Relief"
-msgstr ""
+msgstr "റിലീഫ്"
 
+#, fuzzy
 msgid "Reload"
-msgstr ""
+msgstr "വീണ്ടും ലോഡ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Remove"
-msgstr ""
+msgstr "നീക്കം ചെയ്യുക"
 
+#, fuzzy
 msgid "Remove Background"
-msgstr ""
+msgstr "പശ്ചാത്തലം നീക്കം ചെയ്യുക"
 
+#, fuzzy
 msgid "Remove from favorites"
+msgstr "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കം ചെയ്യുക"
+
+msgid "Remove {family}?"
 msgstr ""
 
+#, fuzzy
 msgid "Rename"
-msgstr ""
+msgstr "പേര് മാറ്റുക"
 
+#, fuzzy
 msgid "Rename Group…"
-msgstr ""
+msgstr "ഗ്രൂപ്പിന്റെ പേര് മാറ്റുക…"
 
+#, fuzzy
 msgid "Rename Style"
-msgstr ""
+msgstr "ശൈലിയുടെ പേര് മാറ്റുക"
 
 #, fuzzy
 msgid "Rename…"
 msgstr "പേര് മാറ്റുക…"
 
+#, fuzzy
 msgid "Repeat"
-msgstr ""
+msgstr "ആവർത്തിക്കുക"
 
+#, fuzzy
 msgid "Replace"
+msgstr "മാറ്റിസ്ഥാപിക്കുക"
+
+msgid "Replace {family}?"
 msgstr ""
 
+#, fuzzy
 msgid "Replace:"
-msgstr ""
+msgstr "പകരം വയ്ക്കേണ്ടത്:"
 
+#, fuzzy
 msgid "Reply"
-msgstr ""
+msgstr "മറുപടി നൽകുക"
 
+#, fuzzy
 msgid "Report"
-msgstr ""
+msgstr "റിപ്പോർട്ട്"
 
+#, fuzzy
 msgid "Report an Issue…"
-msgstr ""
+msgstr "പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുക…"
 
+#, fuzzy
 msgid "Reselect"
-msgstr ""
+msgstr "വീണ്ടും തിരഞ്ഞെടുക്കുക"
 
+#, fuzzy
 msgid "Reset"
-msgstr ""
+msgstr "പുനഃസജ്ജമാക്കുക"
 
+#, fuzzy
 msgid "Reset Preferences"
-msgstr ""
+msgstr "മുൻഗണനകൾ പുനഃസജ്ജമാക്കുക"
 
+#, fuzzy
 msgid "Reset…"
-msgstr ""
+msgstr "പുനഃസജ്ജമാക്കുക…"
 
+#, fuzzy
 msgid "Resize panel window"
-msgstr ""
+msgstr "പാനൽ വിൻഡോയുടെ വലുപ്പം മാറ്റുക"
 
+#, fuzzy
 msgid "Resize panels"
-msgstr ""
+msgstr "പാനലുകളുടെ വലുപ്പം മാറ്റുക"
 
+#, fuzzy
 msgid "Resolution"
-msgstr ""
+msgstr "റെസല്യൂഷൻ"
 
+#, fuzzy
 msgid "Resolution:"
-msgstr ""
+msgstr "റെസല്യൂഷൻ:"
 
+#, fuzzy
 msgid "Restore"
-msgstr ""
+msgstr "പുനഃസ്ഥാപിക്കുക"
 
+#, fuzzy
 msgid "Result"
-msgstr ""
+msgstr "ഫലം"
 
+#, fuzzy
 msgid "Resume"
-msgstr ""
+msgstr "പുനരാരംഭിക്കുക"
 
+#, fuzzy
 msgid "Reveal in Finder"
-msgstr ""
+msgstr "Finder-ൽ കാണിക്കുക"
 
+#, fuzzy
 msgid "Reverse"
-msgstr ""
+msgstr "തിരിച്ചാക്കുക"
 
+#, fuzzy
 msgid "Reverse the order"
-msgstr ""
+msgstr "ക്രമം തിരിച്ചാക്കുക"
 
+#, fuzzy
 msgid "Revert"
-msgstr ""
+msgstr "മുൻനിലയിലേക്ക് മടങ്ങുക"
 
+#, fuzzy
 msgid "Review"
-msgstr ""
+msgstr "അവലോകനം"
 
 msgid "RGB"
 msgstr ""
 
+#, fuzzy
 msgid "RGB Color"
-msgstr ""
+msgstr "RGB നിറം"
 
 msgid "RGB:"
 msgstr ""
 
+#, fuzzy
 msgid "Right"
-msgstr ""
+msgstr "വലത്"
 
+#, fuzzy
 msgid "Right Diagonal"
-msgstr ""
+msgstr "വലത് കോണോടുകോൺ"
 
+#, fuzzy
 msgid "Right:"
-msgstr ""
+msgstr "വലത്:"
 
+#, fuzzy
 msgid "Rotate"
-msgstr ""
+msgstr "തിരിക്കുക"
 
+#, fuzzy
 msgid "Rotate:"
-msgstr ""
+msgstr "തിരിക്കുക:"
 
+#, fuzzy
 msgid "Rotation"
-msgstr ""
+msgstr "തിരിവ്"
 
+#, fuzzy
 msgid "Rotation:"
-msgstr ""
+msgstr "തിരിവ്:"
 
+#, fuzzy
 msgid "Rounded Rectangle"
-msgstr ""
+msgstr "വൃത്താകൃതിയിലുള്ള മൂലകളുള്ള ദീർഘചതുരം"
 
+#, fuzzy
 msgid "Roundness"
-msgstr ""
+msgstr "ഉരുളിമ"
 
+#, fuzzy
 msgid "Roundness:"
-msgstr ""
+msgstr "ഉരുളിമ:"
 
+#, fuzzy
 msgid "Rows"
-msgstr ""
+msgstr "വരികൾ"
 
+#, fuzzy
 msgid "Ruler"
-msgstr ""
+msgstr "റൂളർ"
 
+#, fuzzy
 msgid "Rulers"
-msgstr ""
+msgstr "റൂളറുകൾ"
 
+#, fuzzy
 msgid "Rulers & Grids"
-msgstr ""
+msgstr "റൂളറുകളും ഗ്രിഡുകളും"
 
+#, fuzzy
 msgid "Russian"
+msgstr "റഷ്യൻ"
+
+msgid "Same name installed"
 msgstr ""
 
+#, fuzzy
 msgid "Sample Size"
+msgstr "സാമ്പിൾ വലുപ്പം"
+
+msgid "Samples load when you reconnect."
 msgstr ""
 
+#, fuzzy
 msgid "Sandstone"
-msgstr ""
+msgstr "മണൽക്കല്ല്"
 
+#, fuzzy
 msgid "Saturation"
-msgstr ""
+msgstr "പൂരിതത"
 
 #, fuzzy
 msgid "Save"
 msgstr "സംരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "Save a Copy"
-msgstr ""
+msgstr "ഒരു പകർപ്പ് സംരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "Save a Copy…"
-msgstr ""
+msgstr "ഒരു പകർപ്പ് സംരക്ഷിക്കുക…"
 
+#, fuzzy
 msgid "Save As"
-msgstr ""
+msgstr "മറ്റൊരു പേരിൽ സംരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "Save as PDF"
-msgstr ""
+msgstr "PDF ആയി സംരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "Save as Template"
-msgstr ""
+msgstr "ടെംപ്ലേറ്റായി സംരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "Save as Template…"
-msgstr ""
+msgstr "ടെംപ്ലേറ്റായി സംരക്ഷിക്കുക…"
 
 #, fuzzy
 msgid "Save As…"
 msgstr "മറ്റൊരു പേരിൽ സംരക്ഷിക്കുക…"
 
+#, fuzzy
 msgid "Save Preset…"
-msgstr ""
+msgstr "പ്രീസെറ്റ് സംരക്ഷിക്കുക…"
 
+#, fuzzy
 msgid "Save Selection"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തത് സംരക്ഷിക്കുക"
 
+#, fuzzy
 msgid "Save Selection…"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തത് സംരക്ഷിക്കുക…"
 
+#, fuzzy
 msgid "Saved"
-msgstr ""
+msgstr "സംരക്ഷിച്ചു"
 
+#, fuzzy
 msgid "Save…"
-msgstr ""
+msgstr "സംരക്ഷിക്കുക…"
 
+#, fuzzy
 msgid "Scale"
-msgstr ""
+msgstr "സ്കെയിൽ"
 
+#, fuzzy
 msgid "Scale:"
-msgstr ""
+msgstr "സ്കെയിൽ:"
 
+#, fuzzy
 msgid "Scaling"
-msgstr ""
+msgstr "സ്കെയിലിംഗ്"
 
+#, fuzzy
 msgid "Scratch Disks"
-msgstr ""
+msgstr "സ്ക്രാച്ച് ഡിസ്കുകൾ"
 
+#, fuzzy
 msgid "Scratch Disks…"
-msgstr ""
+msgstr "സ്ക്രാച്ച് ഡിസ്കുകൾ…"
 
+#, fuzzy
 msgid "Screen"
-msgstr ""
+msgstr "സ്ക്രീൻ"
 
+#, fuzzy
 msgid "Screen Mode"
-msgstr ""
+msgstr "സ്ക്രീൻ മോഡ്"
 
+#, fuzzy
 msgid "Scripts"
-msgstr ""
+msgstr "സ്ക്രിപ്റ്റുകൾ"
 
+#, fuzzy
 msgid "Search"
-msgstr ""
+msgstr "തിരയുക"
 
+#, fuzzy
 msgid "Security"
-msgstr ""
+msgstr "സുരക്ഷ"
 
+#, fuzzy
 msgid "Segments"
-msgstr ""
+msgstr "ഖണ്ഡങ്ങൾ"
 
+#, fuzzy
 msgid "Select"
+msgstr "തിരഞ്ഞെടുക്കുക"
+
+msgid "Select a font to see its styles."
 msgstr ""
 
 #, fuzzy
 msgid "Select All"
 msgstr "എല്ലാം തിരഞ്ഞെടുക്കുക"
 
+#, fuzzy
 msgid "Select Objects"
-msgstr ""
+msgstr "ഒബ്ജക്റ്റുകൾ തിരഞ്ഞെടുക്കുക"
 
+#, fuzzy
 msgid "Select:"
-msgstr ""
+msgstr "തിരഞ്ഞെടുക്കുക:"
 
+#, fuzzy
 msgid "Selected pages"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്ത പേജുകൾ"
 
+#, fuzzy
 msgid "Selection"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തത്"
 
+#, fuzzy
 msgid "Selection Tool"
-msgstr ""
+msgstr "തിരഞ്ഞെടുക്കൽ ഉപകരണം"
 
+#, fuzzy
 msgid "Selective"
-msgstr ""
+msgstr "തിരഞ്ഞെടുത്തവ മാത്രം"
 
+#, fuzzy
 msgid "Send Backward"
-msgstr ""
+msgstr "പിന്നോട്ട് അയയ്ക്കുക"
 
+#, fuzzy
 msgid "Send to Back"
-msgstr ""
+msgstr "ഏറ്റവും പിന്നിലേക്ക് അയയ്ക്കുക"
 
+#, fuzzy
 msgid "Sensitivity"
-msgstr ""
+msgstr "സംവേദനക്ഷമത"
 
+#, fuzzy
 msgid "Sent to {printer}"
-msgstr ""
+msgstr "{printer} എന്നതിലേക്ക് അയച്ചു"
 
+#, fuzzy
 msgid "Services"
-msgstr ""
+msgstr "സേവനങ്ങൾ"
 
+#, fuzzy
 msgid "Set"
-msgstr ""
+msgstr "സജ്ജമാക്കുക"
 
+#, fuzzy
 msgid "Set as Default"
-msgstr ""
+msgstr "സ്വതേയുള്ളതാക്കുക"
 
+#, fuzzy
 msgid "Set:"
-msgstr ""
+msgstr "സെറ്റ്:"
 
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "ക്രമീകരണങ്ങൾ"
 
+#, fuzzy
 msgid "Settings:"
-msgstr ""
+msgstr "ക്രമീകരണങ്ങൾ:"
 
+#, fuzzy
 msgid "Settings…"
-msgstr ""
+msgstr "ക്രമീകരണങ്ങൾ…"
 
+#, fuzzy
 msgid "Shadow"
-msgstr ""
+msgstr "നിഴൽ"
 
+#, fuzzy
 msgid "Shadows"
-msgstr ""
+msgstr "നിഴലുകൾ"
 
+#, fuzzy
 msgid "Shape"
-msgstr ""
+msgstr "ആകൃതി"
 
+#, fuzzy
 msgid "Shape Effects"
-msgstr ""
+msgstr "ആകൃതി ഇഫക്റ്റുകൾ"
 
+#, fuzzy
 msgid "Shape:"
-msgstr ""
+msgstr "ആകൃതി:"
 
+#, fuzzy
 msgid "Shapes"
-msgstr ""
+msgstr "ആകൃതികൾ"
 
+#, fuzzy
 msgid "Share"
-msgstr ""
+msgstr "പങ്കിടുക"
 
+#, fuzzy
 msgid "Sharpen"
-msgstr ""
+msgstr "മൂർച്ച കൂട്ടുക"
 
+#, fuzzy
 msgid "Sharpness"
-msgstr ""
+msgstr "മൂർച്ച"
 
 msgid "Shift"
 msgstr ""
 
+#, fuzzy
 msgid "Short Lines"
-msgstr ""
+msgstr "ചെറിയ രേഖകൾ"
 
+#, fuzzy
 msgid "Short Strokes"
-msgstr ""
+msgstr "ചെറിയ വരകൾ"
 
+#, fuzzy
 msgid "Shortcut"
-msgstr ""
+msgstr "കുറുക്കുവഴി"
 
+#, fuzzy
 msgid "Shortcuts"
-msgstr ""
+msgstr "കുറുക്കുവഴികൾ"
 
+#, fuzzy
 msgid "Show"
-msgstr ""
+msgstr "കാണിക്കുക"
 
+#, fuzzy
 msgid "Show All"
-msgstr ""
+msgstr "എല്ലാം കാണിക്കുക"
 
+#, fuzzy
 msgid "Show Grid"
-msgstr ""
+msgstr "ഗ്രിഡ് കാണിക്കുക"
 
+#, fuzzy
 msgid "Show Guides"
-msgstr ""
+msgstr "ഗൈഡുകൾ കാണിക്കുക"
 
+#, fuzzy
 msgid "Show in Folder"
+msgstr "ഫോൾഡറിൽ കാണിക്കുക"
+
+msgid "Show Installed"
 msgstr ""
 
+msgid "Show License Text"
+msgstr ""
+
+#, fuzzy
 msgid "Show Mask"
-msgstr ""
+msgstr "മാസ്ക് കാണിക്കുക"
 
+#, fuzzy
 msgid "Show Mesh"
+msgstr "മെഷ് കാണിക്കുക"
+
+msgid "Show Notice"
 msgstr ""
 
+#, fuzzy
 msgid "Show Rulers"
-msgstr ""
+msgstr "റൂളറുകൾ കാണിക്കുക"
 
+#, fuzzy
 msgid "Show rulers"
-msgstr ""
+msgstr "റൂളറുകൾ കാണിക്കുക"
 
+#, fuzzy
 msgid "Show Tool Tips"
-msgstr ""
+msgstr "ഉപകരണ സൂചനകൾ കാണിക്കുക"
 
+#, fuzzy
 msgid "Show:"
-msgstr ""
+msgstr "കാണിക്കേണ്ടത്:"
 
+#, fuzzy
 msgid "Sides:"
-msgstr ""
+msgstr "വശങ്ങൾ:"
 
+#, fuzzy
 msgid "Simplify"
-msgstr ""
+msgstr "ലളിതമാക്കുക"
 
+#, fuzzy
 msgid "Size"
-msgstr ""
+msgstr "വലുപ്പം"
 
+#, fuzzy
 msgid "Size:"
-msgstr ""
+msgstr "വലുപ്പം:"
 
+#, fuzzy
 msgid "Sketch"
-msgstr ""
+msgstr "സ്കെച്ച്"
 
+#, fuzzy
 msgid "Skew"
-msgstr ""
+msgstr "ചരിക്കുക"
 
+#, fuzzy
 msgid "Slice"
-msgstr ""
+msgstr "സ്ലൈസ്"
 
+#, fuzzy
 msgid "Slice Options"
-msgstr ""
+msgstr "സ്ലൈസ് ഓപ്ഷനുകൾ"
 
+#, fuzzy
 msgid "Slice Options…"
-msgstr ""
+msgstr "സ്ലൈസ് ഓപ്ഷനുകൾ…"
 
+#, fuzzy
 msgid "Slice Tool"
-msgstr ""
+msgstr "സ്ലൈസ് ഉപകരണം"
 
+#, fuzzy
 msgid "Slices"
-msgstr ""
+msgstr "സ്ലൈസുകൾ"
 
+#, fuzzy
 msgid "Small"
-msgstr ""
+msgstr "ചെറുത്"
 
+#, fuzzy
 msgid "Small Caps"
-msgstr ""
+msgstr "ചെറിയ വലിയക്ഷരം"
 
+#, fuzzy
 msgid "Smart Blur"
-msgstr ""
+msgstr "സ്മാർട്ട് മങ്ങൽ"
 
+#, fuzzy
 msgid "Smart Blur…"
-msgstr ""
+msgstr "സ്മാർട്ട് മങ്ങൽ…"
 
+#, fuzzy
 msgid "Smart Guides"
-msgstr ""
+msgstr "സ്മാർട്ട് ഗൈഡുകൾ"
 
+#, fuzzy
 msgid "Smart quotes"
-msgstr ""
+msgstr "സ്മാർട്ട് ഉദ്ധരണി ചിഹ്നങ്ങൾ"
 
+#, fuzzy
 msgid "Smoothness"
-msgstr ""
+msgstr "മിനുസം"
 
+#, fuzzy
 msgid "Snap to Grid"
-msgstr ""
+msgstr "ഗ്രിഡിനോട് ചേർക്കുക"
 
+#, fuzzy
 msgid "Soft"
-msgstr ""
+msgstr "മൃദു"
 
+#, fuzzy
 msgid "Soft Light"
-msgstr ""
+msgstr "മൃദു പ്രകാശം"
 
+#, fuzzy
 msgid "Soften"
-msgstr ""
+msgstr "മൃദുവാക്കുക"
 
+#, fuzzy
 msgid "Softness"
-msgstr ""
+msgstr "മൃദുത്വം"
 
+#, fuzzy
 msgid "Solarize"
+msgstr "സോളറൈസ് ചെയ്യുക"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
 msgstr ""
 
+#, fuzzy
 msgid "Sort"
-msgstr ""
+msgstr "അടുക്കുക"
 
+#, fuzzy
 msgid "Sort by"
-msgstr ""
+msgstr "അടുക്കൽ ക്രമം"
 
+#, fuzzy
 msgid "Source"
-msgstr ""
+msgstr "ഉറവിടം"
 
+#, fuzzy
 msgid "Source code on GitHub"
-msgstr ""
+msgstr "GitHub-ലെ സോഴ്സ് കോഡ്"
 
+#, fuzzy
 msgid "Spaces"
-msgstr ""
+msgstr "സ്പേസുകൾ"
 
+#, fuzzy
 msgid "Spacing"
-msgstr ""
+msgstr "അകലം"
 
+#, fuzzy
 msgid "Spacing:"
-msgstr ""
+msgstr "അകലം:"
 
+#, fuzzy
 msgid "Spanish"
-msgstr ""
+msgstr "സ്പാനിഷ്"
 
+#, fuzzy
 msgid "Spatter"
-msgstr ""
+msgstr "ചിതറൽ"
 
+#, fuzzy
 msgid "Special"
-msgstr ""
+msgstr "പ്രത്യേകം"
 
+#, fuzzy
 msgid "Speckle"
-msgstr ""
+msgstr "പുള്ളികൾ"
 
+#, fuzzy
 msgid "Speed"
-msgstr ""
+msgstr "വേഗത"
 
+#, fuzzy
 msgid "Spelling"
-msgstr ""
+msgstr "അക്ഷരത്തെറ്റ് പരിശോധന"
 
+#, fuzzy
 msgid "Spherize"
-msgstr ""
+msgstr "ഗോളാകൃതിയാക്കുക"
 
+#, fuzzy
 msgid "Split"
-msgstr ""
+msgstr "വിഭജിക്കുക"
 
+#, fuzzy
 msgid "Spot Color"
-msgstr ""
+msgstr "സ്പോട്ട് നിറം"
 
+#, fuzzy
 msgid "Spray Radius"
-msgstr ""
+msgstr "സ്പ്രേയുടെ ആരം"
 
+#, fuzzy
 msgid "Square"
-msgstr ""
+msgstr "സമചതുരം"
 
+#, fuzzy
 msgid "Square Size"
-msgstr ""
+msgstr "സമചതുരത്തിന്റെ വലുപ്പം"
 
 msgid "sRGB IEC61966-2.1"
 msgstr ""
 
+#, fuzzy
 msgid "Stacked"
-msgstr ""
+msgstr "അടുക്കിയത്"
 
+#, fuzzy
 msgid "Stained Glass"
-msgstr ""
+msgstr "നിറച്ചില്ല്"
 
+#, fuzzy
 msgid "Stamp"
-msgstr ""
+msgstr "സ്റ്റാമ്പ്"
 
+#, fuzzy
 msgid "Standard"
-msgstr ""
+msgstr "സ്റ്റാൻഡേർഡ്"
 
+#, fuzzy
 msgid "Standard Ligatures"
-msgstr ""
+msgstr "സാധാരണ കൂട്ടക്ഷരങ്ങൾ"
 
+#, fuzzy
 msgid "Star"
-msgstr ""
+msgstr "നക്ഷത്രം"
 
+#, fuzzy
 msgid "Start at:"
-msgstr ""
+msgstr "തുടങ്ങേണ്ടത്:"
 
+#, fuzzy
 msgid "Statistics"
-msgstr ""
+msgstr "സ്ഥിതിവിവരക്കണക്ക്"
 
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "നില"
 
+#, fuzzy
 msgid "Status Bar"
-msgstr ""
+msgstr "സ്റ്റാറ്റസ് ബാർ"
 
+#, fuzzy
 msgid "Stippled"
-msgstr ""
+msgstr "കുത്തുകളാൽ വരച്ചത്"
 
+#, fuzzy
 msgid "Stop"
-msgstr ""
+msgstr "നിർത്തുക"
 
+#, fuzzy
 msgid "Strength"
-msgstr ""
+msgstr "ശക്തി"
 
+#, fuzzy
 msgid "Stretch"
-msgstr ""
+msgstr "വലിച്ചുനീട്ടുക"
 
+#, fuzzy
 msgid "Strikethrough"
-msgstr ""
+msgstr "വെട്ടിവര"
 
+#, fuzzy
 msgid "Stroke"
-msgstr ""
+msgstr "സ്ട്രോക്ക്"
 
+#, fuzzy
 msgid "Stroke Color"
-msgstr ""
+msgstr "സ്ട്രോക്ക് നിറം"
 
+#, fuzzy
 msgid "Stroke Length"
-msgstr ""
+msgstr "വരയുടെ നീളം"
 
+#, fuzzy
 msgid "Stroke Options"
-msgstr ""
+msgstr "സ്ട്രോക്ക് ഓപ്ഷനുകൾ"
 
+#, fuzzy
 msgid "Stroke:"
-msgstr ""
+msgstr "സ്ട്രോക്ക്:"
 
+#, fuzzy
 msgid "Studio"
-msgstr ""
+msgstr "സ്റ്റുഡിയോ"
 
+#, fuzzy
 msgid "Style"
-msgstr ""
+msgstr "ശൈലി"
 
+#, fuzzy
 msgid "Style:"
-msgstr ""
+msgstr "ശൈലി:"
 
+#, fuzzy
 msgid "Styles"
-msgstr ""
+msgstr "ശൈലികൾ"
 
+#, fuzzy
 msgid "Stylize"
-msgstr ""
+msgstr "ശൈലീകരിക്കുക"
 
+#, fuzzy
 msgid "Subdivisions"
-msgstr ""
+msgstr "ഉപവിഭജനങ്ങൾ"
 
+#, fuzzy
 msgid "Subject"
-msgstr ""
+msgstr "വിഷയം"
 
+#, fuzzy
 msgid "Subscript"
-msgstr ""
+msgstr "കീഴക്ഷരം"
 
+#, fuzzy
 msgid "Subset"
-msgstr ""
+msgstr "ഉപഗണം"
 
+#, fuzzy
 msgid "Subtitle"
-msgstr ""
+msgstr "ഉപശീർഷകം"
 
+#, fuzzy
 msgid "Subtract"
-msgstr ""
+msgstr "കുറയ്ക്കുക"
 
+#, fuzzy
 msgid "Sumi-e"
-msgstr ""
+msgstr "സുമി-ഇ"
 
+#, fuzzy
 msgid "Summary"
-msgstr ""
+msgstr "സംഗ്രഹം"
 
+#, fuzzy
 msgid "Superscript"
-msgstr ""
+msgstr "മേലക്ഷരം"
 
+#, fuzzy
 msgid "Swatches"
-msgstr ""
+msgstr "സ്വാച്ചുകൾ"
 
+#, fuzzy
 msgid "Symbol"
-msgstr ""
+msgstr "ചിഹ്നം"
 
+#, fuzzy
 msgid "Symbols"
-msgstr ""
+msgstr "ചിഹ്നങ്ങൾ"
 
+#, fuzzy
 msgid "Sync with system"
-msgstr ""
+msgstr "സിസ്റ്റത്തിനനുസരിച്ച്"
 
+#, fuzzy
 msgid "System"
-msgstr ""
+msgstr "സിസ്റ്റം"
 
+#, fuzzy
 msgid "Tab"
-msgstr ""
+msgstr "ടാബ്"
 
+#, fuzzy
 msgid "Table"
-msgstr ""
+msgstr "പട്ടിക"
 
+#, fuzzy
 msgid "Table style"
-msgstr ""
+msgstr "പട്ടിക ശൈലി"
 
+#, fuzzy
 msgid "Tables"
-msgstr ""
+msgstr "പട്ടികകൾ"
 
+#, fuzzy
 msgid "Tabloid"
-msgstr ""
+msgstr "ടാബ്ലോയ്ഡ്"
 
+#, fuzzy
 msgid "Tabs"
-msgstr ""
+msgstr "ടാബുകൾ"
 
+#, fuzzy
 msgid "Taper"
-msgstr ""
+msgstr "അറ്റം കൂർപ്പിക്കൽ"
 
+#, fuzzy
 msgid "Target"
-msgstr ""
+msgstr "ലക്ഷ്യം"
 
+#, fuzzy
 msgid "Target:"
-msgstr ""
+msgstr "ലക്ഷ്യം:"
 
+#, fuzzy
 msgid "Temperature"
-msgstr ""
+msgstr "താപനില"
 
+#, fuzzy
 msgid "Templates"
-msgstr ""
+msgstr "ടെംപ്ലേറ്റുകൾ"
 
 #, fuzzy
 msgid "Text"
 msgstr "എഴുത്ത്"
 
+#, fuzzy
 msgid "Text color"
-msgstr ""
+msgstr "എഴുത്തിന്റെ നിറം"
 
+#, fuzzy
 msgid "Text:"
-msgstr ""
+msgstr "എഴുത്ത്:"
 
+#, fuzzy
 msgid "Texture"
+msgstr "ടെക്സ്ചർ"
+
+msgid "The font list offered is older than the one in use, so it wasn't used."
 msgstr ""
 
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
+#, fuzzy
 msgid "The passwords don't match."
+msgstr "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല."
+
+msgid "The {source} family of this name is installed. Install offers to replace it."
 msgstr ""
 
 #, fuzzy
 msgid "Theme"
 msgstr "തീം"
 
+msgid "There are no font files to remove."
+msgstr ""
+
+#, fuzzy
 msgid "Thickness"
-msgstr ""
+msgstr "കനം"
 
+#, fuzzy
 msgid "This document has no bookmarks."
+msgstr "ഈ ഡോക്യുമെന്റിൽ ബുക്ക്‌മാർക്കുകളില്ല."
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
 msgstr ""
 
+#, fuzzy
 msgid "Threshold"
-msgstr ""
+msgstr "പരിധിമൂല്യം"
 
+#, fuzzy
 msgid "Thumbnails"
-msgstr ""
+msgstr "ലഘുചിത്രങ്ങൾ"
 
+#, fuzzy
 msgid "Tile"
-msgstr ""
+msgstr "ടൈൽ"
 
+#, fuzzy
 msgid "Tile Size"
-msgstr ""
+msgstr "ടൈൽ വലുപ്പം"
 
+#, fuzzy
 msgid "Tilt"
-msgstr ""
+msgstr "ചരിവ്"
 
+#, fuzzy
 msgid "Time"
-msgstr ""
+msgstr "സമയം"
 
+#, fuzzy
 msgid "Timecode"
-msgstr ""
+msgstr "ടൈംകോഡ്"
 
+#, fuzzy
 msgid "Timeline"
-msgstr ""
+msgstr "ടൈംലൈൻ"
 
+#, fuzzy
 msgid "Tint"
-msgstr ""
+msgstr "നിറച്ഛായ"
 
+#, fuzzy
 msgid "Tint Color"
-msgstr ""
+msgstr "ഛായയുടെ നിറം"
 
+#, fuzzy
 msgid "Title"
-msgstr ""
+msgstr "ശീർഷകം"
 
+#, fuzzy
 msgid "To"
-msgstr ""
+msgstr "വരെ"
 
+#, fuzzy
 msgid "Tolerance"
-msgstr ""
+msgstr "സഹനപരിധി"
 
+#, fuzzy
 msgid "Tolerance:"
-msgstr ""
+msgstr "സഹനപരിധി:"
 
+#, fuzzy
 msgid "Tool"
-msgstr ""
+msgstr "ഉപകരണം"
 
+#, fuzzy
 msgid "Toolbars"
-msgstr ""
+msgstr "ടൂൾബാറുകൾ"
 
+#, fuzzy
 msgid "Tools"
-msgstr ""
+msgstr "ഉപകരണങ്ങൾ"
 
+#, fuzzy
 msgid "Top"
-msgstr ""
+msgstr "മുകളിൽ"
 
+#, fuzzy
 msgid "Top Left"
-msgstr ""
+msgstr "മുകളിൽ ഇടത്"
 
+#, fuzzy
 msgid "Top Right"
-msgstr ""
+msgstr "മുകളിൽ വലത്"
 
+#, fuzzy
 msgid "Top:"
-msgstr ""
+msgstr "മുകളിൽ:"
 
+#, fuzzy
 msgid "Total"
-msgstr ""
+msgstr "ആകെ"
 
+#, fuzzy
 msgid "Total:"
-msgstr ""
+msgstr "ആകെ:"
 
+#, fuzzy
 msgid "Tracking"
-msgstr ""
+msgstr "ട്രാക്കിംഗ്"
 
+#, fuzzy
 msgid "Transform"
-msgstr ""
+msgstr "രൂപാന്തരപ്പെടുത്തുക"
 
+#, fuzzy
 msgid "Translate"
-msgstr ""
+msgstr "വിവർത്തനം ചെയ്യുക"
 
+#, fuzzy
 msgid "Transparency"
-msgstr ""
+msgstr "സുതാര്യത"
 
+#, fuzzy
 msgid "Transparent"
-msgstr ""
+msgstr "സുതാര്യം"
 
+#, fuzzy
 msgid "Trap…"
-msgstr ""
+msgstr "ട്രാപ്പ്…"
 
+#, fuzzy
 msgid "Triangle"
+msgstr "ത്രികോണം"
+
+msgid "Try {family} again"
 msgstr ""
 
+#, fuzzy
 msgid "Turbulent"
-msgstr ""
+msgstr "പ്രക്ഷുബ്ധം"
 
+#, fuzzy
 msgid "Twirl"
-msgstr ""
+msgstr "ചുഴറ്റുക"
 
+#, fuzzy
 msgid "Twist"
-msgstr ""
+msgstr "പിരിക്കുക"
 
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "തരം"
 
+#, fuzzy
 msgid "Type Tool"
-msgstr ""
+msgstr "എഴുത്ത് ഉപകരണം"
 
+#, fuzzy
 msgid "Type:"
-msgstr ""
+msgstr "തരം:"
 
+#, fuzzy
 msgid "Typewriter"
-msgstr ""
+msgstr "ടൈപ്പ്റൈറ്റർ"
 
+#, fuzzy
 msgid "Type…"
-msgstr ""
+msgstr "എഴുത്ത്…"
 
+#, fuzzy
 msgid "Typing"
-msgstr ""
+msgstr "ടൈപ്പിംഗ്"
 
 #, fuzzy
 msgid "Underline"
@@ -3646,179 +4947,237 @@ msgstr "അടിവരയിട്ടത്"
 msgid "Undo"
 msgstr "പഴയപടിയാക്കുക"
 
+#, fuzzy
 msgid "Undo {action}"
-msgstr ""
+msgstr "{action} പഴയപടിയാക്കുക"
 
+#, fuzzy
 msgid "Ungroup"
-msgstr ""
+msgstr "ഗ്രൂപ്പ് വേർപെടുത്തുക"
 
+#, fuzzy
 msgid "Uniform"
-msgstr ""
+msgstr "ഏകരൂപം"
 
+#, fuzzy
 msgid "Union"
-msgstr ""
+msgstr "യോഗം"
 
+#, fuzzy
 msgid "Units"
-msgstr ""
+msgstr "ഏകകങ്ങൾ"
 
+#, fuzzy
 msgid "Unknown"
-msgstr ""
+msgstr "അജ്ഞാതം"
 
+#, fuzzy
 msgid "Unlock"
-msgstr ""
+msgstr "അൺലോക്ക് ചെയ്യുക"
 
+#, fuzzy
 msgid "Unsaved changes"
-msgstr ""
+msgstr "സംരക്ഷിക്കാത്ത മാറ്റങ്ങൾ"
 
+#, fuzzy
 msgid "Unsharp Mask"
-msgstr ""
+msgstr "അൺഷാർപ്പ് മാസ്ക്"
 
+#, fuzzy
 msgid "Untitled"
-msgstr ""
+msgstr "ശീർഷകമില്ലാത്തത്"
 
+#, fuzzy
 msgid "Up"
-msgstr ""
+msgstr "മുകളിലേക്ക്"
 
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "അപ്ഡേറ്റ് ചെയ്യുക"
 
+#, fuzzy
 msgid "Updates"
-msgstr ""
+msgstr "അപ്ഡേറ്റുകൾ"
 
+#, fuzzy
 msgid "UPPERCASE"
-msgstr ""
+msgstr "വലിയക്ഷരം"
 
+#, fuzzy
 msgid "Use Default"
-msgstr ""
+msgstr "സ്വതേയുള്ളത് ഉപയോഗിക്കുക"
 
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "ഉപയോക്താവ്"
 
+#, fuzzy
 msgid "Username"
-msgstr ""
+msgstr "ഉപയോക്തൃനാമം"
 
+#, fuzzy
 msgid "Value"
-msgstr ""
+msgstr "മൂല്യം"
 
+#, fuzzy
 msgid "Value:"
-msgstr ""
+msgstr "മൂല്യം:"
 
+#, fuzzy
 msgid "Variables"
-msgstr ""
+msgstr "ചരങ്ങൾ"
 
+#, fuzzy
 msgid "Version"
-msgstr ""
+msgstr "പതിപ്പ്"
 
+#, fuzzy
 msgid "Version {version}"
-msgstr ""
+msgstr "പതിപ്പ് {version}"
 
+#, fuzzy
 msgid "Vertical"
-msgstr ""
+msgstr "ലംബം"
 
+#, fuzzy
 msgid "Vertical Alignment"
-msgstr ""
+msgstr "ലംബ വിന്യാസം"
 
+#, fuzzy
 msgid "Vertical Type Tool"
-msgstr ""
+msgstr "ലംബ എഴുത്ത് ഉപകരണം"
 
+#, fuzzy
 msgid "Vertically"
-msgstr ""
+msgstr "ലംബമായി"
 
+#, fuzzy
 msgid "Very High"
-msgstr ""
+msgstr "വളരെ ഉയർന്നത്"
 
+#, fuzzy
 msgid "Vibrance"
-msgstr ""
+msgstr "നിറത്തിളക്കം"
 
+#, fuzzy
 msgid "Video"
-msgstr ""
+msgstr "വീഡിയോ"
 
+#, fuzzy
 msgid "View"
-msgstr ""
+msgstr "കാഴ്ച"
 
+#, fuzzy
 msgid "Violet"
-msgstr ""
+msgstr "വയലറ്റ്"
 
+#, fuzzy
 msgid "Visibility"
-msgstr ""
+msgstr "ദൃശ്യത"
 
+#, fuzzy
 msgid "Vivid Light"
-msgstr ""
+msgstr "ഉജ്ജ്വല പ്രകാശം"
 
+#, fuzzy
 msgid "Voice"
-msgstr ""
+msgstr "ശബ്ദം"
 
+#, fuzzy
 msgid "W:"
-msgstr ""
+msgstr "വീ:"
 
+#, fuzzy
 msgid "Warning"
-msgstr ""
+msgstr "മുന്നറിയിപ്പ്"
 
+#, fuzzy
 msgid "Warnings"
-msgstr ""
+msgstr "മുന്നറിയിപ്പുകൾ"
 
+#, fuzzy
 msgid "Warp"
-msgstr ""
+msgstr "വളച്ചൊടിക്കുക"
 
+#, fuzzy
 msgid "Watermark"
-msgstr ""
+msgstr "വാട്ടർമാർക്ക്"
 
+#, fuzzy
 msgid "Wave"
-msgstr ""
+msgstr "തരംഗം"
 
+#, fuzzy
 msgid "Wave…"
-msgstr ""
+msgstr "തരംഗം…"
 
+#, fuzzy
 msgid "Web"
-msgstr ""
+msgstr "വെബ്"
 
+#, fuzzy
 msgid "Website"
-msgstr ""
+msgstr "വെബ്സൈറ്റ്"
 
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "കനം"
 
+#, fuzzy
 msgid "Wet"
-msgstr ""
+msgstr "നനഞ്ഞത്"
 
+#, fuzzy
 msgid "White"
-msgstr ""
+msgstr "വെള്ള"
 
+#, fuzzy
 msgid "White Intensity"
-msgstr ""
+msgstr "വെള്ളയുടെ തീവ്രത"
 
+#, fuzzy
 msgid "White Is High"
-msgstr ""
+msgstr "വെള്ള ഉയർന്നത്"
 
+#, fuzzy
 msgid "Whites"
-msgstr ""
+msgstr "വെളുത്ത ഭാഗങ്ങൾ"
 
+#, fuzzy
 msgid "Width"
-msgstr ""
+msgstr "വീതി"
 
+#, fuzzy
 msgid "Width and Height"
-msgstr ""
+msgstr "വീതിയും ഉയരവും"
 
+#, fuzzy
 msgid "Width:"
-msgstr ""
+msgstr "വീതി:"
 
+#, fuzzy
 msgid "Window"
-msgstr ""
+msgstr "വിൻഡോ"
 
+#, fuzzy
 msgid "Windows"
-msgstr ""
+msgstr "വിൻഡോകൾ"
 
+#, fuzzy
 msgid "Words"
-msgstr ""
+msgstr "വാക്കുകൾ"
 
+#, fuzzy
 msgid "Working CMYK"
-msgstr ""
+msgstr "പ്രവർത്തന CMYK"
 
+#, fuzzy
 msgid "Workspace"
-msgstr ""
+msgstr "വർക്ക്സ്പേസ്"
 
+#, fuzzy
 msgid "Workspaces"
-msgstr ""
+msgstr "വർക്ക്സ്പേസുകൾ"
 
 msgid "X"
 msgstr ""
@@ -3826,54 +5185,91 @@ msgstr ""
 msgid "Y"
 msgstr ""
 
+#, fuzzy
 msgid "Yellow"
-msgstr ""
+msgstr "മഞ്ഞ"
 
+#, fuzzy
 msgid "Yes"
-msgstr ""
+msgstr "അതെ"
 
+#, fuzzy
 msgid "yesterday"
+msgstr "ഇന്നലെ"
+
+msgid "You're offline"
 msgstr ""
 
+#, fuzzy
 msgid "Your changes will be lost if you don't save them."
-msgstr ""
+msgstr "സംരക്ഷിച്ചില്ലെങ്കിൽ നിങ്ങളുടെ മാറ്റങ്ങൾ നഷ്ടപ്പെടും."
 
+#, fuzzy
 msgid "Zoom"
-msgstr ""
+msgstr "സൂം"
 
+#, fuzzy
 msgid "Zoom In"
-msgstr ""
+msgstr "സൂം കൂട്ടുക"
 
+#, fuzzy
 msgid "Zoom in"
-msgstr ""
+msgstr "സൂം കൂട്ടുക"
 
+#, fuzzy
 msgid "Zoom Out"
-msgstr ""
+msgstr "സൂം കുറയ്ക്കുക"
 
+#, fuzzy
 msgid "Zoom out"
+msgstr "സൂം കുറയ്ക്കുക"
+
+#, fuzzy
+msgid "Zoom Tool"
+msgstr "സൂം ഉപകരണം"
+
+msgid "{family} can't be installed"
 msgstr ""
 
-msgid "Zoom Tool"
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
 msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} ബൈറ്റ്"
+msgstr[1] "{n} ബൈറ്റുകൾ"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} commit"
 msgid_plural "{n} commits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} കമിറ്റ്"
+msgstr[1] "{n} കമിറ്റുകൾ"
 
+#, fuzzy
 msgid "{n} files"
-msgstr ""
+msgstr "{n} ഫയലുകൾ"
 
 msgctxt "unit"
 msgid "{n} GB"
@@ -3883,14 +5279,16 @@ msgctxt "unit"
 msgid "{n} GiB"
 msgstr ""
 
+#, fuzzy
 msgid "{n} h ago"
-msgstr ""
+msgstr "{n} മണിക്കൂർ മുമ്പ്"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} item"
 msgid_plural "{n} items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} ഇനം"
+msgstr[1] "{n} ഇനങ്ങൾ"
 
 msgctxt "unit"
 msgid "{n} KB"
@@ -3900,11 +5298,12 @@ msgctxt "unit"
 msgid "{n} KiB"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} Layer"
 msgid_plural "{n} Layers"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} ലെയർ"
+msgstr[1] "{n} ലെയറുകൾ"
 
 msgctxt "unit"
 msgid "{n} MB"
@@ -3914,14 +5313,16 @@ msgctxt "unit"
 msgid "{n} MiB"
 msgstr ""
 
+#, fuzzy
 msgid "{n} min ago"
-msgstr ""
+msgstr "{n} മിനിറ്റ് മുമ്പ്"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} step"
 msgid_plural "{n} steps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} ഘട്ടം"
+msgstr[1] "{n} ഘട്ടങ്ങൾ"
 
 msgctxt "unit"
 msgid "{n} TB"
@@ -3931,8 +5332,21 @@ msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
 
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
+msgstr ""
+
 msgid "−Bin"
 msgstr ""
 
+#, fuzzy
 msgid "● Recording"
-msgstr ""
+msgstr "● റെക്കോർഡ് ചെയ്യുന്നു"

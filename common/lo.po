@@ -37,6 +37,30 @@ msgstr ""
 msgid "8 bit"
 msgstr ""
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "ກຳລັງລຶບຟອນຈາກ {installed} ອອກ. ກະລຸນາລອງໃໝ່ເມື່ອສຳເລັດແລ້ວ."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "ຟອນທີ່ຕິດຕັ້ງຢູ່ນອກຄັງຟອນໃຊ້ຊື່ຂອງ {family} ຫຼື ຊື່ຂອງຮູບແບບໃດໜຶ່ງຂອງມັນຢູ່ແລ້ວ ແລະ ຄັງຟອນບໍ່ສາມາດປ່ຽນແທນຟອນນັ້ນໄດ້. ເພື່ອຕິດຕັ້ງເວີຊັນຂອງ {source}, ກະລຸນາລຶບຟອນນັ້ນອອກດ້ວຍເຄື່ອງມືຟອນຂອງລະບົບກ່ອນ."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "ຟອນທີ່ຕິດຕັ້ງຢູ່ນອກຄັງຟອນໃຊ້ຊື່ນີ້ຢູ່ແລ້ວ. ລຶບຟອນນັ້ນອອກດ້ວຍເຄື່ອງມືຟອນຂອງລະບົບ ເພື່ອຕິດຕັ້ງຟອນນີ້."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "ບໍ່ສາມາດໃຊ້ລາຍການຟອນທີ່ໃໝ່ກວ່າໄດ້ຄົບຖ້ວນ, ສະນັ້ນຈຶ່ງໃຊ້ລາຍການປັດຈຸບັນຕໍ່ໄປ."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "ລາຍການຟອນທີ່ໃໝ່ກວ່າບໍ່ຜ່ານການກວດສອບ, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ນຳໃຊ້."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "ຕ້ອງອັບເດດແອັບກ່ອນ ຈຶ່ງຈະໃຊ້ລາຍການຟອນທີ່ໃໝ່ກວ່າໄດ້."
+
 msgid "About"
 msgstr ""
 
@@ -148,6 +172,14 @@ msgstr ""
 msgid "All Slices"
 msgstr ""
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "ອະນຸຍາດການດາວໂຫຼດ"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "ອະນຸຍາດໃຫ້ດາວໂຫຼດຟອນບໍ?"
+
 msgid "Alpha"
 msgstr ""
 
@@ -177,6 +209,10 @@ msgstr ""
 
 msgid "Animation effects"
 msgstr ""
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "ກະລຸນາຕອບຄຳຖາມກ່ຽວກັບການດາວໂຫຼດກ່ອນ."
 
 msgid "Anti-Alias"
 msgstr ""
@@ -211,6 +247,14 @@ msgstr ""
 
 msgid "Apply to:"
 msgstr ""
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "ນຳໃຊ້ {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "ນຳໃຊ້ {style}"
 
 msgid "Arc"
 msgstr ""
@@ -455,8 +499,24 @@ msgstr ""
 msgid "Calculate"
 msgstr ""
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "ບໍ່ສາມາດເປີດລາຍການຟອນໄດ້"
+
 msgid "Cancel"
 msgstr ""
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "ຍົກເລີກການດາວໂຫຼດ"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "ຍົກເລີກການດາວໂຫຼດ {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "ຍົກເລີກການດາວໂຫຼດ {style}"
 
 msgid "Canvas"
 msgstr ""
@@ -758,6 +818,14 @@ msgstr ""
 msgid "Correction"
 msgstr ""
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "ບໍ່ສາມາດກວດຫາລາຍການຟອນທີ່ໃໝ່ກວ່າໄດ້. ກຳລັງສະແດງລາຍການທີ່ມາພ້ອມກັບແອັບ."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "ບໍ່ສາມາດກວດຫາລາຍການຟອນທີ່ໃໝ່ກວ່າໄດ້. ກຳລັງສະແດງລາຍການວັນທີ {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
@@ -765,6 +833,14 @@ msgstr ""
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr ""
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "ບໍ່ສາມາດລຶບໄຟລ໌ສຳເນົາອອກຈາກໂຟນເດີຟອນຂອງລະບົບໄດ້: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "ບໍ່ສາມາດບັນທຶກບ່ອນທີ່ໃຫ້ໃຊ້ຕະກູນຟອນນີ້ໄດ້: {error}"
 
 msgid "Country"
 msgstr ""
@@ -777,6 +853,10 @@ msgstr ""
 
 msgid "Crack Spacing"
 msgstr ""
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "ແອັບ Craft ຈະຢຸດໃຊ້ຟອນນີ້. ເອກະສານທີ່ໃຊ້ຟອນນີ້ຈະສະແດງດ້ວຍຟອນອື່ນແທນ."
 
 msgid "Create"
 msgstr ""
@@ -1054,6 +1134,10 @@ msgstr ""
 msgid "Download"
 msgstr ""
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "ຍົກເລີກການດາວໂຫຼດແລ້ວ."
+
 msgid "Draft"
 msgstr ""
 
@@ -1315,6 +1399,16 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "ຕົວກັ່ນຕອງກຳລັງຈຳກັດລາຍການ. ລຶບລ້າງຕົວກັ່ນຕອງເພື່ອຄົ້ນຫາທຸກຟອນ."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "ຕົວກັ່ນຕອງ: ເປີດຢູ່ {n} ອັນ"
+
 msgid "Find"
 msgstr ""
 
@@ -1374,6 +1468,10 @@ msgstr ""
 
 msgid "Font"
 msgstr ""
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "ລາຍການຟອນວັນທີ {date}"
 
 msgid "Font Size"
 msgstr ""
@@ -1603,6 +1701,10 @@ msgstr ""
 msgid "Hide Grid"
 msgstr ""
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "ເຊື່ອງຟອນທີ່ຕິດຕັ້ງແລ້ວ"
+
 msgid "Hide Others"
 msgstr ""
 
@@ -1713,6 +1815,10 @@ msgstr ""
 
 msgid "Inspect Document"
 msgstr ""
+
+#, fuzzy
+msgid "Install All"
+msgstr "ຕິດຕັ້ງທັງໝົດ"
 
 msgid "Install Plug-in"
 msgstr ""
@@ -1870,6 +1976,10 @@ msgstr ""
 msgid "Left Diagonal"
 msgstr ""
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "ປະໄວ້ໃນໂຟນເດີຟອນຂອງລະບົບ ເພາະໄຟລ໌ສຳເນົາມີການປ່ຽນແປງ: {files}"
+
 msgid "Left to Right"
 msgstr ""
 
@@ -1920,6 +2030,10 @@ msgstr ""
 
 msgid "Library"
 msgstr ""
+
+#, fuzzy
+msgid "License text"
+msgstr "ເນື້ອໃນໃບອະນຸຍາດ"
 
 msgid "Light"
 msgstr ""
@@ -2182,6 +2296,14 @@ msgstr ""
 msgid "More"
 msgstr ""
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "ຕົວເລືອກເພີ່ມເຕີມຂອງ “ຕິດຕັ້ງທັງໝົດ”"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "ຕົວເລືອກເພີ່ມເຕີມສຳລັບ {family}"
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2302,6 +2424,10 @@ msgstr ""
 msgid "No document open"
 msgstr ""
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "ບໍ່ມີຟອນທີ່ກົງກັບ “{text}”"
+
 msgid "No limit"
 msgstr ""
 
@@ -2379,6 +2505,10 @@ msgstr ""
 
 msgid "Only Web Colors"
 msgstr ""
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "ມີແຕ່ທ່ານເທົ່ານັ້ນທີ່ສາມາດປ່ຽນແປງສິ່ງນີ້ໄດ້ ດ້ວຍການຄລິກ ຫຼື ກົດປຸ່ມດ້ວຍຕົນເອງ. ໂປຣແກຣມອັດຕະໂນມັດບໍ່ສາມາດເຮັດໄດ້."
 
 msgid "Opacity"
 msgstr ""
@@ -2665,6 +2795,10 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "ບໍ່ສາມາດສະແດງຕົວຢ່າງຂອງ {family} ໄດ້"
+
 msgid "Previous"
 msgstr ""
 
@@ -2836,6 +2970,10 @@ msgstr ""
 msgid "Remove from favorites"
 msgstr ""
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "ລຶບ {family} ອອກບໍ?"
+
 msgid "Rename"
 msgstr ""
 
@@ -2853,6 +2991,10 @@ msgstr ""
 
 msgid "Replace"
 msgstr ""
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "ປ່ຽນແທນ {family} ບໍ?"
 
 msgid "Replace:"
 msgstr ""
@@ -2968,8 +3110,16 @@ msgstr ""
 msgid "Russian"
 msgstr ""
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "ມີຟອນຊື່ດຽວກັນຕິດຕັ້ງຢູ່ແລ້ວ"
+
 msgid "Sample Size"
 msgstr ""
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "ຕົວຢ່າງຈະໂຫຼດເມື່ອທ່ານເຊື່ອມຕໍ່ອີກຄັ້ງ."
 
 msgid "Sandstone"
 msgstr ""
@@ -3051,6 +3201,10 @@ msgstr ""
 
 msgid "Select"
 msgstr ""
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "ເລືອກຟອນເພື່ອເບິ່ງຮູບແບບຂອງມັນ."
 
 msgid "Select All"
 msgstr ""
@@ -3163,11 +3317,23 @@ msgstr ""
 msgid "Show in Folder"
 msgstr ""
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "ສະແດງຟອນທີ່ຕິດຕັ້ງແລ້ວ"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "ສະແດງເນື້ອໃນໃບອະນຸຍາດ"
+
 msgid "Show Mask"
 msgstr ""
 
 msgid "Show Mesh"
 msgstr ""
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "ສະແດງຂໍ້ຄວາມແຈ້ງທາງກົດໝາຍ"
 
 msgid "Show Rulers"
 msgstr ""
@@ -3252,6 +3418,10 @@ msgstr ""
 
 msgid "Solarize"
 msgstr ""
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "ບາງຮູບແບບຍັງບໍ່ທັນຖືກສຳເນົາໄປໂຟນເດີຟອນຂອງລະບົບ"
 
 msgid "Sort"
 msgstr ""
@@ -3475,17 +3645,41 @@ msgstr ""
 msgid "Texture"
 msgstr ""
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "ລາຍການຟອນທີ່ໄດ້ຮັບເກົ່າກວ່າລາຍການທີ່ໃຊ້ຢູ່, ສະນັ້ນຈຶ່ງບໍ່ໄດ້ນຳໃຊ້."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "ບໍ່ສາມາດອັບເດດຟອນຂອງ {families} ໃນໂຟນເດີຟອນຂອງລະບົບໄດ້. ເປີດຕະກູນຟອນເພື່ອເບິ່ງສາເຫດ."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "ລາຍການໃນຄອມພິວເຕີນີ້ເສຍຫາຍ. ຟອນທີ່ທ່ານຕິດຕັ້ງແລ້ວຍັງໃຊ້ໄດ້ຢູ່."
+
 msgid "The passwords don't match."
 msgstr ""
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "ຕະກູນຟອນຊື່ດຽວກັນນີ້ຈາກ {source} ຖືກຕິດຕັ້ງຢູ່ແລ້ວ. ເມື່ອກົດຕິດຕັ້ງ ແອັບຈະຖາມວ່າຈະປ່ຽນແທນຫຼືບໍ່."
+
 msgid "Theme"
 msgstr ""
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "ບໍ່ມີໄຟລ໌ຟອນໃຫ້ລຶບອອກ."
 
 msgid "Thickness"
 msgstr ""
 
 msgid "This document has no bookmarks."
 msgstr ""
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "ຕະກູນຟອນນີ້ມາຈາກແຫຼ່ງທີ່ທ່ານເພີ່ມ ({url}). Craft ບໍ່ໄດ້ກວດທານຟອນ ຫຼື ໃບອະນຸຍາດຂອງແຫຼ່ງນີ້."
 
 msgid "Threshold"
 msgstr ""
@@ -3576,6 +3770,10 @@ msgstr ""
 
 msgid "Triangle"
 msgstr ""
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "ລອງ {family} ອີກຄັ້ງ"
 
 msgid "Turbulent"
 msgstr ""
@@ -3799,6 +3997,10 @@ msgstr ""
 msgid "yesterday"
 msgstr ""
 
+#, fuzzy
+msgid "You're offline"
+msgstr "ທ່ານກຳລັງອອບລາຍ"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr ""
 
@@ -3819,6 +4021,34 @@ msgstr ""
 
 msgid "Zoom Tool"
 msgstr ""
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "ບໍ່ສາມາດຕິດຕັ້ງ {family} ໄດ້"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "ບໍ່ສາມາດລຶບ {family} ອອກໄດ້: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "ກຳລັງຕິດຕັ້ງ {family} ຈາກ {installed}. ເມື່ອສຳເລັດແລ້ວ ທ່ານສາມາດປ່ຽນແທນດ້ວຍເວີຊັນຂອງ {source} ໄດ້."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} ຖືກຕິດຕັ້ງຈາກ {installed} ຢູ່ແລ້ວ. ປ່ຽນແທນດ້ວຍເວີຊັນຂອງ {source} ບໍ?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "ຕິດຕັ້ງ {family} ແລ້ວ."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) ຈະຖືກດາວໂຫຼດຈາກ {host} ເຊິ່ງເປັນເຊີບເວີຂອງ {source}, ແຫຼ່ງທີ່ທ່ານເພີ່ມ. ຄຳຕອບຂອງທ່ານມີຜົນກັບທຸກແອັບ ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) ຈະຖືກດາວໂຫຼດຈາກ {source}. ຄຳຕອບຂອງທ່ານມີຜົນກັບທຸກແອັບ ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3889,6 +4119,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} ຈາກທັງໝົດ {total} ຕະກູນຟອນ"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% ຂອງ {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

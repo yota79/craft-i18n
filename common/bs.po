@@ -37,6 +37,30 @@ msgstr "32 bita/piksel"
 msgid "8 bit"
 msgstr "8-bitno"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Font iz izvora {installed} upravo se uklanja. Pokušajte ponovo kada se to završi."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Font instaliran izvan skladišta fontova već ima naziv porodice {family} ili jednog od njenih stilova, a skladište fontova ga ne može zamijeniti. Da biste instalirali verziju iz izvora {source}, prvo uklonite taj font alatima za fontove vašeg sistema."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Font instaliran izvan skladišta fontova ima ovaj naziv. Uklonite ga alatima za fontove vašeg sistema da biste instalirali ovaj."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Noviju listu fontova nije bilo moguće koristiti u cijelosti, pa ostaje trenutna lista."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Novija lista fontova nije prošla provjeru, pa nije korištena."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Novija lista fontova zahtijeva ažuriranje aplikacije."
+
 msgid "About"
 msgstr "O programu"
 
@@ -148,6 +172,14 @@ msgstr "Sve stranice"
 msgid "All Slices"
 msgstr "Svi isječci"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Dozvoli preuzimanja"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Dozvoliti preuzimanje fontova?"
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +209,10 @@ msgstr "Animacija"
 
 msgid "Animation effects"
 msgstr "Animacijski efekti"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Prvo odgovorite na pitanje o preuzimanjima."
 
 msgid "Anti-Alias"
 msgstr "Zaglađivanje ivica"
@@ -211,6 +247,14 @@ msgstr "Primijeni skup podataka"
 
 msgid "Apply to:"
 msgstr "Primijeni na:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Primijeni {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Primijeni {style}"
 
 msgid "Arc"
 msgstr "Luk"
@@ -455,8 +499,24 @@ msgstr "Juta"
 msgid "Calculate"
 msgstr "Izračunaj"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Nije moguće otvoriti listu fontova"
+
 msgid "Cancel"
 msgstr "Otkaži"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Otkaži preuzimanje"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Otkaži preuzimanje porodice {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Otkaži preuzimanje stila {style}"
 
 msgid "Canvas"
 msgstr "Platno"
@@ -758,6 +818,14 @@ msgstr "Uglovi"
 msgid "Correction"
 msgstr "Korekcija"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Nije moguće provjeriti postoji li novija lista fontova. Prikazuje se ugrađena lista."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Nije moguće provjeriti postoji li novija lista fontova. Prikazuje se lista od {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "Nije moguće otvoriti {name}: {e}"
 
@@ -765,6 +833,14 @@ msgstr "Nije moguće otvoriti {name}: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Nije moguće otvoriti {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Nije moguće ukloniti kopije iz sistemskog foldera fontova: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Nije moguće sačuvati gdje ova porodica treba biti dostupna: {error}"
 
 msgid "Country"
 msgstr "Država"
@@ -777,6 +853,10 @@ msgstr "Dubina pukotina"
 
 msgid "Crack Spacing"
 msgstr "Razmak pukotina"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Aplikacije Craft prestat će koristiti ovaj font. Dokumenti koji ga koriste prikazivat će drugi font umjesto njega."
 
 msgid "Create"
 msgstr "Kreiraj"
@@ -1054,6 +1134,10 @@ msgstr "Dolje"
 msgid "Download"
 msgstr "Preuzmi"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Preuzimanje je otkazano."
+
 msgid "Draft"
 msgstr "Nacrt"
 
@@ -1315,6 +1399,18 @@ msgstr "Ispuna:"
 msgid "Filter"
 msgstr "Filter"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Filteri sužavaju listu. Očistite ih da pretražite sve fontove."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filteri: {n} uključen"
+msgstr[1] "Filteri: {n} uključena"
+msgstr[2] "Filteri: {n} uključeno"
+
 msgid "Find"
 msgstr "Pronađi"
 
@@ -1374,6 +1470,10 @@ msgstr "Folder"
 
 msgid "Font"
 msgstr "Font"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Lista fontova od {date}"
 
 msgid "Font Size"
 msgstr "Veličina fonta"
@@ -1603,6 +1703,10 @@ msgstr "Sakrij sve"
 msgid "Hide Grid"
 msgstr "Sakrij mrežu"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Sakrij instalirane fontove"
+
 msgid "Hide Others"
 msgstr "Sakrij ostale"
 
@@ -1713,6 +1817,10 @@ msgstr "Unutra"
 
 msgid "Inspect Document"
 msgstr "Pregledaj dokument"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Instaliraj sve"
 
 msgid "Install Plug-in"
 msgstr "Instaliraj dodatak"
@@ -1870,6 +1978,10 @@ msgstr "Lijevo"
 msgid "Left Diagonal"
 msgstr "Lijeva dijagonala"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Ostavljeno u sistemskom folderu fontova jer su kopije izmijenjene: {files}"
+
 msgid "Left to Right"
 msgstr "S lijeva nadesno"
 
@@ -1920,6 +2032,10 @@ msgstr "Biblioteke"
 
 msgid "Library"
 msgstr "Biblioteka"
+
+#, fuzzy
+msgid "License text"
+msgstr "Tekst licence"
 
 msgid "Light"
 msgstr "Svijetlo"
@@ -2182,6 +2298,14 @@ msgstr "Jednobojno"
 msgid "More"
 msgstr "Više"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Više opcija za Instaliraj sve"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Više opcija za {family}"
+
 msgid "Mosaic"
 msgstr "Mozaik"
 
@@ -2302,6 +2426,10 @@ msgstr "Nema dokumenta"
 msgid "No document open"
 msgstr "Nijedan dokument nije otvoren"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Nijedan font ne odgovara pretrazi „{text}”"
+
 msgid "No limit"
 msgstr "Bez ograničenja"
 
@@ -2379,6 +2507,10 @@ msgstr "Uključeno"
 
 msgid "Only Web Colors"
 msgstr "Samo web boje"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Ovu promjenu možete napraviti samo vi, vlastitim klikom ili pritiskom tipke. Klijent za automatizaciju to ne može."
 
 msgid "Opacity"
 msgstr "Neprozirnost"
@@ -2665,6 +2797,10 @@ msgstr "Pritisak"
 msgid "Preview"
 msgstr "Pregled"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Pregled porodice {family} nije dostupan"
+
 msgid "Previous"
 msgstr "Prethodno"
 
@@ -2836,6 +2972,10 @@ msgstr "Ukloni pozadinu"
 msgid "Remove from favorites"
 msgstr "Ukloni iz omiljenih"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Ukloniti {family}?"
+
 msgid "Rename"
 msgstr "Preimenuj"
 
@@ -2853,6 +2993,10 @@ msgstr "Ponavljaj"
 
 msgid "Replace"
 msgstr "Zamijeni"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Zamijeniti {family}?"
 
 msgid "Replace:"
 msgstr "Zamijeni:"
@@ -2968,8 +3112,16 @@ msgstr "Ravnala i mreže"
 msgid "Russian"
 msgstr "Ruski"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Instaliran je font istog naziva"
+
 msgid "Sample Size"
 msgstr "Veličina uzorka"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Uzorci će se učitati kada se ponovo povežete."
 
 msgid "Sandstone"
 msgstr "Pješčar"
@@ -3051,6 +3203,10 @@ msgstr "Segmenti"
 
 msgid "Select"
 msgstr "Odaberi"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Odaberite font da vidite njegove stilove."
 
 msgid "Select All"
 msgstr "Odaberi sve"
@@ -3163,11 +3319,23 @@ msgstr "Prikaži vodilice"
 msgid "Show in Folder"
 msgstr "Prikaži u folderu"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Prikaži instalirane"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Prikaži tekst licence"
+
 msgid "Show Mask"
 msgstr "Prikaži masku"
 
 msgid "Show Mesh"
 msgstr "Prikaži mrežu poligona"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Prikaži pravnu napomenu"
 
 msgid "Show Rulers"
 msgstr "Prikaži ravnala"
@@ -3252,6 +3420,10 @@ msgstr "Mekoća"
 
 msgid "Solarize"
 msgstr "Solarizuj"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Neki stilovi još nisu kopirani u sistemski folder fontova"
 
 msgid "Sort"
 msgstr "Sortiraj"
@@ -3475,17 +3647,41 @@ msgstr "Tekst:"
 msgid "Texture"
 msgstr "Tekstura"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Ponuđena lista fontova starija je od trenutne, pa nije korištena."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Nije moguće ažurirati fontove za {families} u sistemskom folderu fontova. Otvorite porodicu da vidite razlog."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Lista na ovom računaru je oštećena. Vaši instalirani fontovi i dalje rade."
+
 msgid "The passwords don't match."
 msgstr "Lozinke se ne podudaraju."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Porodica s ovim nazivom instalirana je iz izvora {source}. Dugme Instaliraj nudi njenu zamjenu."
+
 msgid "Theme"
 msgstr "Tema"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Nema datoteka fontova za uklanjanje."
 
 msgid "Thickness"
 msgstr "Debljina"
 
 msgid "This document has no bookmarks."
 msgstr "Ovaj dokument nema zabilješki."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Ova porodica dolazi iz izvora koji ste vi dodali ({url}). Craft ne pregledava njegove fontove ni njihove licence."
 
 msgid "Threshold"
 msgstr "Prag"
@@ -3576,6 +3772,10 @@ msgstr "Preklapanje boja…"
 
 msgid "Triangle"
 msgstr "Trougao"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Pokušaj ponovo za {family}"
 
 msgid "Turbulent"
 msgstr "Turbulentno"
@@ -3799,6 +3999,10 @@ msgstr "Da"
 msgid "yesterday"
 msgstr "jučer"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Niste povezani s internetom"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Vaše promjene će biti izgubljene ako ih ne sačuvate."
 
@@ -3819,6 +4023,34 @@ msgstr "Umanji"
 
 msgid "Zoom Tool"
 msgstr "Alat za zumiranje"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "Porodicu {family} nije moguće instalirati"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Nije moguće ukloniti porodicu {family}: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "Porodica {family} iz izvora {installed} upravo se instalira. Kada se to završi, možete je zamijeniti verzijom iz izvora {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "Porodica {family} već je instalirana iz izvora {installed}. Zamijeniti je verzijom iz izvora {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "Porodica {family} je instalirana."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "Porodica {family} ima veličinu {size} i dolazi sa {host}, servera izvora {source} koji ste vi dodali. Vaš odgovor važi za svaku aplikaciju ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "Porodica {family} ima veličinu {size} i dolazi iz izvora {source}. Vaš odgovor važi za svaku aplikaciju ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3899,6 +4131,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "Porodice: {shown} od {total}"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% od {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

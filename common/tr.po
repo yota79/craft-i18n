@@ -37,6 +37,30 @@ msgstr "32 bit/piksel"
 msgid "8 bit"
 msgstr "8 bitlik"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "{installed} kaynağından yüklenmiş bir yazı tipi kaldırılıyor. İşlem tamamlandığında yeniden deneyin."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Yazı tipi deposunun dışında yüklenmiş bir yazı tipi, {family} ailesinin veya stillerinden birinin adını zaten taşıyor ve yazı tipi deposu onu değiştiremez. {source} sürümünü yüklemek için önce o yazı tipini sisteminizin yazı tipi araçlarıyla kaldırın."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Yazı tipi deposunun dışında yüklenmiş bir yazı tipi bu adı taşıyor. Bunu yüklemek için onu sisteminizin yazı tipi araçlarıyla kaldırın."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Daha yeni bir yazı tipi listesi tam olarak kullanılamadı, bu yüzden kullanımdaki liste korunuyor."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Daha yeni bir yazı tipi listesi denetimden geçemedi, bu yüzden kullanılmadı."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Daha yeni bir yazı tipi listesi için uygulamanın güncellenmesi gerekiyor."
+
 msgid "About"
 msgstr "Hakkında"
 
@@ -148,6 +172,14 @@ msgstr "Tüm sayfalar"
 msgid "All Slices"
 msgstr "Tüm Dilimler"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "İndirmelere İzin Ver"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Yazı tipi indirmelerine izin verilsin mi?"
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +209,10 @@ msgstr "Animasyon"
 
 msgid "Animation effects"
 msgstr "Animasyon efektleri"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Önce indirmelerle ilgili soruyu yanıtlayın."
 
 msgid "Anti-Alias"
 msgstr "Kenar Yumuşatma"
@@ -211,6 +247,14 @@ msgstr "Veri Kümesini Uygula"
 
 msgid "Apply to:"
 msgstr "Uygula:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} yazı tipini uygula"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} stilini uygula"
 
 msgid "Arc"
 msgstr "Yay"
@@ -455,8 +499,24 @@ msgstr "Çuval bezi"
 msgid "Calculate"
 msgstr "Hesapla"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Yazı tipi listesi açılamıyor"
+
 msgid "Cancel"
 msgstr "İptal"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "İndirmeyi iptal et"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "{family} yazı tipinin indirilmesini iptal et"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "{style} stilinin indirilmesini iptal et"
 
 msgid "Canvas"
 msgstr "Kanvas"
@@ -758,6 +818,14 @@ msgstr "Köşeler"
 msgid "Correction"
 msgstr "Düzeltme"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Daha yeni bir yazı tipi listesi olup olmadığı denetlenemedi. Yerleşik liste gösteriliyor."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Daha yeni bir yazı tipi listesi olup olmadığı denetlenemedi. {date} tarihli liste gösteriliyor."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} açılamadı: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} açılamadı: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr ""
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Kopyalar sisteminizin yazı tipleri klasöründen kaldırılamadı: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Bu ailenin nerede kullanılabileceği kaydedilemedi: {error}"
 
 msgid "Country"
 msgstr "Ülke"
@@ -777,6 +853,10 @@ msgstr "Çatlak Derinliği"
 
 msgid "Crack Spacing"
 msgstr "Çatlak Aralığı"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft uygulamaları bu yazı tipini artık kullanmaz. Onu kullanan belgelerde yerine başka bir yazı tipi gösterilir."
 
 msgid "Create"
 msgstr "Oluştur"
@@ -1054,6 +1134,10 @@ msgstr "Aşağı"
 msgid "Download"
 msgstr "İndir"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "İndirme iptal edildi."
+
 msgid "Draft"
 msgstr "Taslak"
 
@@ -1315,6 +1399,17 @@ msgstr "Doldurun:"
 msgid "Filter"
 msgstr "Filtre"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Filtreler listeyi daraltıyor. Tüm yazı tiplerinde aramak için filtreleri temizleyin."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filtreler: {n} açık"
+msgstr[1] "Filtreler: {n} açık"
+
 msgid "Find"
 msgstr "Bul"
 
@@ -1374,6 +1469,10 @@ msgstr "Klasör"
 
 msgid "Font"
 msgstr "Yazı Tipi"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Yazı tipi listesinin tarihi: {date}"
 
 msgid "Font Size"
 msgstr "Yazı Tipi Boyutu"
@@ -1603,6 +1702,10 @@ msgstr "Tümünü Gizle"
 msgid "Hide Grid"
 msgstr "Izgarayı Gizle"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Yüklü yazı tiplerini gizle"
+
 msgid "Hide Others"
 msgstr "Diğerlerini Gizle"
 
@@ -1713,6 +1816,10 @@ msgstr "İçeride"
 
 msgid "Inspect Document"
 msgstr "Belgeyi İncele"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Tümünü Yükle"
 
 msgid "Install Plug-in"
 msgstr "Eklentiyi Yükle"
@@ -1870,6 +1977,10 @@ msgstr "Sol"
 msgid "Left Diagonal"
 msgstr "Sol Çapraz"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Kopyalar değiştiği için sisteminizin yazı tipleri klasöründe bırakıldı: {files}"
+
 msgid "Left to Right"
 msgstr ""
 
@@ -1920,6 +2031,10 @@ msgstr "Kütüphaneler"
 
 msgid "Library"
 msgstr "Kütüphane"
+
+#, fuzzy
+msgid "License text"
+msgstr "Lisans metni"
 
 msgid "Light"
 msgstr "Açık"
@@ -2182,6 +2297,14 @@ msgstr "Tek renkli"
 msgid "More"
 msgstr "Daha Fazla"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Tümünü Yükle için diğer seçenekler"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "{family} için diğer seçenekler"
+
 msgid "Mosaic"
 msgstr "Mozaik"
 
@@ -2302,6 +2425,10 @@ msgstr "Belge yok"
 msgid "No document open"
 msgstr "Hiçbir belge açık değil"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "“{text}” ile eşleşen yazı tipi yok"
+
 msgid "No limit"
 msgstr "Sınır yok"
 
@@ -2379,6 +2506,10 @@ msgstr "Açık"
 
 msgid "Only Web Colors"
 msgstr "Yalnızca Web Renkleri"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Bu değişikliği yalnızca siz, kendi tıklamanızla veya tuşa basarak yapabilirsiniz. Bir otomasyon istemcisi yapamaz."
 
 msgid "Opacity"
 msgstr "Opaklık"
@@ -2665,6 +2796,10 @@ msgstr "Basınç"
 msgid "Preview"
 msgstr "Önizleme"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "{family} önizlemesi kullanılamıyor"
+
 msgid "Previous"
 msgstr "Önceki"
 
@@ -2836,6 +2971,10 @@ msgstr "Arka Planı Kaldır"
 msgid "Remove from favorites"
 msgstr "Favorilerden kaldır"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "{family} kaldırılsın mı?"
+
 msgid "Rename"
 msgstr "Yeniden adlandır"
 
@@ -2853,6 +2992,10 @@ msgstr "Tekrarla"
 
 msgid "Replace"
 msgstr "Değiştir"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "{family} değiştirilsin mi?"
 
 msgid "Replace:"
 msgstr "Değiştirilecek:"
@@ -2968,8 +3111,16 @@ msgstr "Cetveller ve Izgaralar"
 msgid "Russian"
 msgstr "Rusça"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Aynı adlı yazı tipi yüklü"
+
 msgid "Sample Size"
 msgstr "Örnek Boyutu"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Yeniden bağlandığınızda örnekler yüklenir."
 
 msgid "Sandstone"
 msgstr "Kumtaşı"
@@ -3051,6 +3202,10 @@ msgstr ""
 
 msgid "Select"
 msgstr "Seç"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Stillerini görmek için bir yazı tipi seçin."
 
 msgid "Select All"
 msgstr "Tümünü Seç"
@@ -3163,11 +3318,23 @@ msgstr "Kılavuzları Göster"
 msgid "Show in Folder"
 msgstr "Klasörde Göster"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Yüklü Olanları Göster"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Lisans Metnini Göster"
+
 msgid "Show Mask"
 msgstr "Maskeyi Göster"
 
 msgid "Show Mesh"
 msgstr "Mesh'i Göster"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Yasal Bildirimi Göster"
 
 msgid "Show Rulers"
 msgstr "Cetvelleri Göster"
@@ -3252,6 +3419,10 @@ msgstr "Yumuşaklık"
 
 msgid "Solarize"
 msgstr "Solarizasyon"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Bazı stiller henüz sisteminizin yazı tipleri klasörüne kopyalanmadı"
 
 msgid "Sort"
 msgstr "Sırala"
@@ -3475,17 +3646,41 @@ msgstr "Metin:"
 msgid "Texture"
 msgstr "Doku"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Sunulan yazı tipi listesi kullanımdakinden daha eski, bu yüzden kullanılmadı."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Şu ailelerin yazı tipleri sisteminizin yazı tipleri klasöründe güncellenemedi: {families}. Nedenini görmek için bir aileyi açın."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Bu bilgisayardaki liste hasarlı. Yüklü yazı tipleriniz çalışmaya devam eder."
+
 msgid "The passwords don't match."
 msgstr "Parolalar eşleşmiyor."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Aynı adlı aile {source} kaynağından yüklü. Yükle, onu değiştirmeyi önerir."
+
 msgid "Theme"
 msgstr "Tema"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Kaldırılacak yazı tipi dosyası yok."
 
 msgid "Thickness"
 msgstr "Kalınlık"
 
 msgid "This document has no bookmarks."
 msgstr "Bu belgede yer işareti yok."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Bu aile, eklediğiniz bir kaynaktan geliyor ({url}). Craft, bu kaynağın yazı tiplerini veya lisanslarını incelemez."
 
 msgid "Threshold"
 msgstr "Eşik"
@@ -3576,6 +3771,10 @@ msgstr "Tuzak…"
 
 msgid "Triangle"
 msgstr "Üçgen"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "{family} için yeniden dene"
 
 msgid "Turbulent"
 msgstr "Çalkantılı"
@@ -3799,6 +3998,10 @@ msgstr "Evet"
 msgid "yesterday"
 msgstr "dün"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Çevrimdışısınız"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Kaydetmezseniz değişiklikleriniz kaybolur."
 
@@ -3819,6 +4022,34 @@ msgstr "Uzaklaştır"
 
 msgid "Zoom Tool"
 msgstr "Yakınlaştırma Aracı"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} yüklenemiyor"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} kaldırılamadı: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{family}, {installed} kaynağından yükleniyor. İşlem tamamlandığında onu {source} sürümüyle değiştirebilirsiniz."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family}, {installed} kaynağından zaten yüklü. {source} sürümüyle değiştirilsin mi?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} yüklendi."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} yazı tipinin boyutu {size}. Yazı tipi, eklediğiniz {source} kaynağının sunucusu olan {host} üzerinden indirilir. Yanıtınız tüm ArtCraft uygulamaları için geçerlidir."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} yazı tipinin boyutu {size}, kaynağı {source}. Yanıtınız tüm ArtCraft uygulamaları için geçerlidir."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} / {total} aile"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, %{percent} (toplam {size})"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

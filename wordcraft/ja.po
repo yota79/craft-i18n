@@ -28,8 +28,17 @@ msgstr "（画像またはオブジェクト）"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 文字以上の文字列"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. 書式の制限"
@@ -37,10 +46,16 @@ msgstr "1. 書式の制限"
 msgid "1.5 Line Spacing"
 msgstr "1.5 行"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 em スペース"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "立体"
 msgid "3. Start enforcement"
 msgstr "3. 保護の開始"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr ""
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< 削除"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Rust でゼロから書かれた、無料のオープンソース ワー
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "Word のインクを含むグループはまだグループ解除できません"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "差し込み用のフィールド"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "連番 (図、表…)"
@@ -141,11 +186,20 @@ msgstr "連番 (図、表…)"
 msgid "A password is required to open this document."
 msgstr "この文書を開くにはパスワードが必要です。"
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "目次"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz あア亜"
 
 msgid "About WordCraft"
 msgstr "WordCraft について"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "グラフの上"
@@ -210,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "この変更を承諾"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "アクセス日"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr "言語を追加…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "行番号を追加する"
 
 msgid "Add New Source…"
 msgstr "新しい資料文献の追加…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "オブジェクトを選択範囲に追加"
@@ -315,6 +381,12 @@ msgstr "スタイル ギャラリーに追加"
 msgid "Add whether it is above or below"
 msgstr "上にあるか下にあるかを付け加える"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "参考文献の\n追加/編集"
 
@@ -360,6 +432,12 @@ msgstr "アドレス:"
 msgid "Address\nBlock"
 msgstr "住所ブロック"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "高度な検索"
 
@@ -375,11 +453,29 @@ msgstr "アフリカーンス語"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "段落後:"
 
 msgid "Agents"
 msgstr "エージェント"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "おっ、ラテン語。しめ切り直前によく使われる言語で
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "おっ、編集の時間ですね。わたしのお気に入りです。決めるのが早い。"
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "アルバニア語"
@@ -441,11 +543,17 @@ msgstr "格子"
 msgid "All caps"
 msgstr "すべて大文字"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "すべてのコマンド"
 
 msgid "All documents based on the Normal template?"
 msgstr "通常テンプレートを基にしたすべての文書?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "すべてのフォント"
@@ -459,11 +567,20 @@ msgstr "すべての変更履歴"
 msgid "All pages in the range"
 msgstr "範囲内のすべてのページ"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "すべての記号セット"
 
 msgid "All system fonts are already available."
 msgstr "すべてのシステムフォントは既に使用可能です。"
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "句読点のぶら下げを行う"
@@ -500,6 +617,15 @@ msgstr "エージェント"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "インストール済みの言語パックは、このフォルダーの後に使われます。"
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "かつ"
@@ -549,8 +675,17 @@ msgstr "任意の数字"
 msgid "Any field"
 msgstr "任意のフィールド"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "任意の英字"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "この文書は誰でも開けます。パスワードで暗号化すると内容を保護できます。"
@@ -601,11 +736,17 @@ msgstr "アルゼンチン"
 msgid "Armenian"
 msgstr "アルメニア語"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "整列"
 
 msgid "Arrange\nAll"
 msgstr "整列"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "第 I 条"
@@ -628,11 +769,17 @@ msgstr "アジア文字のフォント:"
 msgid "Asian Typography"
 msgstr "アジア文字の組版"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "アシスタント"
 
 msgid "Assistant Suggestions"
 msgstr "アシスタントの提案"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "最小値"
@@ -659,6 +806,9 @@ msgid "Austria"
 msgstr "オーストリア"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -708,6 +858,12 @@ msgstr "「自動」はシステムの言語に従います。メニューとコ
 
 msgid "Automatic numbered lists"
 msgstr "段落番号 (自動)"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "自動目次 1（3 レベル）"
@@ -760,6 +916,18 @@ msgstr ""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr ""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "吹き出し"
 
@@ -808,6 +976,9 @@ msgstr ""
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "段落前:"
 
@@ -832,6 +1003,9 @@ msgstr "本文の直後"
 msgid "Below the item"
 msgstr "項目の下"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "段落の間"
 
@@ -850,6 +1024,9 @@ msgstr ""
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr ""
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "空白"
 
@@ -861,6 +1038,9 @@ msgstr "白紙の文書"
 
 msgid "Blank Page"
 msgstr "空白のページ"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "作成者のブロック"
@@ -922,6 +1102,9 @@ msgstr "罫線と網かけ"
 msgid "Borders and Shading…"
 msgstr "罫線と網かけ…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "ボスニア・ヘルツェゴビナ"
 
@@ -934,6 +1117,9 @@ msgstr "両側"
 msgid "Bottom Border"
 msgstr "下罫線"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "左下のセル"
 
@@ -942,6 +1128,9 @@ msgstr "下余白"
 
 msgid "Bottom of Page"
 msgstr "ページの下部"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "右下のセル"
@@ -975,6 +1164,9 @@ msgstr ""
 
 msgid "Brazil"
 msgstr "ブラジル"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "区切り"
@@ -1024,8 +1216,14 @@ msgstr "行頭文字ライブラリ"
 msgid "Bullets"
 msgstr "箇条書き"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "校閲者別"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "カーボベルデ"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "キャンバス内の図形"
 
@@ -1075,6 +1279,9 @@ msgstr "曜日の先頭文字を大文字にする"
 msgid "Capitalize the first word of a sentence"
 msgstr ""
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "図表番号の書式"
 
@@ -1093,8 +1300,14 @@ msgstr "気をつけて。これ以上戻ると、紙の発明まで元に戻し
 msgid "Caret Character"
 msgstr "キャレット記号"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "大文字/小文字の変更"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr ""
@@ -1135,7 +1348,19 @@ msgstr "セルの余白"
 msgid "Center Glow"
 msgstr "中央の光彩"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
+msgstr ""
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
 msgstr ""
 
 msgid "Change Chart Type"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "グラフの種類\nの変更"
 
@@ -1233,6 +1461,9 @@ msgstr "章の開始:"
 
 msgid "Character Border"
 msgstr "文字の罫線"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "文字コード:"
@@ -1266,6 +1497,9 @@ msgstr "文字数（スペースを含めない）"
 
 msgid "Characters (with spaces)"
 msgstr "文字数（スペースを含める）"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "1 行の文字数:"
@@ -1315,14 +1549,23 @@ msgstr "エラーのチェック"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "入力時にスペル チェックを行う"
 
 msgid "Check spelling as you type"
 msgstr "入力中にスペル チェックを行う"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "アクセシビリティ チェック"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "チェックしたスタイルを使用可能:"
@@ -1331,6 +1574,9 @@ msgid "Checked symbol"
 msgstr "オンの記号"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1360,6 +1606,12 @@ msgstr "コマンドを選択"
 msgid "Choose a shortcut"
 msgstr "ショートカットを選択"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "リスト項目を選択"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "宛先が入っているシートを選んでください。"
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr ""
@@ -1408,8 +1663,17 @@ msgstr "文字スタイルをクリア"
 msgid "Clear Formatting Level"
 msgstr "書式のレベルをクリア"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "段落の書式をクリア"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "2 つのセルの間の境界線をクリックすると結合します。Esc で終了します。"
@@ -1423,6 +1687,9 @@ msgstr "変更するレベルをクリック:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "テキストの続きを入れる空のテキスト ボックスをクリックしてください (Esc でキャンセル)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "クリックすると挿入モードに戻ります"
 
@@ -1434,6 +1701,9 @@ msgstr "クリップボードの項目"
 
 msgid "Clipboard Pane"
 msgstr "クリップボード ウィンドウ"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1450,6 +1720,18 @@ msgstr "アウトライン表示を閉じる"
 msgid "Close Outline\nView"
 msgstr "アウトライン表示\nを閉じる"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "段:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "選択範囲を縮小"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "部単位で印刷"
@@ -1486,6 +1789,9 @@ msgstr "カラー モデル:"
 msgid "Color only"
 msgstr "色のみ"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "色: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "段"
 
 msgid "Column Break"
 msgstr "段区切り"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "矩形選択"
@@ -1513,6 +1822,9 @@ msgstr "文書の組み込み"
 msgid "Combo Box Content Control"
 msgstr "コンボ ボックス コンテンツ コントロール"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "コマンド"
 
@@ -1527,6 +1839,9 @@ msgstr "PDF、印刷、画像では各ページの横にコメントと変更履
 
 msgid "Comments Pane"
 msgstr "コメント ウィンドウ"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr ""
@@ -1579,8 +1894,20 @@ msgstr "別のファイルとの比較にはデスクトップ版が必要です
 msgid "Comparison settings"
 msgstr "比較の設定"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "図の圧縮"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "行頭の約物を詰める"
@@ -1628,6 +1955,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1653,6 +1983,9 @@ msgid "Contour Integral with Stacked Limits"
 msgstr ""
 
 msgid "Contour Integrals"
+msgstr ""
+
+msgid "Control Port"
 msgstr ""
 
 msgid "Controls"
@@ -1709,6 +2042,9 @@ msgstr "ブックマークの文字列"
 msgid "Copy Styles"
 msgstr "スタイルのコピー"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "コピー先"
 
@@ -1757,16 +2093,31 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft を既定のアプリにできませんでした: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "{path} を開けませんでした: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr ""
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -1777,6 +2128,9 @@ msgstr "増分:"
 
 msgid "Count words in text boxes and notes"
 msgstr "テキスト ボックス、脚注、文末脚注の単語も数える"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "敬称"
@@ -1799,11 +2153,20 @@ msgstr "グラフィックの作成"
 msgid "Create Link"
 msgstr "リンクの作成"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "新しいスタイルの作成"
 
 msgid "Create Source"
 msgstr "資料文献の作成"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "クロアチア語"
@@ -1967,8 +2330,14 @@ msgstr "日付選択コンテンツ コントロール"
 msgid "Day"
 msgstr "日"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "小数点揃え"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "装飾用のオブジェクトは見た目を整えるだけなので、スクリーン リーダーは読み上げません。"
@@ -1988,11 +2357,17 @@ msgstr "ディープ"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "既定の書式"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr ""
@@ -2017,6 +2392,9 @@ msgstr "新しい番号書式の定義"
 
 msgid "Deflate"
 msgstr "収縮"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "列の削除"
 
 msgid "Delete Comment"
 msgstr "コメントの削除"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "数式内で削除"
@@ -2096,6 +2477,9 @@ msgstr "レベル下げ"
 msgid "Demote to Body Text"
 msgstr "本文に設定"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr ""
 
@@ -2116,6 +2500,9 @@ msgstr "テンプレートの解除"
 
 msgid "Detect language automatically"
 msgstr "言語を自動的に検出する"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "開発"
@@ -2189,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Discord コミュニティ"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "変更内容の表示"
 
@@ -2240,8 +2630,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "文書の末尾"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "ドキュメントの書式設定"
@@ -2255,11 +2654,20 @@ msgstr "文書の情報"
 msgid "Document name"
 msgstr "ドキュメント名"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "文書のプロパティ"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "文書の先頭"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "文書テンプレート:"
@@ -2291,16 +2699,31 @@ msgstr "同じスタイルの段落間に間隔を追加しない"
 msgid "Don't capitalize after:"
 msgstr "次の後は大文字にしない:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "ハイフネーションなし"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Zotero、Mendeley、EndNote の引用と参考文献は読み上げません"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "このヒントを今後表示しない"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "ダウンロードはオフです。「言語を追加…」または「
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr ""
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "四角形をドラッグして表を描くか、セルを横切る線を引いて分割します。Esc で終了します。"
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "インクで描く"
@@ -2438,13 +2870,34 @@ msgstr "本文内に表示"
 msgid "Drops all formatting and pastes plain text."
 msgstr "書式をすべて取り除き、プレーン テキストとして貼り付けます。"
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "オランダ語、Nederlands または nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "電子メール"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "フッターの編集"
 
 msgid "Edit Header"
 msgstr "ヘッダーの編集"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "個々のドキュメントを編集…"
@@ -2531,10 +2987,16 @@ msgstr "カギ線矢印コネクタ"
 msgid "Elbow Connector"
 msgstr "カギ線コネクタ"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr ""
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "パスワードを使用して暗号化"
 msgid "Encrypt with Password…"
 msgstr "パスワードを使用して暗号化…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "文書の最後"
 
@@ -2560,6 +3025,9 @@ msgstr "セクションの最後"
 
 msgid "End of Word"
 msgstr "単語の末尾"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr ""
@@ -2690,8 +3158,17 @@ msgstr "赤道ギニア"
 msgid "Erase Ink"
 msgstr "インクを消す"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "エラー ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "エスペラント語"
@@ -2735,6 +3212,9 @@ msgstr "例外 (省略可能)"
 msgid "Exceptions…"
 msgstr "例外…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "見出しの展開/折りたたみ"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr ""
@@ -2759,8 +3257,14 @@ msgstr ""
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "共有用にコピーをエクスポート（PDF、Word 文書）"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "ページを PNG としてエクスポート"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "選択範囲の拡張"
@@ -2771,14 +3275,29 @@ msgstr "単位ごとに選択範囲を拡張"
 msgid "Extra space"
 msgstr ""
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "時短ワザ: {command} はキーボードの {key} でできます。"
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "フィールド…"
 msgid "Figure"
 msgstr "図"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "ファイルの場所"
 
@@ -2825,8 +3347,14 @@ msgstr "ファイル名:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "[ファイル] › [新規] の [個人用] に、ここにある .dotx と .dotm のテンプレートが表示されます。[Word テンプレートとして保存] はここから始まります。"
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "塗りつぶしの色:"
@@ -2840,8 +3368,20 @@ msgstr "映画"
 msgid "Filter and Sort"
 msgstr "フィルターと並べ替え"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "宛先のフィルター"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "リスト内を検索:"
@@ -2849,11 +3389,17 @@ msgstr "リスト内を検索:"
 msgid "Find Next Editable Region"
 msgstr "次の編集可能な範囲を検索"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "前を検索"
 
 msgid "Find Recipient"
 msgstr "宛先の検索"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "検索した式"
@@ -2863,6 +3409,9 @@ msgstr "検索した文字列"
 
 msgid "Find what:"
 msgstr "検索する文字列:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr ""
@@ -2890,6 +3439,9 @@ msgstr "最初の列"
 
 msgid "First line"
 msgstr "最初の行"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "最初の行:"
@@ -2924,11 +3476,23 @@ msgstr ""
 msgid "Floor"
 msgstr ""
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "番号に続く文字:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "フォントの色"
@@ -2942,6 +3506,21 @@ msgstr "フォントの色:"
 msgid "Font Dialog"
 msgstr "フォント ダイアログ"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "フォント: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "フォント…"
 msgid "Footer"
 msgstr "フッター"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "脚注と文末脚注"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr ""
@@ -3032,7 +3617,13 @@ msgstr "分数"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "分数 (1/2) を分数文字 (½) に"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3067,6 +3658,9 @@ msgstr "{name} から"
 
 msgid "From:"
 msgstr "開始:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "同じラベルで 1 ページ全体"
@@ -3104,6 +3698,9 @@ msgstr "ドイツ語（ドイツ）"
 msgid "Germany"
 msgstr "ドイツ"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "言語パックの一覧を取得し、続いてこの言語のパックがあればそれを取得します。"
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr ""
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr "グアテマラ"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "高さ:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "ぶら下げインデント"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr ""
@@ -3259,6 +3883,9 @@ msgstr "ヘッダー"
 
 msgid "Header & Footer"
 msgstr "ヘッダーとフッター"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "タイトル行"
@@ -3293,8 +3920,14 @@ msgstr ""
 msgid "Heading {n}"
 msgstr "見出し {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "ヘブライ語"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "16 進数:"
@@ -3305,11 +3938,20 @@ msgstr "こんにちは! わたしは Nib、文章を書くお手伝いをする
 msgid "Hidden bookmarks"
 msgstr "隠しブックマーク"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "コードを隠す"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "スタイルの一覧に表示しない"
@@ -3319,6 +3961,9 @@ msgstr "インクを隠す"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "クイック アクセス ツール バーを非表示にする"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "余白を非表示"
@@ -3332,6 +3977,12 @@ msgstr "階層構造"
 msgid "Highlight"
 msgstr "蛍光ペン"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "差し込みフィールドの強調表示"
 
@@ -3341,8 +3992,23 @@ msgstr "差し込みフィールドの強調表示"
 msgid "Highlighter"
 msgstr "蛍光ペン"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
 msgstr ""
 
 msgid "Home folder"
@@ -3353,6 +4019,9 @@ msgstr "ホンジュラス"
 
 msgid "Hong Kong SAR"
 msgstr "香港特別行政区"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "横線"
@@ -3417,6 +4086,9 @@ msgstr "ハイフネーションのオプション…"
 msgid "Hyphenation zone:"
 msgstr "ハイフネーション領域:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "ハイフン (--) をダッシュ (—) に"
 
@@ -3450,6 +4122,9 @@ msgstr ""
 msgid "IEEE"
 msgstr ""
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "条件 (If…Then…Else)"
 
@@ -3476,6 +4151,9 @@ msgstr "数字を含む単語を無視する"
 
 msgid "Illustrations"
 msgstr "図"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "イマーシブ"
@@ -3561,6 +4239,12 @@ msgstr ""
 msgid "India"
 msgstr "インド"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "インドネシア語"
 
@@ -3573,8 +4257,14 @@ msgstr "イニシャル:"
 msgid "Ink"
 msgstr "インク"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "インクの再生"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "インクを図形に変換"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3811,6 +4504,15 @@ msgid "Intersection with Lower Limit"
 msgstr ""
 
 msgid "Intersection with Subscript-Superscript Limits"
+msgstr ""
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
 msgstr ""
 
 msgid "Inverse"
@@ -3921,11 +4623,20 @@ msgstr "学術誌"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr ""
 
 msgid "Justified"
 msgstr "両端揃え"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "カザフスタン"
@@ -3954,6 +4665,9 @@ msgstr "次の段落と分離しない"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "コピーしたテキストのフォントと書式を保持します。"
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "カーニングを行う:"
 
@@ -3962,6 +4676,9 @@ msgstr "キーボード ショートカット:"
 
 msgid "Keys for this command:"
 msgstr "このコマンドのキー:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "クウェート"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "大型\n演算子"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "広い側のみ"
 
@@ -4021,11 +4741,17 @@ msgstr "最終更新"
 msgid "Last Name"
 msgstr "姓"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "最後のレコード"
 
 msgid "Last, First; Last, First"
 msgstr "姓, 名; 姓, 名"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "ラテン文字のフォント:"
@@ -4084,6 +4810,9 @@ msgstr ""
 msgid "Left indent"
 msgstr "左インデント"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "左余白"
 
@@ -4117,6 +4846,9 @@ msgstr ""
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "正規形式で番号付け"
 
@@ -4132,11 +4864,17 @@ msgstr "より小さい"
 msgid "Less than or equal"
 msgstr "以下"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr ""
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4175,8 +4913,17 @@ msgstr "レベル:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "リヒテンシュタイン"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "明るいバリエーション"
@@ -4274,11 +5021,23 @@ msgstr "行と文字"
 msgid "Lines only"
 msgstr "行のみ"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "1 ページの行数:"
 
 msgid "Lines to drop:"
 msgstr "ドロップする行数:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "項目を見出しにリンクする"
@@ -4286,11 +5045,17 @@ msgstr "項目を見出しにリンクする"
 msgid "Link level to style:"
 msgstr "レベルに対応付けるスタイル:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "前と同じヘッダー/フッター"
 
 msgid "Link to:"
 msgstr "リンク先:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "リンク スタイル (段落と文字)"
@@ -4309,6 +5074,9 @@ msgstr "リストの定義"
 
 msgid "List entries"
 msgstr "リストの項目"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr ""
@@ -4340,6 +5108,9 @@ msgstr "インストール済みシステムフォントを読み込む…"
 msgid "Loaded {count} system fonts."
 msgstr "{count} 個のシステムフォントを読み込みました。"
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "お使いのブラウザーはローカルフォントへのアクセスに対応していません。"
 
@@ -4357,6 +5128,9 @@ msgstr "縦横比を固定する"
 
 msgid "Lock Fields"
 msgstr "フィールドのロック"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr ""
@@ -4377,6 +5151,9 @@ msgid "Logical OR"
 msgstr ""
 
 msgid "Logical OR with Limits"
+msgstr ""
+
+msgid "Looking for files…"
 msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
@@ -4421,6 +5198,9 @@ msgstr "WordCraft を Word 文書の既定のアプリにする…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "リボン、メニュー、ダイアログを拡大または縮小します。自動はシステムの表示倍率に従います。100% は 1 ポイントあたり画面の 1 ピクセルです。文書のズームは別に設定します。"
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "マレーシア"
 
@@ -4432,6 +5212,9 @@ msgstr "スタイルの管理"
 
 msgid "Manage Styles…"
 msgstr "スタイルの管理…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "手動ハイフネーション"
@@ -4481,11 +5264,17 @@ msgstr "選択した文字列の言語:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "引用文のマーク"
 
 msgid "Mark\nEntry"
 msgstr "索引登録"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr ""
 msgid "Matrix"
 msgstr "行列"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr ""
 
@@ -4528,6 +5326,12 @@ msgstr ""
 
 msgid "Measurement units:"
 msgstr "単位:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "分割する前にセルを結合する"
@@ -4538,8 +5342,17 @@ msgstr "書式を結合"
 msgid "Merge Record #"
 msgstr "差し込みレコード番号"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "中間圏"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "メキシコ"
@@ -4547,7 +5360,16 @@ msgstr "メキシコ"
 msgid "Midline Dots"
 msgstr ""
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
+msgstr ""
+
+msgid "Minutes"
 msgstr ""
 
 msgid "Mirror indents"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0。Copyright (c) 2026 ArtCraft チームおよび WordCraft の貢献者。"
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr ""
@@ -4595,14 +5420,23 @@ msgstr "月"
 msgid "Monaco"
 msgstr "モナコ"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "モンテネグロ"
 
 msgid "Month"
 msgstr "月"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "オプション >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "その他の色…"
@@ -4643,6 +5477,9 @@ msgstr "モロッコ"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "数式内で移動"
 
@@ -4650,6 +5487,15 @@ msgid "Move or Resize"
 msgstr "移動またはサイズ変更"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4666,6 +5512,9 @@ msgstr "引用の後ろ\nへ移動"
 
 msgid "Move Selected Ink"
 msgstr "選択したインクを移動"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "ドラッグで表を移動"
@@ -4699,6 +5548,9 @@ msgstr "アウトライン"
 
 msgid "Multilevel List Library"
 msgstr "アウトライン ライブラリ"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "複数ページ"
@@ -4823,6 +5675,12 @@ msgstr "次の脚注"
 msgid "Next Record"
 msgstr "次のレコード"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "次へ"
 
@@ -4853,6 +5711,15 @@ msgstr "枠なし"
 msgid "No changes (read only)"
 msgstr "変更不可 (読み取り専用)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "このビルドには貢献者のデータが含まれていません。"
 
@@ -4862,14 +5729,29 @@ msgstr "開いている文書がありません。先に文書を作成するか
 msgid "no equation at the caret"
 msgstr "カーソル位置に数式がありません"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "エラーは見つかりませんでした。すべての差し込みフィールドが宛先リストにあります。"
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "塗りつぶしなし"
 
 msgid "No fill"
 msgstr "塗りつぶしなし"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "光彩なし"
@@ -4883,8 +5765,14 @@ msgstr "グリッドなし"
 msgid "No header row"
 msgstr "見出し行なし"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "検索に一致するアイコンはありません。"
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr ""
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "変更履歴/コメントなし"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "このビルドにはモデルのクレジットが含まれていません。"
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr ""
@@ -4919,6 +5819,9 @@ msgstr "段落間隔なし"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "プリンターが見つかりません。システムにプリンターを設定するか、PDF をエクスポートしてください。"
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4930,6 +5833,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "影なし"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "ぼかしなし"
@@ -5015,7 +5921,16 @@ msgstr "数式を編集していません"
 msgid "Not equal to"
 msgstr "等しくない"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5036,17 +5951,29 @@ msgstr "まだ保存されていません"
 msgid "Not set"
 msgstr "未設定"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "未設定: システムの標準の場所"
 
 msgid "Not used by any command"
 msgstr "どのコマンドにも割り当てられていません"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "{name} なし"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "なし"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "まだ何もありません。コピーまたは切り取った項目がここに表示されます。"
@@ -5055,6 +5982,24 @@ msgid "nothing is selected"
 msgstr "何も選択されていません"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "列数:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "奇数の縞模様（行）"
 msgid "Odd Page"
 msgstr "奇数ページから開始"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "オフィス"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "旧メニュー キー: Alt, {keys}。続けて入力するか、Esc キーで取り消します。"
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "オン: 入力や矢印キーの操作でカーソルが新しい位置�
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "オン: WordCraft は [ファイル] › [ホーム] で開き、白紙の文書、テンプレート、最近使った文書を表示します。オフ: 白紙の文書を開きます。"
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "1 段"
@@ -5201,17 +6161,32 @@ msgstr "1 ページ"
 msgid "One-sided"
 msgstr "片面"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "次の種類の編集のみを許可:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "編集可能とマークされた範囲を除き、コメントの追加のみ可能です。"
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "選択したテキストのみ"
 
 msgid "Only form fields can be filled in."
 msgstr "フォーム フィールドへの入力のみ可能です。"
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "アウトライン表示でのみ使用できます"
@@ -5237,6 +6212,9 @@ msgstr "開けるのは Web（http、https）とメール（mailto）のリン�
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5247,14 +6225,38 @@ msgstr "先に文書を開いてください"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "システムのファイル ダイアログが表示されないときに、WordCraft 独自のブラウザーでファイルを開きます。"
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument テキスト (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "印刷ダイアログを開いています…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "今後、.docx、.doc、.rtf、.odt ファイルと Word テンプレートを WordCraft で開きます。"
@@ -5318,6 +6320,9 @@ msgstr "その他:"
 
 msgid "Otherwise insert:"
 msgstr "一致しなければ挿入:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "アウトライン レベル"
@@ -5430,6 +6435,9 @@ msgstr "ブックマークのページ番号"
 msgid "Page Setup"
 msgstr "ページ設定"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "ページ名"
 
@@ -5445,8 +6453,17 @@ msgstr "ページ幅"
 msgid "Page X of Y"
 msgstr "X / Y ページ"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "{page} ページ"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "ページ罫線"
@@ -5473,6 +6490,15 @@ msgid "Panama"
 msgstr "パナマ"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5526,6 +6552,9 @@ msgstr ""
 msgid "Parentheses with Separator"
 msgstr ""
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr ""
 
@@ -5562,11 +6591,17 @@ msgstr "貼り付け: テキストのみ保持"
 msgid "Paste: Merge Formatting"
 msgstr "貼り付け: 書式を結合"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "クリップボードの画像を貼り付けます。"
 
 msgid "Paused"
 msgstr "一時停止中"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF 文書 (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "ペン"
 
 msgid "People"
 msgstr "人物"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "定期刊行物"
@@ -5610,13 +6648,25 @@ msgstr ""
 msgid "Pick a custom group (New Group makes one)"
 msgstr "ユーザー設定グループを選んでください (新しいグループで作成できます)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "フィールドを選んでください"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "画像コンテンツ コントロール"
 msgid "Picture Format"
 msgstr "図の形式"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "画像"
 
 msgid "Pie"
 msgstr "円"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "このドキュメント内"
@@ -5679,6 +6753,10 @@ msgstr ""
 msgid "Points and above"
 msgstr "pt 以上"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "ポーランド語"
 
@@ -5694,10 +6772,28 @@ msgstr "ポルトガル語（ポルトガル）"
 msgid "Possible spelling mistake"
 msgstr "スペルミスの可能性"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "郵便番号"
 
 msgid "Power series of (1+x)ⁿ"
+msgstr ""
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
 msgstr ""
 
 msgid "Preferred width"
@@ -5714,6 +6810,12 @@ msgstr "グラデーションのプリセット"
 
 msgid "Press a key combination"
 msgstr "キーの組み合わせを押してください"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "結果のプレビュー"
@@ -5732,6 +6834,12 @@ msgstr "前のフィールド"
 
 msgid "Previous Record"
 msgstr "前のレコード"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "前へ"
@@ -5898,8 +7006,17 @@ msgstr ""
 msgid "Radicals"
 msgstr ""
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "上げ/下げ"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "音声読み上げ"
@@ -5949,6 +7066,9 @@ msgstr "クリップボードの Web コンテンツを読み込み、書式を�
 msgid "Recent documents to show:"
 msgstr "表示する最近使ったドキュメントの数:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "最近使用したフォント"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "宛先: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "アイコンなどの単色の画像の色を変更"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "マクロの記録"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr ""
 msgid "References"
 msgstr "参考資料"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "反射"
 
 msgid "Refresh printers"
 msgstr "プリンターを更新"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "地域:"
@@ -6042,14 +7180,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "変更を元に戻す"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "関係"
 
 msgid "Relative to original picture size"
 msgstr "元の図のサイズを基準にする"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "追加したフォントの削除"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "条件の削除"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "保存時にコメント、変更、ファイルのプロパティから自分の名前を削除する"
 
@@ -6132,6 +7285,12 @@ msgstr ""
 msgid "Remove Watermark"
 msgstr "透かしの削除"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "ドキュメント名の変更"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "再度開く"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "繰り返しセクション コンテンツ コントロール"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "すべて置換"
 
@@ -6168,11 +7333,20 @@ msgstr "入力中に自動で変更"
 msgid "Replace Document Text"
 msgstr "文書のテキストを置換"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "入力中に自動修正する"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "置換後の文字列:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "再生"
@@ -6189,6 +7363,9 @@ msgstr "リサーチツールにはオンライン サービスが必要です�
 msgid "Reset All…"
 msgstr "すべてリセット…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "文字書式のリセット"
 
@@ -6201,14 +7378,26 @@ msgstr "既定の書式のリセット"
 msgid "Reset Graphic"
 msgstr "グラフィックのリセット"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "段落書式のリセット"
 
 msgid "Reset Picture"
 msgstr "図のリセット"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "ヒントをリセット"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "標準に戻す"
@@ -6239,6 +7428,12 @@ msgstr "セクションごとに振り直し"
 
 msgid "Restart list after:"
 msgstr "リストを振り直すレベル:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6282,6 +7477,9 @@ msgstr "リボン"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "リボンとクイック アクセス ツール バー:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "リボンのタブ"
 
@@ -6315,6 +7513,9 @@ msgstr ""
 msgid "Right indent"
 msgstr "右インデント"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "右余白"
 
@@ -6329,6 +7530,9 @@ msgstr "右から左のセクション"
 
 msgid "Right-to-Left Table"
 msgstr "右から左の表"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "右から左への文字方向"
@@ -6359,6 +7563,9 @@ msgstr "右へ 90 度回転"
 
 msgid "Rotate with shape"
 msgstr "図形と一緒に回転する"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr ""
@@ -6396,6 +7603,15 @@ msgstr "履歴書"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "鮮やかさ:"
 
@@ -6405,11 +7621,20 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "コピーを別の形式で保存します。印刷は PDF を経由し、任意のビューアーから印刷できます。"
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Word テンプレートとして保存…"
 
 msgid "Save documents"
 msgstr "ドキュメントの保存"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "自動保存をオンにするには文書を保存してください"
@@ -6420,6 +7645,9 @@ msgstr "自動保存をオンにするには文書を保存してください（
 msgid "Save these pages as PDF…"
 msgstr "このページを PDF として保存…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "保存しました。また保存。まだ保存済み。とても保存
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr ".dotx テンプレートをテンプレート フォルダーに保存します。[ファイル] › [新規] の [個人用] に表示されます。"
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "{name} の保存はキャンセルされました。文書は開いたままで、何も失われていません。"
@@ -6445,6 +7676,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "上付き/下付き"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "リボンを左にスクロール"
@@ -6480,11 +7723,26 @@ msgstr "リボンを右にスクロール"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "コマンドの検索"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "コマンドとヘルプを検索"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "文書内を検索"
@@ -6495,13 +7753,25 @@ msgstr "テンプレートを検索"
 msgid "Search icons"
 msgstr "アイコンを検索"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "検索オプション"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "検索:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
+msgstr ""
+
+msgid "Seconds"
 msgstr ""
 
 msgid "Section 1.01"
@@ -6515,6 +7785,9 @@ msgstr "セクション区切り"
 
 msgid "Section Character"
 msgstr "セクション記号"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "セクションの方向:"
@@ -6591,6 +7864,9 @@ msgstr "先にテキスト ボックスを選択してください"
 msgid "select a text box linked to another first"
 msgstr "先に別のボックスにリンクされたテキスト ボックスを選択してください"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "先に 2 つ以上の画像または図形を選択してください (S
 msgid "Select Word"
 msgstr "単語の選択"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "宛先の選択"
 
@@ -6711,6 +7990,9 @@ msgstr "系列名"
 msgid "Series {n}"
 msgstr "系列 {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "既定に設定"
 
@@ -6753,10 +8035,16 @@ msgstr "段落書式の設定"
 msgid "Set Proofing Language…"
 msgstr "校正言語の設定…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "ショートカット キー:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "画像や図形を移動するときに配置ガイドを表示する"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "すべての編集記号を表示する"
 
@@ -6828,11 +8119,26 @@ msgstr "表示 › モードの切り替えと同様に、文書の色を反転�
 msgid "Show every bibliography field"
 msgstr "すべての文献フィールドを表示"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "1 行目のみ表示"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "スタイル ギャラリーに表示"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "リスト番号を表示"
@@ -6845,6 +8151,9 @@ msgstr "上位のすべてのレベルを含めた番号を表示"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "キー操作のヒントを表示（Alt または F10）"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "レベルの表示"
@@ -6879,6 +8188,9 @@ msgstr "レベル 9 を表示"
 msgid "Show Markup"
 msgstr "変更履歴とコメントの表示"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "注の表示"
 
@@ -6894,8 +8206,17 @@ msgstr "スタイルの表示/非表示"
 msgid "Show Quick Access Toolbar"
 msgstr "クイック アクセス ツール バーを表示する"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "変更履歴を吹き出しに表示"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "文字列の書式を表示"
@@ -6923,6 +8244,12 @@ msgstr "WordCraft の起動時にスタート画面を表示する"
 
 msgid "Show the tips you asked not to see again."
 msgstr "非表示にしたヒントをもう一度表示します。"
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr ""
 
 msgid "Signature Line"
 msgstr "署名欄"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7077,11 +8407,23 @@ msgstr "レコードをスキップする条件"
 msgid "Skip Record If…"
 msgstr "レコードをスキップする条件…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "右下がり"
 
 msgid "Slant Up"
 msgstr "右上がり"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "スロバキア語"
@@ -7089,10 +8431,16 @@ msgstr "スロバキア語"
 msgid "Slovenian"
 msgstr "スロベニア語"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "小型英大文字"
 
 msgid "Small change"
+msgstr ""
+
+msgid "Smaller Thumbnails"
 msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
@@ -7110,6 +8458,9 @@ msgstr "SmartArt のスタイル"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "スクロールやズームのなめらかな動きと、メニューやボタンのフェード表示です。「オフ」にすると、すべての変化がすぐに表示されます。"
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -7118,6 +8469,12 @@ msgstr "輪郭のぼかし"
 
 msgid "Soft Glow"
 msgstr "柔らかい光彩"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "アクセントの単色"
@@ -7128,11 +8485,17 @@ msgstr "単色の塗りつぶし"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "ときどき"
 
 msgid "Sort by:"
 msgstr "並べ替え:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "並べ替え順:"
@@ -7164,11 +8527,17 @@ msgstr "スペース"
 msgid "Space after"
 msgstr "段落後の間隔"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "後の間隔: {pt} pt"
 
 msgid "Space before"
 msgstr "段落前の間隔"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "段落前/後の間隔:"
@@ -7176,8 +8545,20 @@ msgstr "段落前/後の間隔:"
 msgid "Space before: {pt} pt"
 msgstr "前の間隔: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "間隔 (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "スペイン"
@@ -7287,6 +8668,9 @@ msgstr "起動"
 msgid "State"
 msgstr "都道府県"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "スタジオ表紙"
 msgid "Studio handbook"
 msgstr "スタジオ ハンドブック"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "スタイル:"
 msgid "Subentry:"
 msgstr "副項目:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "印刷ジョブの送信"
 
 msgid "Submitting print job…"
 msgstr "印刷ジョブを送信しています…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr ""
@@ -7405,6 +8802,9 @@ msgid "Subtle Emphasis"
 msgstr ""
 
 msgid "Subtle Reference"
+msgstr ""
+
+msgid "Success"
 msgstr ""
 
 msgid "Suggested"
@@ -7464,6 +8864,9 @@ msgstr "スワヒリ語"
 msgid "Swap footnotes and endnotes"
 msgstr "脚注と文末脚注を入れ替え"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "スウェーデン語"
 
@@ -7481,6 +8884,9 @@ msgstr "ウィンドウの\n切り替え"
 
 msgid "Switzerland"
 msgstr "スイス"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "表のプロパティ"
 msgid "Table Properties…"
 msgstr "表のプロパティ…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "表の行の高さ"
 
@@ -7572,6 +8981,9 @@ msgstr "表のサイズ"
 
 msgid "Table Style Options"
 msgstr "表スタイルのオプション"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "表のスタイル"
@@ -7624,6 +9036,9 @@ msgstr "テクノロジー"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "テンプレートとアドイン"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "テンプレート フォルダーに保存したテンプレートがここに表示されます。"
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "テキスト ボックス"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "文字の効果"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "文字の効果と体裁"
@@ -7711,6 +9132,12 @@ msgstr "テキストの透かし"
 msgid "Text Wrapping"
 msgstr "文字列の折り返し"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "テキスト ボックス"
 
@@ -7723,10 +9150,22 @@ msgstr "タイ語"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "その形式ではすべてを保存できないため、文書は開いたままです。続けるには Word 文書 (.docx) として保存してください。"
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "パスワードが正しくありません。確認して（大文字と小文字は区別されます）もう一度お試しください。"
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "カーソルが表の中にありません"
 
 msgid "The date it is today"
 msgstr "今日の日付"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "この文書にはまだブックマークがありません。"
@@ -7762,6 +9204,21 @@ msgstr "文書はパスワード付きで保存されます。保護するには
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "編集中のドキュメントには名前と日時が残ります。保存したファイルにだけ含まれません。"
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "この用紙サイズには余白が収まりません。先に余白を小さくしてください。"
 
@@ -7770,6 +9227,9 @@ msgstr "{min} から {max} までの値を指定してください。"
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "新しいスタイルには現在の段落の書式が使われます。"
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "通常テンプレートを読み込めなかったため、この文書では WordCraft の組み込みの書式を使用しています。"
@@ -7792,7 +9252,19 @@ msgstr "パスワードは省略できます。省略すると、誰でも保護
 msgid "The password is removed. Save the document to keep the change."
 msgstr "パスワードを削除しました。変更を保持するには文書を保存してください。"
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "プリンター、両面印刷、1 枚あたりのページ数は、そ�
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "住所ブロックとあいさつ文の各部分に使われる宛先リストのフィールドです。"
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr ""
@@ -7822,8 +9297,20 @@ msgstr "システムのファイル ダイアログを利用できないため�
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "挿入ポイントのテキストの設定: スペルチェックと文章校正を行わない"
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "現在の時刻"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "これらの記号は、[編集記号の表示/非表示 ¶] がオフ�
 msgid "These merge fields aren't in the recipient list:"
 msgstr "次の差し込みフィールドは宛先リストにありません:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "これらの設定は新しい文書に使用されます。"
 
@@ -7915,14 +9408,29 @@ msgstr "この文書のみ?"
 msgid "This field has no options."
 msgstr "このフィールドにはオプションがありません。"
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "このフォルダーを読み取れません: {error}"
 
 msgid "This font has no characters to show."
 msgstr "このフォントには表示できる文字がありません。"
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "この項目は既に最上位レベルです"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "このページ"
@@ -7948,6 +9456,9 @@ msgstr "この SmartArt は別のプログラムで作成されました: WordCr
 msgid "this text box is already linked: break the link first"
 msgstr "このテキスト ボックスは既にリンクされています: 先にリンクを解除してください"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "3 段"
 
@@ -7958,6 +9469,9 @@ msgid "Tight"
 msgstr "狭い"
 
 msgid "Tilde"
+msgstr ""
+
+msgid "Times"
 msgstr ""
 
 msgid "Tip"
@@ -8015,6 +9529,9 @@ msgstr "上下"
 msgid "Top Border"
 msgstr "上罫線"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "左上のセル"
 
@@ -8027,6 +9544,9 @@ msgstr "ページの上部"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "右上のセル"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "集計行"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "ウクライナ"
 msgid "Ukrainian"
 msgstr "ウクライナ語"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "オフの記号"
 
@@ -8243,16 +9769,28 @@ msgstr ""
 msgid "Unions and Intersections"
 msgstr ""
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "英国"
 
 msgid "United States"
 msgstr "米国"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "不明な装飾文字のスタイル `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "フィールドのリンク解除"
@@ -8263,13 +9801,34 @@ msgstr "引用文献の\nリンク解除"
 msgid "Unlock Fields"
 msgstr "フィールドのロック解除"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr ""
 
 msgid "Up one level"
 msgstr "1 つ上のフォルダー"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9837,14 @@ msgstr "フィールドの更新"
 msgid "Update fields before printing"
 msgstr "印刷前にフィールドを更新する"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "索引の更新"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "選択箇所と一致するようにスタイルを更新"
@@ -8302,6 +9867,9 @@ msgstr "選択箇所と一致するように更新"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr ""
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "ウルグアイ"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr ""
@@ -8350,6 +9921,12 @@ msgstr "ユーザー名:"
 msgid "User templates:"
 msgstr "ユーザー テンプレート:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr ""
 
@@ -8375,6 +9952,9 @@ msgid "Vertical Bars"
 msgstr ""
 
 msgid "Vertical Dots"
+msgstr ""
+
+msgid "Vertical guide"
 msgstr ""
 
 msgid "Vietnamese"
@@ -8407,6 +9987,9 @@ msgstr ""
 msgid "Views"
 msgstr "表示"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "視覚効果"
 
@@ -8425,6 +10008,9 @@ msgstr ""
 msgid "Volume Integral with Stacked Limits"
 msgstr ""
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr ""
 
@@ -8433,6 +10019,9 @@ msgstr "保存が完了するのを待っています…"
 
 msgid "Waiting for Zotero…"
 msgstr "Zotero を待っています…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "暖色のグラデーションと輪郭"
@@ -8464,6 +10053,9 @@ msgstr "ウェールズ語"
 msgid "West"
 msgstr "西"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "文書の作成日"
 
@@ -8472,6 +10064,9 @@ msgstr "文書の最終印刷日"
 
 msgid "When this document was most recently saved"
 msgstr "文書の最終保存日"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "空白"
@@ -8493,6 +10088,9 @@ msgstr "表全体"
 
 msgid "Whole words"
 msgstr "単語単位で探す"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "広い"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "単語のみ"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "文字列の折り返し"
 
@@ -8579,6 +10180,9 @@ msgid "Writer's block? I find staring at the cursor helps. It's been blinking at
 msgstr "書けなくなりました? カーソルを見つめるといいですよ。あの子、何年もわたしに向かって点滅してますから。"
 
 msgid "x bar"
+msgstr ""
+
+msgid "Yards"
 msgstr ""
 
 msgid "Year"
@@ -8617,6 +10221,9 @@ msgstr "システムのアニメーション効果はオンです。"
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}。読み込めなかったもの {count} 件: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}。{n} 件をスキップしました (上限 {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "{cols}×{rows} の表"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "貢献者 {contributors} 人 · コミット {commits} 件"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} 件を強調表示しました"
@@ -8652,6 +10283,30 @@ msgstr "{total} ページ中 {count} ページを印刷します"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "差し込む宛先: {total} 件中 {count} 件"
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10343,12 @@ msgstr "{key} キーを押しながらクリックしてリンク先を表示"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}、{columns} × {rows}、{size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language}（既定）"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} インチ"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} は既に存在します。置き換えるには、もう一度 [保存] を選んでください。"
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} はパスワードで保護されています。"
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
+msgstr ""
+
+msgid "{name} vertical"
 msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} が見つかりません。"
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8747,6 +10438,14 @@ msgstr[0] ""
 
 msgid "{n} entries marked."
 msgstr "{n} 件の項目を登録しました。"
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8759,13 +10458,31 @@ msgid "{n} hour ago"
 msgid_plural "{n} hours ago"
 msgstr[0] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} 行"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8779,23 +10496,44 @@ msgid "{n} minute ago"
 msgid_plural "{n} minutes ago"
 msgstr[0] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
 msgid_plural "{n} replies"
 msgstr[0] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8809,10 +10547,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected}/{words} 語"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8833,8 +10589,22 @@ msgstr "{words} 語! パーティーを開きたいけど、片付けるのは�
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words} 語。わたしが今日書いた分より {words} 語も上回っています。"
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "「{text}」（{row}、{series}）は数値ではありません。"
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr ""

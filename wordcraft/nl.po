@@ -28,8 +28,17 @@ msgstr "(afbeelding of object)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 of meer tekens"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Opmaakbeperkingen"
@@ -37,10 +46,16 @@ msgstr "1. Opmaakbeperkingen"
 msgid "1.5 Line Spacing"
 msgstr "Regelafstand 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 emspatie"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Beveiliging inschakelen"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Lege matrix 3×1"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Verwijderen"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Een gratis, open source-tekstverwerker die volledig van scratch in Rust 
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "een groep met Word-inkt kan nog niet worden opgeheven"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Een samenvoegveld"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Een genummerde reeks (figuren, tabellen…)"
@@ -141,11 +186,20 @@ msgstr "Een genummerde reeks (figuren, tabellen…)"
 msgid "A password is required to open this document."
 msgstr "Er is een wachtwoord vereist om dit document te openen."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Een inhoudsopgave"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "Over WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Boven grafiek"
@@ -210,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "Deze wijziging accepteren"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Geraadpleegd op"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr "Een taal toevoegen…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "Regelnummering toevoegen"
 
 msgid "Add New Source…"
 msgstr "Nieuwe bron toevoegen…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Object toevoegen aan selectie"
@@ -315,6 +381,12 @@ msgstr "Toevoegen aan stijlgalerij"
 msgid "Add whether it is above or below"
 msgstr "Aangeven of het zich boven of onder bevindt"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Toevoegen/bewerken\nbibliografie"
 
@@ -360,6 +432,12 @@ msgstr "Adres:"
 msgid "Address\nBlock"
 msgstr "Adres\nblok"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Geavanceerd zoeken"
 
@@ -375,11 +453,29 @@ msgstr "Afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Na:"
 
 msgid "Agents"
 msgstr "Agents"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "Ah, Latijn. De moedertaal van alle deadlines."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ah, de redactiefase. Mijn favoriet. Heel besluitvaardig."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "Albanees"
@@ -441,11 +543,17 @@ msgstr "Alle randen"
 msgid "All caps"
 msgstr "Alle hoofdletters"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Alle opdrachten"
 
 msgid "All documents based on the Normal template?"
 msgstr "Alle documenten op basis van het sjabloon Standaard?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Alle lettertypen"
@@ -459,11 +567,20 @@ msgstr "Alle markeringen"
 msgid "All pages in the range"
 msgstr "Alle pagina's in het bereik"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Alle symboolsets"
 
 msgid "All system fonts are already available."
 msgstr "Alle systeemlettertypen zijn al beschikbaar."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Hangende interpunctie toestaan"
@@ -500,6 +617,15 @@ msgstr "een agent"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Een geïnstalleerd taalpakket wordt na deze map gebruikt."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "En"
@@ -549,8 +675,17 @@ msgstr "Willekeurig cijfer"
 msgid "Any field"
 msgstr "Elk veld"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Willekeurige letter"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Iedereen kan dit document openen. Versleutel het met een wachtwoord om het privé te houden."
@@ -601,11 +736,17 @@ msgstr "Argentinië"
 msgid "Armenian"
 msgstr "Armeens"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "Alles schikken"
 
 msgid "Arrange\nAll"
 msgstr "Alles\nschikken"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Artikel I."
@@ -628,11 +769,17 @@ msgstr "Lettertype Aziatische tekst:"
 msgid "Asian Typography"
 msgstr "Aziatische typografie"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Assistent"
 
 msgid "Assistant Suggestions"
 msgstr "Suggesties van de Assistent"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Minimaal"
@@ -659,6 +806,9 @@ msgid "Austria"
 msgstr "Oostenrijk"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -708,6 +858,12 @@ msgstr "Automatisch volgt de taal van je systeem. Menu's en opdrachten verandere
 
 msgid "Automatic numbered lists"
 msgstr "Automatische nummering"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automatische tabel 1 (3 niveaus)"
@@ -760,6 +916,18 @@ msgstr ""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr ""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Ballonnen"
 
@@ -808,6 +976,9 @@ msgstr "Bayesregel"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Voor:"
 
@@ -832,6 +1003,9 @@ msgstr "Onder tekst"
 msgid "Below the item"
 msgstr "Onder het item"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Tussen"
 
@@ -850,6 +1024,9 @@ msgstr "Binomiaalcoëfficiënt met hoekige haakjes"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Binomiale uitbreiding van (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Leeg"
 
@@ -861,6 +1038,9 @@ msgstr "Leeg document"
 
 msgid "Blank Page"
 msgstr "Lege pagina"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Auteurs\nblokkeren"
@@ -922,6 +1102,9 @@ msgstr "Randen en arcering"
 msgid "Borders and Shading…"
 msgstr "Randen en arcering…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosnië en Herzegovina"
 
@@ -934,6 +1117,9 @@ msgstr "Beide zijden"
 msgid "Bottom Border"
 msgstr "Onderrand"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Linkerondercel"
 
@@ -942,6 +1128,9 @@ msgstr "Ondermarge"
 
 msgid "Bottom of Page"
 msgstr "Onderaan de pagina"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Rechterondercel"
@@ -975,6 +1164,9 @@ msgstr "Vierkante haakjes met scheidingstekens"
 
 msgid "Brazil"
 msgstr "Brazilië"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Einden"
@@ -1024,8 +1216,14 @@ msgstr "Opsommingstekensbibliotheek"
 msgid "Bullets"
 msgstr "Opsommingstekens"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "Op auteur"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Kaapverdië"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Canvasobject"
 
@@ -1075,6 +1279,9 @@ msgstr "Namen van dagen hoofdletter maken"
 msgid "Capitalize the first word of a sentence"
 msgstr "Begin een zin met hoofdletter"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Nummering van bijschriften"
 
@@ -1093,8 +1300,14 @@ msgstr "Voorzichtig, nog verder terug en we maken de uitvinding van het papier o
 msgid "Caret Character"
 msgstr "Caret-teken"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Letterkast wijzigen"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Gevallen (drie voorwaarden)"
@@ -1135,8 +1348,20 @@ msgstr "Cel\nmarges"
 msgid "Center Glow"
 msgstr ""
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Gecentreerd als groep"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Grafiektype wijzigen"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Grafiektype\nwijzigen"
 
@@ -1233,6 +1461,9 @@ msgstr "Hoofdstukken beginnen bij:"
 
 msgid "Character Border"
 msgstr "Tekenrand"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Tekencode:"
@@ -1266,6 +1497,9 @@ msgstr "Tekens (zonder spaties)"
 
 msgid "Characters (with spaces)"
 msgstr "Tekens (met spaties)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Tekens per regel:"
@@ -1315,14 +1549,23 @@ msgstr "Controleren op fouten"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Spelling controleren tijdens het typen"
 
 msgid "Check spelling as you type"
 msgstr "Spelling controleren tijdens het typen"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Toegankelijkheid\ncontroleren"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Aangevinkte stijlen zijn toegestaan:"
@@ -1331,6 +1574,9 @@ msgid "Checked symbol"
 msgstr "Symbool voor aangevinkte status"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1360,6 +1606,12 @@ msgstr "Kies een opdracht"
 msgid "Choose a shortcut"
 msgstr "Kies een sneltoets"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "Lijstitem kiezen"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Kies het werkblad met de geadresseerden."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Oppervlakte van een cirkel uit de straal"
@@ -1408,8 +1663,17 @@ msgstr "Tekenstijl wissen"
 msgid "Clear Formatting Level"
 msgstr "Opmaakniveau wissen"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Alineaopmaak wissen"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Klik op een rand tussen twee cellen om ze samen te voegen. Esc stopt."
@@ -1423,6 +1687,9 @@ msgstr "Klik op een niveau om het te wijzigen:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Klik op het lege tekstvak waarin de tekst verdergaat (Esc annuleert)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Klik om terug te keren naar invoegen"
 
@@ -1434,6 +1701,9 @@ msgstr "Klemborditems"
 
 msgid "Clipboard Pane"
 msgstr "Klembordvenster"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1450,6 +1720,18 @@ msgstr "Overzichtsweergave sluiten"
 msgid "Close Outline\nView"
 msgstr "Overzichts-\nweergave sluiten"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr ""
 msgid "Col #:"
 msgstr "Kol.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Selectie inklappen"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Exemplaren sorteren"
@@ -1486,6 +1789,9 @@ msgstr "Kleurmodel:"
 msgid "Color only"
 msgstr "Alleen kleur"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Kleur: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "Kolom"
 
 msgid "Column Break"
 msgstr "Kolomeinde"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Kolomselectie"
@@ -1513,6 +1822,9 @@ msgstr "Documenten samenvoegen"
 msgid "Combo Box Content Control"
 msgstr "Inhoudsbesturingselement combobox"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Opdrachten"
 
@@ -1527,6 +1839,9 @@ msgstr "Opmerkingen naast elke pagina en bijgehouden wijzigingen in pdf's, afdru
 
 msgid "Comments Pane"
 msgstr "Opmerkingenpaneel"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Veelgebruikte accentobjecten"
@@ -1579,8 +1894,20 @@ msgstr "Vergelijken met een ander bestand vereist de desktopapp."
 msgid "Comparison settings"
 msgstr "Vergelijkingsinstellingen"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Afbeeldingen comprimeren"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Interpunctie aan het begin van een regel samenpersen"
@@ -1628,6 +1955,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "Contourintegraal met gestapelde grenzen"
 
 msgid "Contour Integrals"
 msgstr "Contourintegralen"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "Besturingselementen"
@@ -1709,6 +2042,9 @@ msgstr "Kopie van de tekst die een bladwijzer markeert"
 msgid "Copy Styles"
 msgstr "Stijlen kopiëren"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Kopiëren naar"
 
@@ -1757,16 +2093,31 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Kan WordCraft niet de standaardapp maken: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Kan {path} niet openen: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr ""
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -1777,6 +2128,9 @@ msgstr "Tellen per:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Woorden tellen in tekstvakken en notities"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Titel"
@@ -1799,11 +2153,20 @@ msgstr "Illustratie maken"
 msgid "Create Link"
 msgstr "Link maken"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Nieuwe stijl maken"
 
 msgid "Create Source"
 msgstr "Bron maken"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Kroatisch"
@@ -1967,8 +2330,14 @@ msgstr "Inhoudsbesturingselement datumkiezer"
 msgid "Day"
 msgstr "Dag"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Decimaal"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Decoratieve objecten voegen alleen visuele aantrekking toe: schermlezers slaan ze over."
@@ -1988,11 +2357,17 @@ msgstr ""
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "Standaardopmaak"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "Standaardalinealettertype"
@@ -2017,6 +2392,9 @@ msgstr "Nieuw nummerformaat definiëren"
 
 msgid "Deflate"
 msgstr "Samenknijpen"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "Kolommen verwijderen"
 
 msgid "Delete Comment"
 msgstr "Opmerking verwijderen"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Verwijderen in vergelijking"
@@ -2096,6 +2477,9 @@ msgstr "Verlagen"
 msgid "Demote to Body Text"
 msgstr "Naar hoofdtekst verplaatsen"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Afgeleide als limiet"
 
@@ -2116,6 +2500,9 @@ msgstr "Sjabloon loskoppelen"
 
 msgid "Detect language automatically"
 msgstr "Taal automatisch detecteren"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Ontwikkelaar"
@@ -2189,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Discord-community"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Weergave voor revisies"
 
@@ -2240,8 +2630,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Einde document"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Documentopmaak"
@@ -2255,11 +2654,20 @@ msgstr "Documentinformatie"
 msgid "Document name"
 msgstr "Documentnaam"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Documenteigenschap"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Begin document"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Documentsjabloon:"
@@ -2291,16 +2699,31 @@ msgstr "Geen ruimte tussen alinea’s van dezelfde stijl toevoegen"
 msgid "Don't capitalize after:"
 msgstr "Niet met hoofdletter beginnen na:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Geen afbreekstreepjes gebruiken"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Citaten en bibliografieën van Zotero, Mendeley of EndNote niet voorlezen"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "Deze tip niet meer tonen"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "Downloaden staat uit. Klikken op ‘Een taal toevoegen…’ of ‘Insta
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "CONCEPT"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Sleep een rechthoek om een tabel te tekenen, of trek een lijn over cellen om ze te splitsen. Esc stopt."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Inkt tekenen"
@@ -2438,13 +2870,34 @@ msgstr "Verlaagd"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Verwijdert alle opmaak en plakt platte tekst."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Nederlands, Nederlands of nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "E-mailberichten"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "Voettekst bewerken"
 
 msgid "Edit Header"
 msgstr "Koptekst bewerken"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Afzonderlijke documenten bewerken…"
@@ -2531,10 +2987,16 @@ msgstr "Hoekverbindingslijn met pijl"
 msgid "Elbow Connector"
 msgstr "Hoekverbindingslijn"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Nadruk"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "Versleutelen met wachtwoord"
 msgid "Encrypt with Password…"
 msgstr "Versleutelen met wachtwoord…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Einde van document"
 
@@ -2560,6 +3025,9 @@ msgstr "Einde van sectie"
 
 msgid "End of Word"
 msgstr "Einde van woord"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Verwijzing naar eindnoot"
@@ -2690,8 +3158,17 @@ msgstr "Equatoriaal-Guinea"
 msgid "Erase Ink"
 msgstr "Inkt wissen"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Fouten ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "Esperanto"
@@ -2735,6 +3212,9 @@ msgstr "Uitzonderingen (optioneel)"
 msgid "Exceptions…"
 msgstr "Uitzonderingen…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Kop uitvouwen of samenvouwen"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Exponentiële functie"
@@ -2759,8 +3257,14 @@ msgstr "Exponentiële reeks"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Een kopie exporteren om te delen (PDF, Word-document)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Pagina exporteren als PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Selectie uitbreiden"
@@ -2771,14 +3275,29 @@ msgstr "Selectie uitbreiden per eenheid"
 msgid "Extra space"
 msgstr "Extra spatie"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Sneller: {command} is {key} op het toetsenbord."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "Veld…"
 msgid "Figure"
 msgstr "Figuur"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr ""
 
@@ -2825,7 +3347,13 @@ msgstr "Bestandsnaam:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
+msgstr ""
+
+msgid "Files you open show here."
 msgstr ""
 
 msgid "Fill color:"
@@ -2840,8 +3368,20 @@ msgstr "Film"
 msgid "Filter and Sort"
 msgstr "Filteren en sorteren"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Geadresseerden filteren"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Zoeken in lijst:"
@@ -2849,11 +3389,17 @@ msgstr "Zoeken in lijst:"
 msgid "Find Next Editable Region"
 msgstr "Volgende bewerkbare regio zoeken"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Vorige zoeken"
 
 msgid "Find Recipient"
 msgstr "Ontvanger zoeken"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Gezochte expressie"
@@ -2863,6 +3409,9 @@ msgstr "Gezochte tekst"
 
 msgid "Find what:"
 msgstr "Zoeken naar:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr ""
@@ -2890,6 +3439,9 @@ msgstr "Eerste kolom"
 
 msgid "First line"
 msgstr "Eerste regel"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Eerste regel:"
@@ -2924,11 +3476,23 @@ msgstr ""
 msgid "Floor"
 msgstr "Vloer"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Volgnummer met:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Tekstkleur"
@@ -2942,6 +3506,21 @@ msgstr "Tekstkleur:"
 msgid "Font Dialog"
 msgstr "Lettertypedialoog"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Lettertype: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "Lettertype…"
 msgid "Footer"
 msgstr "Voettekst"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Voetnoot en eindnoot"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Verwijzing naar voetnoot"
@@ -3032,7 +3617,13 @@ msgstr "Breuk"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Breuken (1/2) als breuktekens (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3067,6 +3658,9 @@ msgstr "Van {name}"
 
 msgid "From:"
 msgstr "Van:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Volledige pagina met hetzelfde label"
@@ -3104,6 +3698,9 @@ msgstr "Duits (Duitsland)"
 msgid "Germany"
 msgstr "Duitsland"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Haalt de lijst met taalpakketten op en daarna het pakket van deze taal, als er een is."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr "Accent grave"
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr "Guatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "H:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Hangende inspringing"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3259,6 +3883,9 @@ msgstr "Koptekst"
 
 msgid "Header & Footer"
 msgstr "Koptekst en voettekst"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Kopregel"
@@ -3293,8 +3920,14 @@ msgstr "Koptekst"
 msgid "Heading {n}"
 msgstr "Kop {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Hebreeuws"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3305,11 +3938,20 @@ msgstr "Hoi! Ik ben Nib, je schrijfassistent. Ik geef tips, sneltoetsen en af en
 msgid "Hidden bookmarks"
 msgstr "Verborgen bladwijzers"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "Codes verbergen"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Verbergen in stijlenlijsten"
@@ -3319,6 +3961,9 @@ msgstr "Inkt verbergen"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Sneltoegangslijst verbergen"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Witruimte verbergen"
@@ -3332,6 +3977,12 @@ msgstr "Hiërarchie"
 msgid "Highlight"
 msgstr "Markeren"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Samenvoegvelden markeren"
 
@@ -3341,8 +3992,23 @@ msgstr "Samenvoegvelden\nmarkeren"
 msgid "Highlighter"
 msgstr "Markeerstift"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
 msgstr ""
 
 msgid "Home folder"
@@ -3353,6 +4019,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "Hongkong SAR"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Horizontale lijn"
@@ -3417,6 +4086,9 @@ msgstr "Afbreekopties…"
 msgid "Hyphenation zone:"
 msgstr "Afbreekzone:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Koppeltekens (--) als streepjes (—)"
 
@@ -3450,6 +4122,9 @@ msgstr "Eenheidsmatrices"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Als…Dan…Anders"
 
@@ -3476,6 +4151,9 @@ msgstr "Woorden met cijfers negeren"
 
 msgid "Illustrations"
 msgstr "Illustraties"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Meeslepend"
@@ -3561,6 +4239,12 @@ msgstr "Index {n}"
 msgid "India"
 msgstr "India"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indonesisch"
 
@@ -3573,8 +4257,14 @@ msgstr "Initialen:"
 msgid "Ink"
 msgstr "Inkt"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Inkt afspelen"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Inkt naar vorm"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3812,6 +4505,15 @@ msgstr "Doorsnede met ondergrens"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Doorsnede met grenzen in subscript en superscript"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "Tijdschrift"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Uitvullen van een weergegeven vergelijking"
 
 msgid "Justified"
 msgstr "Uitvullen"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazachstan"
@@ -3954,6 +4665,9 @@ msgstr "Bij volgende houden"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Behoudt de lettertypen en opmaak van de gekopieerde tekst."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Kerning voor lettertypen:"
 
@@ -3962,6 +4676,9 @@ msgstr "Sneltoetsen:"
 
 msgid "Keys for this command:"
 msgstr "Toetsen voor deze opdracht:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Koeweit"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Grote\noperator"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Alleen grootste"
 
@@ -4021,11 +4741,17 @@ msgstr "Laatst gewijzigd"
 msgid "Last Name"
 msgstr "Achternaam"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Laatste record"
 
 msgid "Last, First; Last, First"
 msgstr "Achternaam, voornaam; Achternaam, voornaam"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Lettertype voor Latijns tekst:"
@@ -4084,6 +4810,9 @@ msgstr "Dubbele linkerhaak"
 msgid "Left indent"
 msgstr "Linkerinspringing"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Linkermarge"
 
@@ -4117,6 +4846,9 @@ msgstr "Linkerharpoen erboven"
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Juridische nummeringsstijl"
 
@@ -4132,11 +4864,17 @@ msgstr "Kleiner dan"
 msgid "Less than or equal"
 msgstr "Kleiner dan of gelijk aan"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr ""
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4175,8 +4913,17 @@ msgstr "Niveaus:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "Liechtenstein"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr ""
@@ -4274,11 +5021,23 @@ msgstr "Regels en tekens"
 msgid "Lines only"
 msgstr "Alleen regels"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Regels per pagina:"
 
 msgid "Lines to drop:"
 msgstr "Hoogte (in regels):"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Items aan hun koppen koppelen"
@@ -4286,11 +5045,17 @@ msgstr "Items aan hun koppen koppelen"
 msgid "Link level to style:"
 msgstr "Niveau koppelen aan stijl:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Koppelen aan vorige"
 
 msgid "Link to:"
 msgstr "Koppeling naar:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Gekoppelde stijl (alinea en teken)"
@@ -4309,6 +5074,9 @@ msgstr "Lijstdefinitie"
 
 msgid "List entries"
 msgstr "Lijstitems"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Lijstalinea"
@@ -4340,6 +5108,9 @@ msgstr "Systeemlettertypen laden…"
 msgid "Loaded {count} system fonts."
 msgstr "{count} systeemlettertypen geladen."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Toegang tot lokale lettertypen wordt niet ondersteund door je browser."
 
@@ -4357,6 +5128,9 @@ msgstr "Hoogte-breedteverhouding vergrendelen"
 
 msgid "Lock Fields"
 msgstr "Velden vergrendelen"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "log"
@@ -4378,6 +5152,9 @@ msgstr "Logische OF"
 
 msgid "Logical OR with Limits"
 msgstr "Logische OF met grenzen"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: omdat de echte woorden nog op het terras zitten."
@@ -4421,6 +5198,9 @@ msgstr "WordCraft de standaardapp maken voor Word-documenten…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Maakt het lint, menu's en dialoogvensters groter of kleiner. Automatisch volgt de schaalinstelling van je beeldscherm; 100% is één schermpixel per punt. Documentzoom staat daar los van."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Maleisië"
 
@@ -4432,6 +5212,9 @@ msgstr "Stijlen beheren"
 
 msgid "Manage Styles…"
 msgstr "Stijlen beheren…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Handmatig afbreken"
@@ -4481,11 +5264,17 @@ msgstr "Geselecteerde tekst markeren als:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Citaat\nmarkeren"
 
 msgid "Mark\nEntry"
 msgstr "Item\nmarkeren"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "Matrices met haakjes"
 msgid "Matrix"
 msgstr "Matrix"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Maximumvoorbeeld"
 
@@ -4528,6 +5326,12 @@ msgstr "Gemeten door"
 
 msgid "Measurement units:"
 msgstr "Maateenheden:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Cellen samenvoegen vóór splitsen"
@@ -4538,8 +5342,17 @@ msgstr "Opmaak samenvoegen"
 msgid "Merge Record #"
 msgstr "Samenvoegrecord #"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mesosfeer"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Mexico"
@@ -4547,8 +5360,17 @@ msgstr "Mexico"
 msgid "Midline Dots"
 msgstr "Middellijnspunten"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Min gelijk"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Spiegelende inspringing"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team en de WordCraft-bijdragers."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4595,14 +5420,23 @@ msgstr "Ma"
 msgid "Monaco"
 msgstr "Monaco"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Montenegro"
 
 msgid "Month"
 msgstr "Maand"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Meer >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Meer kleuren…"
@@ -4643,6 +5477,9 @@ msgstr "Marokko"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Verplaatsen in vergelijking"
 
@@ -4650,6 +5487,15 @@ msgid "Move or Resize"
 msgstr "Verplaatsen of formaat wijzigen"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4666,6 +5512,9 @@ msgstr "Voorbij\ncitaat bewegen"
 
 msgid "Move Selected Ink"
 msgstr "Geselecteerde inkt verplaatsen"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Tabel verplaatsen door te slepen"
@@ -4699,6 +5548,9 @@ msgstr "Lijst met meerdere niveaus"
 
 msgid "Multilevel List Library"
 msgstr "Bibliotheek met lijsten met meerdere niveaus"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Meerdere pagina's"
@@ -4823,6 +5675,12 @@ msgstr "Volgende voetnoot"
 msgid "Next Record"
 msgstr "Volgend record"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Volgende sectie"
 
@@ -4853,6 +5711,15 @@ msgstr "Geen rand"
 msgid "No changes (read only)"
 msgstr "Geen wijzigingen (alleen lezen)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Er zijn geen gegevens over bijdragers opgenomen in deze build."
 
@@ -4862,13 +5729,28 @@ msgstr "Er is geen document geopend. Maak eerst een document of open er een."
 msgid "no equation at the caret"
 msgstr "geen vergelijking bij de cursor"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Geen fouten gevonden: elk samenvoegveld staat in de ontvangerslijst."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Geen vulling"
 
 msgid "No fill"
+msgstr ""
+
+msgid "No findings"
 msgstr ""
 
 msgid "No Glow"
@@ -4883,8 +5765,14 @@ msgstr "Geen raster"
 msgid "No header row"
 msgstr "Geen koprij"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Geen pictogrammen komen overeen met je zoekopdracht."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Geen items om te tonen."
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "Geen markeringen"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Er zijn geen modelvermeldingen opgenomen in deze build."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr ""
@@ -4919,6 +5819,9 @@ msgstr "Geen alineaafstand"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Geen printers gevonden. Configureer een systeemprinter of exporteer een PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4930,6 +5833,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Geen schaduw"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Geen zachte randen"
@@ -5015,7 +5921,16 @@ msgstr "u bewerkt geen vergelijking"
 msgid "Not equal to"
 msgstr "Niet gelijk aan"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5036,17 +5951,29 @@ msgstr "Nog niet opgeslagen"
 msgid "Not set"
 msgstr ""
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Niet ingesteld: de gebruikelijke systeemlocaties"
 
 msgid "Not used by any command"
 msgstr "Door geen enkele opdracht gebruikt"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Niet {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Niets"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Nog niets verzameld. Items die je kopieert of knipt verschijnen hier."
@@ -5055,6 +5982,24 @@ msgid "nothing is selected"
 msgstr "er is niets geselecteerd"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Aantal kolommen:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "Oneven gebandeerde rijen"
 msgid "Odd Page"
 msgstr "Oneven pagina"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Kantoor"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr ""
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "Aan: de invoercursor gleedt naar de nieuwe plaats wanneer je typt of de 
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Aan: WordCraft opent Bestand › Start met een leeg document, de sjablonen en je recente documenten. Uit: er wordt een leeg document geopend."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Eén"
@@ -5201,17 +6161,32 @@ msgstr "Eén pagina"
 msgid "One-sided"
 msgstr "Eenzijdig"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Alleen dit soort bewerkingen toestaan:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Er kunnen alleen opmerkingen worden toegevoegd, behalve in gebieden die als bewerkbaar zijn gemarkeerd."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Alleen voor de geselecteerde tekst"
 
 msgid "Only form fields can be filled in."
 msgstr "Alleen formuliervelden kunnen worden ingevuld."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "alleen in de weergave Overzicht"
@@ -5237,6 +6212,9 @@ msgstr "Alleen webkoppelingen (http, https) en e-mailkoppelingen (mailto) kunnen
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5247,14 +6225,38 @@ msgstr "Open eerst een document"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Een bestand openen met de eigen browser van WordCraft wanneer het systeembestandsdialoogvenster niet verschijnt."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument-tekst (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Afdrukvenster wordt geopend…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Opent voortaan .docx-, .doc-, .rtf- en .odt-bestanden en Word-sjablonen met WordCraft."
@@ -5318,6 +6320,9 @@ msgstr "Anders:"
 
 msgid "Otherwise insert:"
 msgstr "Anders invoegen:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Contourniveau"
@@ -5430,6 +6435,9 @@ msgstr "Pagina waarop een bladwijzerpassage valt"
 msgid "Page Setup"
 msgstr "Pagina-instelling"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Paginatitel"
 
@@ -5445,8 +6453,17 @@ msgstr "Breedte van pagina"
 msgid "Page X of Y"
 msgstr "Pagina X van Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Pagina {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Pagina-\nranden"
@@ -5473,6 +6490,15 @@ msgid "Panama"
 msgstr "Panama"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5526,6 +6552,9 @@ msgstr "Haakjes"
 msgid "Parentheses with Separator"
 msgstr "Haakjes met scheidingsteken"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Partiële differentiaal"
 
@@ -5562,11 +6591,17 @@ msgstr "Plakken: alleen tekst behouden"
 msgid "Paste: Merge Formatting"
 msgstr "Plakken: opmaak samenvoegen"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Plakt de afbeelding van het klembord."
 
 msgid "Paused"
 msgstr "Gepauzeerd"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF-document (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "Pennen"
 
 msgid "People"
 msgstr "Personen"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Periodiek"
@@ -5610,13 +6648,25 @@ msgstr "Pi gedeeld door 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Kies een eigen groep (Nieuwe groep maakt er een)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Kies een veld uit de lijst"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "Inhoudsbesturingselement afbeelding"
 msgid "Picture Format"
 msgstr "Afbeeldingsopmaak"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "Afbeeldingen"
 
 msgid "Pie"
 msgstr "Cirkeldiagram"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Plaats in dit document"
@@ -5679,6 +6753,10 @@ msgstr "Plus gelijk"
 msgid "Points and above"
 msgstr "punt en groter"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Pools"
 
@@ -5694,11 +6772,29 @@ msgstr "Portugees (Portugal)"
 msgid "Possible spelling mistake"
 msgstr "Mogelijke spelfout"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Postcode"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Machtreeks van (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6810,12 @@ msgstr ""
 
 msgid "Press a key combination"
 msgstr "Druk op een toetsencombinatie"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Resultaten bekijken"
@@ -5732,6 +6834,12 @@ msgstr "Vorig veld"
 
 msgid "Previous Record"
 msgstr "Vorig record"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Vorige sectie"
@@ -5898,8 +7006,17 @@ msgstr "Wortel met graad"
 msgid "Radicals"
 msgstr "Wortels"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Verhoogd/verlaagd"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Hardop lezen"
@@ -5949,6 +7066,9 @@ msgstr "Leest de webinhoud van het klembord en behoudt de opmaak."
 msgid "Recent documents to show:"
 msgstr "Aantal te tonen recente documenten:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Recent gebruikte lettertypen"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "Ontvangers: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "De kleur van een eenkleurige afbeelding, zoals een pictogram, wijzigen"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Macro opnemen"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr "Verwijzingstype:"
 msgid "References"
 msgstr "Verwijzingen"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Spiegeling"
 
 msgid "Refresh printers"
 msgstr "Printers vernieuwen"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Regio:"
@@ -6042,14 +7180,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Wijziging weigeren"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Relatie"
 
 msgid "Relative to original picture size"
 msgstr "Ten opzichte van oorspronkelijke afbeeldingsgrootte"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Toegevoegd lettertype verwijderen"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Voorwaarde verwijderen"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Mijn naam uit opmerkingen, revisies en bestandseigenschappen verwijderen bij het opslaan"
 
@@ -6132,6 +7285,12 @@ msgstr "Verwijder de spatie vóór de interpunctie"
 msgid "Remove Watermark"
 msgstr "Watermerk verwijderen"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Documentnaam wijzigen"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Opnieuw openen"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Inhoudsbesturingselement herhalende sectie"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Alles vervangen"
 
@@ -6168,11 +7333,20 @@ msgstr "Vervangen tijdens het typen"
 msgid "Replace Document Text"
 msgstr "Documenttekst vervangen"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Tekst vervangen tijdens het typen"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Vervangen door:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Opnieuw afspelen"
@@ -6189,6 +7363,9 @@ msgstr "Onderzoeker heeft een onlinedienst nodig; WordCraft houdt je documenten 
 msgid "Reset All…"
 msgstr "Alles herstellen…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Tekstopmaak herstellen"
 
@@ -6201,14 +7378,26 @@ msgstr "Standaardopmaak opnieuw instellen"
 msgid "Reset Graphic"
 msgstr "Illustratie opnieuw instellen"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Alineaopmaak herstellen"
 
 msgid "Reset Picture"
 msgstr "Afbeelding opnieuw instellen"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Tips opnieuw instellen"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Herstellen naar Normaal"
@@ -6239,6 +7428,12 @@ msgstr "Op elke sectie opnieuw beginnen"
 
 msgid "Restart list after:"
 msgstr "Lijst opnieuw starten na:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6282,6 +7477,9 @@ msgstr "Lint"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Lint en sneltoegangslijst:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "Linttabbladen"
 
@@ -6315,6 +7513,9 @@ msgstr "Dubbele rechterhaak"
 msgid "Right indent"
 msgstr "Rechterinspringing"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Rechter marge"
 
@@ -6329,6 +7530,9 @@ msgstr "Rechts-naar-links-sectie"
 
 msgid "Right-to-Left Table"
 msgstr "Rechts-naar-links-tabel"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Tekstrichting rechts naar links"
@@ -6358,6 +7562,9 @@ msgid "Rotate Right 90°"
 msgstr "90° rechtsom draaien"
 
 msgid "Rotate with shape"
+msgstr ""
+
+msgid "rotate, turn, spin"
 msgstr ""
 
 msgid "Rounded"
@@ -6396,6 +7603,15 @@ msgstr "Cv"
 msgid "SAMPLE"
 msgstr "VOORBEELD"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Verz:"
 
@@ -6405,11 +7621,20 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Sla een kopie op in een ander formaat. Afdrukken verloopt via een PDF die je vanuit elke viewer kunt afdrukken."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr ""
 
 msgid "Save documents"
 msgstr "Documenten opslaan"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Sla het document op om AutoSave in te schakelen"
@@ -6420,6 +7645,9 @@ msgstr "Sla het document op om AutoSave in te schakelen (een bestand dat je alle
 msgid "Save these pages as PDF…"
 msgstr "Deze pagina's opslaan als PDF…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6427,6 +7655,9 @@ msgid "Saved. Saved again. Still saved. It's very saved."
 msgstr "Opgeslagen. Weer opgeslagen. Nog steeds opgeslagen. Het is heel erg opgeslagen."
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
+msgstr ""
+
+msgid "Saving your work…"
 msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
@@ -6445,6 +7676,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Lint naar links schuiven"
@@ -6480,11 +7723,26 @@ msgstr "Lint naar rechts schuiven"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Opdrachten zoeken"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Zoek opdrachten en help"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Document doorzoeken"
@@ -6495,14 +7753,26 @@ msgstr "Zoeken naar sjablonen"
 msgid "Search icons"
 msgstr "Pictogrammen zoeken"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Zoekopties"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Zoeken:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Secansfunctie"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "Sectie 1.01"
@@ -6515,6 +7785,9 @@ msgstr "Sectie-einden"
 
 msgid "Section Character"
 msgstr "Sectieteken"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Sectierichting:"
@@ -6591,6 +7864,9 @@ msgstr "selecteer eerst een tekstvak"
 msgid "select a text box linked to another first"
 msgstr "selecteer eerst een tekstvak dat aan een ander is gekoppeld"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "selecteer eerst twee of meer afbeeldingen of vormen (Shift+klik)"
 msgid "Select Word"
 msgstr "Woord selecteren"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Ontvangers\nselecteren"
 
@@ -6711,6 +7990,9 @@ msgstr "Reeksnaam"
 msgid "Series {n}"
 msgstr "Reeks {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Instellen als standaard"
 
@@ -6753,10 +8035,16 @@ msgstr "Alineaopmaak instellen"
 msgid "Set Proofing Language…"
 msgstr "Controleertaal instellen…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "Sneltoets:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Uitlijningshulplijnen weergeven bij het verplaatsen van afbeeldingen en vormen"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Alle opmaaktekens tonen"
 
@@ -6828,11 +8119,26 @@ msgstr "Documenten met omgekeerde kleuren tonen, zoals Weergave › Modus wissel
 msgid "Show every bibliography field"
 msgstr "Alle bibliografievelden tonen"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Alleen eerste regel tonen"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Weergeven in de stijlengalerij"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Lijstnummer weergeven"
@@ -6845,6 +8151,9 @@ msgstr "Nummer met alle hogere niveaus weergeven"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Sneltoetsen tonen (Alt of F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Niveau tonen"
@@ -6879,6 +8188,9 @@ msgstr "Niveau 9 tonen"
 msgid "Show Markup"
 msgstr "Markeringen tonen"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Notities tonen"
 
@@ -6894,8 +8206,17 @@ msgstr "Stijl tonen of verbergen"
 msgid "Show Quick Access Toolbar"
 msgstr "Sneltoegangslijst tonen"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Revisies in ballonnen tonen"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Tekstopmaak tonen"
@@ -6923,6 +8244,12 @@ msgstr "Het startscherm tonen wanneer WordCraft start"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Toont de tips weer die je niet meer wilde zien."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr "Zijden van een rechthoekige driehoek"
 
 msgid "Signature Line"
 msgstr "Ondertekeningslijn"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7077,11 +8407,23 @@ msgstr "Record overslaan als"
 msgid "Skip Record If…"
 msgstr "Record overslaan als…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Schuin omlaag"
 
 msgid "Slant Up"
 msgstr "Schuin omhoog"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "Slowaaks"
@@ -7089,11 +8431,17 @@ msgstr "Slowaaks"
 msgid "Slovenian"
 msgstr "Sloveens"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Kleine hoofdletters"
 
 msgid "Small change"
 msgstr "Kleine verandering"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Gebogen aanhalingstekens in plaats van rechte"
@@ -7110,6 +8458,9 @@ msgstr "SmartArt-stijlen"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Vloeiend scrollen en zoomen, en menu's en knoppen die langzaam verschijnen. Uit toont alle wijzigingen tegelijk."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -7118,6 +8469,12 @@ msgstr "Zachte randen"
 
 msgid "Soft Glow"
 msgstr "Zachte gloed"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Massief accent"
@@ -7128,11 +8485,17 @@ msgstr ""
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Soms"
 
 msgid "Sort by:"
 msgstr "Sorteren op:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Sorteervolgorde:"
@@ -7164,11 +8527,17 @@ msgstr "Spatie"
 msgid "Space after"
 msgstr "Ruimte na"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Ruimte na: {pt} pt"
 
 msgid "Space before"
 msgstr "Ruimte voor"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Ruimte voor/na:"
@@ -7176,8 +8545,20 @@ msgstr "Ruimte voor/na:"
 msgid "Space before: {pt} pt"
 msgstr "Ruimte voor: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Afstand (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spanje"
@@ -7287,6 +8668,9 @@ msgstr "Opstarten"
 msgid "State"
 msgstr "Provincie"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "Studiokaft"
 msgid "Studio handbook"
 msgstr "Studiohandboek"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "Stijlen:"
 msgid "Subentry:"
 msgstr "Subitem:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Afdruktaak verzenden"
 
 msgid "Submitting print job…"
 msgstr "Afdruktaak wordt verzonden…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Subscript en superscript"
@@ -7406,6 +8803,9 @@ msgstr "Subiele nadruk"
 
 msgid "Subtle Reference"
 msgstr "Subiele verwijzing"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Voorgesteld"
@@ -7464,6 +8864,9 @@ msgstr "Swahili"
 msgid "Swap footnotes and endnotes"
 msgstr "Voetnoten en eindnoten wisselen"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Zweeds"
 
@@ -7481,6 +8884,9 @@ msgstr "Venster\nwisselen"
 
 msgid "Switzerland"
 msgstr "Zwitserland"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "Tabeleigenschappen"
 msgid "Table Properties…"
 msgstr "Tabeleigenschappen…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Rijhoogte van tabel"
 
@@ -7572,6 +8981,9 @@ msgstr "Tabelgrootte"
 
 msgid "Table Style Options"
 msgstr "Stijlopties voor tabel"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Tabelstijlen"
@@ -7624,6 +9036,9 @@ msgstr "Technologie"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7631,6 +9046,9 @@ msgid "Templates and Add-ins"
 msgstr "Sjablonen en invoegitems"
 
 msgid "Templates you save in your templates folder show up here."
+msgstr ""
+
+msgid "Text alignment"
 msgstr ""
 
 msgid "Text Box"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Teksteffecten"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Teksteffecten en typografie"
@@ -7711,6 +9132,12 @@ msgstr "Tekstwatermerk"
 msgid "Text Wrapping"
 msgstr "Tekstomloop"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Tekst-\nvak"
 
@@ -7723,10 +9150,22 @@ msgstr "Thai"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Dat formaat bewaart niet alles, dus het document blijft open. Sla het op als Word-document (.docx) om verder te gaan."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Dat wachtwoord is onjuist. Controleer het (wachtwoorden zijn hoofdlettergevoelig) en probeer het opnieuw."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "de cursor staat niet in een tabel"
 
 msgid "The date it is today"
 msgstr "De datum van vandaag"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Het document bevat nog geen bladwijzers."
@@ -7762,6 +9204,21 @@ msgstr "Het document wordt met een wachtwoord opgeslagen. Sla het op om het te b
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Het document dat je bewerkt behoudt de namen en datums; alleen in het opgeslagen bestand worden ze weeggelaten."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "De marges passen niet op een pagina van dit formaat; maak de marges eerst kleiner."
 
@@ -7770,6 +9227,9 @@ msgstr "De maat moet tussen {min} en {max} liggen."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "De nieuwe stijl neemt de opmaak van de huidige alinea over."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Het sjabloon Standaard kon niet worden gelezen, dus dit document gebruikt de ingebouwde opmaak van WordCraft."
@@ -7792,7 +9252,19 @@ msgstr "Het wachtwoord is optioneel; zonder wachtwoord kan iedereen de beveiligi
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Het wachtwoord is verwijderd. Sla het document op om de wijziging te behouden."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "De printer, dubbelzijdig afdrukken en pagina's per vel worden in dat dia
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Het veld uit de ontvangerslijst dat elk deel van een adresblok en begroetingsregel vult."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "De spelling- en grammaticacontrole is voltooid."
@@ -7822,8 +9297,20 @@ msgstr "Het systeemvenster voor bestanden is niet beschikbaar, dus toont WordCra
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "De tekst bij de invoegpositie is gemarkeerd: Spelling of grammatica niet controleren."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "De huidige tijd"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "Deze tekens worden ook weergegeven als „¶ weergeven/verbergen” uit 
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Deze samenvoegvelden staan niet in de ontvangerslijst:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Deze instellingen worden gebruikt voor nieuwe documenten."
 
@@ -7915,14 +9408,29 @@ msgstr "Alleen dit document?"
 msgid "This field has no options."
 msgstr "Dit veld heeft geen opties."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Kan deze map niet worden gelezen: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Dit lettertype bevat geen tekens om weer te geven."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "dit item staat al op het hoogste niveau"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Deze pagina"
@@ -7948,6 +9456,9 @@ msgstr "deze SmartArt is gemaakt in een ander programma: WordCraft toont hem, ma
 msgid "this text box is already linked: break the link first"
 msgstr "dit tekstvak is al gekoppeld: verbreek eerst de koppeling"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Drie"
 
@@ -7959,6 +9470,9 @@ msgstr "Strak"
 
 msgid "Tilde"
 msgstr "Tilde"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Tip"
@@ -8015,6 +9529,9 @@ msgstr "Boven en onder"
 msgid "Top Border"
 msgstr "Bovenrand"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Linkerbovencel"
 
@@ -8027,6 +9544,9 @@ msgstr "Bovenkant van pagina"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Rechterbovencel"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "Totalenrij"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "Oekraïne"
 msgid "Ukrainian"
 msgstr "Oekraïens"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Symbool voor niet aangevinkt"
 
@@ -8243,16 +9769,28 @@ msgstr "Vereniging met grenzen in subscript en superscript"
 msgid "Unions and Intersections"
 msgstr "Verenigingen en doorsneden"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Verenigd Koninkrijk"
 
 msgid "United States"
 msgstr "Verenigde Staten"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "onbekende stijl voor decoratieve tekst `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "Velden loskoppelen"
@@ -8263,13 +9801,34 @@ msgstr "Citaten\nontkoppelen"
 msgid "Unlock Fields"
 msgstr "Velden ontgrendelen"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Oplopende diagonale punten"
 
 msgid "Up one level"
 msgstr "Eén niveau omhoog"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9837,14 @@ msgstr "Veld bijwerken"
 msgid "Update fields before printing"
 msgstr "Velden bijwerken voor het afdrukken"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Index bijwerken"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Stijl bijwerken op selectie"
@@ -8302,6 +9867,9 @@ msgstr "Bijwerken om te laten overeenkomen met selectie"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "DRINGEND"
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Uruguay"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Gebruik „a” voor een medeklinkergeluid"
@@ -8350,6 +9921,12 @@ msgstr "Gebruikersnaam:"
 msgid "User templates:"
 msgstr ""
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vector A"
 
@@ -8376,6 +9953,9 @@ msgstr "Verticale strepen"
 
 msgid "Vertical Dots"
 msgstr "Verticale punten"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "Vietnamees"
@@ -8407,6 +9987,9 @@ msgstr ""
 msgid "Views"
 msgstr "Weergaven"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Visuele effecten"
 
@@ -8425,6 +10008,9 @@ msgstr "Volume-integraal met grenzen"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Volume-integraal met gestapelde grenzen"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr ""
 
@@ -8433,6 +10019,9 @@ msgstr "Wachten tot het opslaan is voltooid…"
 
 msgid "Waiting for Zotero…"
 msgstr "Wachten op Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Warm verloop met omtrek"
@@ -8464,6 +10053,9 @@ msgstr "Welsh"
 msgid "West"
 msgstr "West"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Wanneer dit document voor het eerst is gemaakt"
 
@@ -8472,6 +10064,9 @@ msgstr "Wanneer dit document voor het laatst is afgedrukt"
 
 msgid "When this document was most recently saved"
 msgstr "Wanneer dit document voor het laatst is opgeslagen"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Witruimte"
@@ -8493,6 +10088,9 @@ msgstr "Hele tabel"
 
 msgid "Whole words"
 msgstr "Hele woorden"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Breed"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Alleen woorden"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Tekstterugloop"
 
@@ -8580,6 +10181,9 @@ msgstr "Schrijversblok? Ik vind dat staren naar de cursor helpt. Die knippert al
 
 msgid "x bar"
 msgstr "x met streep"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Jaar"
@@ -8617,6 +10221,9 @@ msgstr "In je systeem zijn animatie-effecten ingeschakeld."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; {count} niet leesbaar: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} overgeslagen (limiet {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "{cols}×{rows} tabel"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "{contributors} bijdragers · {commits} commits"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} items gemarkeerd"
@@ -8652,6 +10283,30 @@ msgstr "{count} van {total} pagina's worden afgedrukt"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} van de {total} geadresseerden worden samengevoegd."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10343,12 @@ msgstr "{key}+klik om de koppeling te volgen"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (standaard)"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} inch"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} bestaat al. Kies nogmaals Opslaan om het te vervangen."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} is beveiligd met een wachtwoord."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Opties voor {name}"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} is niet gevonden."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8748,6 +10439,15 @@ msgstr[1] ""
 
 msgid "{n} entries marked."
 msgstr "{n} items gemarkeerd."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8762,13 +10462,31 @@ msgid_plural "{n} hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} regels"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8784,14 +10502,29 @@ msgid_plural "{n} minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8799,11 +10532,17 @@ msgid_plural "{n} replies"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8817,10 +10556,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} van {words} woorden"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8841,8 +10598,23 @@ msgstr "{words} woorden! Ik zou confetti gooien, maar dan moet ik het ook opruim
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words} woorden. Dat zijn er {words} meer dan ik vandaag heb geschreven."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}” ({row}, {series}) is geen getal."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Geen"

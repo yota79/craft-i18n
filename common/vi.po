@@ -37,6 +37,30 @@ msgstr "32 bit/pixel"
 msgid "8 bit"
 msgstr "8-bit"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Đang gỡ một phông chữ từ {installed}. Hãy thử lại khi hoàn tất."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Một phông chữ được cài đặt bên ngoài kho phông chữ đã có tên của {family} hoặc của một trong các kiểu thuộc họ phông này, và kho phông chữ không thể thay thế phông đó. Để cài đặt phiên bản của {source}, trước tiên hãy gỡ phông đó bằng công cụ phông chữ của hệ thống."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Một phông chữ được cài đặt bên ngoài kho phông chữ đã có tên này. Hãy gỡ phông đó bằng công cụ phông chữ của hệ thống để cài đặt phông này."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Không thể dùng toàn bộ danh sách phông chữ mới hơn, nên danh sách hiện tại được giữ nguyên."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Danh sách phông chữ mới hơn không vượt qua bước kiểm tra nên không được dùng."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Cần cập nhật ứng dụng để dùng danh sách phông chữ mới hơn."
+
 msgid "About"
 msgstr "Giới thiệu"
 
@@ -148,6 +172,14 @@ msgstr "Tất cả các trang"
 msgid "All Slices"
 msgstr "Mọi lát cắt"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Cho phép tải xuống"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Cho phép tải phông chữ xuống?"
+
 msgid "Alpha"
 msgstr "Alpha"
 
@@ -177,6 +209,10 @@ msgstr "Hiệu ứng động"
 
 msgid "Animation effects"
 msgstr "Hiệu ứng hoạt họa"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Trước tiên, hãy trả lời câu hỏi về việc tải xuống."
 
 msgid "Anti-Alias"
 msgstr "Khử răng cưa"
@@ -211,6 +247,14 @@ msgstr "Áp dụng tập dữ liệu"
 
 msgid "Apply to:"
 msgstr "Áp dụng cho:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Áp dụng {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Áp dụng {style}"
 
 msgid "Arc"
 msgstr "Cung"
@@ -455,8 +499,24 @@ msgstr "Vải thô"
 msgid "Calculate"
 msgstr "Tính toán"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Không thể mở danh sách phông chữ"
+
 msgid "Cancel"
 msgstr "Hủy"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Hủy tải xuống"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Hủy tải xuống {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Hủy tải xuống {style}"
 
 msgid "Canvas"
 msgstr "Vùng vẽ"
@@ -758,6 +818,14 @@ msgstr "Các góc"
 msgid "Correction"
 msgstr "Hiệu chỉnh"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Không thể kiểm tra danh sách phông chữ mới hơn. Đang hiện danh sách tích hợp sẵn."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Không thể kiểm tra danh sách phông chữ mới hơn. Đang hiện danh sách ngày {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "Không thể mở {name}: {e}"
 
@@ -765,6 +833,14 @@ msgstr "Không thể mở {name}: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Không thể mở {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Không thể gỡ các bản sao khỏi thư mục phông chữ của hệ thống: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Không thể lưu phạm vi sử dụng của họ phông này: {error}"
 
 msgid "Country"
 msgstr "Quốc gia"
@@ -777,6 +853,10 @@ msgstr "Độ sâu vết nứt"
 
 msgid "Crack Spacing"
 msgstr "Khoảng cách vết nứt"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Các ứng dụng Craft sẽ ngừng dùng phông chữ này. Tài liệu dùng phông này sẽ hiện bằng phông khác thay thế."
 
 msgid "Create"
 msgstr "Tạo"
@@ -1054,6 +1134,10 @@ msgstr "Xuống"
 msgid "Download"
 msgstr "Tải xuống"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Đã hủy tải xuống."
+
 msgid "Draft"
 msgstr "Nháp"
 
@@ -1315,6 +1399,16 @@ msgstr "Tô:"
 msgid "Filter"
 msgstr "Bộ lọc"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Bộ lọc đang thu hẹp danh sách. Hãy xóa bộ lọc để tìm trong mọi phông chữ."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Bộ lọc: đang bật {n}"
+
 msgid "Find"
 msgstr "Tìm"
 
@@ -1374,6 +1468,10 @@ msgstr "Thư mục"
 
 msgid "Font"
 msgstr "Phông chữ"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Danh sách phông chữ ngày {date}"
 
 msgid "Font Size"
 msgstr "Cỡ chữ"
@@ -1603,6 +1701,10 @@ msgstr "Ẩn tất cả"
 msgid "Hide Grid"
 msgstr "Ẩn lưới"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Ẩn phông chữ đã cài đặt"
+
 msgid "Hide Others"
 msgstr "Ẩn các mục khác"
 
@@ -1713,6 +1815,10 @@ msgstr "Bên trong"
 
 msgid "Inspect Document"
 msgstr "Kiểm tra tài liệu"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Cài đặt tất cả"
 
 msgid "Install Plug-in"
 msgstr "Cài đặt plug-in"
@@ -1870,6 +1976,10 @@ msgstr "Trái"
 msgid "Left Diagonal"
 msgstr "Chéo trái"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Được giữ lại trong thư mục phông chữ của hệ thống vì các bản sao đã thay đổi: {files}"
+
 msgid "Left to Right"
 msgstr "Trái sang phải"
 
@@ -1920,6 +2030,10 @@ msgstr "Thư viện"
 
 msgid "Library"
 msgstr "Thư viện"
+
+#, fuzzy
+msgid "License text"
+msgstr "Nội dung giấy phép"
 
 msgid "Light"
 msgstr "Sáng"
@@ -2182,6 +2296,14 @@ msgstr "Đơn sắc"
 msgid "More"
 msgstr "Thêm"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Tùy chọn khác cho Cài đặt tất cả"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Tùy chọn khác cho {family}"
+
 msgid "Mosaic"
 msgstr "Khảm"
 
@@ -2302,6 +2424,10 @@ msgstr "Không có tài liệu"
 msgid "No document open"
 msgstr "Không có tài liệu nào đang mở"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Không có phông chữ nào khớp với “{text}”"
+
 msgid "No limit"
 msgstr "Không giới hạn"
 
@@ -2379,6 +2505,10 @@ msgstr "Bật"
 
 msgid "Only Web Colors"
 msgstr "Chỉ màu web"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Chỉ bạn mới có thể thực hiện thay đổi này, bằng cách tự nhấp chuột hoặc nhấn phím. Ứng dụng khách tự động hóa không thể thực hiện."
 
 msgid "Opacity"
 msgstr "Độ mờ"
@@ -2665,6 +2795,10 @@ msgstr "Áp lực"
 msgid "Preview"
 msgstr "Xem trước"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Không thể xem trước {family}"
+
 msgid "Previous"
 msgstr "Trước"
 
@@ -2836,6 +2970,10 @@ msgstr "Gỡ bỏ nền"
 msgid "Remove from favorites"
 msgstr "Xóa khỏi mục yêu thích"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Gỡ {family}?"
+
 msgid "Rename"
 msgstr "Đổi tên"
 
@@ -2853,6 +2991,10 @@ msgstr "Lặp lại"
 
 msgid "Replace"
 msgstr "Thay thế"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Thay thế {family}?"
 
 msgid "Replace:"
 msgstr "Thay thế:"
@@ -2968,8 +3110,16 @@ msgstr "Thước & Lưới"
 msgid "Russian"
 msgstr "Tiếng Nga"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Đã cài đặt phông trùng tên"
+
 msgid "Sample Size"
 msgstr "Cỡ mẫu"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Mẫu sẽ được tải khi bạn kết nối lại."
 
 msgid "Sandstone"
 msgstr "Đá sa thạch"
@@ -3051,6 +3201,10 @@ msgstr "Đoạn"
 
 msgid "Select"
 msgstr "Chọn"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Chọn một phông chữ để xem các kiểu của phông đó."
 
 msgid "Select All"
 msgstr "Chọn tất cả"
@@ -3163,11 +3317,23 @@ msgstr "Hiện đường căn"
 msgid "Show in Folder"
 msgstr "Hiện trong thư mục"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Hiện phông chữ đã cài đặt"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Hiện nội dung giấy phép"
+
 msgid "Show Mask"
 msgstr "Hiện mặt nạ"
 
 msgid "Show Mesh"
 msgstr "Hiện lưới"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Hiện thông báo pháp lý"
 
 msgid "Show Rulers"
 msgstr "Hiện thước"
@@ -3252,6 +3418,10 @@ msgstr "Độ mềm"
 
 msgid "Solarize"
 msgstr "Solar hóa"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Một số kiểu chưa được sao chép vào thư mục phông chữ của hệ thống"
 
 msgid "Sort"
 msgstr "Sắp xếp"
@@ -3475,17 +3645,41 @@ msgstr "Văn bản:"
 msgid "Texture"
 msgstr "Kết cấu"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Danh sách phông chữ nhận được cũ hơn danh sách đang dùng nên không được dùng."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Không thể cập nhật phông chữ của {families} trong thư mục phông chữ của hệ thống. Hãy mở một họ phông để xem lý do."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Danh sách trên máy tính này bị hỏng. Các phông chữ đã cài đặt vẫn dùng được."
+
 msgid "The passwords don't match."
 msgstr "Các mật khẩu không khớp."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Họ phông cùng tên của {source} đã được cài đặt. Khi bạn chọn “Cài đặt”, ứng dụng sẽ hỏi có thay thế không."
+
 msgid "Theme"
 msgstr "Chủ đề"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Không có tệp phông chữ nào để gỡ."
 
 msgid "Thickness"
 msgstr "Độ dày"
 
 msgid "This document has no bookmarks."
 msgstr "Tài liệu này không có dấu trang."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Họ phông này đến từ nguồn bạn đã thêm ({url}). Craft không thẩm định phông chữ hay giấy phép của nguồn này."
 
 msgid "Threshold"
 msgstr "Ngưỡng"
@@ -3576,6 +3770,10 @@ msgstr "Chồng màu…"
 
 msgid "Triangle"
 msgstr "Tam giác"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Thử lại {family}"
 
 msgid "Turbulent"
 msgstr "Rối"
@@ -3799,6 +3997,10 @@ msgstr "Có"
 msgid "yesterday"
 msgstr "hôm qua"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Bạn đang ngoại tuyến"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Các thay đổi sẽ bị mất nếu bạn không lưu."
 
@@ -3819,6 +4021,34 @@ msgstr "Thu nhỏ"
 
 msgid "Zoom Tool"
 msgstr "Công cụ thu phóng"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "Không thể cài đặt {family}"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Không thể gỡ {family}: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "Đang cài đặt {family} từ {installed}. Khi hoàn tất, bạn có thể thay thế bằng phiên bản của {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} đã được cài đặt từ {installed}. Thay thế bằng phiên bản của {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "Đã cài đặt {family}."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) sẽ được tải xuống từ {host}, máy chủ của {source}, một nguồn bạn đã thêm. Lựa chọn của bạn áp dụng cho mọi ứng dụng ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) sẽ được tải xuống từ {source}. Lựa chọn của bạn áp dụng cho mọi ứng dụng ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3889,6 +4119,22 @@ msgstr "{n} TB"
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr "{n} TiB"
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} trong số {total} họ phông"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% trong tổng số {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

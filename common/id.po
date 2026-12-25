@@ -37,6 +37,30 @@ msgstr "32 bit/piksel"
 msgid "8 bit"
 msgstr "8 bit"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Font dari {installed} sedang dihapus. Coba lagi setelah selesai."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Font yang dipasang di luar penyimpanan font sudah memakai nama {family} atau salah satu gayanya, dan penyimpanan font tidak dapat menggantinya. Untuk memasang versi {source}, hapus dulu font tersebut dengan alat font sistem Anda."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Font yang dipasang di luar penyimpanan font sudah memakai nama ini. Hapus font tersebut dengan alat font sistem Anda untuk memasang yang ini."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Daftar font yang lebih baru tidak dapat digunakan sepenuhnya, jadi daftar yang sedang dipakai dipertahankan."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Daftar font yang lebih baru tidak lolos pemeriksaan, jadi tidak digunakan."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Daftar font yang lebih baru memerlukan pembaruan aplikasi."
+
 msgid "About"
 msgstr "Tentang"
 
@@ -148,6 +172,14 @@ msgstr ""
 msgid "All Slices"
 msgstr "Semua slice"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Izinkan Unduhan"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Izinkan unduhan font?"
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +209,10 @@ msgstr "Animasi"
 
 msgid "Animation effects"
 msgstr ""
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Jawab dulu pertanyaan tentang unduhan."
 
 msgid "Anti-Alias"
 msgstr "Anti-alias"
@@ -211,6 +247,14 @@ msgstr "Terapkan set data"
 
 msgid "Apply to:"
 msgstr ""
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "Terapkan {family}"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "Terapkan {style}"
 
 msgid "Arc"
 msgstr "Busur"
@@ -455,8 +499,24 @@ msgstr "Goni"
 msgid "Calculate"
 msgstr "Hitung"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Tidak dapat membuka daftar font"
+
 msgid "Cancel"
 msgstr "Batal"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Batalkan unduhan"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Batalkan unduhan {family}"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Batalkan unduhan {style}"
 
 msgid "Canvas"
 msgstr "Kanvas"
@@ -758,6 +818,14 @@ msgstr "Sudut"
 msgid "Correction"
 msgstr "Koreksi"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Tidak dapat memeriksa daftar font yang lebih baru. Menampilkan daftar bawaan."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Tidak dapat memeriksa daftar font yang lebih baru. Menampilkan daftar tanggal {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
@@ -765,6 +833,14 @@ msgstr ""
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Tidak dapat membuka {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Tidak dapat menghapus salinan dari folder font sistem: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Tidak dapat menyimpan tempat keluarga font ini seharusnya tersedia: {error}"
 
 msgid "Country"
 msgstr "Negara"
@@ -777,6 +853,10 @@ msgstr "Kedalaman retakan"
 
 msgid "Crack Spacing"
 msgstr "Jarak retakan"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Aplikasi Craft berhenti menggunakan font ini. Dokumen yang menggunakannya akan menampilkan font lain sebagai gantinya."
 
 msgid "Create"
 msgstr "Buat"
@@ -1054,6 +1134,10 @@ msgstr "Bawah"
 msgid "Download"
 msgstr "Unduh"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Unduhan dibatalkan."
+
 msgid "Draft"
 msgstr "Draf"
 
@@ -1315,6 +1399,16 @@ msgstr "Isian:"
 msgid "Filter"
 msgstr "Filter"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Filter sedang mempersempit daftar. Bersihkan filter untuk mencari di semua font."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filter: {n} aktif"
+
 msgid "Find"
 msgstr "Temukan"
 
@@ -1374,6 +1468,10 @@ msgstr "Folder"
 
 msgid "Font"
 msgstr "Font"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Daftar font tanggal {date}"
 
 msgid "Font Size"
 msgstr "Ukuran font"
@@ -1603,6 +1701,10 @@ msgstr "Sembunyikan Semua"
 msgid "Hide Grid"
 msgstr "Sembunyikan kisi"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Sembunyikan font terpasang"
+
 msgid "Hide Others"
 msgstr "Sembunyikan yang lain"
 
@@ -1713,6 +1815,10 @@ msgstr "Di Dalam"
 
 msgid "Inspect Document"
 msgstr "Periksa dokumen"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Pasang Semua"
 
 msgid "Install Plug-in"
 msgstr "Pasang plug-in"
@@ -1870,6 +1976,10 @@ msgstr "Kiri"
 msgid "Left Diagonal"
 msgstr "Diagonal kiri"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "Dibiarkan di folder font sistem karena salinannya telah berubah: {files}"
+
 msgid "Left to Right"
 msgstr "Kiri ke kanan"
 
@@ -1920,6 +2030,10 @@ msgstr "Pustaka"
 
 msgid "Library"
 msgstr "Pustaka"
+
+#, fuzzy
+msgid "License text"
+msgstr "Teks lisensi"
 
 msgid "Light"
 msgstr "Terang"
@@ -2182,6 +2296,14 @@ msgstr "Monokrom"
 msgid "More"
 msgstr "Selengkapnya"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Opsi Pasang Semua lainnya"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Opsi lainnya untuk {family}"
+
 msgid "Mosaic"
 msgstr "Mozaik"
 
@@ -2302,6 +2424,10 @@ msgstr "Tidak ada dokumen"
 msgid "No document open"
 msgstr "Tidak ada dokumen terbuka"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Tidak ada font yang cocok dengan “{text}”"
+
 msgid "No limit"
 msgstr ""
 
@@ -2379,6 +2505,10 @@ msgstr "Aktif"
 
 msgid "Only Web Colors"
 msgstr "Hanya warna web"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Hanya Anda yang dapat membuat perubahan ini, dengan klik atau penekanan tombol Anda sendiri. Klien otomatisasi tidak dapat melakukannya."
 
 msgid "Opacity"
 msgstr "Opasitas"
@@ -2665,6 +2795,10 @@ msgstr "Tekanan"
 msgid "Preview"
 msgstr "Pratinjau"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Pratinjau {family} tidak tersedia"
+
 msgid "Previous"
 msgstr "Sebelumnya"
 
@@ -2836,6 +2970,10 @@ msgstr "Hapus Background"
 msgid "Remove from favorites"
 msgstr "Hapus dari favorit"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Hapus {family}?"
+
 msgid "Rename"
 msgstr "Ganti Nama"
 
@@ -2853,6 +2991,10 @@ msgstr "Perulangan"
 
 msgid "Replace"
 msgstr "Ganti"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Ganti {family}?"
 
 msgid "Replace:"
 msgstr "Ganti:"
@@ -2968,8 +3110,16 @@ msgstr "Penggaris & kisi"
 msgid "Russian"
 msgstr "Rusia"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Nama yang sama sudah terpasang"
+
 msgid "Sample Size"
 msgstr "Ukuran Sampel"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Contoh akan dimuat saat Anda tersambung kembali."
 
 msgid "Sandstone"
 msgstr "Batu pasir"
@@ -3051,6 +3201,10 @@ msgstr "Segmen"
 
 msgid "Select"
 msgstr "Seleksi"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Pilih font untuk melihat gayanya."
 
 msgid "Select All"
 msgstr "Pilih Semua"
@@ -3163,11 +3317,23 @@ msgstr "Tampilkan panduan"
 msgid "Show in Folder"
 msgstr "Tampilkan di folder"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Tampilkan yang Terpasang"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Tampilkan Teks Lisensi"
+
 msgid "Show Mask"
 msgstr "Tampilkan Masker"
 
 msgid "Show Mesh"
 msgstr "Tampilkan mesh"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Tampilkan Pemberitahuan Hukum"
 
 msgid "Show Rulers"
 msgstr "Tampilkan penggaris"
@@ -3252,6 +3418,10 @@ msgstr "Kelembutan"
 
 msgid "Solarize"
 msgstr "Solarisasi"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Beberapa gaya belum disalin ke folder font sistem"
 
 msgid "Sort"
 msgstr "Urutkan"
@@ -3475,17 +3645,41 @@ msgstr "Teks:"
 msgid "Texture"
 msgstr "Tekstur"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "Daftar font yang ditawarkan lebih lama daripada yang sedang dipakai, jadi tidak digunakan."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "Font untuk {families} tidak dapat diperbarui di folder font sistem. Buka keluarga font untuk melihat penyebabnya."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "Daftar di komputer ini rusak. Font yang terpasang tetap berfungsi."
+
 msgid "The passwords don't match."
 msgstr ""
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Keluarga font dengan nama ini sudah terpasang dari {source}. Pasang akan menawarkan untuk menggantinya."
+
 msgid "Theme"
 msgstr "Tema"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Tidak ada file font untuk dihapus."
 
 msgid "Thickness"
 msgstr "Ketebalan"
 
 msgid "This document has no bookmarks."
 msgstr ""
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Keluarga font ini berasal dari sumber yang Anda tambahkan ({url}). Craft tidak meninjau font dari sumber itu maupun lisensinya."
 
 msgid "Threshold"
 msgstr "Ambang batas"
@@ -3576,6 +3770,10 @@ msgstr "Trap…"
 
 msgid "Triangle"
 msgstr "Segitiga"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Coba lagi untuk {family}"
 
 msgid "Turbulent"
 msgstr "Turbulen"
@@ -3799,6 +3997,10 @@ msgstr "Ya"
 msgid "yesterday"
 msgstr ""
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Anda sedang offline"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Perubahan Anda akan hilang jika tidak disimpan."
 
@@ -3819,6 +4021,34 @@ msgstr "Perkecil"
 
 msgid "Zoom Tool"
 msgstr "Alat Zoom"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} tidak dapat dipasang"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} tidak dapat dihapus: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{family} dari {installed} sedang dipasang. Setelah selesai, Anda dapat menggantinya dengan versi {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} sudah terpasang dari {installed}. Ganti dengan versi {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} telah terpasang."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} berukuran {size} dari {host}, server milik {source}, sumber yang Anda tambahkan. Jawaban Anda berlaku untuk semua aplikasi ArtCraft."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} berukuran {size} dari {source}. Jawaban Anda berlaku untuk semua aplikasi ArtCraft."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3889,6 +4119,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} dari {total} keluarga font"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% dari {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

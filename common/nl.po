@@ -37,6 +37,30 @@ msgstr "32 bits/pixel"
 msgid "8 bit"
 msgstr "8 bit"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Er wordt een lettertype uit {installed} verwijderd. Probeer het opnieuw zodra dat klaar is."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Een lettertype dat buiten de lettertypeopslag is geïnstalleerd, heeft al de naam van {family} of van een van de stijlen ervan, en de lettertypeopslag kan het niet vervangen. Verwijder dat lettertype eerst met de lettertypehulpmiddelen van je systeem om de versie uit {source} te installeren."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Een lettertype dat buiten de lettertypeopslag is geïnstalleerd, heeft deze naam. Verwijder dat met de lettertypehulpmiddelen van je systeem om dit lettertype te installeren."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Een nieuwere lettertypelijst kon niet volledig worden gebruikt, dus de huidige lijst blijft in gebruik."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Een nieuwere lettertypelijst is niet door de controle gekomen en wordt daarom niet gebruikt."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Voor een nieuwere lettertypelijst is een update van de app nodig."
+
 msgid "About"
 msgstr "Over"
 
@@ -148,6 +172,14 @@ msgstr ""
 msgid "All Slices"
 msgstr "Alle slices"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Downloads toestaan"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Downloaden van lettertypen toestaan?"
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +209,10 @@ msgstr ""
 
 msgid "Animation effects"
 msgstr ""
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Beantwoord eerst de vraag over downloads."
 
 msgid "Anti-Alias"
 msgstr "Anti-alias"
@@ -211,6 +247,14 @@ msgstr "Gegevensset toepassen"
 
 msgid "Apply to:"
 msgstr ""
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} toepassen"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} toepassen"
 
 msgid "Arc"
 msgstr "Boog"
@@ -455,8 +499,24 @@ msgstr "Jute"
 msgid "Calculate"
 msgstr ""
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Kan de lettertypelijst niet openen"
+
 msgid "Cancel"
 msgstr "Annuleren"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Download annuleren"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "Download van {family} annuleren"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "Download van {style} annuleren"
 
 msgid "Canvas"
 msgstr "Canvas"
@@ -758,6 +818,14 @@ msgstr "Hoeken"
 msgid "Correction"
 msgstr "Correctie"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Kon niet controleren of er een nieuwere lettertypelijst is. De ingebouwde lijst wordt getoond."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Kon niet controleren of er een nieuwere lettertypelijst is. De lijst van {date} wordt getoond."
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
@@ -765,6 +833,14 @@ msgstr ""
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Kon {name} niet openen: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Kon de kopieën niet uit de lettertypemap van je systeem verwijderen: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Kon niet opslaan waar deze familie beschikbaar moet zijn: {error}"
 
 msgid "Country"
 msgstr "Land"
@@ -777,6 +853,10 @@ msgstr "Scheurdiepte"
 
 msgid "Crack Spacing"
 msgstr "Scheurafstand"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft-apps gebruiken dit lettertype dan niet meer. Documenten die het gebruiken, tonen in plaats daarvan een ander lettertype."
 
 msgid "Create"
 msgstr "Maken"
@@ -1054,6 +1134,10 @@ msgstr "Omlaag"
 msgid "Download"
 msgstr "Downloaden"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Download geannuleerd."
+
 msgid "Draft"
 msgstr "Concept"
 
@@ -1315,6 +1399,17 @@ msgstr "Vulling:"
 msgid "Filter"
 msgstr "Filteren"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "Filters beperken de lijst. Wis ze om in alle lettertypen te zoeken."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Filters: {n} aan"
+msgstr[1] "Filters: {n} aan"
+
 msgid "Find"
 msgstr "Zoeken"
 
@@ -1374,6 +1469,10 @@ msgstr "Map"
 
 msgid "Font"
 msgstr "Lettertype"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Lettertypelijst van {date}"
 
 msgid "Font Size"
 msgstr "Lettertypegrootte"
@@ -1603,6 +1702,10 @@ msgstr "Alles verbergen"
 msgid "Hide Grid"
 msgstr "Raster verbergen"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Geïnstalleerde lettertypen verbergen"
+
 msgid "Hide Others"
 msgstr "Anderen verbergen"
 
@@ -1713,6 +1816,10 @@ msgstr "Binnen"
 
 msgid "Inspect Document"
 msgstr "Document inspecteren"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Alles installeren"
 
 msgid "Install Plug-in"
 msgstr "Plug-in installeren"
@@ -1870,6 +1977,10 @@ msgstr "Links"
 msgid "Left Diagonal"
 msgstr "Diagonaal links"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "In de lettertypemap van je systeem gelaten omdat de kopieën zijn gewijzigd: {files}"
+
 msgid "Left to Right"
 msgstr "Links naar rechts"
 
@@ -1920,6 +2031,10 @@ msgstr "Bibliotheken"
 
 msgid "Library"
 msgstr "Bibliotheek"
+
+#, fuzzy
+msgid "License text"
+msgstr "Licentietekst"
 
 msgid "Light"
 msgstr "Licht"
@@ -2182,6 +2297,14 @@ msgstr "Monochroom"
 msgid "More"
 msgstr "Meer"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Meer opties voor „Alles installeren”"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "Meer opties voor {family}"
+
 msgid "Mosaic"
 msgstr "Mozaïek"
 
@@ -2302,6 +2425,10 @@ msgstr "Geen document"
 msgid "No document open"
 msgstr "Geen document geopend"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Geen lettertypen gevonden voor „{text}”"
+
 msgid "No limit"
 msgstr ""
 
@@ -2379,6 +2506,10 @@ msgstr "Aan"
 
 msgid "Only Web Colors"
 msgstr "Alleen webkleuren"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Alleen jijzelf kunt deze wijziging doorvoeren, met een klik of toetsaanslag. Een automatiseringsclient kan dat niet."
 
 msgid "Opacity"
 msgstr "Dekking"
@@ -2665,6 +2796,10 @@ msgstr "Druk"
 msgid "Preview"
 msgstr "Voorbeeld"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "Voorbeeld van {family} niet beschikbaar"
+
 msgid "Previous"
 msgstr "Vorige"
 
@@ -2836,6 +2971,10 @@ msgstr "Achtergrond verwijderen"
 msgid "Remove from favorites"
 msgstr "Verwijderen uit favorieten"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "{family} verwijderen?"
+
 msgid "Rename"
 msgstr "Hernoemen"
 
@@ -2853,6 +2992,10 @@ msgstr "Herhalen"
 
 msgid "Replace"
 msgstr "Vervangen"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "{family} vervangen?"
 
 msgid "Replace:"
 msgstr ""
@@ -2968,8 +3111,16 @@ msgstr "Linialen & rasters"
 msgid "Russian"
 msgstr ""
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Zelfde naam al geïnstalleerd"
+
 msgid "Sample Size"
 msgstr "Monstergrootte"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "Voorbeeldteksten worden geladen zodra je weer verbinding hebt."
 
 msgid "Sandstone"
 msgstr "Zandsteen"
@@ -3051,6 +3202,10 @@ msgstr "Segmenten"
 
 msgid "Select"
 msgstr "Selecteren"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Selecteer een lettertype om de stijlen ervan te zien."
 
 msgid "Select All"
 msgstr "Alles selecteren"
@@ -3163,11 +3318,23 @@ msgstr "Hulplijnen tonen"
 msgid "Show in Folder"
 msgstr "Tonen in map"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Geïnstalleerde tonen"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Licentietekst tonen"
+
 msgid "Show Mask"
 msgstr "Masker tonen"
 
 msgid "Show Mesh"
 msgstr "Vlechtwerk tonen"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Juridische vermelding tonen"
 
 msgid "Show Rulers"
 msgstr "Linialen tonen"
@@ -3252,6 +3419,10 @@ msgstr "Zachtheid"
 
 msgid "Solarize"
 msgstr "Solariseren"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Sommige stijlen zijn nog niet naar de lettertypemap van je systeem gekopieerd"
 
 msgid "Sort"
 msgstr "Sorteren"
@@ -3475,17 +3646,41 @@ msgstr "Tekst:"
 msgid "Texture"
 msgstr "Textuur"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "De aangeboden lettertypelijst is ouder dan de huidige en wordt daarom niet gebruikt."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "De lettertypen voor {families} konden niet worden bijgewerkt in de lettertypemap van je systeem. Open een familie om te zien waarom."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "De lijst op deze computer is beschadigd. Je geïnstalleerde lettertypen werken nog wel."
+
 msgid "The passwords don't match."
 msgstr ""
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "De familie met deze naam uit {source} is geïnstalleerd. Met „Installeren” kun je die vervangen."
+
 msgid "Theme"
 msgstr "Thema"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Er zijn geen lettertypebestanden om te verwijderen."
 
 msgid "Thickness"
 msgstr "Dikte"
 
 msgid "This document has no bookmarks."
 msgstr ""
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Deze familie komt uit een bron die je zelf hebt toegevoegd ({url}). Craft beoordeelt de lettertypen en licenties ervan niet."
 
 msgid "Threshold"
 msgstr "Drempel"
@@ -3576,6 +3771,10 @@ msgstr "Overbrugging…"
 
 msgid "Triangle"
 msgstr "Driehoek"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "{family} opnieuw proberen"
 
 msgid "Turbulent"
 msgstr "Turbulent"
@@ -3799,6 +3998,10 @@ msgstr "Ja"
 msgid "yesterday"
 msgstr ""
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Je bent offline"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Je wijzigingen gaan verloren als je ze niet opslaat."
 
@@ -3819,6 +4022,34 @@ msgstr "Uitzoomen"
 
 msgid "Zoom Tool"
 msgstr "Zoom-gereedschap"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} kan niet worden geïnstalleerd"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "Kon {family} niet verwijderen: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{family} uit {installed} wordt nu geïnstalleerd. Zodra dat klaar is, kun je het lettertype vervangen door de versie uit {source}."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} is al geïnstalleerd uit {installed}. Vervangen door de versie uit {source}?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} is geïnstalleerd."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} is {size} en komt van {host}, de server van {source}, een bron die je zelf hebt toegevoegd. Je antwoord geldt voor elke ArtCraft-app."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} is {size} en komt van {source}. Je antwoord geldt voor elke ArtCraft-app."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} van {total} families"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {percent}% van {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

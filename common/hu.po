@@ -37,6 +37,30 @@ msgstr "32 bit/pixel"
 msgid "8 bit"
 msgstr "8 bit"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "Egy innen telepített betűtípus eltávolítása folyamatban van: {installed}. Próbálja újra, ha befejeződött."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "Egy, a betűtípustáron kívül telepített betűtípus neve már megegyezik a(z) {family} betűcsalád vagy valamelyik stílusának nevével, és a betűtípustár nem tudja lecserélni. A(z) {source} forrásból származó változat telepítéséhez előbb távolítsa el azt a betűtípust a rendszer betűtípuskezelőjével."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "Egy, a betűtípustáron kívül telepített betűtípusnak ugyanez a neve. Ennek a telepítéséhez távolítsa el azt a rendszer betűtípuskezelőjével."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "Egy újabb betűtípuslistát nem lehetett teljes egészében felhasználni, ezért a jelenlegi lista marad használatban."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "Egy újabb betűtípuslista nem felelt meg az ellenőrzésen, ezért a program nem használta fel."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "Egy újabb betűtípuslistához frissíteni kell az alkalmazást."
+
 msgid "About"
 msgstr "Névjegy"
 
@@ -148,6 +172,14 @@ msgstr "Minden oldal"
 msgid "All Slices"
 msgstr "Összes szelet"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "Letöltések engedélyezése"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "Engedélyezi a betűtípusok letöltését?"
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +209,10 @@ msgstr "Animáció"
 
 msgid "Animation effects"
 msgstr "Animációs effektusok"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "Előbb válaszoljon a letöltésekre vonatkozó kérdésre."
 
 msgid "Anti-Alias"
 msgstr "Élsimítás"
@@ -211,6 +247,14 @@ msgstr "Adatkészlet alkalmazása"
 
 msgid "Apply to:"
 msgstr "Alkalmazás erre:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} alkalmazása"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} alkalmazása"
 
 msgid "Arc"
 msgstr "Ív"
@@ -455,8 +499,24 @@ msgstr "Zsákvászon"
 msgid "Calculate"
 msgstr "Számítás"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "Nem nyitható meg a betűtípuslista"
+
 msgid "Cancel"
 msgstr "Mégse"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "Letöltés megszakítása"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "{family} letöltésének megszakítása"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "{style} letöltésének megszakítása"
 
 msgid "Canvas"
 msgstr "Vászon"
@@ -758,6 +818,14 @@ msgstr "Sarkok"
 msgid "Correction"
 msgstr "Korrekció"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "Nem sikerült újabb betűtípuslistát keresni. A beépített lista látható."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "Nem sikerült újabb betűtípuslistát keresni. A látható lista dátuma: {date}."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} megnyitása nem sikerült: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} megnyitása nem sikerült: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Nem sikerült megnyitni: {name}: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "Nem sikerült eltávolítani a másolatokat a rendszer betűtípusmappájából: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "Nem sikerült menteni, hogy hol legyen elérhető ez a betűcsalád: {error}"
 
 msgid "Country"
 msgstr "Ország"
@@ -777,6 +853,10 @@ msgstr "Repedések mélysége"
 
 msgid "Crack Spacing"
 msgstr "Repedések távolsága"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "A Craft-alkalmazások többé nem használják ezt a betűtípust. Az ezt használó dokumentumokban másik betűtípus jelenik meg helyette."
 
 msgid "Create"
 msgstr "Létrehozás"
@@ -1054,6 +1134,10 @@ msgstr "Le"
 msgid "Download"
 msgstr "Letöltés"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "Letöltés megszakítva."
+
 msgid "Draft"
 msgstr "Vázlat"
 
@@ -1315,6 +1399,17 @@ msgstr "Kitöltés:"
 msgid "Filter"
 msgstr "Szűrő"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "A szűrők szűkítik a listát. Törölje őket, ha az összes betűtípus között szeretne keresni."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "Szűrők: {n} bekapcsolva"
+msgstr[1] "Szűrők: {n} bekapcsolva"
+
 msgid "Find"
 msgstr "Keresés"
 
@@ -1374,6 +1469,10 @@ msgstr "Mappa"
 
 msgid "Font"
 msgstr "Betűtípus"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "Betűtípuslista dátuma: {date}"
 
 msgid "Font Size"
 msgstr "Betűméret"
@@ -1603,6 +1702,10 @@ msgstr "Minden elrejtése"
 msgid "Hide Grid"
 msgstr "Rács elrejtése"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "Telepített betűtípusok elrejtése"
+
 msgid "Hide Others"
 msgstr "Többi elrejtése"
 
@@ -1713,6 +1816,10 @@ msgstr "Belül"
 
 msgid "Inspect Document"
 msgstr "Dokumentum vizsgálata"
+
+#, fuzzy
+msgid "Install All"
+msgstr "Összes telepítése"
 
 msgid "Install Plug-in"
 msgstr "Bővítmény telepítése"
@@ -1870,6 +1977,10 @@ msgstr "Bal"
 msgid "Left Diagonal"
 msgstr "Bal átló"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "A rendszer betűtípusmappájában maradt, mert a másolatok megváltoztak: {files}"
+
 msgid "Left to Right"
 msgstr "Balról jobbra"
 
@@ -1920,6 +2031,10 @@ msgstr "Könyvtárak"
 
 msgid "Library"
 msgstr "Könyvtár"
+
+#, fuzzy
+msgid "License text"
+msgstr "Licencszöveg"
 
 msgid "Light"
 msgstr "Világos"
@@ -2182,6 +2297,14 @@ msgstr "Egyszínű"
 msgid "More"
 msgstr "Továbbiak"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "Összes telepítése: további beállítások"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "További beállítások: {family}"
+
 msgid "Mosaic"
 msgstr "Mozaik"
 
@@ -2302,6 +2425,10 @@ msgstr "Nincs dokumentum"
 msgid "No document open"
 msgstr "Nincs megnyitott dokumentum"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "Nincs egyező betűtípus erre: „{text}”"
+
 msgid "No limit"
 msgstr "Nincs korlát"
 
@@ -2379,6 +2506,10 @@ msgstr "Be"
 
 msgid "Only Web Colors"
 msgstr "Csak webes színek"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "Ezt a módosítást csak Ön végezheti el, saját kattintással vagy billentyűleütéssel. Automatizálási kliens nem."
 
 msgid "Opacity"
 msgstr "Átlátszatlanság"
@@ -2665,6 +2796,10 @@ msgstr "Nyomás"
 msgid "Preview"
 msgstr "Előnézet"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "{family} előnézete nem érhető el"
+
 msgid "Previous"
 msgstr "Előző"
 
@@ -2836,6 +2971,10 @@ msgstr "Háttér eltávolítása"
 msgid "Remove from favorites"
 msgstr "Eltávolítás a kedvencek közül"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "Eltávolítja ezt: {family}?"
+
 msgid "Rename"
 msgstr "Átnevezés"
 
@@ -2853,6 +2992,10 @@ msgstr "Ismétlés"
 
 msgid "Replace"
 msgstr "Csere"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "Lecseréli ezt: {family}?"
 
 msgid "Replace:"
 msgstr "Mit:"
@@ -2968,8 +3111,16 @@ msgstr "Vonalzók és rácsok"
 msgid "Russian"
 msgstr "Orosz"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "Azonos nevű telepítve"
+
 msgid "Sample Size"
 msgstr "Mintaméret"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "A minták betöltődnek, amint helyreáll a kapcsolat."
 
 msgid "Sandstone"
 msgstr "Homokkő"
@@ -3051,6 +3202,10 @@ msgstr "Szakaszok"
 
 msgid "Select"
 msgstr "Kijelölés"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "Válasszon ki egy betűtípust a stílusai megtekintéséhez."
 
 msgid "Select All"
 msgstr "Az összes kijelölése"
@@ -3163,11 +3318,23 @@ msgstr "Segédvonalak megjelenítése"
 msgid "Show in Folder"
 msgstr "Megjelenítés mappában"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "Telepítettek megjelenítése"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "Licencszöveg megjelenítése"
+
 msgid "Show Mask"
 msgstr "Maszk megjelenítése"
 
 msgid "Show Mesh"
 msgstr "Háló megjelenítése"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "Jogi közlemény megjelenítése"
 
 msgid "Show Rulers"
 msgstr "Vonalzók megjelenítése"
@@ -3252,6 +3419,10 @@ msgstr "Lágyság"
 
 msgid "Solarize"
 msgstr "Szolarizáció"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "Néhány stílus még nincs a rendszer betűtípusmappájába másolva"
 
 msgid "Sort"
 msgstr "Rendezés"
@@ -3475,17 +3646,41 @@ msgstr "Szöveg:"
 msgid "Texture"
 msgstr "Textúra"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "A felkínált betűtípuslista régebbi a jelenleg használtnál, ezért a program nem használta fel."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "A következők betűtípusait nem sikerült frissíteni a rendszer betűtípusmappájában: {families}. Az okát egy betűcsalád megnyitásával tekintheti meg."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "A számítógépen lévő lista sérült. A telepített betűtípusok továbbra is működnek."
+
 msgid "The passwords don't match."
 msgstr "A két jelszó nem egyezik."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "Már telepítve van egy ugyanilyen nevű betűcsalád ebből a forrásból: {source}. A Telepítés felajánlja a cseréjét."
+
 msgid "Theme"
 msgstr "Téma"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "Nincs eltávolítható betűtípusfájl."
 
 msgid "Thickness"
 msgstr "Vastagság"
 
 msgid "This document has no bookmarks."
 msgstr "Ebben a dokumentumban nincs könyvjelző."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "Ez a betűcsalád egy Ön által hozzáadott forrásból származik ({url}). A Craft nem vizsgálja felül a forrás betűtípusait és azok licenceit."
 
 msgid "Threshold"
 msgstr "Küszöbérték"
@@ -3576,6 +3771,10 @@ msgstr "Csapdázás…"
 
 msgid "Triangle"
 msgstr "Háromszög"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "Újra: {family}"
 
 msgid "Turbulent"
 msgstr "Turbulens"
@@ -3799,6 +3998,10 @@ msgstr "Igen"
 msgid "yesterday"
 msgstr "tegnap"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "Nincs internetkapcsolat"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Ha nem mented, a módosításaid elvesznek."
 
@@ -3819,6 +4022,34 @@ msgstr "Kicsinyítés"
 
 msgid "Zoom Tool"
 msgstr "Nagyító"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} nem telepíthető"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} eltávolítása nem sikerült: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{family} telepítése folyamatban van innen: {installed}. Ha befejeződött, lecserélheti a(z) {source} forrásból származó változatra."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} már telepítve van innen: {installed}. Lecseréli a(z) {source} forrásból származó változatra?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} telepítve."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} mérete {size}, és innen töltődik le: {host}. Ez egy Ön által hozzáadott forrás ({source}) kiszolgálója. A válasza minden ArtCraft-alkalmazásra érvényes."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} mérete {size}, forrása: {source}. A válasza minden ArtCraft-alkalmazásra érvényes."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{shown} / {total} betűcsalád"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}: {percent}%, összesen {size}"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr "−Bin"

@@ -37,6 +37,9 @@ msgstr " لە پەڕەی {p}"
 msgid " · password-protected"
 msgstr " · بە وشەی نهێنی پارێزراو"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -208,6 +211,9 @@ msgstr "بەرنامەیەکی PDF ی سەرچاوە-کراوە کە بە Rust �
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr ""
 
@@ -247,6 +253,9 @@ msgstr "بەڵگەنامە دەبێت لانیکەم یەک پەڕەی هەبێ�
 msgid "A document needs at least one page: copy instead"
 msgstr "بەڵگەنامە لانیکەم پێویستی بە یەک پەڕەیە: لە جیاتی ئەوە کۆپی بکە"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr ""
 
@@ -261,6 +270,9 @@ msgstr "فۆنتێک تێکەڵ نەکراوە"
 
 msgid "A form field has additional actions"
 msgstr "خانەیەکی فۆڕم کرداری زیادەی هەیە"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr ""
@@ -379,6 +391,9 @@ msgstr ""
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "سکریپت"
 
@@ -437,6 +452,9 @@ msgid "a table has 1 to {max} rows"
 msgstr ""
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
+msgstr ""
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
 msgstr ""
 
 msgid "A {} action isn't allowed"
@@ -511,6 +529,9 @@ msgstr "ئاڵای مۆڵەتی دەستڕاگەیشتن دانراوە"
 msgid "Accessibility Report"
 msgstr "ڕاپۆرتی دەستڕاگەیشتن"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +546,12 @@ msgstr "Acrobat 7.0 و دواتر (AES ی 128-بیت)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X و دواتر (AES ی 256-بیت)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "ناوی کردار:"
@@ -633,6 +660,12 @@ msgstr "زیادکردنی پاشبنەما"
 
 msgid "Add background…"
 msgstr "زیادکردنی پاشبنەما…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
+
+msgid "Add Bates numbering to files…"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "زیادکردنی ژمارەدانی Bates…"
@@ -799,6 +832,12 @@ msgstr "زیادکردنی تێبینی لکاو"
 msgid "Add strikethrough"
 msgstr "زیادکردنی هێڵخستنەسەر"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "زیادکردنی دەق"
 
@@ -859,6 +898,9 @@ msgstr "زیاتر لە جارێک زیادکراوە"
 msgid "Added text"
 msgstr "دەقی زیادکراو"
 
+msgid "Added text frame"
+msgstr ""
+
 msgid "Added the first {n} files in {folder}"
 msgstr "یەکەم {n} فایل لە {folder} زیادکرا"
 
@@ -905,6 +947,9 @@ msgid "Advanced…"
 msgstr "Advanced…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
+msgstr ""
+
+msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
 msgid "AI Assistant"
@@ -1066,6 +1111,9 @@ msgstr ""
 msgid "An image uses {} colour"
 msgstr ""
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr ""
 
@@ -1076,6 +1124,9 @@ msgid "An integer is outside the 32-bit range"
 msgstr ""
 
 msgid "An object has additional actions (/AA)"
+msgstr ""
+
+msgid "an older header and footer (replaced with all others on those pages)"
 msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1106,6 +1157,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "دیالۆگێکی تری فایل هێشتا کراوەیە. سەرەتا کارەکەی تەواو بکە."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1244,12 @@ msgstr "ماسکی ئازاد"
 msgid "Archive documents"
 msgstr "ئەرشیڤکردنی بەڵگەنامەکان"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1261,6 +1321,9 @@ msgstr "لانیکەم واژوویەک نادروستە."
 
 msgid "At most"
 msgstr "بە زۆرترین"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1429,6 +1492,9 @@ msgstr "پێش ژمارەکە"
 msgid "Behind text and images"
 msgstr "لە پشت دەق و وێنەکان"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr ""
 
@@ -1489,11 +1555,17 @@ msgstr "تێکەڵکردن لەگەڵ ناوەڕۆکی پەڕە"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "کتێبچە"
 
 msgid "Booklet subset:"
 msgstr "بەشی کتێبچە:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "هەڵبژاردەکانی دڵخواز"
@@ -1534,6 +1606,9 @@ msgstr ""
 msgid "Bottom left"
 msgstr "خوارەوەی چەپ"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "خوارەوەی ڕاست"
 
@@ -1548,6 +1623,9 @@ msgstr ""
 
 msgid "Box"
 msgstr "سندووق"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "هێنانی هەموو بۆ پێشەوە"
@@ -1591,6 +1669,9 @@ msgstr "ئەو دوگمانەی هەمان ناو و بەهایان هەیە پ�
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr ""
 
@@ -1603,7 +1684,13 @@ msgstr ""
 msgid "CAdES signature envelope"
 msgstr ""
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
+msgstr ""
+
+msgid "Calculation order links"
 msgstr ""
 
 msgid "Calibrate from two points"
@@ -1617,6 +1704,9 @@ msgstr ""
 
 msgid "Callout"
 msgstr "بالۆن"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "ناخوێنرێتەوە: {e}"
@@ -1652,6 +1742,9 @@ msgid "Card driver (PKCS #11)"
 msgstr ""
 
 msgid "Card PIN"
+msgstr ""
+
+msgid "Card size"
 msgstr ""
 
 msgid "Case-sensitive"
@@ -1692,6 +1785,12 @@ msgstr ""
 
 msgid "Certificate authority"
 msgstr "دەسەڵاتی بڕوانامە"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr ""
@@ -1764,6 +1863,9 @@ msgstr "گۆڕینی وشە سەرەکییەکان"
 
 msgid "Change link properties"
 msgstr "گۆڕینی تایبەتمەندییەکانی بەستەر"
+
+msgid "Change marked text"
+msgstr ""
 
 msgid "Change reading options"
 msgstr "گۆڕینی هەڵبژاردەکانی خوێندنەوە"
@@ -1912,6 +2014,9 @@ msgstr ""
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "هەڵبژاردەکانی پشکنین ({on} لە 32 لە هەموو پۆلەکاندا)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "پشکنینی پەڕەکان…"
 
@@ -1936,6 +2041,9 @@ msgstr ""
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1953,6 +2061,9 @@ msgstr "فۆڵدەرێک هەڵبژێرە بۆ فایلە هەناردەکراو
 
 msgid "Choose a folder for the extracted pages"
 msgstr "فۆڵدەرێک هەڵبژێرە بۆ پەڕە دەرهێنراوەکان"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "فۆڵدەرێک هەڵبژێرە بۆ ئەنجامەکان"
@@ -1974,6 +2085,9 @@ msgstr "شێوازێک هەڵبژێرە:"
 
 msgid "Choose a logo"
 msgstr "لۆگۆیەک هەڵبژێرە"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "وێنەیەکی PNG یان JPEG هەڵبژێرە (تا 4 MiB). ڕوونییەکە پارێزراو دەمێنێت."
@@ -2059,6 +2173,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr ""
 
@@ -2076,6 +2193,9 @@ msgid "Cleaned up the scan on {n} page."
 msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2170,6 +2290,9 @@ msgstr ""
 msgid "Close file"
 msgstr "داخستنی فایل"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2219,6 +2342,9 @@ msgid "CMYK colour needs a CMYK printing condition"
 msgstr ""
 
 msgid "Code sent"
+msgstr ""
+
+msgid "Code set"
 msgstr ""
 
 msgid "Collapse all"
@@ -2284,6 +2410,9 @@ msgstr ""
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "خانە بە ژمارەی"
 
@@ -2329,6 +2458,9 @@ msgstr "لێدوان و پێداچوونەوە"
 msgid "Comment list"
 msgstr "پێڕستی لێدوانەکان"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "لێدوان"
 
@@ -2349,6 +2481,9 @@ msgstr ""
 
 msgid "Comments and markups"
 msgstr "لێدوانەکان و نیشانکردنەکان"
+
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
 
 msgid "Comments only"
 msgstr "تەنیا لێدوانەکان"
@@ -2545,6 +2680,9 @@ msgstr "{what} کۆپیکرا"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "ژمارەی کۆپی، چاپی دوولایە و ڕەنگ لە دیالۆگی چاپکردنی وێبگەڕدا هەڵدەبژێردرێن."
 
@@ -2566,11 +2704,23 @@ msgstr "سەرەتا لێدوانەکان کۆپی بکە"
 msgid "Copy example"
 msgstr ""
 
+msgid "Copy field into grid"
+msgstr ""
+
 msgid "Copy Image"
 msgstr "کۆپیکردنی وێنە"
 
 msgid "Copy Image in Original Format"
 msgstr "کۆپیکردنی وێنە بە فۆرماتی ڕەسەن"
+
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
 
 msgid "Copy or cut pages first"
 msgstr "سەرەتا پەڕەکان کۆپی یان ببڕە"
@@ -2618,6 +2768,9 @@ msgid "corrected"
 msgstr ""
 
 msgid "Corrected scan"
+msgstr ""
+
+msgid "Corrected text"
 msgstr ""
 
 msgid "Corrected text (Enter commits)"
@@ -2686,6 +2839,9 @@ msgstr "نەتوانرا وێنەی واژووەکە هاوردە بکرێت: {e
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "کردنەوەی پێداچوونەوەی {n} نەکرا: {e}"
 
@@ -2702,6 +2858,9 @@ msgid "Couldn't open the signed version: {e}"
 msgstr "کردنەوەی وەشانی واژووکراو نەکرا: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
+msgstr ""
+
+msgid "couldn't open {name}: {e}"
 msgstr ""
 
 msgid "Couldn't optimize the file"
@@ -2724,6 +2883,9 @@ msgstr ""
 
 msgid "Couldn't read {name}: {e}"
 msgstr "نەتوانرا {name} بخوێنرێتەوە: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "نەتوانرا {name} بگەڕێندرێتەوە: {e}"
@@ -2851,6 +3013,9 @@ msgstr "دروستکردنی PDF لە کلیپبۆرد"
 msgid "Create PDF from file…"
 msgstr "دروستکردنی PDF لە فایل…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "دروستکردنی PDF لە وێنەکان"
 
@@ -2969,6 +3134,9 @@ msgstr "فۆنتی تایبەت"
 msgid "Custom page…"
 msgstr "پەڕەی تایبەت…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr ""
 
@@ -2984,13 +3152,25 @@ msgstr "هەڵبژاردنی تایبەت"
 msgid "Custom size"
 msgstr "قەبارەی دڵخواز"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "مۆری تایبەت لە وێبدا بە هەڵبژێرەری فایلی وێنەوە بەردەست دەبێت"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "دەقی تایبەت:"
 
 msgid "Custom theme"
+msgstr ""
+
+msgid "Custom zoom (%)"
 msgstr ""
 
 msgid "Custom:"
@@ -3187,6 +3367,9 @@ msgstr "سڕینەوەی پەڕە"
 msgid "Delete page {label}"
 msgstr "سڕینەوەی پەڕەی {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "سڕینەوەی پەڕەکان"
 
@@ -3304,6 +3487,9 @@ msgstr "DeviceRGB بەکاردێت، بەڵام مەبەستی دەرهاویش�
 msgid "Diagnostic details"
 msgstr "وردەکارییەکانی دەستنیشانکردن"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "ناسنامەی دیجیتاڵی"
 
@@ -3311,6 +3497,9 @@ msgid "Digital ID password"
 msgstr "وشەی نهێنیی ناسنامەی دیجیتاڵی"
 
 msgid "Digital ID required"
+msgstr ""
+
+msgid "Digital IDs"
 msgstr ""
 
 msgid "Digital Signature"
@@ -3502,6 +3691,9 @@ msgstr ""
 msgid "Document title is showing in title bar"
 msgstr "ناونیشانی بەڵگەنامەکە لە شریتی ناونیشاندا پیشان دەدرێت"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "بەڵگەنامە: {name}"
 
@@ -3550,6 +3742,9 @@ msgstr ""
 msgid "Download with Ollama"
 msgstr ""
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "{name} داگیرا"
 
@@ -3579,6 +3774,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "کەمکردنەوەی ڕوونی بۆ"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI قەبارەی پەڕەی چاپکراو دیاری دەکات بەبێ دووبارە نموونەگرتنەوەی وێنەکە."
@@ -3691,6 +3889,12 @@ msgstr "PDF ـەکان یان فۆڵدەرەکان لێرە دابنێ، یان 
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "PDF، وێنە، فایلی دەق یان فۆڵدەر لێرە فڕێ بدە، یان هەڵیانبژێرە."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "پێڕستی بەرەوخوار"
 
@@ -3729,6 +3933,9 @@ msgstr "دووبارەکردنەوەی پەڕەکان — خانەکان ناو�
 
 msgid "Duplicate Tab"
 msgstr "دووبارەکردنەوەی بازدەر"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "فۆڕمی XFAی داینامیکی کە لە قاڵبەکەیەوە ڕێکخراوە: {pages}، {fields}."
@@ -3856,6 +4063,9 @@ msgstr "دەستکاریکردنی دەق…"
 
 msgid "Edit this PDF"
 msgstr "دەستکاریکردنی ئەم PDF ـە"
+
+msgid "Edit toolbar"
+msgstr ""
 
 msgid "Edit {field}'s formula"
 msgstr ""
@@ -4003,6 +4213,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "وشەی نهێنیی مۆڵەتەکان بنووسە بۆ ڕێگەدان بە تێکەڵکردن"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4246,6 +4459,9 @@ msgstr ""
 msgid "Exported {n} images"
 msgstr "{n} وێنە هەناردەکرا"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "لە هەناردەکردندایە… {d} لە {t}"
 
@@ -4371,6 +4587,9 @@ msgstr "خانە: {field} لە پەڕەی {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "ئەو خانانەی ڕێکدەخرێنەوە (بە کۆمادا جیاکراونەتەوە؛ بەتاڵ: هەموو)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "شێوەی {i} لە {n}{page}"
 
@@ -4412,6 +4631,9 @@ msgstr "فایلەکانی {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "ئەو فایلانەی لە PdfCraft دەیانکەیتەوە لێرە دەردەکەون. PDFێک لە هەرکوێ دابنێ بۆ کردنەوەی."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "پڕکردنەوە و واژووکردن"
@@ -4543,6 +4765,9 @@ msgid "Finding document fonts…"
 msgstr "گەڕان بەدوای فۆنتەکانی بەڵگەنامەدا…"
 
 msgid "Finding fields… page {d} of {t}"
+msgstr ""
+
+msgid "Finding printers…"
 msgstr ""
 
 msgid "Finish composing text before applying this action."
@@ -4869,6 +5094,9 @@ msgstr "پڕکردنەوەی فۆڕم"
 msgid "Form fill-in and digital signatures"
 msgstr "پڕکردنەوەی فۆڕم و واژووە دیجیتاڵییەکان"
 
+msgid "Form mode"
+msgstr ""
+
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
 
@@ -4930,6 +5158,9 @@ msgstr "لە ڕەنگەوە"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr ""
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "From scanner…"
 
@@ -4964,6 +5195,9 @@ msgid "Full screen mode"
 msgstr "دۆخی شاشەی پڕ"
 
 msgid "Full screen mode ({key}); Esc leaves it"
+msgstr ""
+
+msgid "Full screen mode with menu bar"
 msgstr ""
 
 msgid "Full-side strip"
@@ -5044,6 +5278,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "هەڵبژاردنی کۆمەڵە"
 
@@ -5089,6 +5326,9 @@ msgstr "کرداری JavaScript ی هەیە (لە M6 جێبەجێ دەکرێت)"
 msgid "Header and footer"
 msgstr "سەرەوە و خوارەوەی پەڕە"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "خانە سەردێڕەکان (TH) بە گوێگرەکان دەڵێن هەر ستوون یان ڕیزێک چی لەخۆ دەگرێت. خانە سەردێڕەکان نیشان بکە."
 
@@ -5117,6 +5357,9 @@ msgid "Height between lines"
 msgstr ""
 
 msgid "Held by the printer"
+msgstr ""
+
+msgid "Held for a capture"
 msgstr ""
 
 msgid "Help…"
@@ -5206,6 +5449,9 @@ msgstr ""
 msgid "Highlight fields"
 msgstr "هایلایتکردنی خانەکان"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "شێوازی هایلایت:"
 
@@ -5235,6 +5481,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5282,6 +5531,9 @@ msgstr "وێنە (PNG)"
 msgid "Image field"
 msgstr "خانەی وێنە"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "وێنەکە لکێنرا"
 
@@ -5327,6 +5579,12 @@ msgstr "هاوردەکردنی {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "هاوردەکردنی داتا لە وێبدا بە هەڵبژێرەری فایلی داتاوە بەردەست دەبێت"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "لە چەند فایلێکدا"
 
@@ -5341,6 +5599,9 @@ msgstr "بەکارهێنانی Flate لە جیاتی LZW بۆ ئەو لێشاو�
 
 msgid "In tab order"
 msgstr "بە ڕیزبەندی تابەکان"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "لەم فایلەدا"
@@ -5598,6 +5859,9 @@ msgstr ""
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "پێڕستی بابەتەکان"
 
@@ -5613,6 +5877,9 @@ msgstr "دەقی جێگرەوەکەی لەناو دەقی توخمێکی ترە 
 msgid "its alternate text, actual text or expansion has no language (Lang)"
 msgstr ""
 
+msgid "Its certificate chains to {} in the trust list “{}”."
+msgstr ""
+
 msgid "its ID is another Note's too"
 msgstr ""
 
@@ -5624,6 +5891,12 @@ msgstr "Its script also reads fields whose names it builds as it runs, so those 
 
 msgid "Its security settings don't allow copying pages"
 msgstr "ڕێکخستنەکانی ئاسایشەکەی ڕێگە بە کۆپیکردنی پەڕەکان نادەن"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "کانوونی دووەم"
@@ -5845,6 +6118,9 @@ msgstr "دەقی سەرەوەی چەپ"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "دەرکرا: {names}"
 
@@ -5881,6 +6157,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "وەک macOS (هێڵی پڕتر، شوێنی ژێرپیکسڵ)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "سنووری"
 
@@ -5893,11 +6172,20 @@ msgstr ""
 msgid "Line ending"
 msgstr "کۆتایی هێڵ"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "ناڕوونیی هێڵ"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "شێوازی هێڵ:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "ئەستووریی هێڵ"
@@ -5928,6 +6216,9 @@ msgstr "دیمەنی بەستەر"
 
 msgid "Link Properties"
 msgstr "تایبەتمەندییەکانی بەستەر"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "جۆری بەستەر:"
@@ -6027,6 +6318,9 @@ msgstr "لۆگۆ"
 
 msgid "Logo and name"
 msgstr "لۆگۆ و ناو"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -6173,6 +6467,9 @@ msgstr "نیشانکردنی مەودای پەڕەکان"
 msgid "Mark pages for redaction"
 msgstr "نیشانەکردنی پەڕەکان بۆ شاردنەوە"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr ""
 
@@ -6181,6 +6478,9 @@ msgstr "نیشانکردن بە نیشانەی پشکنین"
 
 msgid "Marked"
 msgstr "نیشانکراو"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr ""
@@ -6237,6 +6537,9 @@ msgstr ""
 msgid "Measure area"
 msgstr "پێوانەکردنی ڕووبەر"
 
+msgid "Measure diameter"
+msgstr ""
+
 msgid "Measure distance"
 msgstr "پێوانەکردنی دووری"
 
@@ -6248,6 +6551,9 @@ msgstr ""
 
 msgid "Measure perimeter"
 msgstr "پێوانەکردنی چێوە"
+
+msgid "Measure radius"
+msgstr ""
 
 msgid "Measured length"
 msgstr ""
@@ -6266,6 +6572,9 @@ msgstr "لکاندنی پێوانە"
 
 msgid "Measuring tool"
 msgstr "ئامرازی پێوانەکردن"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr ""
@@ -6339,6 +6648,9 @@ msgstr ""
 
 msgid "Modern print"
 msgstr "چاپی نوێ"
+
+msgid "Modes"
+msgstr ""
 
 msgid "Modify page"
 msgstr "دەستکاریکردنی پەڕە"
@@ -6454,6 +6766,9 @@ msgstr "گواستنەوەی تاگ بۆ دواتر"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "گواستنەوە بۆ گرووپ"
 
@@ -6498,6 +6813,9 @@ msgstr "چەندین وشە یان دەستەواژە"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "پاشبنەما لەگەڵ پەڕەکە لێکدەدرێت: ناوچە سپییەکان پیشانی دەدەن و دەق تاریک دەمێنێتەوە."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr ""
@@ -6600,6 +6918,12 @@ msgstr "فایلی نوێ:"
 
 msgid "New file: {name}"
 msgstr "فایلی نوێ: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr ""
@@ -6732,6 +7056,9 @@ msgstr "هیچ فۆنتێک لەلایەن پەڕەکانەوە ئاماژەی �
 
 msgid "No form fields were detected"
 msgstr "هیچ خانەیەکی فۆڕم نەدۆزرایەوە"
+
+msgid "No free file name for {name}"
+msgstr ""
 
 msgid "No guide set has the shortcut {n}"
 msgstr ""
@@ -7058,6 +7385,9 @@ msgstr "هیچ شتێک نییە پاشگەزی بکرێتەوە"
 msgid "nothing to undo"
 msgstr "هیچ شتێک نییە پاشگەزی بکرێتەوە"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "تشرینی دووەم"
 
@@ -7080,10 +7410,16 @@ msgstr "ژمارەدان بە پەڕەکان"
 msgid "Number pages…"
 msgstr "ژمارەدان بە پەڕەکان…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr ""
 
 msgid "OCR complete — no text recognized on this page."
+msgstr ""
+
+msgid "OCR options"
 msgstr ""
 
 msgid "OCR results rejected."
@@ -7182,6 +7518,9 @@ msgstr "یەک وشە یان دەستەواژە لە هەر دێڕێکدا"
 msgid "One {f} file per page, named after the document."
 msgstr "یەک فایلی {f} بۆ هەر پەڕەیەک، بە ناوی بەڵگەنامەکەوە ناونراوە."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -7213,6 +7552,9 @@ msgid "Only send if you trust this document and destination. The entire PDF leav
 msgstr ""
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
+msgstr ""
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
 msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
@@ -7365,6 +7707,9 @@ msgstr "هەڵبژاردەکانی درایڤەری چاپکەر دەکاتەو�
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr ""
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optical resolution {x} × {y} dpi."
 
@@ -7388,6 +7733,9 @@ msgstr "باشترکردنی بەڵگەنامە سکانکراوەکان"
 
 msgid "Optimize scanned documents…"
 msgstr "باشترکردنی بەڵگەنامە سکانکراوەکان…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "باشترکردن… پاککردنەوە"
@@ -7452,6 +7800,9 @@ msgstr ""
 msgid "Original: replace pages"
 msgstr "ئەسڵ: جێگرتنەوەی پەڕەکان"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "گۆڕانکارییەکانی تر"
 
@@ -7509,6 +7860,9 @@ msgstr ""
 msgid "Output preview"
 msgstr "پێشبینینی دەرهاویشتە"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "وشەی نهێنیی خاوەن (هیچ سنووردارکردنێک جێبەجێ نابێت)"
 
@@ -7516,6 +7870,9 @@ msgid "Package: {name}"
 msgstr ""
 
 msgid "PAGE"
+msgstr ""
+
+msgid "Page actions"
 msgstr ""
 
 msgid "Page background"
@@ -7529,6 +7886,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "ناوەڕۆکی پەڕە"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "ناوەڕۆکی پەڕە"
@@ -7554,14 +7914,29 @@ msgstr "نیشانەکانی پەڕە"
 msgid "Page layout"
 msgstr "شێوازی پەڕە"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr ""
 
 msgid "Page navigation"
 msgstr "گەشتکردن لە پەڕەکاندا"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "ژمارەی پەڕە"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "تەنیا پەڕە"
@@ -7644,6 +8019,9 @@ msgstr "پەڕەی {n} لە {total}"
 msgid "Page {old} → Page {new}"
 msgstr "پەڕەی {old} → پەڕەی {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "پەڕەی {pages} دوای زیادکردنی پاشبنەما گۆڕا، بۆیە پڕکردنەوە سپییەکەی خۆی کوژاوە دەمێنێتەوە. لەسەر کاغەزی سپی هەمان شێوەیە."
 
@@ -7651,6 +8029,15 @@ msgid "Page {pages} paints its own white backdrop, which would hide the backgrou
 msgstr "پەڕەی {pages} پڕکردنەوەیەکی سپیی خۆی هەیە کە پاشبنەماکە دەشارێتەوە. جێگرتنەوە"
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
+msgstr ""
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
 msgstr ""
 
 msgid "Page {p}"
@@ -7740,6 +8127,9 @@ msgstr ""
 msgid "Pages to Print"
 msgstr "ئەو پەڕانەی چاپ دەکرێن"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "ئەو پەڕانەی دەقەکەیان نەخوێندرایەوە: {n}. هاوتایەک لەسەریان لیست ناکرێت."
 
@@ -7750,6 +8140,9 @@ msgid "Pages with renderable text are left alone and reported as skipped"
 msgstr ""
 
 msgid "Pages without a TrimBox"
+msgstr ""
+
+msgid "Pages {pages}"
 msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -7790,6 +8183,9 @@ msgstr ""
 
 msgid "Part of"
 msgstr "بەشێک لە"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "بەشێک لەم پەڕەیە نیشان نادرێت: ناوەڕۆکەکەی لە زۆرترین ئەوەی PdfCraft بۆ یەک پەڕە دەیکێشێت تێدەپەڕێت."
@@ -7887,10 +8283,16 @@ msgstr "PDF و وێنە و دەق"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF، وێنە، دەق و بەڵگەنامەکانی Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr ""
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
+msgstr ""
+
+msgid "PDF/A problems"
 msgstr ""
 
 msgid "PDF/A…"
@@ -7971,6 +8373,12 @@ msgstr "ئامرازێک لە شریتە خێراکە هەڵبژێرە، یان 
 msgid "Pick page position"
 msgstr ""
 
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "وێنەکان پەڕەکانی {pages} دادەپۆشن (سکان؟)، بۆیە پاشبنەماکە لەوێ دەرناکەوێت."
 
@@ -8003,6 +8411,9 @@ msgstr "جێگیرکردنی ئامراز…"
 
 msgid "Pin folder to Home…"
 msgstr "جێگیرکردنی فۆڵدەر لە لاپەڕەی سەرەکی…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "جێگیرکردن لە ماڵەوە"
@@ -8217,6 +8628,9 @@ msgstr ""
 msgid "Print as image"
 msgstr "چاپکردن وەک وێنە"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "چاپکردن بە خۆڵەمێشی"
 
@@ -8226,8 +8640,14 @@ msgstr "چاپکردنی سنووری پەڕە"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "بەرهەمهێنانی چاپ"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "بە شێوەی یەکلایە چاپ بکە. پەڕەکان بە ڕیزبەندی بهێڵەوە، لە نیشانەکانەوە ببڕە، پاشان کۆمەڵەکان لە چەپەوە بۆ ڕاست و لە سەرەوە بۆ خوارەوە کەڵەکە بکە."
@@ -8278,6 +8698,9 @@ msgid "Printing condition:"
 msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8485,6 +8908,9 @@ msgstr ""
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Reads {name}, which the form doesn't have, so it gets no value there."
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr ""
 
@@ -8551,6 +8977,9 @@ msgstr "{w} وشە لە 1 فایل ناسرایەوە"
 msgid "Recognized {w} words in {n} files"
 msgstr "{w} وشە لە {n} فایل ناسرایەوە"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "لە ناسینەوەی دەقدایە… فایلی {d} لە {t}"
 
@@ -8586,6 +9015,9 @@ msgstr "شاردنەوەی پەڕەکان…"
 
 msgid "Redact text and images"
 msgstr "شاردنەوەی دەق و وێنەکان"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "ڕەنگی پڕکردنەوەی ناوچە شاردراوەکە:"
@@ -8727,6 +9159,9 @@ msgstr "لابردنی بڕینەوە"
 
 msgid "Remove crop"
 msgstr "لابردنی بڕینەوە"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -8929,6 +9364,9 @@ msgstr "جێگرتنەوەی وێنە"
 msgid "Replace Image…"
 msgstr "جێگرتنەوەی وێنە…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "جێگرتنەوەی پەڕە"
 
@@ -8975,6 +9413,9 @@ msgstr "جێگرەوە: پەڕەکانی {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "ئەوەی ئێستا هەیە لەسەر ئەو پەڕانە دەگۆڕێت."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr ""
@@ -9147,6 +9588,9 @@ msgstr "دەقی خوارەوەی ڕاست"
 msgid "Right Header Text"
 msgstr "دەقی سەرەوەی ڕاست"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9265,6 +9709,9 @@ msgid "Rule Name"
 msgstr "ناوی یاسا"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9400,8 +9847,14 @@ msgstr "پاشەکەوتکردنی پێوەکراو…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "گۆڕانکارییەکان لە «{name}» پاشەکەوت بکرێن پێش داخستن؟"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "گۆڕانکارییەکان پاشەکەوت بکرێن؟"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr ""
@@ -9481,8 +9934,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "پێوانەکان پاشەکەوتکران."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "ڕێکخستنە پاشەکەوتکراوەکان"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "PDFی ئامادەی چاپ پاشەکەوتکرا لە {path}"
@@ -9697,6 +10156,9 @@ msgstr "گەڕان لە لێدوانەکاندا"
 msgid "Search complete."
 msgstr ""
 
+msgid "Search for"
+msgstr ""
+
 msgid "Search panel"
 msgstr "پانێڵی گەڕان"
 
@@ -9778,6 +10240,9 @@ msgstr "سەرەتا فایلێکی بە وشەی نهێنی پارێزراو ه
 msgid "Select a placed signature first"
 msgstr "سەرەتا واژوویەکی دانراو هەڵبژێرە"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "سەرەتا سندووقی دەق یان وێنەیەک هەڵبژێرە"
 
@@ -9814,6 +10279,9 @@ msgstr "هەڵبژاردنی پۆلی فۆرمات:"
 msgid "Select Icon"
 msgstr "هەڵبژاردنی ئایکۆن"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "هەڵبژاردنی پەڕەی {label}"
 
@@ -9828,6 +10296,9 @@ msgstr "سەرەتا دەق، سندووقی دەق یان وێنەیەک هەڵ
 
 msgid "Select the items to remove from this document."
 msgstr "ئەو توخمانە هەڵبژێرە کە لەم بەڵگەنامەیە لادەبرێن."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "{n} پەڕە هاوتاکە هەڵبژێرە، بۆ دەرهێنان، چاپکردن یان سڕینەوە"
@@ -9852,6 +10323,15 @@ msgstr ""
 
 msgid "Selected image files: {count}"
 msgstr "فایلە وێنە هەڵبژێردراوەکان: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr ""
@@ -10071,6 +10551,9 @@ msgstr "سێبەرەکان"
 msgid "Shared Field Properties"
 msgstr "تایبەتمەندییە هاوبەشەکانی خانە"
 
+msgid "Sheet {p} of {n}"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "کاغەزی {s} لە {n}"
 
@@ -10104,6 +10587,9 @@ msgstr "کرتە بە Shift بکە بۆ هەڵبژاردنی چەند تەنێک
 
 msgid "ships in milestone {m}"
 msgstr "لە قۆناغی {m} دەردەچێت"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "شریتێکی ناونیشانی سادە بۆ دوگمەکانی پەنجەرە پیشان بدە لە جیاتی شریتی بازدەرەکان. GNOME شریتی ناونیشان بۆ ئەپەکان ناکێشێت، بۆیە ئەمە شوێنی تیمی خۆی ناکەوێت."
@@ -10279,6 +10765,9 @@ msgstr "واژوو"
 msgid "signature"
 msgstr "واژوو"
 
+msgid "Signature actions"
+msgstr ""
+
 msgid "Signature added. Others can move it until it's locked."
 msgstr "واژوو زیادکرا. کەسانی تر دەتوانن بیجووڵێنن تا جێگیر دەکرێت."
 
@@ -10308,6 +10797,12 @@ msgstr "واژوو لە لاپەڕەکەدا جێگیرکرا."
 
 msgid "Signature panel"
 msgstr "پانێڵی واژووەکان"
+
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
 
 msgid "Signature valid"
 msgstr "واژووەکە دروستە"
@@ -10490,6 +10985,9 @@ msgstr ""
 msgid "Snapping"
 msgstr "لکاندن"
 
+msgid "Snapshot area"
+msgstr ""
+
 msgid "Social Security Number"
 msgstr "ژمارەی دڵنیایی کۆمەڵایەتی"
 
@@ -10560,6 +11058,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr ""
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr ""
 
@@ -10578,6 +11079,9 @@ msgstr "نیشانەکانی ڕێنووس بەڵگەنامە ناگۆڕن. بۆ 
 msgid "Spelling suggestions"
 msgstr "پێشنیارەکانی ڕێنووس"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "دابەشکردنی بەڵگەنامە"
 
@@ -10591,6 +11095,9 @@ msgid "Split into files…"
 msgstr "دابەشکردن بۆ فایلەکان…"
 
 msgid "Split right"
+msgstr ""
+
+msgid "Split view documents"
 msgstr ""
 
 msgid "Spot colour {}"
@@ -10667,8 +11174,14 @@ msgstr "دەستپێکردن"
 msgid "Start Checking"
 msgstr "دەستپێکردنی پشکنین"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "ژمارەی پەڕەی دەستپێک"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "هەنگاوەکان"
@@ -10727,6 +11240,9 @@ msgstr "Straighten the page"
 msgid "Straightens skewed text lines before reading"
 msgstr ""
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "هێز: {s}"
 
@@ -10777,6 +11293,9 @@ msgstr ""
 msgid "Success"
 msgstr "سەرکەوتن"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "پێشنیاری دەستکاری"
 
@@ -10801,6 +11320,9 @@ msgstr ""
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10819,6 +11341,9 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "بگۆڕە بۆ بینینی پێڕست بۆ گۆڕینی ئەو پەڕانەی وەریاندەگرێت."
 
@@ -10833,6 +11358,9 @@ msgstr "فۆنتی سیستەم"
 
 msgid "System print dialog…"
 msgstr "دیالۆگی چاپکردنی سیستەم…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10864,6 +11392,9 @@ msgstr "ڕیزبەندی بازدەر: خانەیەک بە تیرەکانی بج
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: ئامانجی دواتر لەژێر نیشاندەر"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "خانەکانی خشتە شوێنیان لەناو ڕیزێکدایە. تاگەکانی خشتەکە چاک بکەرەوە."
 
@@ -10890,6 +11421,9 @@ msgstr ""
 
 msgid "Tag form fields"
 msgstr "تاگکردنی خانەکانی فۆڕم"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "جۆری تاگ"
@@ -10944,6 +11478,9 @@ msgstr "دەق و توخمە زیادکراوەکان ناکرێت بەم هەڵ
 
 msgid "Text box"
 msgstr "سندووقی دەق"
+
+msgid "Text box actions"
+msgstr ""
 
 msgid "Text box width"
 msgstr ""
@@ -11081,6 +11618,9 @@ msgstr ""
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr ""
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr ""
 
@@ -11144,7 +11684,16 @@ msgstr "لێدوانە کۆپیکراوەکان لەم پەڕەیە گەورەت
 msgid "The copy to attach couldn't be written: {e}"
 msgstr ""
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11157,6 +11706,9 @@ msgid "The device's digital ID isn't available any more; start signing again to 
 msgstr ""
 
 msgid "The display datum transformation is approximate."
+msgstr ""
+
+msgid "The dock does not allow that change to this panel"
 msgstr ""
 
 msgid "The Dock shows it the next time PdfCraft opens."
@@ -11270,6 +11822,9 @@ msgstr "بەڵگەنامەکە ئێستا لەگەڵ {level} دەگونجێت؛ 
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "بەڵگەنامەکە بەبێ وشەی نهێنی دەکرێتەوە؛ ئەم وشە نهێنییە بۆ گۆڕینی سنووردارکردنەکان پێویستە. لە کاتی پاشەکەوتکردن جێبەجێ دەکرێت."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr ""
 
@@ -11308,6 +11863,9 @@ msgstr ""
 
 msgid "The document's security settings don't allow this change"
 msgstr "ڕێکخستنەکانی ئاسایشی بەڵگەنامەکە ڕێگە بەم گۆڕانکارییە نادەن"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr ""
@@ -11351,6 +11909,9 @@ msgstr "نەتوانرا تایبەتمەندییەکانی خانە بگۆڕد�
 msgid "The field properties dialog is no longer open."
 msgstr "دیالۆگی تایبەتمەندییەکانی خانە چیتر کراوە نییە."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "خانەی {name} چیتر بوونی نییە."
 
@@ -11361,6 +11922,9 @@ msgid "The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line"
 msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
+msgstr ""
+
+msgid "the file has no content"
 msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
@@ -11381,11 +11945,20 @@ msgstr ""
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr ""
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
+msgstr ""
+
+msgid "the files come to more than {n} MB at {name}"
 msgstr ""
 
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "یەکەم سەردێڕ H{n} ـە؛ سەردێڕەکان نابێت ئاستەکان ببەزنەوە"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr ""
@@ -11519,11 +12092,20 @@ msgstr ""
 msgid "the name is not a plain file name"
 msgstr "ناوەکە ناوی فایلی ئاسایی نییە"
 
+msgid "the new document could not be opened"
+msgstr ""
+
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr ""
 
 msgid "The newest {n} of {total} PDFs"
 msgstr "نوێترین {n} لە {total} PDF"
+
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
 
 msgid "The objects are already aligned."
 msgstr ""
@@ -11565,6 +12147,9 @@ msgid "The output intent's profile isn't an output (printer) profile"
 msgstr ""
 
 msgid "The output profile can't convert colour to CMYK ({})"
+msgstr ""
+
+msgid "The page can't be previewed"
 msgstr ""
 
 msgid "The page could not be separated: {error}"
@@ -11645,6 +12230,9 @@ msgstr ""
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr ""
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr ""
 
@@ -11652,6 +12240,9 @@ msgid "The PIN is incorrect."
 msgstr "کۆدی PIN هەڵەیە."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
+msgstr ""
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
 msgstr ""
 
 msgid "The preview could not be shown."
@@ -11688,6 +12279,9 @@ msgid "The printer refused the request"
 msgstr ""
 
 msgid "The printer stopped the job"
+msgstr ""
+
+msgid "The printer's paper sizes are still being read"
 msgstr ""
 
 msgid "The printer's reply couldn't be understood"
@@ -11987,6 +12581,9 @@ msgstr ""
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr ""
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr ""
 
@@ -12150,6 +12747,9 @@ msgid "there are no redaction marks to apply"
 msgstr "هیچ نیشانەیەکی شاردنەوە نییە بۆ جێبەجێکردن"
 
 msgid "There is more than one PDF/X output intent"
+msgstr ""
+
+msgid "There is no document to print."
 msgstr ""
 
 msgid "There is no folder to save the digital ID in."
@@ -12323,6 +12923,9 @@ msgstr "ئەم بەڵگەنامەیە هێشتا لە هیچ فۆڵدەرێکد�
 msgid "This document isn't password-protected"
 msgstr "ئەم بەڵگەنامەیە بە وشەی نهێنی پارێزراو نییە"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "سکریپتی ئەم بەڵگەنامەیە دەپرسێت"
 
@@ -12331,6 +12934,9 @@ msgstr "ئەم وێنەکێشانە لە سنووری لکاندن تێدەپە�
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "ئەم خانەیە قفڵ کراوە. بیکەرەوە بۆ گۆڕینی تایبەتمەندییەکانی."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "فۆنتی ئەم خانەیە ناتوانێت «{c}» بکێشێت ({code})، بۆیە PdfCraft لە جێگاکەیدا ? پیشان دەدات. بەهاکە پاشەکەوتکراوە، و بینەرەکانی تری PDF خانەکە لەسەر ئەو دووبارە دەکێشنەوە."
@@ -12536,8 +13142,14 @@ msgstr ""
 msgid "to"
 msgstr "بۆ"
 
+msgid "to (of {n})"
+msgstr ""
+
 msgid "To change locked fields, also set Locked to No."
 msgstr "بۆ گۆڕینی خانە قفڵکراوەکان، «قفڵکراو»یش بکە بە «نەخێر»."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12584,6 +13196,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12601,6 +13216,9 @@ msgstr "ڕێنمایی:"
 
 msgid "Top left"
 msgstr "سەرەوەی چەپ"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "سەرەوەی ڕاست"
@@ -12696,8 +13314,14 @@ msgstr ""
 msgid "two cells would both be named {name}"
 msgstr ""
 
+msgid "two copies would be named {name}"
+msgstr ""
+
 msgid "Two-page view"
 msgstr "بینینی دوو پەڕە"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "دوولایە:"
@@ -12820,6 +13444,9 @@ msgstr "لابردنی جێگیرکردن"
 msgid "Unpin from Home"
 msgstr "لابردنی جێگیرکردن لە ماڵەوە"
 
+msgid "Unpin tab"
+msgstr ""
+
 msgid "Unpin tool"
 msgstr "لابردنی جێگیرکردنی ئامراز"
 
@@ -12849,6 +13476,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "پێوانە پشتگیرینەکراوەکان"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr ""
@@ -13053,6 +13683,9 @@ msgstr ""
 msgid "validated: validity unknown"
 msgstr ""
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "کۆتایی دروستی"
 
@@ -13117,6 +13750,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13243,6 +13879,9 @@ msgstr ""
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr ""
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "سپی لەسەر ڕەش"
 
@@ -13300,6 +13939,9 @@ msgstr "وشە یان دەستەواژەکان بۆ شاردنەوە"
 
 msgid "Work, Personal, a name…"
 msgstr "کار، کەسی، ناوێک…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "دۆخەکانی شوێنی کار"
@@ -13586,6 +14228,9 @@ msgstr "{label} ({n} کێشە)"
 msgid "{label} failed: {e}"
 msgstr "{label} شکستی هێنا: {e}"
 
+msgid "{list} and {last}"
+msgstr ""
+
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr ""
 
@@ -13610,17 +14255,35 @@ msgstr ""
 msgid "{name} (default)"
 msgstr "{name} (بنەڕەتی)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
+msgstr ""
+
+msgid "{name} already exists"
 msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "ناتوانرێت {name} تێکەڵ بکرێت: {why}"
 
+msgid "{name} can't be copied into a grid: only text fields and check boxes with one export value can"
+msgstr ""
+
 msgid "{name} has no action"
 msgstr "{name} هیچ کردارێکی نییە"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} تەنها بۆ خوێندنەوەیە"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} زۆر گەورەیە بۆ پێڕستی وشەکان (زۆرترین 1 MB)."
@@ -13636,6 +14299,12 @@ msgstr "{name}، {date} و {time} دەبنە ناوت، بەروار و کات."
 
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: هەڵبژاردنی وێنە لە وێبدا بە هەڵبژێرەری فایلی وێنەوە بەردەست دەبێت"
+
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
 
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: کرداری {other} هێشتا پشتگیری نەکراوە"
@@ -13776,6 +14445,9 @@ msgid "{n} pages and no bookmarks"
 msgstr "{n} پەڕە و بێ دڵخواز"
 
 msgid "{n} pages could not be searched; results are incomplete."
+msgstr ""
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
 msgstr ""
 
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."

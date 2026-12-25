@@ -47,6 +47,9 @@ msgstr " na strane {p}"
 msgid " · password-protected"
 msgstr " · chránené heslom"
 
+msgid "(default)"
+msgstr ""
+
 #, fuzzy
 msgid "(page {p})"
 msgstr "(strana {p})"
@@ -275,6 +278,9 @@ msgstr "Slobodná aplikácia na prácu s PDF, nezávisle vyvinutá v jazyku Rust
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr "CMap priraďuje kódu znaku CID vyššie ako 65535"
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 #, fuzzy
 msgid "A colour image is drawn at {} ppi"
 msgstr "Farebný obrázok sa vykresľuje pri {} ppi"
@@ -327,6 +333,9 @@ msgstr "dokument musí mať aspoň jednu stranu"
 msgid "A document needs at least one page: copy instead"
 msgstr "Dokument musí mať aspoň jednu stranu. Použite kopírovanie."
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 #, fuzzy
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Časová pečiatka dokumentu pokrýva celý súbor a nikomu nepatrí ako podpis, preto ju nemožno samostatne odstrániť."
@@ -346,6 +355,9 @@ msgstr "Písmo nie je vložené"
 #, fuzzy
 msgid "A form field has additional actions"
 msgstr "Pole formulára obsahuje ďalšie akcie"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 #, fuzzy
 msgid "A form XObject is a transparency group"
@@ -503,6 +515,9 @@ msgstr "Anotácia PrinterMark prekrýva TrimBox alebo ArtBox"
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr "Reálne číslo je mimo rozsahu ±3,403 × 10³⁸ alebo je nenulové a v rozsahu ±1,175 × 10⁻³⁸"
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 #, fuzzy
 msgid "A script"
 msgstr "Skript"
@@ -582,6 +597,9 @@ msgstr "tabuľka má 1 až {max} riadkov"
 #, fuzzy
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Tabuľka rozdelená na viac strán zostane pohromade. Strany budú na hárku nasledovať pod sebou."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 #, fuzzy
 msgid "A {} action isn't allowed"
@@ -679,6 +697,9 @@ msgstr "Príznak povolenia prístupnosti je nastavený"
 msgid "Accessibility Report"
 msgstr "Správa o prístupnosti"
 
+msgid "Accessibility results"
+msgstr ""
+
 #, fuzzy
 msgid "Acres"
 msgstr "Akre"
@@ -698,6 +719,12 @@ msgstr "Acrobat 7.0 a novší (128-bitové AES)"
 #, fuzzy
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X a novší (256-bitové AES)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 #, fuzzy
 msgid "Action name:"
@@ -842,6 +869,12 @@ msgstr "Pridať pozadie"
 #, fuzzy
 msgid "Add background…"
 msgstr "Pridať pozadie…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
+
+msgid "Add Bates numbering to files…"
+msgstr ""
 
 #, fuzzy
 msgid "Add Bates numbering…"
@@ -1063,6 +1096,12 @@ msgstr "Pridať poznámku"
 msgid "Add strikethrough"
 msgstr "Pridať prečiarknutie"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 #, fuzzy
 msgid "Add text"
 msgstr "Pridať text"
@@ -1143,6 +1182,9 @@ msgstr "Pridané viackrát"
 msgid "Added text"
 msgstr "Pridaný text"
 
+msgid "Added text frame"
+msgstr ""
+
 #, fuzzy
 msgid "Added the first {n} files in {folder}"
 msgstr "Pridané prvé súbory z priečinka {folder} v počte {n}"
@@ -1206,6 +1248,9 @@ msgstr "Rozšírené…"
 #, fuzzy
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
 msgstr "Po výbere možnosti Podpísať zadajte v okne CloudSigner kód OTT z aplikácie mSzafir a v aplikácii schváľte podpis. Ak je v CloudSigner zapnutý trvalý kód OTT, stačí ho zadať raz za niekoľko minút."
+
+msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
+msgstr ""
 
 #, fuzzy
 msgid "AI Assistant"
@@ -1419,6 +1464,9 @@ msgstr "Obrázok alebo formulár obsahuje údaje OPI"
 msgid "An image uses {} colour"
 msgstr "Obrázok používa farbu {}"
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 #, fuzzy
 msgid "An indexed colour space's table is too short to convert"
 msgstr "Tabuľka indexovaného farebného priestoru je príliš krátka na prevod"
@@ -1434,6 +1482,9 @@ msgstr "Celé číslo je mimo 32-bitového rozsahu"
 #, fuzzy
 msgid "An object has additional actions (/AA)"
 msgstr "Objekt obsahuje ďalšie akcie (/AA)"
+
+msgid "an older header and footer (replaced with all others on those pages)"
+msgstr ""
 
 #, fuzzy
 msgid "An open-source PDF workbench — local, private, and scriptable."
@@ -1474,6 +1525,9 @@ msgstr "Stále je otvorené iné okno výberu súboru. Najprv ho zatvorte."
 #, fuzzy
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
 msgstr "Iný odkaz čaká na vaše povolenie. Najprv naň odpovedzte a potom skúste dokument otvoriť znova."
+
+msgid "Answer"
+msgstr ""
 
 #, fuzzy
 msgid "Any except extracting pages"
@@ -1584,6 +1638,12 @@ msgstr "Ľubovoľná maska"
 msgid "Archive documents"
 msgstr "Archivovať dokumenty"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 #, fuzzy
 msgid "Area unit"
 msgstr "Jednotka plochy"
@@ -1679,6 +1739,9 @@ msgstr "Aspoň jeden podpis je neplatný."
 #, fuzzy
 msgid "At most"
 msgstr "Najviac"
+
+msgid "At most (MB)"
+msgstr ""
 
 #, fuzzy
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
@@ -1902,6 +1965,9 @@ msgstr "Pred číslom"
 msgid "Behind text and images"
 msgstr "Za textom a obrázkami"
 
+msgid "Beside each original"
+msgstr ""
+
 #, fuzzy
 msgid "Best for: a step up in quality, still light"
 msgstr "Vhodné na zvýšenie kvality pri nízkych nárokoch"
@@ -1982,6 +2048,9 @@ msgstr "Prelínať s obsahom strany"
 msgid "bold"
 msgstr "tučné"
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 #, fuzzy
 msgid "Booklet"
 msgstr "Brožúra"
@@ -1989,6 +2058,9 @@ msgstr "Brožúra"
 #, fuzzy
 msgid "Booklet subset:"
 msgstr "Časť brožúry:"
+
+msgid "Bookmark"
+msgstr ""
 
 #, fuzzy
 msgid "Bookmark options"
@@ -2042,6 +2114,9 @@ msgstr "Oba nástroje skombinované podľa zvolenej stratégie"
 msgid "Bottom left"
 msgstr "Vľavo dole"
 
+msgid "Bottom margin"
+msgstr ""
+
 #, fuzzy
 msgid "Bottom right"
 msgstr "Vpravo dole"
@@ -2061,6 +2136,9 @@ msgstr "Hraničný bod"
 #, fuzzy
 msgid "Box"
 msgstr "Rámček"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 #, fuzzy
 msgid "Bring All to Front"
@@ -2118,6 +2196,9 @@ msgstr "Tlačidlá s rovnakým názvom a hodnotou sa vyberajú spoločne"
 msgid "by"
 msgstr "od"
 
+msgid "By name at time, date"
+msgstr ""
+
 #, fuzzy
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "Podľa štandardných vzorcov zariadenia bez použitia profilov."
@@ -2134,9 +2215,15 @@ msgstr "Podpis CAdES (.p7m, .p7s)"
 msgid "CAdES signature envelope"
 msgstr "Obálka podpisu CAdES"
 
+msgid "Calculation"
+msgstr ""
+
 #, fuzzy
 msgid "Calculation order"
 msgstr "Poradie výpočtov"
+
+msgid "Calculation order links"
+msgstr ""
 
 #, fuzzy
 msgid "Calibrate from two points"
@@ -2153,6 +2240,9 @@ msgstr "Kalibrovať…"
 #, fuzzy
 msgid "Callout"
 msgstr "Bublina"
+
+msgid "Camera image"
+msgstr ""
 
 #, fuzzy
 msgid "Can't be read: {e}"
@@ -2201,6 +2291,9 @@ msgstr "Ovládač karty (PKCS #11)"
 #, fuzzy
 msgid "Card PIN"
 msgstr "PIN karty"
+
+msgid "Card size"
+msgstr ""
 
 #, fuzzy
 msgid "Case-sensitive"
@@ -2253,6 +2346,12 @@ msgstr "Certifikát"
 #, fuzzy
 msgid "Certificate authority"
 msgstr "Certifikačná autorita"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 #, fuzzy
 msgid "Certificate encryption will be applied when you save"
@@ -2349,6 +2448,9 @@ msgstr "Zmeniť kľúčové slová"
 #, fuzzy
 msgid "Change link properties"
 msgstr "Zmeniť vlastnosti odkazu"
+
+msgid "Change marked text"
+msgstr ""
 
 #, fuzzy
 msgid "Change reading options"
@@ -2546,6 +2648,9 @@ msgstr "Kontroluje sa inštalácia maďarského OCR…"
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Možnosti kontroly ({on} z 32 vo všetkých kategóriách)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 #, fuzzy
 msgid "Checking pages…"
 msgstr "Kontrolujú sa strany…"
@@ -2578,6 +2683,9 @@ msgstr "Úspešné kontroly"
 msgid "Chinese (Simplified) and English"
 msgstr "Čínština (zjednodušená) a angličtina"
 
+msgid "Choices"
+msgstr ""
+
 #, fuzzy
 msgid "Choose a control point inside the viewport."
 msgstr "Vyberte riadiaci bod vo výreze."
@@ -2601,6 +2709,9 @@ msgstr "Vyberte priečinok pre exportované súbory"
 #, fuzzy
 msgid "Choose a folder for the extracted pages"
 msgstr "Vyberte priečinok pre extrahované strany"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 #, fuzzy
 msgid "Choose a folder for the results"
@@ -2629,6 +2740,9 @@ msgstr "Vyberte rozloženie:"
 #, fuzzy
 msgid "Choose a logo"
 msgstr "Vyberte logo"
+
+msgid "Choose a photo"
+msgstr ""
 
 #, fuzzy
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
@@ -2742,6 +2856,9 @@ msgstr "Vyberte oba koncové body."
 msgid "Choose three points on the circle."
 msgstr "Vyberte tri body na kružnici."
 
+msgid "Choose where the number goes."
+msgstr ""
+
 #, fuzzy
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Vyberte, kam uložiť podpísaný súbor. Potom ho služba podpíše."
@@ -2765,6 +2882,9 @@ msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] "Vyčistil sa sken na {n} strane."
 msgstr[1] "Vyčistili sa skeny na {n} stranách."
 msgstr[2] "Vyčistili sa skeny na {n} stranách."
+
+msgid "Cleaning up scans"
+msgstr ""
 
 #, fuzzy
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
@@ -2890,6 +3010,9 @@ msgstr "Zavrieť okno komentára"
 msgid "Close file"
 msgstr "Zavrieť súbor"
 
+msgid "Close group"
+msgstr ""
+
 #, fuzzy
 msgid "Close menu"
 msgstr "Zavrieť ponuku"
@@ -2957,6 +3080,9 @@ msgstr "Farba CMYK vyžaduje tlačové podmienky CMYK"
 #, fuzzy
 msgid "Code sent"
 msgstr "Kód bol odoslaný"
+
+msgid "Code set"
+msgstr ""
 
 #, fuzzy
 msgid "Collapse all"
@@ -3042,6 +3168,9 @@ msgstr "Stĺpec {n}"
 msgid "Columns and rows must each be 1 to 99."
 msgstr "Počet stĺpcov aj riadkov musí byť od 1 do 99."
 
+msgid "Comb characters:"
+msgstr ""
+
 #, fuzzy
 msgid "Comb of"
 msgstr "Počet políčok"
@@ -3102,6 +3231,9 @@ msgstr "Komentovanie a revízia"
 msgid "Comment list"
 msgstr "Zoznam komentárov"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 #, fuzzy
 msgid "Commenting"
 msgstr "Komentovanie"
@@ -3129,6 +3261,9 @@ msgstr "Komentáre a polia formulára"
 #, fuzzy
 msgid "Comments and markups"
 msgstr "Komentáre a značky"
+
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
 
 #, fuzzy
 msgid "Comments only"
@@ -3390,6 +3525,9 @@ msgstr "Skopírované: {what}"
 msgid "Copied!"
 msgstr "Skopírované!"
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 #, fuzzy
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Počet kópií, obojstrannú tlač a farbu vyberiete v okne tlače prehliadača."
@@ -3418,6 +3556,9 @@ msgstr "Najprv skopírujte komentáre"
 msgid "Copy example"
 msgstr "Kopírovať príklad"
 
+msgid "Copy field into grid"
+msgstr ""
+
 #, fuzzy
 msgid "Copy Image"
 msgstr "Kopírovať obrázok"
@@ -3425,6 +3566,15 @@ msgstr "Kopírovať obrázok"
 #, fuzzy
 msgid "Copy Image in Original Format"
 msgstr "Kopírovať obrázok v pôvodnom formáte"
+
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
 
 #, fuzzy
 msgid "Copy or cut pages first"
@@ -3489,6 +3639,9 @@ msgstr "opravené"
 #, fuzzy
 msgid "Corrected scan"
 msgstr "Opravený sken"
+
+msgid "Corrected text"
+msgstr ""
 
 #, fuzzy
 msgid "Corrected text (Enter commits)"
@@ -3578,6 +3731,9 @@ msgstr "Import obrázka podpisu zlyhal: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr "Vloženie zo schránky zlyhalo: {e}"
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 #, fuzzy
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Nepodarilo sa otvoriť revíziu {n}: {e}"
@@ -3601,6 +3757,9 @@ msgstr "Nepodarilo sa otvoriť podpísanú verziu: {e}"
 #, fuzzy
 msgid "Couldn't open Windows default app settings: {error}"
 msgstr "Nepodarilo sa otvoriť nastavenia predvolených aplikácií Windows: {error}"
+
+msgid "couldn't open {name}: {e}"
+msgstr ""
 
 #, fuzzy
 msgid "Couldn't optimize the file"
@@ -3629,6 +3788,9 @@ msgstr "Čítanie profilu ICC {name} zlyhalo: {e}"
 #, fuzzy
 msgid "Couldn't read {name}: {e}"
 msgstr "Čítanie súboru {name} zlyhalo: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 #, fuzzy
 msgid "Couldn't recover {name}: {e}"
@@ -3798,6 +3960,9 @@ msgstr "Vytvoriť PDF zo schránky"
 msgid "Create PDF from file…"
 msgstr "Vytvoriť PDF zo súboru…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 #, fuzzy
 msgid "Create PDF from images"
 msgstr "Vytvoriť PDF z obrázkov"
@@ -3955,6 +4120,9 @@ msgstr "Vlastné písmo"
 msgid "Custom page…"
 msgstr "Vlastná strana…"
 
+msgid "Custom properties"
+msgstr ""
+
 #, fuzzy
 msgid "Custom role"
 msgstr "Vlastná rola"
@@ -3975,9 +4143,18 @@ msgstr "Vlastný výber"
 msgid "Custom size"
 msgstr "Vlastná veľkosť"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 #, fuzzy
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Vlastné pečiatky budú na webe dostupné spolu s výberom obrázkových súborov"
+
+msgid "Custom text"
+msgstr ""
 
 #, fuzzy
 msgid "Custom text:"
@@ -3986,6 +4163,9 @@ msgstr "Vlastný text:"
 #, fuzzy
 msgid "Custom theme"
 msgstr "Vlastný motív"
+
+msgid "Custom zoom (%)"
+msgstr ""
 
 #, fuzzy
 msgid "Custom:"
@@ -4245,6 +4425,9 @@ msgstr "Odstrániť stranu"
 msgid "Delete page {label}"
 msgstr "Odstrániť stranu {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 #, fuzzy
 msgid "Delete pages"
 msgstr "Odstrániť strany"
@@ -4401,6 +4584,9 @@ msgstr "Používa sa DeviceRGB, ale výstupný zámer PDF/A nemá profil RGB"
 msgid "Diagnostic details"
 msgstr "Diagnostické podrobnosti"
 
+msgid "Differences"
+msgstr ""
+
 #, fuzzy
 msgid "Digital ID"
 msgstr "Digitálne ID"
@@ -4412,6 +4598,9 @@ msgstr "Heslo digitálneho ID"
 #, fuzzy
 msgid "Digital ID required"
 msgstr "Vyžaduje sa digitálne ID"
+
+msgid "Digital IDs"
+msgstr ""
 
 #, fuzzy
 msgid "Digital Signature"
@@ -4665,6 +4854,9 @@ msgstr "Časová pečiatka dokumentu"
 msgid "Document title is showing in title bar"
 msgstr "V záhlaví okna sa zobrazuje názov dokumentu"
 
+msgid "Document view"
+msgstr ""
+
 #, fuzzy
 msgid "Document: {name}"
 msgstr "Dokument: {name}"
@@ -4729,6 +4921,9 @@ msgstr "Veľkosť na stiahnutie: {size}"
 msgid "Download with Ollama"
 msgstr "Stiahnuť pomocou Ollama"
 
+msgid "Downloaded measurements."
+msgstr ""
+
 #, fuzzy
 msgid "Downloaded {name}"
 msgstr "Stiahnuté: {name}"
@@ -4768,6 +4963,9 @@ msgstr "Znížiť rozlíšenie obrázkov"
 #, fuzzy
 msgid "Downsample to"
 msgstr "Znížiť rozlíšenie na"
+
+msgid "DPI"
+msgstr ""
 
 #, fuzzy
 msgid "DPI sets the printed page size without resampling the image."
@@ -4917,6 +5115,12 @@ msgstr "Presuňte sem PDF alebo priečinky, prípadne ich vyberte."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Presuňte sem PDF, obrázky, textové súbory alebo priečinky, prípadne ich vyberte."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 #, fuzzy
 msgid "Drop-down list"
 msgstr "Rozbaľovací zoznam"
@@ -4968,6 +5172,9 @@ msgstr "Duplikovať strany — polia boli premenované"
 #, fuzzy
 msgid "Duplicate Tab"
 msgstr "Duplikovať kartu"
+
+msgid "Duplicate tab"
+msgstr ""
 
 #, fuzzy
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
@@ -5137,6 +5344,9 @@ msgstr "Upraviť text…"
 #, fuzzy
 msgid "Edit this PDF"
 msgstr "Upraviť toto PDF"
+
+msgid "Edit toolbar"
+msgstr ""
 
 #, fuzzy
 msgid "Edit {field}'s formula"
@@ -5334,6 +5544,9 @@ msgstr "Na povolenie zlúčenia zadajte heslo oprávnení"
 #, fuzzy
 msgid "Enter token PIN"
 msgstr "Zadajte PIN tokenu"
+
+msgid "Enter valid page numbers"
+msgstr ""
 
 #, fuzzy
 msgid "Entire page"
@@ -5656,6 +5869,9 @@ msgstr "Exportované: {name}"
 msgid "Exported {n} images"
 msgstr "Počet exportovaných obrázkov: {n}"
 
+msgid "Exporting"
+msgstr ""
+
 #, fuzzy
 msgid "Exporting… {d} of {t}"
 msgstr "Exportuje sa… {d} z {t}"
@@ -5822,6 +6038,9 @@ msgstr "Pole: {field} na strane {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Polia na obnovenie (oddelené čiarkami, prázdne znamená všetky)"
 
+msgid "Figure"
+msgstr ""
+
 #, fuzzy
 msgid "Figure {i} of {n}{page}"
 msgstr "Obrázok {i} z {n}{page}"
@@ -5877,6 +6096,9 @@ msgstr "Súbory pre {name}"
 #, fuzzy
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Tu sa zobrazia súbory otvorené v PdfCraft. PDF otvoríte presunutím kamkoľvek do okna."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 #, fuzzy
 msgid "Fill & Sign"
@@ -6053,6 +6275,9 @@ msgstr "Vyhľadávajú sa písma dokumentu…"
 #, fuzzy
 msgid "Finding fields… page {d} of {t}"
 msgstr "Vyhľadávajú sa polia… strana {d} z {t}"
+
+msgid "Finding printers…"
+msgstr ""
 
 #, fuzzy
 msgid "Finish composing text before applying this action."
@@ -6486,6 +6711,9 @@ msgstr "vyplnenie formulára"
 msgid "Form fill-in and digital signatures"
 msgstr "Vypĺňanie formulárov a digitálne podpisy"
 
+msgid "Form mode"
+msgstr ""
+
 #, fuzzy
 msgid "Form sent to {url} (HTTP {status})."
 msgstr "Formulár bol odoslaný na {url} (HTTP {status})."
@@ -6567,6 +6795,9 @@ msgstr "Zo vstupnej farby"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Vo Finderi vyberte súbory, kliknite pravým tlačidlom a vyberte Rýchle akcie > Zlúčiť súbory v PdfCraft. Ak voľba chýba, zapnite ju cez Rýchle akcie > Prispôsobiť."
 
+msgid "From page"
+msgstr ""
+
 #, fuzzy
 msgid "From scanner…"
 msgstr "Zo skenera…"
@@ -6614,6 +6845,9 @@ msgstr "Režim celej obrazovky"
 #, fuzzy
 msgid "Full screen mode ({key}); Esc leaves it"
 msgstr "Režim celej obrazovky ({key}), ukončíte ho klávesom Esc"
+
+msgid "Full screen mode with menu bar"
+msgstr ""
 
 #, fuzzy
 msgid "Full-side strip"
@@ -6719,6 +6953,9 @@ msgstr "Odsadenie mriežky od ľavého okraja"
 msgid "Grid offset from top edge"
 msgstr "Odsadenie mriežky od horného okraja"
 
+msgid "Group name"
+msgstr ""
+
 #, fuzzy
 msgid "Group select"
 msgstr "Skupinový výber"
@@ -6779,6 +7016,9 @@ msgstr "Obsahuje akcie JavaScriptu (spúšťajú sa v M6)"
 msgid "Header and footer"
 msgstr "Hlavička a päta"
 
+msgid "Header and footer text"
+msgstr ""
+
 #, fuzzy
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Bunky hlavičky (TH) oznamujú poslucháčom, čo obsahuje stĺpec alebo riadok. Označte bunky hlavičky."
@@ -6818,6 +7058,9 @@ msgstr "Vzdialenosť medzi čiarami"
 #, fuzzy
 msgid "Held by the printer"
 msgstr "Pozdržané tlačiarňou"
+
+msgid "Held for a capture"
+msgstr ""
 
 #, fuzzy
 msgid "Help…"
@@ -6935,6 +7178,9 @@ msgstr "Zvýrazniť pokrytie nad"
 msgid "Highlight fields"
 msgstr "Zvýrazniť polia"
 
+msgid "Highlight Style"
+msgstr ""
+
 #, fuzzy
 msgid "Highlight Style:"
 msgstr "Štýl zvýraznenia:"
@@ -6975,6 +7221,9 @@ msgstr "Home / End"
 #, fuzzy
 msgid "Horizontal coordinates"
 msgstr "Vodorovné súradnice"
+
+msgid "Horizontal offset from centre"
+msgstr ""
 
 #, fuzzy
 msgid "Horizontal reversed"
@@ -7036,6 +7285,9 @@ msgstr "Obrázok (PNG)"
 msgid "Image field"
 msgstr "Pole obrázka"
 
+msgid "Image optimization"
+msgstr ""
+
 #, fuzzy
 msgid "Image pasted"
 msgstr "Obrázok bol vložený"
@@ -7096,6 +7348,12 @@ msgstr "Importovať {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Import údajov na webe bude dostupný spolu s výberom dátových súborov"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 #, fuzzy
 msgid "In multiple files"
 msgstr "Vo viacerých súboroch"
@@ -7115,6 +7373,9 @@ msgstr "V dátových tokoch s kódovaním LZW použiť Flate"
 #, fuzzy
 msgid "In tab order"
 msgstr "V poradí prechádzania klávesom Tab"
+
+msgid "In the rail"
+msgstr ""
 
 #, fuzzy
 msgid "In this file"
@@ -7456,6 +7717,9 @@ msgstr "obsah zostal v dokumente aj potom, preto sa zmena vrátila späť"
 msgid "italic"
 msgstr "kurzíva"
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 #, fuzzy
 msgid "Item List"
 msgstr "Zoznam položiek"
@@ -7476,6 +7740,9 @@ msgstr "alternatívny text je vnorený v alternatívnom texte iného prvku a nik
 msgid "its alternate text, actual text or expansion has no language (Lang)"
 msgstr "alternatívny text, skutočný text alebo rozvinutý tvar nemá určený jazyk (Lang)"
 
+msgid "Its certificate chains to {} in the trust list “{}”."
+msgstr ""
+
 #, fuzzy
 msgid "its ID is another Note's too"
 msgstr "rovnaké ID má aj iná poznámka Note"
@@ -7491,6 +7758,12 @@ msgstr "Skript číta aj polia, ktorých názvy vytvára za behu. Tieto čítani
 #, fuzzy
 msgid "Its security settings don't allow copying pages"
 msgstr "Nastavenia zabezpečenia nepovoľujú kopírovanie strán"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 #, fuzzy
 msgid "January"
@@ -7784,6 +8057,9 @@ msgstr "Text vľavo v hlavičke"
 msgid "Left image"
 msgstr "Ľavý obrázok"
 
+msgid "Left margin"
+msgstr ""
+
 #, fuzzy
 msgid "Left out: {names}"
 msgstr "Vynechané: {names}"
@@ -7832,6 +8108,9 @@ msgstr "Zosvetlí tiene pozdĺž okrajov skenu, napríklad pri chrbte knihy aleb
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Ako v macOS (plnšie ťahy, subpixelové umiestnenie)"
 
+msgid "Limit characters:"
+msgstr ""
+
 #, fuzzy
 msgid "Limit of"
 msgstr "Limit"
@@ -7848,13 +8127,22 @@ msgstr "Farba čiary"
 msgid "Line ending"
 msgstr "Zakončenie čiary"
 
+msgid "Line ending {n}"
+msgstr ""
+
 #, fuzzy
 msgid "Line opacity"
 msgstr "Krytie čiary"
 
+msgid "Line Style"
+msgstr ""
+
 #, fuzzy
 msgid "Line Style:"
 msgstr "Štýl čiary:"
+
+msgid "Line Thickness"
+msgstr ""
 
 #, fuzzy
 msgid "Line thickness"
@@ -7895,6 +8183,9 @@ msgstr "Vzhľad odkazu"
 #, fuzzy
 msgid "Link Properties"
 msgstr "Vlastnosti odkazu"
+
+msgid "Link Type"
+msgstr ""
 
 #, fuzzy
 msgid "Link Type:"
@@ -8027,6 +8318,9 @@ msgstr "Logo"
 #, fuzzy
 msgid "Logo and name"
 msgstr "Logo a názov"
+
+msgid "Long edge"
+msgstr ""
 
 #, fuzzy
 msgid "Longitude"
@@ -8221,6 +8515,9 @@ msgstr "Označiť rozsah strán"
 msgid "Mark pages for redaction"
 msgstr "Označiť strany na začiernenie"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 #, fuzzy
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr "Označiť túto stranu ako skontrolovanú (Ctrl+T)"
@@ -8232,6 +8529,9 @@ msgstr "Začiarknuť"
 #, fuzzy
 msgid "Marked"
 msgstr "Označené"
+
+msgid "Marked content"
+msgstr ""
 
 #, fuzzy
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
@@ -8306,6 +8606,9 @@ msgstr "Merať 3D model"
 msgid "Measure area"
 msgstr "Merať plochu"
 
+msgid "Measure diameter"
+msgstr ""
+
 #, fuzzy
 msgid "Measure distance"
 msgstr "Merať vzdialenosť"
@@ -8321,6 +8624,9 @@ msgstr "Pravítkom zmerajte jednu z čiar nižšie medzi koncovými značkami a 
 #, fuzzy
 msgid "Measure perimeter"
 msgstr "Merať obvod"
+
+msgid "Measure radius"
+msgstr ""
 
 #, fuzzy
 msgid "Measured length"
@@ -8345,6 +8651,9 @@ msgstr "Prichytávanie pri meraní"
 #, fuzzy
 msgid "Measuring tool"
 msgstr "Nástroj na meranie"
+
+msgid "Measuring…"
+msgstr ""
 
 #, fuzzy
 msgid "MEDIUM (70-89%)"
@@ -8442,6 +8751,9 @@ msgstr "Model:"
 #, fuzzy
 msgid "Modern print"
 msgstr "Moderná tlač"
+
+msgid "Modes"
+msgstr ""
 
 #, fuzzy
 msgid "Modify page"
@@ -8595,6 +8907,9 @@ msgstr "Posunúť značku neskôr"
 msgid "Move the format bar"
 msgstr "Presunúť panel formátovania"
 
+msgid "Move to another group"
+msgstr ""
+
 #, fuzzy
 msgid "Move to group"
 msgstr "Presunúť do skupiny"
@@ -8654,6 +8969,9 @@ msgstr "Viaceré slová alebo frázy"
 #, fuzzy
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Násobí farby pozadia a strany. Na bielych miestach sa zobrazí pozadie a text zostane tmavý."
+
+msgid "My stamps"
+msgstr ""
 
 #, fuzzy
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
@@ -8790,6 +9108,12 @@ msgstr "Nový súbor:"
 #, fuzzy
 msgid "New file: {name}"
 msgstr "Nový súbor: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 #, fuzzy
 msgid "New tag"
@@ -8966,6 +9290,9 @@ msgstr "Strany neodkazujú na žiadne písma."
 #, fuzzy
 msgid "No form fields were detected"
 msgstr "Nenašli sa polia formulára"
+
+msgid "No free file name for {name}"
+msgstr ""
 
 #, fuzzy
 msgid "No guide set has the shortcut {n}"
@@ -9400,6 +9727,9 @@ msgstr "Niet čo vrátiť späť"
 msgid "nothing to undo"
 msgstr "niet čo vrátiť späť"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 #, fuzzy
 msgid "November"
 msgstr "November"
@@ -9429,6 +9759,9 @@ msgstr "Očíslovať strany"
 msgid "Number pages…"
 msgstr "Očíslovať strany…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 #, fuzzy
 msgid "Numbered list"
 msgstr "Číslovaný zoznam"
@@ -9436,6 +9769,9 @@ msgstr "Číslovaný zoznam"
 #, fuzzy
 msgid "OCR complete — no text recognized on this page."
 msgstr "OCR dokončené — na tejto strane sa nerozpoznal text."
+
+msgid "OCR options"
+msgstr ""
 
 #, fuzzy
 msgid "OCR results rejected."
@@ -9564,6 +9900,9 @@ msgstr "Jedno slovo alebo fráza na riadok"
 msgid "One {f} file per page, named after the document."
 msgstr "Jeden súbor {f} na stranu, pomenovaný podľa dokumentu."
 
+msgid "One-sided"
+msgstr ""
+
 #, fuzzy
 msgid "One-time code (OTP)"
 msgstr "Jednorazový kód (OTP)"
@@ -9607,6 +9946,9 @@ msgstr "Odošlite iba vtedy, ak dôverujete dokumentu aj cieľu. Z počítača s
 #, fuzzy
 msgid "Only send if you trust this document and destination. The form values leave this computer."
 msgstr "Odošlite iba vtedy, ak dôverujete dokumentu aj cieľu. Z počítača sa odošlú hodnoty formulára."
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
+msgstr ""
 
 #, fuzzy
 msgid "Only the document's owner can change its security (open it with the permissions password)"
@@ -9808,6 +10150,9 @@ msgstr "Otvorí predvoľby ovládača tlačiarne. Uložia sa pre každú tlač z
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr "Programy písiem OpenType vyžadujú PDF 1.6, čo je novšia verzia, než povoľuje {}"
 
+msgid "Operation:"
+msgstr ""
+
 #, fuzzy
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optické rozlíšenie {x} × {y} dpi."
@@ -9839,6 +10184,9 @@ msgstr "Optimalizovať naskenované dokumenty"
 #, fuzzy
 msgid "Optimize scanned documents…"
 msgstr "Optimalizovať naskenované dokumenty…"
+
+msgid "Optimizing"
+msgstr ""
 
 #, fuzzy
 msgid "Optimizing… cleaning up"
@@ -9924,6 +10272,9 @@ msgstr "Pôvodné (bezstratové)"
 msgid "Original: replace pages"
 msgstr "Originál: nahradiť strany"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 #, fuzzy
 msgid "other changes"
 msgstr "iné zmeny"
@@ -10000,6 +10351,9 @@ msgstr "Výstupné zámery s profilmi nepoužívajú rovnaký profil"
 msgid "Output preview"
 msgstr "Náhľad výstupu"
 
+msgid "Overlay text source"
+msgstr ""
+
 #, fuzzy
 msgid "Owner password (no restrictions apply)"
 msgstr "Heslo vlastníka (bez obmedzení)"
@@ -10011,6 +10365,9 @@ msgstr "Balík: {name}"
 #, fuzzy
 msgid "PAGE"
 msgstr "STRANA"
+
+msgid "Page actions"
+msgstr ""
 
 #, fuzzy
 msgid "Page background"
@@ -10027,6 +10384,9 @@ msgstr "Pozadie strany: {mode} (kliknutím prepnete režim, pravým tlačidlom n
 #, fuzzy
 msgid "Page Content"
 msgstr "Obsah strany"
+
+msgid "Page content"
+msgstr ""
 
 #, fuzzy
 msgid "page content"
@@ -10060,6 +10420,9 @@ msgstr "Označenia strán"
 msgid "Page layout"
 msgstr "Rozloženie strán"
 
+msgid "Page length"
+msgstr ""
+
 #, fuzzy
 msgid "Page maximum: {n}%"
 msgstr "Maximum strany: {n} %"
@@ -10068,9 +10431,21 @@ msgstr "Maximum strany: {n} %"
 msgid "Page navigation"
 msgstr "Navigácia medzi stranami"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 #, fuzzy
 msgid "Page number"
 msgstr "Číslo strany"
+
+msgid "Page number format"
+msgstr ""
 
 #, fuzzy
 msgid "Page Only"
@@ -10180,6 +10555,9 @@ msgstr "Strana {n} z {total}"
 msgid "Page {old} → Page {new}"
 msgstr "Strana {old} → strana {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 #, fuzzy
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Strana {pages} sa po pridaní pozadia zmenila, preto jej vlastný biely podklad zostane vypnutý. Na bielom papieri vyzerá rovnako."
@@ -10191,6 +10569,15 @@ msgstr "Strana {pages} má vlastný biely podklad, ktorý by zakryl pozadie. Nah
 #, fuzzy
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Strana {page} obsahuje viac údajov, než PdfCraft dokáže prečítať. Časť sa nevykreslí a vyhľadávať alebo kopírovať možno iba časť textu."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 #, fuzzy
 msgid "Page {p}"
@@ -10308,6 +10695,9 @@ msgstr "Strany s písmami typu 3 sa tlačia ako obrázky, pretože Windows môž
 msgid "Pages to Print"
 msgstr "Strany na tlač"
 
+msgid "Pages to read"
+msgstr ""
+
 #, fuzzy
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Počet strán s nečitateľným textom: {n}. Zhody na nich sa nezobrazujú."
@@ -10323,6 +10713,9 @@ msgstr "Strany s vykresliteľným textom zostanú nezmenené a označia sa ako p
 #, fuzzy
 msgid "Pages without a TrimBox"
 msgstr "Strany bez TrimBox"
+
+msgid "Pages {pages}"
+msgstr ""
 
 #, fuzzy
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
@@ -10375,6 +10768,9 @@ msgstr "Rozstup odsekov"
 #, fuzzy
 msgid "Part of"
 msgstr "Časť"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 #, fuzzy
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
@@ -10504,6 +10900,9 @@ msgstr "PDF, obrázky a text"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, obrázky, text a dokumenty Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 #, fuzzy
 msgid "PDF/A and standards advice"
 msgstr "Odporúčania pre PDF/A a normy"
@@ -10511,6 +10910,9 @@ msgstr "Odporúčania pre PDF/A a normy"
 #, fuzzy
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr "PDF/A vkladá profil ICC výstupného zámeru. Vyberte súbor profilu"
+
+msgid "PDF/A problems"
+msgstr ""
 
 #, fuzzy
 msgid "PDF/A…"
@@ -10616,6 +11018,12 @@ msgstr "Vyberte nástroj na paneli rýchleho prístupu alebo píšte vyššie."
 msgid "Pick page position"
 msgstr "Vybrať polohu na strane"
 
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 #, fuzzy
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Strany {pages} prekrývajú obrázky (skeny?), preto na nich pozadie nebude viditeľné."
@@ -10659,6 +11067,9 @@ msgstr "Pripnúť nástroj…"
 #, fuzzy
 msgid "Pin folder to Home…"
 msgstr "Pripnúť priečinok na úvodnú stránku…"
+
+msgid "Pin tab"
+msgstr ""
 
 #, fuzzy
 msgid "Pin to Home"
@@ -10944,6 +11355,9 @@ msgstr "Tlačiť oblasť…"
 msgid "Print as image"
 msgstr "Tlačiť ako obrázok"
 
+msgid "Print colours as black"
+msgstr ""
+
 #, fuzzy
 msgid "Print in grayscale"
 msgstr "Tlačiť v odtieňoch sivej"
@@ -10956,9 +11370,15 @@ msgstr "Tlačiť orámovanie strany"
 msgid "Print pages"
 msgstr "Tlačiť strany"
 
+msgid "Print preview image"
+msgstr ""
+
 #, fuzzy
 msgid "Print production"
 msgstr "Tlačová produkcia"
+
+msgid "Print settings"
+msgstr ""
 
 #, fuzzy
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
@@ -11027,6 +11447,9 @@ msgstr "Tlačové podmienky:"
 #, fuzzy
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr "Vytlačí iba oblasť vyznačenú potiahnutím na strane a prispôsobí ju hárku bez deformácie."
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr ""
 
 #, fuzzy
 msgid "Privacy"
@@ -11301,6 +11724,9 @@ msgstr "Číta pole {name}, ktoré sa vypočíta neskôr, preto zobrazuje starú
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Číta pole {name}, ktoré formulár neobsahuje, preto z neho nezíska hodnotu."
 
+msgid "Real distance"
+msgstr ""
+
 #, fuzzy
 msgid "Real length"
 msgstr "Skutočná dĺžka"
@@ -11389,6 +11815,9 @@ msgstr "Počet rozpoznaných slov v 1 súbore: {w}"
 msgid "Recognized {w} words in {n} files"
 msgstr "Rozpoznané slová: {w}, počet súborov: {n}"
 
+msgid "Recognizing text"
+msgstr ""
+
 #, fuzzy
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Rozpoznáva sa text… súbor {d} z {t}"
@@ -11436,6 +11865,9 @@ msgstr "Začierniť strany…"
 #, fuzzy
 msgid "Redact text and images"
 msgstr "Začierniť text a obrázky"
+
+msgid "Redacted area"
+msgstr ""
 
 #, fuzzy
 msgid "Redacted area fill colour:"
@@ -11624,6 +12056,9 @@ msgstr "Zrušiť orezanie"
 #, fuzzy
 msgid "Remove crop"
 msgstr "Zrušiť orezanie"
+
+msgid "Remove from group"
+msgstr ""
 
 #, fuzzy
 msgid "Remove from hotbar"
@@ -11893,6 +12328,9 @@ msgstr "Nahradiť obrázok"
 msgid "Replace Image…"
 msgstr "Nahradiť obrázok…"
 
+msgid "Replace it"
+msgstr ""
+
 #, fuzzy
 msgid "Replace page"
 msgstr "Nahradiť stranu"
@@ -11954,6 +12392,9 @@ msgstr "Náhrada: strany zo súboru {name}"
 #, fuzzy
 msgid "Replaces the existing one on those pages."
 msgstr "Nahradí existujúcu položku na týchto stranách."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 #, fuzzy
 msgid "Replace…"
@@ -12183,6 +12624,9 @@ msgstr "Text vpravo v päte"
 msgid "Right Header Text"
 msgstr "Text vpravo v hlavičke"
 
+msgid "Right margin"
+msgstr ""
+
 #, fuzzy
 msgid "Right to left (RTL)"
 msgstr "Sprava doľava (RTL)"
@@ -12342,6 +12786,9 @@ msgstr "Názov pravidla"
 #, fuzzy
 msgid "Rulers, guides and grid"
 msgstr "Pravítka, vodiace čiary a mriežka"
+
+msgid "Rules"
+msgstr ""
 
 #, fuzzy
 msgid "Run"
@@ -12520,9 +12967,15 @@ msgstr "Uložiť prílohu…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Uložiť zmeny v súbore „{name}“ pred zatvorením?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 #, fuzzy
 msgid "Save changes?"
 msgstr "Uložiť zmeny?"
+
+msgid "Save copies"
+msgstr ""
 
 #, fuzzy
 msgid "Save email draft…"
@@ -12628,9 +13081,15 @@ msgstr "Uložené merania si zachovajú pôvodnú mierku."
 msgid "Saved measurements."
 msgstr "Merania boli uložené."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 #, fuzzy
 msgid "Saved Settings"
 msgstr "Uložené nastavenia"
+
+msgid "Saved signatures"
+msgstr ""
 
 #, fuzzy
 msgid "Saved the print-ready PDF to {path}"
@@ -12916,6 +13375,9 @@ msgstr "Prehľadať komentáre"
 msgid "Search complete."
 msgstr "Vyhľadávanie dokončené."
 
+msgid "Search for"
+msgstr ""
+
 #, fuzzy
 msgid "Search panel"
 msgstr "Panel vyhľadávania"
@@ -13024,6 +13486,9 @@ msgstr "Najprv vyberte súbor chránený heslom"
 msgid "Select a placed signature first"
 msgstr "Najprv vyberte vložený podpis"
 
+msgid "Select a printer"
+msgstr ""
+
 #, fuzzy
 msgid "Select a text box or an image first"
 msgstr "Najprv vyberte textové pole alebo obrázok"
@@ -13072,6 +13537,9 @@ msgstr "Vyberte kategóriu formátu:"
 msgid "Select Icon"
 msgstr "Vybrať ikonu"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 #, fuzzy
 msgid "Select page {label}"
 msgstr "Vybrať stranu {label}"
@@ -13091,6 +13559,9 @@ msgstr "Najprv vyberte text, textové pole alebo obrázok"
 #, fuzzy
 msgid "Select the items to remove from this document."
 msgstr "Vyberte položky na odstránenie z dokumentu."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 #, fuzzy
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
@@ -13123,6 +13594,15 @@ msgstr "Vybraná oblasť (strana {page}, {size})"
 #, fuzzy
 msgid "Selected image files: {count}"
 msgstr "Vybrané obrázkové súbory: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 #, fuzzy
 msgid "Selected points: {n}"
@@ -13413,6 +13893,9 @@ msgstr "Tieňovania"
 msgid "Shared Field Properties"
 msgstr "Spoločné vlastnosti polí"
 
+msgid "Sheet {p} of {n}"
+msgstr ""
+
 #, fuzzy
 msgid "Sheet {s} of {n}"
 msgstr "Hárok {s} z {n}"
@@ -13457,6 +13940,9 @@ msgstr "Viac objektov vyberiete kliknutím so stlačeným klávesom Shift. Potia
 #, fuzzy
 msgid "ships in milestone {m}"
 msgstr "bude dostupné v míľniku {m}"
+
+msgid "Short edge"
+msgstr ""
 
 #, fuzzy
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
@@ -13690,6 +14176,9 @@ msgstr "Podpis"
 msgid "signature"
 msgstr "podpis"
 
+msgid "Signature actions"
+msgstr ""
+
 #, fuzzy
 msgid "Signature added. Others can move it until it's locked."
 msgstr "Podpis bol pridaný. Kým ho neuzamknete, ostatní ho môžu presúvať."
@@ -13729,6 +14218,12 @@ msgstr "Podpis bol natrvalo začlenený do strany."
 #, fuzzy
 msgid "Signature panel"
 msgstr "Panel podpisu"
+
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
 
 #, fuzzy
 msgid "Signature valid"
@@ -13971,6 +14466,9 @@ msgstr "Prichytávať k bodom a čiaram (Alt dočasne vypne)"
 msgid "Snapping"
 msgstr "Prichytávanie"
 
+msgid "Snapshot area"
+msgstr ""
+
 #, fuzzy
 msgid "Social Security Number"
 msgstr "Číslo sociálneho zabezpečenia"
@@ -14064,6 +14562,9 @@ msgstr "Rozstup, odsadenie, delenie, farbu a hrúbku nastavíte cez Predvoľby �
 msgid "spans two paragraphs"
 msgstr "zasahuje do dvoch odsekov"
 
+msgid "Special:"
+msgstr ""
+
 #, fuzzy
 msgid "Speed:"
 msgstr "Rýchlosť:"
@@ -14088,6 +14589,9 @@ msgstr "Značky pravopisu dokument nemenia. Návrhy zobrazíte kliknutím pravý
 msgid "Spelling suggestions"
 msgstr "Návrhy opráv pravopisu"
 
+msgid "Split by"
+msgstr ""
+
 #, fuzzy
 msgid "Split document"
 msgstr "Rozdeliť dokument"
@@ -14107,6 +14611,9 @@ msgstr "Rozdeliť na súbory…"
 #, fuzzy
 msgid "Split right"
 msgstr "Rozdeliť doprava"
+
+msgid "Split view documents"
+msgstr ""
 
 #, fuzzy
 msgid "Spot colour {}"
@@ -14206,9 +14713,15 @@ msgstr "Spustiť"
 msgid "Start Checking"
 msgstr "Spustiť kontrolu"
 
+msgid "Start number"
+msgstr ""
+
 #, fuzzy
 msgid "Start page number"
 msgstr "Počiatočné číslo strany"
+
+msgid "Step to add"
+msgstr ""
 
 #, fuzzy
 msgid "Steps"
@@ -14286,6 +14799,9 @@ msgstr "Vyrovnať stranu"
 msgid "Straightens skewed text lines before reading"
 msgstr "Pred čítaním vyrovná šikmé riadky textu"
 
+msgid "Strategy"
+msgstr ""
+
 #, fuzzy
 msgid "Strength: {s}"
 msgstr "Intenzita: {s}"
@@ -14352,6 +14868,9 @@ msgstr "Nenápadné pozadie"
 msgid "Success"
 msgstr "Úspech"
 
+msgid "Suffix"
+msgstr ""
+
 #, fuzzy
 msgid "Suggest edits"
 msgstr "Navrhnúť úpravy"
@@ -14384,6 +14903,9 @@ msgstr "Zhrnúť pomocou AI"
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr "Súhrn: chyby: {errors}, upozornenia: {warnings}, informácie: {info}"
 
+msgid "Supported files"
+msgstr ""
+
 #, fuzzy
 msgid "Surfaces"
 msgstr "Povrchy"
@@ -14408,6 +14930,9 @@ msgstr "Vypnite a znova zapnite skener, počkajte, kým bude pripravený, a vybe
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Vypnite a znova zapnite skener, počkajte, kým bude pripravený, a vyberte Skúsiť znova."
 
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 #, fuzzy
 msgid "Switch to List view to change the pages it takes."
 msgstr "Ak chcete zmeniť výber strán, prepnite na zobrazenie zoznamu."
@@ -14427,6 +14952,9 @@ msgstr "Systémové písmo"
 #, fuzzy
 msgid "System print dialog…"
 msgstr "Systémové okno tlače…"
+
+msgid "Tab group"
+msgstr ""
 
 #, fuzzy
 msgid "Tab Order"
@@ -14468,6 +14996,9 @@ msgstr "Poradie prechádzania klávesom Tab: pole presuňte jeho šípkami."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: ďalší cieľ pod ukazovateľom"
 
+msgid "Table cells"
+msgstr ""
+
 #, fuzzy
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Bunky tabuľky patria do riadka. Opravte značky tabuľky."
@@ -14503,6 +15034,9 @@ msgstr "Označiť obsah ako {type}"
 #, fuzzy
 msgid "Tag form fields"
 msgstr "Pridať značky poliam formulára"
+
+msgid "Tag properties"
+msgstr ""
 
 #, fuzzy
 msgid "Tag type"
@@ -14575,6 +15109,9 @@ msgstr "Týmto výberom nemožno odstrániť text ani pridané položky."
 #, fuzzy
 msgid "Text box"
 msgstr "Textové pole"
+
+msgid "Text box actions"
+msgstr ""
 
 #, fuzzy
 msgid "Text box width"
@@ -14757,6 +15294,9 @@ msgstr "Spadávka má na najužšej strane {} mm"
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Záložky nemajú určený jazyk, pretože ho dokument neuvádza (Lang)"
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 #, fuzzy
 msgid "The built-in engine (pure Rust)"
 msgstr "Vstavaný nástroj (čistý Rust)"
@@ -14841,9 +15381,18 @@ msgstr "Skopírované komentáre sú väčšie ako táto strana. Vložili sa bez
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Kópiu na priloženie sa nepodarilo zapísať: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 #, fuzzy
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
 msgstr "Pri tomto počte strán je posun na najvnútornejšom hárku príliš veľký. Znížte posun pri väzbe."
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
+msgstr ""
 
 #, fuzzy
 msgid "The default optional content configuration (D) has no Name"
@@ -14860,6 +15409,9 @@ msgstr "Digitálne ID zariadenia už nie je dostupné. Znova spustite podpisovan
 #, fuzzy
 msgid "The display datum transformation is approximate."
 msgstr "Transformácia geodetického základu zobrazenia je približná."
+
+msgid "The dock does not allow that change to this panel"
+msgstr ""
 
 #, fuzzy
 msgid "The Dock shows it the next time PdfCraft opens."
@@ -15009,6 +15561,9 @@ msgstr "Dokument už spĺňa požiadavky {level}. Uložte zmeny"
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Dokument sa otvára bez hesla. Toto heslo je potrebné na zmenu obmedzení a nastaví sa pri uložení."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 #, fuzzy
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr "Dokument ani jeho značky neurčujú jazyk (Lang)"
@@ -15060,6 +15615,9 @@ msgstr "Zabezpečenie dokumentu nepovoľuje tlač"
 #, fuzzy
 msgid "The document's security settings don't allow this change"
 msgstr "Zabezpečenie dokumentu nepovoľuje túto zmenu"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 #, fuzzy
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
@@ -15117,6 +15675,9 @@ msgstr "Vlastnosti poľa sa nepodarilo zmeniť."
 msgid "The field properties dialog is no longer open."
 msgstr "Okno vlastností poľa už nie je otvorené."
 
+msgid "The field table could not be added."
+msgstr ""
+
 #, fuzzy
 msgid "The field {name} no longer exists."
 msgstr "Pole {name} už neexistuje."
@@ -15132,6 +15693,9 @@ msgstr "Súbor sa nezačína riadkom hlavičky %PDF-1.0 až %PDF-1.7"
 #, fuzzy
 msgid "The file has a reference XObject (Ref)"
 msgstr "Súbor obsahuje referenčný XObject (Ref)"
+
+msgid "the file has no content"
+msgstr ""
 
 #, fuzzy
 msgid "The file header isn't followed by a comment of four bytes above 127"
@@ -15157,13 +15721,22 @@ msgstr "Súbor má verziu PDF {}"
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr "Súbor má verziu PDF {}, novšiu, než povoľuje profil"
 
+msgid "the file says {size}"
+msgstr ""
+
 #, fuzzy
 msgid "The file trailer has no document ID"
 msgstr "V závere súboru chýba ID dokumentu"
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 #, fuzzy
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "prvý nadpis je H{n}. Úrovne nadpisov by sa nemali preskakovať"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 #, fuzzy
 msgid "the first row number can be at most {max}"
@@ -15341,6 +15914,9 @@ msgstr "Tokeny modulu neobsahujú digitálne ID použiteľné na podpisovanie v 
 msgid "the name is not a plain file name"
 msgstr "nejde o jednoduchý názov súboru"
 
+msgid "the new document could not be opened"
+msgstr ""
+
 #, fuzzy
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "Nový súbor už neobsahuje podpis ani staršiu revíziu s týmto podpisom."
@@ -15348,6 +15924,12 @@ msgstr "Nový súbor už neobsahuje podpis ani staršiu revíziu s týmto podpis
 #, fuzzy
 msgid "The newest {n} of {total} PDFs"
 msgstr "Najnovšie PDF ({n} z {total})"
+
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
 
 #, fuzzy
 msgid "The objects are already aligned."
@@ -15404,6 +15986,9 @@ msgstr "Profil výstupného zámeru nie je výstupný profil (tlačiarne)"
 #, fuzzy
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr "Výstupný profil nedokáže previesť farbu do CMYK ({})"
+
+msgid "The page can't be previewed"
+msgstr ""
 
 #, fuzzy
 msgid "The page could not be separated: {error}"
@@ -15509,6 +16094,9 @@ msgstr "Výstupný zámer PDF/X nemá vložený profil (DestOutputProfile)"
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr "Výstupný zámer PDF/X nemá OutputConditionIdentifier"
 
+msgid "The photo could not be read."
+msgstr ""
+
 #, fuzzy
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN sa odovzdá iba karte. PdfCraft ho neuchováva."
@@ -15520,6 +16108,9 @@ msgstr "Nesprávny PIN."
 #, fuzzy
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
 msgstr "Zoznam digitálnych ID tokenov PKCS #11 sa nepodarilo načítať: {e}"
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
+msgstr ""
 
 #, fuzzy
 msgid "The preview could not be shown."
@@ -15568,6 +16159,9 @@ msgstr "Tlačiareň odmietla požiadavku"
 #, fuzzy
 msgid "The printer stopped the job"
 msgstr "Tlačiareň zastavila úlohu"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 #, fuzzy
 msgid "The printer's reply couldn't be understood"
@@ -15965,6 +16559,9 @@ msgstr "Požadovaná norma a cieľové umiestnenie súboru"
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr "Štandardný typ štruktúry {} je priradený k neštandardnému typu"
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 #, fuzzy
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr "Typ štruktúry {} je neštandardný a nemá priradený štandardný typ"
@@ -16184,6 +16781,9 @@ msgstr "žiadne značky začiernenia na použitie"
 #, fuzzy
 msgid "There is more than one PDF/X output intent"
 msgstr "Existuje viac výstupných zámerov PDF/X"
+
+msgid "There is no document to print."
+msgstr ""
 
 #, fuzzy
 msgid "There is no folder to save the digital ID in."
@@ -16413,6 +17013,9 @@ msgstr "Dokument zatiaľ nie je v priečinku. Najprv ho uložte"
 msgid "This document isn't password-protected"
 msgstr "Tento dokument nie je chránený heslom"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 #, fuzzy
 msgid "This document's script is asking"
 msgstr "Skript tohto dokumentu žiada"
@@ -16424,6 +17027,9 @@ msgstr "Výkres prekračuje limit prichytávania. Použijú sa iba prvé cesty."
 #, fuzzy
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Pole je uzamknuté. Na zmenu vlastností ho odomknite."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 #, fuzzy
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
@@ -16697,9 +17303,15 @@ msgstr "Intenzita odtieňa"
 msgid "to"
 msgstr "do"
 
+msgid "to (of {n})"
+msgstr ""
+
 #, fuzzy
 msgid "To change locked fields, also set Locked to No."
 msgstr "Ak chcete zmeniť uzamknuté polia, nastavte aj možnosť Uzamknuté na Nie."
+
+msgid "To page"
+msgstr ""
 
 #, fuzzy
 msgid "To print this large file, load all of it first with Load to edit."
@@ -16761,6 +17373,9 @@ msgstr "Pre tento dokument je otvorených priveľa okien"
 msgid "Took too long to read"
 msgstr "Čítanie trvalo príliš dlho"
 
+msgid "Toolbar"
+msgstr ""
+
 #, fuzzy
 msgid "Toolbar size"
 msgstr "Veľkosť panela nástrojov"
@@ -16784,6 +17399,9 @@ msgstr "Vysvetlivka:"
 #, fuzzy
 msgid "Top left"
 msgstr "Vľavo hore"
+
+msgid "Top margin"
+msgstr ""
 
 #, fuzzy
 msgid "Top right"
@@ -16910,9 +17528,15 @@ msgstr "Pred čítaním otočí strany naskenované nabok alebo hore nohami do s
 msgid "two cells would both be named {name}"
 msgstr "dve bunky by mali rovnaký názov {name}"
 
+msgid "two copies would be named {name}"
+msgstr ""
+
 #, fuzzy
 msgid "Two-page view"
 msgstr "Dvojstranové zobrazenie"
+
+msgid "Two-sided"
+msgstr ""
 
 #, fuzzy
 msgid "Two-sided:"
@@ -17075,6 +17699,9 @@ msgstr "Odopnúť"
 msgid "Unpin from Home"
 msgstr "Odopnúť z úvodnej stránky"
 
+msgid "Unpin tab"
+msgstr ""
+
 #, fuzzy
 msgid "Unpin tool"
 msgstr "Odopnúť nástroj"
@@ -17114,6 +17741,9 @@ msgstr "Neurčené"
 #, fuzzy
 msgid "Unsupported measurements"
 msgstr "Nepodporované merania"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 #, fuzzy
 msgid "Untagged content"
@@ -17385,6 +18015,9 @@ msgstr "overené: platné"
 msgid "validated: validity unknown"
 msgstr "overené: platnosť neznáma"
 
+msgid "Validation"
+msgstr ""
+
 #, fuzzy
 msgid "Validity ends"
 msgstr "Koniec platnosti"
@@ -17471,6 +18104,9 @@ msgstr "Zvislé súradnice"
 #, fuzzy
 msgid "Vertical layout"
 msgstr "Zvislé rozloženie"
+
+msgid "Vertical offset from centre"
+msgstr ""
 
 #, fuzzy
 msgid "Vertical resolution"
@@ -17637,6 +18273,9 @@ msgstr "Čo chcete dosiahnuť (zoradiť, extrahovať, rozdeliť, zlúčiť)"
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr "Kam súbor smeruje a na čom záleží (veľkosť, kvalita, kompatibilita)"
 
+msgid "Which header and footer:"
+msgstr ""
+
 #, fuzzy
 msgid "White on black"
 msgstr "Biela na čiernej"
@@ -17713,6 +18352,9 @@ msgstr "Slová alebo frázy na začiernenie"
 #, fuzzy
 msgid "Work, Personal, a name…"
 msgstr "Práca, osobné, meno…"
+
+msgid "Working"
+msgstr ""
 
 #, fuzzy
 msgid "Workspace modes"
@@ -18094,6 +18736,9 @@ msgstr "{label} (počet problémov: {n})"
 msgid "{label} failed: {e}"
 msgstr "Akcia {label} zlyhala: {e}"
 
+msgid "{list} and {last}"
+msgstr ""
+
 #, fuzzy
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr "{mib} MiB ({bytes} bajtov)"
@@ -18126,21 +18771,39 @@ msgstr "Certifikácia dokumentu od {names} nepovoľuje odstránenie podpisu."
 msgid "{name} (default)"
 msgstr "{name} (predvolené)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 #, fuzzy
 msgid "{name} (you)"
 msgstr "{name} (vy)"
+
+msgid "{name} already exists"
+msgstr ""
 
 #, fuzzy
 msgid "{name} can't be combined: {why}"
 msgstr "Súbor {name} nemožno zlúčiť: {why}"
 
+msgid "{name} can't be copied into a grid: only text fields and check boxes with one export value can"
+msgstr ""
+
 #, fuzzy
 msgid "{name} has no action"
 msgstr "{name} nemá akciu"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 #, fuzzy
 msgid "{name} is read-only"
 msgstr "{name} je iba na čítanie"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 #, fuzzy
 msgid "{name} is too large for a word list (at most 1 MB)."
@@ -18161,6 +18824,12 @@ msgstr "{name}, {date} a {time} sa nahradia vaším menom, dátumom a časom."
 #, fuzzy
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: výber obrázkov na webe bude dostupný spolu s výberom obrázkových súborov"
+
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
 
 #, fuzzy
 msgid "{name}: the {other} action isn't supported yet"
@@ -18349,6 +19018,9 @@ msgstr "Počet strán: {n}, bez záložiek"
 #, fuzzy
 msgid "{n} pages could not be searched; results are incomplete."
 msgstr "Počet strán, ktoré sa nepodarilo prehľadať: {n}. Výsledky sú neúplné."
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
+msgstr ""
 
 #, fuzzy
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."

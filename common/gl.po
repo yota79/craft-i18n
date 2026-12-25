@@ -37,6 +37,24 @@ msgstr "32 bits/píxel"
 msgid "8 bit"
 msgstr "8 bits"
 
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
 msgid "About"
 msgstr "Sobre"
 
@@ -148,6 +166,12 @@ msgstr "Todas as páxinas"
 msgid "All Slices"
 msgstr "Todos os sectores"
 
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
 msgid "Alpha"
 msgstr "Alfa"
 
@@ -177,6 +201,9 @@ msgstr "Animación"
 
 msgid "Animation effects"
 msgstr "Efectos de animación"
+
+msgid "Answer the question about downloads first."
+msgstr ""
 
 msgid "Anti-Alias"
 msgstr "Suavizado"
@@ -211,6 +238,12 @@ msgstr "Aplicar conxunto de datos"
 
 msgid "Apply to:"
 msgstr "Aplicar a:"
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
+msgstr ""
 
 msgid "Arc"
 msgstr "Arco"
@@ -455,8 +488,20 @@ msgstr "Arpilleira"
 msgid "Calculate"
 msgstr "Calcular"
 
+msgid "Can't open the font list"
+msgstr ""
+
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
 
 msgid "Canvas"
 msgstr "Lenzo"
@@ -758,6 +803,12 @@ msgstr "Esquinas"
 msgid "Correction"
 msgstr "Corrección"
 
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
 msgid "Couldn't open {name}: {e}"
 msgstr "Non foi posíbel abrir {name}: {e}"
 
@@ -765,6 +816,12 @@ msgstr "Non foi posíbel abrir {name}: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Non foi posíbel abrir {name}: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
 
 msgid "Country"
 msgstr "País"
@@ -777,6 +834,9 @@ msgstr "Profundidade das gretas"
 
 msgid "Crack Spacing"
 msgstr "Espazamento das gretas"
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr ""
 
 msgid "Create"
 msgstr "Crear"
@@ -1054,6 +1114,9 @@ msgstr "Abaixo"
 msgid "Download"
 msgstr "Descargar"
 
+msgid "Download canceled."
+msgstr ""
+
 msgid "Draft"
 msgstr "Borrador"
 
@@ -1315,6 +1378,15 @@ msgstr "Recheo:"
 msgid "Filter"
 msgstr "Filtro"
 
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Find"
 msgstr "Buscar"
 
@@ -1374,6 +1446,9 @@ msgstr "Cartafol"
 
 msgid "Font"
 msgstr "Tipo de letra"
+
+msgid "Font list from {date}"
+msgstr ""
 
 msgid "Font Size"
 msgstr "Tamaño do tipo de letra"
@@ -1603,6 +1678,9 @@ msgstr "Ocultar todo"
 msgid "Hide Grid"
 msgstr "Ocultar grella"
 
+msgid "Hide installed fonts"
+msgstr ""
+
 msgid "Hide Others"
 msgstr "Ocultar outros"
 
@@ -1713,6 +1791,9 @@ msgstr "Interior"
 
 msgid "Inspect Document"
 msgstr "Inspeccionar documento"
+
+msgid "Install All"
+msgstr ""
 
 msgid "Install Plug-in"
 msgstr "Instalar complemento"
@@ -1870,6 +1951,9 @@ msgstr "Esquerda"
 msgid "Left Diagonal"
 msgstr "Diagonal esquerda"
 
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
 msgid "Left to Right"
 msgstr "De esquerda a dereita"
 
@@ -1920,6 +2004,9 @@ msgstr "Bibliotecas"
 
 msgid "Library"
 msgstr "Biblioteca"
+
+msgid "License text"
+msgstr ""
 
 msgid "Light"
 msgstr "Claro"
@@ -2182,6 +2269,12 @@ msgstr "Monocromo"
 msgid "More"
 msgstr "Máis"
 
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
+
 msgid "Mosaic"
 msgstr "Mosaico"
 
@@ -2302,6 +2395,9 @@ msgstr "Sen documento"
 msgid "No document open"
 msgstr "Ningún documento aberto"
 
+msgid "No fonts match “{text}”"
+msgstr ""
+
 msgid "No limit"
 msgstr "Sen límite"
 
@@ -2379,6 +2475,9 @@ msgstr "Activado"
 
 msgid "Only Web Colors"
 msgstr "Só cores web"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr ""
 
 msgid "Opacity"
 msgstr "Opacidade"
@@ -2665,6 +2764,9 @@ msgstr "Presión"
 msgid "Preview"
 msgstr "Vista previa"
 
+msgid "Preview of {family} unavailable"
+msgstr ""
+
 msgid "Previous"
 msgstr "Anterior"
 
@@ -2836,6 +2938,9 @@ msgstr "Retirar fondo"
 msgid "Remove from favorites"
 msgstr "Retirar de favoritos"
 
+msgid "Remove {family}?"
+msgstr ""
+
 msgid "Rename"
 msgstr "Renomear"
 
@@ -2853,6 +2958,9 @@ msgstr "Repetir"
 
 msgid "Replace"
 msgstr "Substituír"
+
+msgid "Replace {family}?"
+msgstr ""
 
 msgid "Replace:"
 msgstr "Substituír:"
@@ -2968,8 +3076,14 @@ msgstr "Regras e grellas"
 msgid "Russian"
 msgstr "Ruso"
 
+msgid "Same name installed"
+msgstr ""
+
 msgid "Sample Size"
 msgstr "Tamaño da mostra"
+
+msgid "Samples load when you reconnect."
+msgstr ""
 
 msgid "Sandstone"
 msgstr "Arenisca"
@@ -3051,6 +3165,9 @@ msgstr "Segmentos"
 
 msgid "Select"
 msgstr "Seleccionar"
+
+msgid "Select a font to see its styles."
+msgstr ""
 
 msgid "Select All"
 msgstr "Seleccionar todo"
@@ -3163,11 +3280,20 @@ msgstr "Amosar guías"
 msgid "Show in Folder"
 msgstr "Amosar no cartafol"
 
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
 msgid "Show Mask"
 msgstr "Amosar máscara"
 
 msgid "Show Mesh"
 msgstr "Amosar malla"
+
+msgid "Show Notice"
+msgstr ""
 
 msgid "Show Rulers"
 msgstr "Amosar regras"
@@ -3252,6 +3378,9 @@ msgstr "Suavidade"
 
 msgid "Solarize"
 msgstr "Solarizar"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr ""
 
 msgid "Sort"
 msgstr "Ordenar"
@@ -3475,17 +3604,35 @@ msgstr "Texto:"
 msgid "Texture"
 msgstr "Textura"
 
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
 msgid "The passwords don't match."
 msgstr "Os contrasinais non coinciden."
 
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
+
 msgid "Theme"
 msgstr "Tema"
+
+msgid "There are no font files to remove."
+msgstr ""
 
 msgid "Thickness"
 msgstr "Grosor"
 
 msgid "This document has no bookmarks."
 msgstr "Este documento non ten marcadores."
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr ""
 
 msgid "Threshold"
 msgstr "Umbral"
@@ -3576,6 +3723,9 @@ msgstr "Reventado…"
 
 msgid "Triangle"
 msgstr "Triángulo"
+
+msgid "Try {family} again"
+msgstr ""
 
 msgid "Turbulent"
 msgstr "Turbulento"
@@ -3799,6 +3949,9 @@ msgstr "Si"
 msgid "yesterday"
 msgstr "onte"
 
+msgid "You're offline"
+msgstr ""
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Os seus cambios perderanse se non os garda."
 
@@ -3819,6 +3972,27 @@ msgstr "Reducir"
 
 msgid "Zoom Tool"
 msgstr "Ferramenta de zoom"
+
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3893,6 +4067,18 @@ msgstr ""
 
 msgctxt "unit"
 msgid "{n} TiB"
+msgstr ""
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
 msgstr ""
 
 msgid "−Bin"

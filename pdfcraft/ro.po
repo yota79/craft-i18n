@@ -37,6 +37,9 @@ msgstr " pe pagina {p}"
 msgid " · password-protected"
 msgstr " · protejat cu parolă"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -208,6 +211,9 @@ msgstr "O aplicație PDF open-source, clean-room, scrisă în Rust. MIT OR Apach
 msgid "A CMap maps a character code to a CID above 65535"
 msgstr ""
 
+msgid "a colour couldn't be computed, so part of the page is painted in a fallback colour"
+msgstr ""
+
 msgid "A colour image is drawn at {} ppi"
 msgstr "O imagine color este desenată la {} ppi"
 
@@ -247,6 +253,9 @@ msgstr "un document trebuie să păstreze cel puțin o pagină"
 msgid "A document needs at least one page: copy instead"
 msgstr "Un document are nevoie de cel puțin o pagină: copiați în schimb"
 
+msgid "A document script couldn't run: {detail}"
+msgstr ""
+
 msgid "A document timestamp covers the whole file and is no one's signature, so it can't be removed on its own."
 msgstr "Un marcaj temporal al documentului acoperă întregul fișier și nu este semnătura nimănui, așa că nu poate fi eliminat separat."
 
@@ -261,6 +270,9 @@ msgstr "Un font nu este încorporat"
 
 msgid "A form field has additional actions"
 msgstr "Un câmp de formular are acțiuni suplimentare"
+
+msgid "A form field has text that can't be kept yet."
+msgstr ""
 
 msgid "A form XObject is a transparency group"
 msgstr "Un XObject de formular este un grup de transparență"
@@ -379,6 +391,9 @@ msgstr "O adnotare PrinterMark se suprapune peste TrimBox sau ArtBox"
 msgid "A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸"
 msgstr ""
 
+msgid "A run numbers at most {n} files."
+msgstr ""
+
 msgid "A script"
 msgstr "Un script"
 
@@ -438,6 +453,9 @@ msgstr "un tabel are între 1 și {max} rânduri"
 
 msgid "A table that runs across pages stays together; the pages follow one another down the sheet."
 msgstr "Un tabel care se întinde pe mai multe pagini rămâne întreg; paginile se succed pe foaie, una sub alta."
+
+msgid "a Type 3 font has no widths, so its glyphs are spaced by their procedures"
+msgstr ""
 
 msgid "A {} action isn't allowed"
 msgstr "O acțiune {} nu este permisă"
@@ -511,6 +529,9 @@ msgstr "Indicatorul de permisiune pentru accesibilitate este setat"
 msgid "Accessibility Report"
 msgstr "Raport de accesibilitate"
 
+msgid "Accessibility results"
+msgstr ""
+
 msgid "Acres"
 msgstr ""
 
@@ -525,6 +546,12 @@ msgstr "Acrobat 7.0 și ulterior (AES pe 128 de biți)"
 
 msgid "Acrobat X and later (256-bit AES)"
 msgstr "Acrobat X și ulterior (AES pe 256 de biți)"
+
+msgid "Action"
+msgstr ""
+
+msgid "Action name"
+msgstr ""
 
 msgid "Action name:"
 msgstr "Nume acțiune:"
@@ -633,6 +660,12 @@ msgstr "Adăugare fundal"
 
 msgid "Add background…"
 msgstr "Adăugare fundal…"
+
+msgid "Add Bates Numbering to Files"
+msgstr ""
+
+msgid "Add Bates numbering to files…"
+msgstr ""
 
 msgid "Add Bates numbering…"
 msgstr "Adăugare numerotare Bates…"
@@ -799,6 +832,12 @@ msgstr "Adăugare notă"
 msgid "Add strikethrough"
 msgstr "Adăugare tăiere cu o linie"
 
+msgid "Add tab to group"
+msgstr ""
+
+msgid "Add tab to new group"
+msgstr ""
+
 msgid "Add text"
 msgstr "Adăugare text"
 
@@ -859,6 +898,9 @@ msgstr "Adăugat de mai multe ori"
 msgid "Added text"
 msgstr "Text adăugat"
 
+msgid "Added text frame"
+msgstr ""
+
 msgid "Added the first {n} files in {folder}"
 msgstr "Au fost adăugate primele {n} fișiere din {folder}"
 
@@ -905,6 +947,9 @@ msgid "Advanced…"
 msgstr "Advanced…"
 
 msgid "After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes."
+msgstr ""
+
+msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
 msgid "AI Assistant"
@@ -1066,6 +1111,9 @@ msgstr "O imagine sau un formular are informații OPI"
 msgid "An image uses {} colour"
 msgstr "O imagine folosește culoare {}"
 
+msgid "an image's colour table is malformed, so it may be drawn wrongly or not at all"
+msgstr ""
+
 msgid "An indexed colour space's table is too short to convert"
 msgstr "Tabelul unui spațiu de culoare indexat este prea scurt pentru a fi convertit"
 
@@ -1077,6 +1125,9 @@ msgstr ""
 
 msgid "An object has additional actions (/AA)"
 msgstr "Un obiect are acțiuni suplimentare (/AA)"
+
+msgid "an older header and footer (replaced with all others on those pages)"
+msgstr ""
 
 msgid "An open-source PDF workbench — local, private, and scriptable."
 msgstr "Un spațiu de lucru PDF open-source: local, privat și scriptabil."
@@ -1106,6 +1157,9 @@ msgid "Another file dialog is still open. Finish with it first."
 msgstr "Un alt dialog de fișiere este încă deschis. Terminați întâi cu el."
 
 msgid "Another link request is awaiting your permission. Respond to it, then try opening the document again."
+msgstr ""
+
+msgid "Answer"
 msgstr ""
 
 msgid "Any except extracting pages"
@@ -1190,6 +1244,12 @@ msgstr "Mască arbitrară"
 msgid "Archive documents"
 msgstr "Arhivare documente"
 
+msgid "Are you Sure you want to delete these {n} pages?"
+msgstr ""
+
+msgid "Are you Sure you want to delete this page?"
+msgstr ""
+
 msgid "Area unit"
 msgstr ""
 
@@ -1261,6 +1321,9 @@ msgstr "Cel puțin o semnătură este nevalidă."
 
 msgid "At most"
 msgstr "Cel mult"
+
+msgid "At most (MB)"
+msgstr ""
 
 msgid "At the current {ppi} ppi this line should measure {length} {unit}."
 msgstr ""
@@ -1429,6 +1492,9 @@ msgstr "Înaintea numărului"
 msgid "Behind text and images"
 msgstr "În spatele textului și imaginilor"
 
+msgid "Beside each original"
+msgstr ""
+
 msgid "Best for: a step up in quality, still light"
 msgstr ""
 
@@ -1489,11 +1555,17 @@ msgstr "Amestecă cu conținutul paginii"
 msgid "bold"
 msgstr ""
 
+msgid "Bold is determined by the selected document font"
+msgstr ""
+
 msgid "Booklet"
 msgstr "Broșură"
 
 msgid "Booklet subset:"
 msgstr "Subset broșură:"
+
+msgid "Bookmark"
+msgstr ""
 
 msgid "Bookmark options"
 msgstr "Opțiuni semne de carte"
@@ -1534,6 +1606,9 @@ msgstr ""
 msgid "Bottom left"
 msgstr "Stânga jos"
 
+msgid "Bottom margin"
+msgstr ""
+
 msgid "Bottom right"
 msgstr "Dreapta jos"
 
@@ -1548,6 +1623,9 @@ msgstr ""
 
 msgid "Box"
 msgstr "Casetă"
+
+msgid "Box edge marks: bleed has one tick, trim has two, and art has three."
+msgstr ""
 
 msgid "Bring All to Front"
 msgstr "Aducere toate în față"
@@ -1591,6 +1669,9 @@ msgstr "Butoanele cu același nume și valoare se selectează împreună"
 msgid "by"
 msgstr ""
 
+msgid "By name at time, date"
+msgstr ""
+
 msgid "By the standard device formulas; profiles are not applied."
 msgstr "După formulele standard ale dispozitivelor; profilurile nu se aplică."
 
@@ -1603,8 +1684,14 @@ msgstr ""
 msgid "CAdES signature envelope"
 msgstr ""
 
+msgid "Calculation"
+msgstr ""
+
 msgid "Calculation order"
 msgstr "Calculation order"
+
+msgid "Calculation order links"
+msgstr ""
 
 msgid "Calibrate from two points"
 msgstr "Calibrare din două puncte"
@@ -1617,6 +1704,9 @@ msgstr ""
 
 msgid "Callout"
 msgstr "Casetă explicativă"
+
+msgid "Camera image"
+msgstr ""
 
 msgid "Can't be read: {e}"
 msgstr "Nu poate fi citit: {e}"
@@ -1653,6 +1743,9 @@ msgstr "Driverul cardului (PKCS #11)"
 
 msgid "Card PIN"
 msgstr "PIN-ul cardului"
+
+msgid "Card size"
+msgstr ""
 
 msgid "Case-sensitive"
 msgstr "Sensibil la majuscule"
@@ -1692,6 +1785,12 @@ msgstr "Certificat"
 
 msgid "Certificate authority"
 msgstr "Autoritate de certificare"
+
+msgid "Certificate chain"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
 
 msgid "Certificate encryption will be applied when you save"
 msgstr "Criptarea cu certificat se va aplica la salvare"
@@ -1764,6 +1863,9 @@ msgstr "Schimbare cuvinte cheie"
 
 msgid "Change link properties"
 msgstr "Modificare proprietăți link"
+
+msgid "Change marked text"
+msgstr ""
 
 msgid "Change reading options"
 msgstr "Schimbare opțiuni de citire"
@@ -1912,6 +2014,9 @@ msgstr ""
 msgid "Checking Options ({on} of 32 in all categories)"
 msgstr "Opțiuni de verificare ({on} din 32 în toate categoriile)"
 
+msgid "Checking Options ({on} of {all} in all categories)"
+msgstr ""
+
 msgid "Checking pages…"
 msgstr "Se verifică paginile…"
 
@@ -1936,6 +2041,9 @@ msgstr "Verificări trecute"
 msgid "Chinese (Simplified) and English"
 msgstr ""
 
+msgid "Choices"
+msgstr ""
+
 msgid "Choose a control point inside the viewport."
 msgstr ""
 
@@ -1953,6 +2061,9 @@ msgstr "Alegeți un folder pentru fișierele exportate"
 
 msgid "Choose a folder for the extracted pages"
 msgstr "Alegeți un folder pentru paginile extrase"
+
+msgid "Choose a folder for the numbered copies"
+msgstr ""
 
 msgid "Choose a folder for the results"
 msgstr "Alegeți un folder pentru rezultate"
@@ -1974,6 +2085,9 @@ msgstr "Alegeți un aspect:"
 
 msgid "Choose a logo"
 msgstr "Alegere logo"
+
+msgid "Choose a photo"
+msgstr ""
 
 msgid "Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved."
 msgstr "Alegeți o imagine PNG sau JPEG (până la 4 MiB). Transparența se păstrează."
@@ -2059,6 +2173,9 @@ msgstr ""
 msgid "Choose three points on the circle."
 msgstr ""
 
+msgid "Choose where the number goes."
+msgstr ""
+
 msgid "Choose where to save the signed file. The service signs it once you have."
 msgstr "Alegeți unde se salvează fișierul semnat. Serviciul îl semnează după ce ați ales."
 
@@ -2077,6 +2194,9 @@ msgid_plural "Cleaned up the scans on {n} pages."
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "Cleaning up scans"
+msgstr ""
 
 msgid "Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are."
 msgstr ""
@@ -2171,6 +2291,9 @@ msgstr "Închidere fereastră pop-up a comentariului"
 msgid "Close file"
 msgstr "Închidere fișier"
 
+msgid "Close group"
+msgstr ""
+
 msgid "Close menu"
 msgstr ""
 
@@ -2221,6 +2344,9 @@ msgstr "Culoarea CMYK necesită o condiție de imprimare CMYK"
 
 msgid "Code sent"
 msgstr "Cod trimis"
+
+msgid "Code set"
+msgstr ""
 
 msgid "Collapse all"
 msgstr "Restrângere toate"
@@ -2285,6 +2411,9 @@ msgstr "Coloana {n}"
 msgid "Columns and rows must each be 1 to 99."
 msgstr ""
 
+msgid "Comb characters:"
+msgstr ""
+
 msgid "Comb of"
 msgstr "Pieptene de"
 
@@ -2330,6 +2459,9 @@ msgstr "Comentare și revizuire"
 msgid "Comment list"
 msgstr "Listă comentarii"
 
+msgid "Comment under the pointer"
+msgstr ""
+
 msgid "Commenting"
 msgstr "Comentare"
 
@@ -2350,6 +2482,9 @@ msgstr "Comentarii și câmpuri de formular"
 
 msgid "Comments and markups"
 msgstr "Comentarii și marcaje"
+
+msgid "Comments of this kind have no tool to set defaults for"
+msgstr ""
 
 msgid "Comments only"
 msgstr "Doar comentarii"
@@ -2546,6 +2681,9 @@ msgstr "Copiat: {what}"
 msgid "Copied!"
 msgstr ""
 
+msgid "Copies beside the originals need a name ending, so they don't replace them."
+msgstr ""
+
 msgid "Copies, two-sided printing and colour are chosen in the browser's print dialog."
 msgstr "Copiile, imprimarea față-verso și culoarea se aleg în dialogul de imprimare al browserului."
 
@@ -2567,11 +2705,23 @@ msgstr "Copiați mai întâi comentarii"
 msgid "Copy example"
 msgstr ""
 
+msgid "Copy field into grid"
+msgstr ""
+
 msgid "Copy Image"
 msgstr "Copiere imagine"
 
 msgid "Copy Image in Original Format"
 msgstr "Copiere imagine în formatul original"
+
+msgid "Copy into Grid"
+msgstr ""
+
+msgid "Copy into Grid…"
+msgstr ""
+
+msgid "Copy name ending"
+msgstr ""
 
 msgid "Copy or cut pages first"
 msgstr "Copiați sau decupați întâi pagini"
@@ -2620,6 +2770,9 @@ msgstr ""
 
 msgid "Corrected scan"
 msgstr "Scanare corectată"
+
+msgid "Corrected text"
+msgstr ""
 
 msgid "Corrected text (Enter commits)"
 msgstr ""
@@ -2687,6 +2840,9 @@ msgstr "Nu s-a putut importa imaginea semnăturii: {e}"
 msgid "Couldn't insert from clipboard: {e}"
 msgstr ""
 
+msgid "couldn't number {name}: {e}"
+msgstr ""
+
 msgid "Couldn't open revision {n}: {e}"
 msgstr "Nu s-a putut deschide revizia {n}: {e}"
 
@@ -2703,6 +2859,9 @@ msgid "Couldn't open the signed version: {e}"
 msgstr "Nu s-a putut deschide versiunea semnată: {e}"
 
 msgid "Couldn't open Windows default app settings: {error}"
+msgstr ""
+
+msgid "couldn't open {name}: {e}"
 msgstr ""
 
 msgid "Couldn't optimize the file"
@@ -2725,6 +2884,9 @@ msgstr "Nu s-a putut citi profilul ICC {name}: {e}"
 
 msgid "Couldn't read {name}: {e}"
 msgstr "Nu s-a putut citi {name}: {e}"
+
+msgid "couldn't read {name}: {e}"
+msgstr ""
 
 msgid "Couldn't recover {name}: {e}"
 msgstr "Nu s-a putut recupera {name}: {e}"
@@ -2852,6 +3014,9 @@ msgstr "Creare PDF din clipboard"
 msgid "Create PDF from file…"
 msgstr "Creare PDF din fișier…"
 
+msgid "Create PDF from Images"
+msgstr ""
+
 msgid "Create PDF from images"
 msgstr "Creare PDF din imagini"
 
@@ -2970,6 +3135,9 @@ msgstr "Font personalizat"
 msgid "Custom page…"
 msgstr "Pagină personalizată…"
 
+msgid "Custom properties"
+msgstr ""
+
 msgid "Custom role"
 msgstr ""
 
@@ -2985,13 +3153,25 @@ msgstr "Selecție personalizată"
 msgid "Custom size"
 msgstr "Dimensiune personalizată"
 
+msgid "Custom stamp"
+msgstr ""
+
+msgid "Custom stamps"
+msgstr ""
+
 msgid "Custom stamps arrive on the web with file pickers for images"
 msgstr "Ștampilele personalizate vin pe web odată cu selectoarele de fișiere pentru imagini"
+
+msgid "Custom text"
+msgstr ""
 
 msgid "Custom text:"
 msgstr "Text personalizat:"
 
 msgid "Custom theme"
+msgstr ""
+
+msgid "Custom zoom (%)"
 msgstr ""
 
 msgid "Custom:"
@@ -3188,6 +3368,9 @@ msgstr "Ștergere pagină"
 msgid "Delete page {label}"
 msgstr "Ștergere pagina {label}"
 
+msgid "Delete page?"
+msgstr ""
+
 msgid "Delete pages"
 msgstr "Ștergere pagini"
 
@@ -3307,6 +3490,9 @@ msgstr "Se folosește DeviceRGB, dar intenția de ieșire PDF/A nu este un profi
 msgid "Diagnostic details"
 msgstr "Detalii de diagnosticare"
 
+msgid "Differences"
+msgstr ""
+
 msgid "Digital ID"
 msgstr "ID digital"
 
@@ -3315,6 +3501,9 @@ msgstr "Parola ID-ului digital"
 
 msgid "Digital ID required"
 msgstr "ID digital necesar"
+
+msgid "Digital IDs"
+msgstr ""
 
 msgid "Digital Signature"
 msgstr "Semnătură digitală"
@@ -3505,6 +3694,9 @@ msgstr "Marcaj temporal al documentului"
 msgid "Document title is showing in title bar"
 msgstr "Titlul documentului apare în bara de titlu"
 
+msgid "Document view"
+msgstr ""
+
 msgid "Document: {name}"
 msgstr "Document: {name}"
 
@@ -3553,6 +3745,9 @@ msgstr ""
 msgid "Download with Ollama"
 msgstr ""
 
+msgid "Downloaded measurements."
+msgstr ""
+
 msgid "Downloaded {name}"
 msgstr "S-a descărcat {name}"
 
@@ -3583,6 +3778,9 @@ msgstr ""
 
 msgid "Downsample to"
 msgstr "Reeșantionare la"
+
+msgid "DPI"
+msgstr ""
 
 msgid "DPI sets the printed page size without resampling the image."
 msgstr "DPI stabilește dimensiunea paginii imprimate fără a reeșantiona imaginea."
@@ -3695,6 +3893,12 @@ msgstr "Plasați aici PDF-uri sau foldere, sau alegeți-le."
 msgid "Drop PDFs, images, text files or folders here, or choose them."
 msgstr "Plasați aici PDF-uri, imagini, fișiere text sau foldere, sau alegeți-le."
 
+msgid "Drop to add the files"
+msgstr ""
+
+msgid "Drop to open the files"
+msgstr ""
+
 msgid "Drop-down list"
 msgstr "Listă derulantă"
 
@@ -3733,6 +3937,9 @@ msgstr "Duplicare pagini: câmpuri redenumite"
 
 msgid "Duplicate Tab"
 msgstr "Duplicare filă"
+
+msgid "Duplicate tab"
+msgstr ""
 
 msgid "Dynamic XFA form laid out from its template: {pages}, {fields}."
 msgstr "Formular XFA dinamic, așezat după șablonul său: {pages}, {fields}."
@@ -3860,6 +4067,9 @@ msgstr "Editare text…"
 
 msgid "Edit this PDF"
 msgstr "Editează acest PDF"
+
+msgid "Edit toolbar"
+msgstr ""
 
 msgid "Edit {field}'s formula"
 msgstr "Edit {field}'s formula"
@@ -4007,6 +4217,9 @@ msgid "Enter the permissions password to allow combining"
 msgstr "Introduceți parola de permisiuni pentru a permite combinarea"
 
 msgid "Enter token PIN"
+msgstr ""
+
+msgid "Enter valid page numbers"
 msgstr ""
 
 msgid "Entire page"
@@ -4250,6 +4463,9 @@ msgstr "S-a exportat {name}"
 msgid "Exported {n} images"
 msgstr "Au fost exportate {n} imagini"
 
+msgid "Exporting"
+msgstr ""
+
 msgid "Exporting… {d} of {t}"
 msgstr "Se exportă… {d} din {t}"
 
@@ -4375,6 +4591,9 @@ msgstr "Câmp: {field} pe pagina {p}"
 msgid "Fields to reset (comma-separated; empty: all)"
 msgstr "Câmpuri de resetat (separate prin virgulă; gol: toate)"
 
+msgid "Figure"
+msgstr ""
+
 msgid "Figure {i} of {n}{page}"
 msgstr "Figura {i} din {n}{page}"
 
@@ -4416,6 +4635,9 @@ msgstr "Fișiere pentru {name}"
 
 msgid "Files you open in PdfCraft appear here. Drop a PDF anywhere to open it."
 msgstr "Fișierele pe care le deschideți în PdfCraft apar aici. Plasați un PDF oriunde pentru a-l deschide."
+
+msgid "Files, numbered in this order"
+msgstr ""
 
 msgid "Fill & Sign"
 msgstr "Completare și semnare"
@@ -4547,6 +4769,9 @@ msgid "Finding document fonts…"
 msgstr "Se caută fonturile documentului…"
 
 msgid "Finding fields… page {d} of {t}"
+msgstr ""
+
+msgid "Finding printers…"
 msgstr ""
 
 msgid "Finish composing text before applying this action."
@@ -4873,6 +5098,9 @@ msgstr "completare formular"
 msgid "Form fill-in and digital signatures"
 msgstr "Completarea formularelor și semnături digitale"
 
+msgid "Form mode"
+msgstr ""
+
 msgid "Form sent to {url} (HTTP {status})."
 msgstr ""
 
@@ -4934,6 +5162,9 @@ msgstr "Din culoarea"
 msgid "From Finder: select files, then right-click > Quick Actions > Combine files in PdfCraft. Not listed? Turn it on once under Quick Actions > Customize."
 msgstr "Din Finder: selectați fișierele, apoi clic dreapta > Acțiuni rapide > Combine files in PdfCraft. Nu apare? Activați-o o dată la Acțiuni rapide > Personalizare."
 
+msgid "From page"
+msgstr ""
+
 msgid "From scanner…"
 msgstr "From scanner…"
 
@@ -4968,6 +5199,9 @@ msgid "Full screen mode"
 msgstr "Mod ecran complet"
 
 msgid "Full screen mode ({key}); Esc leaves it"
+msgstr ""
+
+msgid "Full screen mode with menu bar"
 msgstr ""
 
 msgid "Full-side strip"
@@ -5048,6 +5282,9 @@ msgstr ""
 msgid "Grid offset from top edge"
 msgstr ""
 
+msgid "Group name"
+msgstr ""
+
 msgid "Group select"
 msgstr "Selectare grup"
 
@@ -5093,6 +5330,9 @@ msgstr "Are acțiuni JavaScript (rulate în M6)"
 msgid "Header and footer"
 msgstr "Antet și subsol"
 
+msgid "Header and footer text"
+msgstr ""
+
 msgid "Header cells (TH) tell listeners what each column or row holds. Mark the header cells."
 msgstr "Celulele de antet (TH) le spun ascultătorilor ce conține fiecare coloană sau rând. Marcați celulele de antet."
 
@@ -5122,6 +5362,9 @@ msgstr ""
 
 msgid "Held by the printer"
 msgstr "Reținută de imprimantă"
+
+msgid "Held for a capture"
+msgstr ""
 
 msgid "Help…"
 msgstr "Ajutor…"
@@ -5210,6 +5453,9 @@ msgstr "Evidențiere acoperire peste"
 msgid "Highlight fields"
 msgstr "Evidențiere câmpuri"
 
+msgid "Highlight Style"
+msgstr ""
+
 msgid "Highlight Style:"
 msgstr "Stil evidențiere:"
 
@@ -5239,6 +5485,9 @@ msgid "Home / End"
 msgstr "Home / End"
 
 msgid "Horizontal coordinates"
+msgstr ""
+
+msgid "Horizontal offset from centre"
 msgstr ""
 
 msgid "Horizontal reversed"
@@ -5286,6 +5535,9 @@ msgstr "Imagine (PNG)"
 msgid "Image field"
 msgstr "Câmp imagine"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Imagine lipită"
 
@@ -5331,6 +5583,12 @@ msgstr "Importare {name}"
 msgid "Importing data arrives on the web with file pickers for data files"
 msgstr "Importarea datelor vine pe web odată cu selectoarele de fișiere pentru fișiere de date"
 
+msgid "In a bar at the top"
+msgstr ""
+
+msgid "In a folder I choose"
+msgstr ""
+
 msgid "In multiple files"
 msgstr "În mai multe fișiere"
 
@@ -5345,6 +5603,9 @@ msgstr "Folosire Flate în locul LZW pentru fluxurile codate LZW"
 
 msgid "In tab order"
 msgstr "În ordinea filelor"
+
+msgid "In the rail"
+msgstr ""
 
 msgid "In this file"
 msgstr "În acest fișier"
@@ -5602,6 +5863,9 @@ msgstr "era încă în document după aceea, așa că modificarea a fost anulat�
 msgid "italic"
 msgstr ""
 
+msgid "Italic is determined by the selected document font"
+msgstr ""
+
 msgid "Item List"
 msgstr "Listă elemente"
 
@@ -5617,6 +5881,9 @@ msgstr "textul său alternativ se află în interiorul altui element și nu va f
 msgid "its alternate text, actual text or expansion has no language (Lang)"
 msgstr "textul său alternativ, textul real sau expansiunea nu are limbă (Lang)"
 
+msgid "Its certificate chains to {} in the trust list “{}”."
+msgstr ""
+
 msgid "its ID is another Note's too"
 msgstr "ID-ul său este și al altei Note"
 
@@ -5628,6 +5895,12 @@ msgstr "Scriptul său citește și câmpuri ale căror nume le construiește în
 
 msgid "Its security settings don't allow copying pages"
 msgstr "Setările sale de securitate nu permit copierea paginilor"
+
+msgid "Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}."
+msgstr ""
+
+msgid "Its {standard} identification was written back on its own."
+msgstr ""
 
 msgid "January"
 msgstr "Ianuarie"
@@ -5849,6 +6122,9 @@ msgstr "Text antet stânga"
 msgid "Left image"
 msgstr ""
 
+msgid "Left margin"
+msgstr ""
+
 msgid "Left out: {names}"
 msgstr "Omise: {names}"
 
@@ -5885,6 +6161,9 @@ msgstr ""
 msgid "Like macOS (fuller strokes, sub-pixel placement)"
 msgstr "Ca pe macOS (trasee mai pline, poziționare subpixel)"
 
+msgid "Limit characters:"
+msgstr ""
+
 msgid "Limit of"
 msgstr "Limită de"
 
@@ -5897,11 +6176,20 @@ msgstr "Culoarea liniei"
 msgid "Line ending"
 msgstr "Capăt de linie"
 
+msgid "Line ending {n}"
+msgstr ""
+
 msgid "Line opacity"
 msgstr "Opacitatea liniei"
 
+msgid "Line Style"
+msgstr ""
+
 msgid "Line Style:"
 msgstr "Stil linie:"
+
+msgid "Line Thickness"
+msgstr ""
 
 msgid "Line thickness"
 msgstr "Grosime linie"
@@ -5932,6 +6220,9 @@ msgstr "Aspect link"
 
 msgid "Link Properties"
 msgstr "Proprietăți link"
+
+msgid "Link Type"
+msgstr ""
 
 msgid "Link Type:"
 msgstr "Tip link:"
@@ -6031,6 +6322,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo și nume"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -6177,6 +6471,9 @@ msgstr "Marcare interval de pagini"
 msgid "Mark pages for redaction"
 msgstr "Marcare pagini pentru anonimizare"
 
+msgid "Mark the selected text instead"
+msgstr ""
+
 msgid "Mark this page as reviewed (Ctrl+T)"
 msgstr ""
 
@@ -6185,6 +6482,9 @@ msgstr "Marcare cu bifă"
 
 msgid "Marked"
 msgstr "Marcat"
+
+msgid "Marked content"
+msgstr ""
 
 msgid "MarkInfo Suspects is true: the tags are marked as unreliable"
 msgstr "MarkInfo Suspects este true: etichetele sunt marcate ca nesigure"
@@ -6241,6 +6541,9 @@ msgstr ""
 msgid "Measure area"
 msgstr "Măsurare arie"
 
+msgid "Measure diameter"
+msgstr ""
+
 msgid "Measure distance"
 msgstr "Măsurare distanță"
 
@@ -6252,6 +6555,9 @@ msgstr ""
 
 msgid "Measure perimeter"
 msgstr "Măsurare perimetru"
+
+msgid "Measure radius"
+msgstr ""
 
 msgid "Measured length"
 msgstr ""
@@ -6270,6 +6576,9 @@ msgstr "Aliniere la măsurare"
 
 msgid "Measuring tool"
 msgstr "Instrument de măsurare"
+
+msgid "Measuring…"
+msgstr ""
 
 msgid "MEDIUM (70-89%)"
 msgstr ""
@@ -6343,6 +6652,9 @@ msgstr ""
 
 msgid "Modern print"
 msgstr "Tipar modern"
+
+msgid "Modes"
+msgstr ""
 
 msgid "Modify page"
 msgstr "Modificare pagină"
@@ -6458,6 +6770,9 @@ msgstr "Mutare etichetă mai târziu"
 msgid "Move the format bar"
 msgstr ""
 
+msgid "Move to another group"
+msgstr ""
+
 msgid "Move to group"
 msgstr "Mutare în grup"
 
@@ -6502,6 +6817,9 @@ msgstr "Mai multe cuvinte sau expresii"
 
 msgid "Multiplies the background with the page: white areas show it and text stays dark."
 msgstr "Înmulțește fundalul cu pagina: zonele albe îl arată, iar textul rămâne închis."
+
+msgid "My stamps"
+msgstr ""
 
 msgid "N or {row} is the row number, {col} the column number, {seq} the cell number. With none of them, the row number goes last."
 msgstr "N sau {row} este numărul rândului, {col} numărul coloanei, {seq} numărul celulei. Dacă nu apare niciunul, numărul rândului se pune la sfârșit."
@@ -6604,6 +6922,12 @@ msgstr "Fișier nou:"
 
 msgid "New file: {name}"
 msgstr "Fișier nou: {name}"
+
+msgid "New group"
+msgstr ""
+
+msgid "New tab in group"
+msgstr ""
 
 msgid "New tag"
 msgstr "Etichetă nouă"
@@ -6736,6 +7060,9 @@ msgstr "Paginile nu folosesc niciun font."
 
 msgid "No form fields were detected"
 msgstr "Nu s-a detectat niciun câmp de formular"
+
+msgid "No free file name for {name}"
+msgstr ""
 
 msgid "No guide set has the shortcut {n}"
 msgstr ""
@@ -7062,6 +7389,9 @@ msgstr "Nimic de anulat"
 msgid "nothing to undo"
 msgstr "nimic de anulat"
 
+msgid "Nothing was numbered: {reason}"
+msgstr ""
+
 msgid "November"
 msgstr "Noiembrie"
 
@@ -7084,10 +7414,16 @@ msgstr "Numerotare pagini"
 msgid "Number pages…"
 msgstr "Numerotare pagini…"
 
+msgid "Numbered copies are written; the original files are not changed."
+msgstr ""
+
 msgid "Numbered list"
 msgstr "Numbered list"
 
 msgid "OCR complete — no text recognized on this page."
+msgstr ""
+
+msgid "OCR options"
 msgstr ""
 
 msgid "OCR results rejected."
@@ -7186,6 +7522,9 @@ msgstr "Un cuvânt sau o expresie pe rând"
 msgid "One {f} file per page, named after the document."
 msgstr "Un fișier {f} pe pagină, denumit după document."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Cod de unică folosință (OTP)"
 
@@ -7217,6 +7556,9 @@ msgid "Only send if you trust this document and destination. The entire PDF leav
 msgstr ""
 
 msgid "Only send if you trust this document and destination. The form values leave this computer."
+msgstr ""
+
+msgid "Only text fields and check boxes with one export value can be copied into a grid"
 msgstr ""
 
 msgid "Only the document's owner can change its security (open it with the permissions password)"
@@ -7369,6 +7711,9 @@ msgstr "Deschide preferințele driverului de imprimantă. Se salvează pentru to
 msgid "OpenType font programs need PDF 1.6, newer than {} allows"
 msgstr "Programele de font OpenType necesită PDF 1.6, mai nou decât permite {}"
 
+msgid "Operation:"
+msgstr ""
+
 msgid "Optical resolution {x} × {y} dpi."
 msgstr "Optical resolution {x} × {y} dpi."
 
@@ -7392,6 +7737,9 @@ msgstr "Optimizare documente scanate"
 
 msgid "Optimize scanned documents…"
 msgstr "Optimizare documente scanate…"
+
+msgid "Optimizing"
+msgstr ""
 
 msgid "Optimizing… cleaning up"
 msgstr "Se optimizează… curățare"
@@ -7456,6 +7804,9 @@ msgstr ""
 msgid "Original: replace pages"
 msgstr "Original: înlocuire pagini"
 
+msgid "Original: {n} pages. Replacement: pages {a} to {b} of {m}."
+msgstr ""
+
 msgid "other changes"
 msgstr "alte modificări"
 
@@ -7513,6 +7864,9 @@ msgstr "Intențiile de ieșire cu profiluri nu au toate același profil"
 msgid "Output preview"
 msgstr "Previzualizare ieșire"
 
+msgid "Overlay text source"
+msgstr ""
+
 msgid "Owner password (no restrictions apply)"
 msgstr "Parola proprietarului (nu se aplică restricții)"
 
@@ -7520,6 +7874,9 @@ msgid "Package: {name}"
 msgstr ""
 
 msgid "PAGE"
+msgstr ""
+
+msgid "Page actions"
 msgstr ""
 
 msgid "Page background"
@@ -7533,6 +7890,9 @@ msgstr ""
 
 msgid "Page Content"
 msgstr "Conținut pagină"
+
+msgid "Page content"
+msgstr ""
 
 msgid "page content"
 msgstr "conținutul paginii"
@@ -7558,14 +7918,29 @@ msgstr "Etichete pagini"
 msgid "Page layout"
 msgstr "Aspect pagină"
 
+msgid "Page length"
+msgstr ""
+
 msgid "Page maximum: {n}%"
 msgstr "Maximul paginii: {n}%"
 
 msgid "Page navigation"
 msgstr "Navigare pagini"
 
+msgid "Page navigation controls"
+msgstr ""
+
+msgid "Page navigation controls moved to the rail"
+msgstr ""
+
+msgid "Page navigation controls moved to the top bar"
+msgstr ""
+
 msgid "Page number"
 msgstr "Număr pagină"
+
+msgid "Page number format"
+msgstr ""
 
 msgid "Page Only"
 msgstr "Doar pagina"
@@ -7648,6 +8023,9 @@ msgstr "Pagina {n} din {total}"
 msgid "Page {old} → Page {new}"
 msgstr "Pagina {old} → pagina {new}"
 
+msgid "Page {pages}"
+msgstr ""
+
 msgid "Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper."
 msgstr "Pagina {pages} s-a schimbat după adăugarea fundalului, așa că umplerea ei albă proprie rămâne oprită. Pe hârtie albă arată la fel."
 
@@ -7656,6 +8034,15 @@ msgstr "Pagina {pages} are o umplere albă proprie, care ar ascunde fundalul. Î
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Pagina {page} conține mai mult conținut decât poate citi PdfCraft: o parte nu este desenată, iar doar o parte din textul ei poate fi căutată sau copiată."
+
+msgid "Page {page}: {reading} {label}"
+msgstr ""
+
+msgid "Page {page}: {reason}"
+msgstr ""
+
+msgid "Page {page}: {what}."
+msgstr ""
 
 msgid "Page {p}"
 msgstr "Pagina {p}"
@@ -7744,6 +8131,9 @@ msgstr "Paginile care folosesc fonturi Type 3 se imprimă ca imagini, deoarece W
 msgid "Pages to Print"
 msgstr "Pagini de imprimat"
 
+msgid "Pages to read"
+msgstr ""
+
 msgid "Pages whose text couldn't be read: {n}. A match on them isn't listed."
 msgstr "Pagini al căror text nu a putut fi citit: {n}. Potrivirile de pe ele nu sunt listate."
 
@@ -7755,6 +8145,9 @@ msgstr ""
 
 msgid "Pages without a TrimBox"
 msgstr "Pagini fără TrimBox"
+
+msgid "Pages {pages}"
+msgstr ""
 
 msgid "Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper."
 msgstr "Paginile {pages} s-au schimbat după adăugarea fundalului, așa că umplerile lor albe proprii rămân oprite. Pe hârtie albă arată la fel."
@@ -7794,6 +8187,9 @@ msgstr "Paragraph spacing"
 
 msgid "Part of"
 msgstr "Parte din"
+
+msgid "part of the content isn't drawn"
+msgstr ""
 
 msgid "Part of this page isn't shown: its content goes past the most PdfCraft draws for one page."
 msgstr "O parte din această pagină nu este afișată: conținutul ei depășește maximul pe care PdfCraft îl desenează pentru o pagină."
@@ -7891,11 +8287,17 @@ msgstr "PDF, imagini și text"
 msgid "PDF, images, text and Office documents"
 msgstr "PDF, imagini, text și documente Office"
 
+msgid "PDF/A and PDF/UA"
+msgstr ""
+
 msgid "PDF/A and standards advice"
 msgstr ""
 
 msgid "PDF/A embeds the output intent's ICC profile: choose a profile file"
 msgstr "PDF/A încorporează profilul ICC al intenției de ieșire: alegeți un fișier de profil"
+
+msgid "PDF/A problems"
+msgstr ""
 
 msgid "PDF/A…"
 msgstr "PDF/A…"
@@ -7975,6 +8377,12 @@ msgstr "Alegeți un instrument din bara rapidă sau scrieți mai sus."
 msgid "Pick page position"
 msgstr ""
 
+msgid "Picture"
+msgstr ""
+
+msgid "Pictures"
+msgstr ""
+
 msgid "Pictures cover pages {pages} (scans?), so the background won't show there."
 msgstr "Imagini acoperă paginile {pages} (scanări?), deci fundalul nu se va vedea acolo."
 
@@ -8007,6 +8415,9 @@ msgstr "Fixează un instrument…"
 
 msgid "Pin folder to Home…"
 msgstr "Fixare folder în Acasă…"
+
+msgid "Pin tab"
+msgstr ""
 
 msgid "Pin to Home"
 msgstr "Fixează la Pagina de pornire"
@@ -8221,6 +8632,9 @@ msgstr "Zonă de imprimare…"
 msgid "Print as image"
 msgstr "Imprimare ca imagine"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Imprimare în tonuri de gri"
 
@@ -8230,8 +8644,14 @@ msgstr "Imprimare chenar pagină"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Producție tipografică"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Imprimați pe o singură față. Păstrați foile în ordine, tăiați la semne, apoi stivuiți teancurile de la stânga la dreapta, de sus în jos."
@@ -8282,6 +8702,9 @@ msgid "Printing condition:"
 msgstr "Condiție de imprimare:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -8489,6 +8912,9 @@ msgstr "Reads {name}, which calculates later, so it shows an old value."
 msgid "Reads {name}, which the form doesn't have, so it gets no value there."
 msgstr "Citește {name}, care nu există în formular, deci nu primește nicio valoare de acolo."
 
+msgid "Real distance"
+msgstr ""
+
 msgid "Real length"
 msgstr ""
 
@@ -8555,6 +8981,9 @@ msgstr "Au fost recunoscute {w} cuvinte într-un fișier"
 msgid "Recognized {w} words in {n} files"
 msgstr "Au fost recunoscute {w} cuvinte în {n} fișiere"
 
+msgid "Recognizing text"
+msgstr ""
+
 msgid "Recognizing text… file {d} of {t}"
 msgstr "Se recunoaște textul… fișierul {d} din {t}"
 
@@ -8590,6 +9019,9 @@ msgstr "Anonimizare pagini…"
 
 msgid "Redact text and images"
 msgstr "Anonimizare text și imagini"
+
+msgid "Redacted area"
+msgstr ""
 
 msgid "Redacted area fill colour:"
 msgstr "Culoare de umplere a zonei anonimizate:"
@@ -8731,6 +9163,9 @@ msgstr "Eliminare decupare"
 
 msgid "Remove crop"
 msgstr "Elimină decuparea"
+
+msgid "Remove from group"
+msgstr ""
 
 msgid "Remove from hotbar"
 msgstr ""
@@ -8933,6 +9368,9 @@ msgstr "Înlocuire imagine"
 msgid "Replace Image…"
 msgstr "Înlocuire imagine…"
 
+msgid "Replace it"
+msgstr ""
+
 msgid "Replace page"
 msgstr "Înlocuire pagină"
 
@@ -8979,6 +9417,9 @@ msgstr "Înlocuire: pagini din {name}"
 
 msgid "Replaces the existing one on those pages."
 msgstr "Înlocuiește-l pe cel existent pe acele pagini."
+
+msgid "Replaces this header and footer, and no other."
+msgstr ""
 
 msgid "Replace…"
 msgstr "Înlocuire…"
@@ -9151,6 +9592,9 @@ msgstr "Text subsol dreapta"
 msgid "Right Header Text"
 msgstr "Text antet dreapta"
 
+msgid "Right margin"
+msgstr ""
+
 msgid "Right to left (RTL)"
 msgstr ""
 
@@ -9269,6 +9713,9 @@ msgid "Rule Name"
 msgstr "Nume regulă"
 
 msgid "Rulers, guides and grid"
+msgstr ""
+
+msgid "Rules"
 msgstr ""
 
 msgid "Run"
@@ -9404,8 +9851,14 @@ msgstr "Salvare atașament…"
 msgid "Save changes to “{name}” before closing?"
 msgstr "Salvați modificările din „{name}” înainte de închidere?"
 
+msgid "Save changes to “{name}” before quitting?"
+msgstr ""
+
 msgid "Save changes?"
 msgstr "Salvați modificările?"
+
+msgid "Save copies"
+msgstr ""
 
 msgid "Save email draft…"
 msgstr ""
@@ -9485,8 +9938,14 @@ msgstr ""
 msgid "Saved measurements."
 msgstr "Măsurători salvate."
 
+msgid "Saved measurements: {n}"
+msgstr ""
+
 msgid "Saved Settings"
 msgstr "Setări salvate"
+
+msgid "Saved signatures"
+msgstr ""
 
 msgid "Saved the print-ready PDF to {path}"
 msgstr "PDF-ul pregătit pentru imprimare a fost salvat în {path}"
@@ -9701,6 +10160,9 @@ msgstr "Căutare în comentarii"
 msgid "Search complete."
 msgstr ""
 
+msgid "Search for"
+msgstr ""
+
 msgid "Search panel"
 msgstr "Panou căutare"
 
@@ -9782,6 +10244,9 @@ msgstr "Selectați întâi un fișier protejat cu parolă"
 msgid "Select a placed signature first"
 msgstr "Selectează mai întâi o semnătură plasată"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Selectați întâi o casetă text sau o imagine"
 
@@ -9818,6 +10283,9 @@ msgstr "Selectare categorie format:"
 msgid "Select Icon"
 msgstr "Selectare pictogramă"
 
+msgid "Select one field to copy it into a grid"
+msgstr ""
+
 msgid "Select page {label}"
 msgstr "Selectare pagina {label}"
 
@@ -9832,6 +10300,9 @@ msgstr "Selectați întâi text, o casetă text sau o imagine"
 
 msgid "Select the items to remove from this document."
 msgstr "Selectați elementele de eliminat din acest document."
+
+msgid "Select the text it should mark first"
+msgstr ""
 
 msgid "Select the {n} pages with a match, for Extract, Print or Delete"
 msgstr "Selectează cele {n} pagini cu potriviri, pentru extragere, imprimare sau ștergere"
@@ -9856,6 +10327,15 @@ msgstr "Zonă selectată (pagina {page}, {size})"
 
 msgid "Selected image files: {count}"
 msgstr "Fișiere imagine selectate: {count}"
+
+msgid "Selected link"
+msgstr ""
+
+msgid "Selected object"
+msgstr ""
+
+msgid "Selected objects"
+msgstr ""
 
 msgid "Selected points: {n}"
 msgstr ""
@@ -10075,6 +10555,9 @@ msgstr "Umbriri"
 msgid "Shared Field Properties"
 msgstr "Proprietăți comune ale câmpurilor"
 
+msgid "Sheet {p} of {n}"
+msgstr ""
+
 msgid "Sheet {s} of {n}"
 msgstr "Foaia {s} din {n}"
 
@@ -10108,6 +10591,9 @@ msgstr "Shift-clic pentru a selecta mai multe obiecte. Trageți pe un spațiu go
 
 msgid "ships in milestone {m}"
 msgstr "vine în etapa {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Afișează o bară de titlu simplă pentru butoanele ferestrei în locul barei de file. GNOME nu desenează bare de titlu pentru aplicații, așa că aceasta nu urmează tema sa."
@@ -10283,6 +10769,9 @@ msgstr "Semnătură"
 msgid "signature"
 msgstr "semnătura"
 
+msgid "Signature actions"
+msgstr ""
+
 msgid "Signature added. Others can move it until it's locked."
 msgstr "Semnătură adăugată. Alții o pot muta până când este blocată."
 
@@ -10312,6 +10801,12 @@ msgstr "Semnătura a fost blocată în pagină."
 
 msgid "Signature panel"
 msgstr "Panou semnături"
+
+msgid "Signature photo"
+msgstr ""
+
+msgid "Signature preview"
+msgstr ""
 
 msgid "Signature valid"
 msgstr "Semnătură validă"
@@ -10494,6 +10989,9 @@ msgstr ""
 msgid "Snapping"
 msgstr "Aliniere"
 
+msgid "Snapshot area"
+msgstr ""
+
 msgid "Social Security Number"
 msgstr "Număr de securitate socială (SUA)"
 
@@ -10564,6 +11062,9 @@ msgstr ""
 msgid "spans two paragraphs"
 msgstr "se întinde pe două paragrafe"
 
+msgid "Special:"
+msgstr ""
+
 msgid "Speed:"
 msgstr ""
 
@@ -10582,6 +11083,9 @@ msgstr "Marcajele ortografice nu modifică documentul. Clic dreapta pe un cuvân
 msgid "Spelling suggestions"
 msgstr "Sugestii ortografice"
 
+msgid "Split by"
+msgstr ""
+
 msgid "Split document"
 msgstr "Împărțire document"
 
@@ -10596,6 +11100,9 @@ msgstr "Împărțire în fișiere…"
 
 msgid "Split right"
 msgstr "Împărțire la dreapta"
+
+msgid "Split view documents"
+msgstr ""
 
 msgid "Spot colour {}"
 msgstr "Culoare spot {}"
@@ -10671,8 +11178,14 @@ msgstr "Pornire"
 msgid "Start Checking"
 msgstr "Pornire verificare"
 
+msgid "Start number"
+msgstr ""
+
 msgid "Start page number"
 msgstr "Număr pagină de început"
+
+msgid "Step to add"
+msgstr ""
 
 msgid "Steps"
 msgstr "Pași"
@@ -10731,6 +11244,9 @@ msgstr "Straighten the page"
 msgid "Straightens skewed text lines before reading"
 msgstr ""
 
+msgid "Strategy"
+msgstr ""
+
 msgid "Strength: {s}"
 msgstr "Putere: {s}"
 
@@ -10781,6 +11297,9 @@ msgstr ""
 msgid "Success"
 msgstr "Reușit"
 
+msgid "Suffix"
+msgstr ""
+
 msgid "Suggest edits"
 msgstr "Sugerează modificări"
 
@@ -10805,6 +11324,9 @@ msgstr ""
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr "Rezumat: {errors} erori, {warnings} avertismente, {info} informații"
 
+msgid "Supported files"
+msgstr ""
+
 msgid "Surfaces"
 msgstr ""
 
@@ -10823,6 +11345,9 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 
+msgid "Switch to List view to change the pages it takes"
+msgstr ""
+
 msgid "Switch to List view to change the pages it takes."
 msgstr "Treceți la vizualizarea Listă pentru a schimba paginile pe care le ia."
 
@@ -10837,6 +11362,9 @@ msgstr "Fontul sistemului"
 
 msgid "System print dialog…"
 msgstr "Dialogul de imprimare al sistemului…"
+
+msgid "Tab group"
+msgstr ""
 
 msgid "Tab Order"
 msgstr ""
@@ -10868,6 +11396,9 @@ msgstr "Ordinea de tabulare: mutați un câmp cu săgețile lui."
 msgid "Tab: the next target under the pointer"
 msgstr "Tab: următoarea țintă de sub indicator"
 
+msgid "Table cells"
+msgstr ""
+
 msgid "Table cells belong in a row. Fix the table's tags."
 msgstr "Celulele de tabel trebuie să fie într-un rând. Corectați etichetele tabelului."
 
@@ -10894,6 +11425,9 @@ msgstr "Etichetare conținut ca {type}"
 
 msgid "Tag form fields"
 msgstr "Etichetare câmpuri de formular"
+
+msgid "Tag properties"
+msgstr ""
 
 msgid "Tag type"
 msgstr "Tip etichetă"
@@ -10948,6 +11482,9 @@ msgstr "Textul și elementele adăugate nu pot fi șterse cu această selecție.
 
 msgid "Text box"
 msgstr "Casetă text"
+
+msgid "Text box actions"
+msgstr ""
 
 msgid "Text box width"
 msgstr ""
@@ -11085,6 +11622,9 @@ msgstr "Bleedul are {} mm pe latura cea mai îngustă"
 msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Semnele de carte nu au limbă: documentul nu setează niciuna (Lang)"
 
+msgid "The browser's print dialog decides copies, two-sided printing and colour."
+msgstr ""
+
 msgid "The built-in engine (pure Rust)"
 msgstr ""
 
@@ -11149,7 +11689,16 @@ msgstr "Comentariile copiate sunt mai mari decât această pagină; au fost plas
 msgid "The copy to attach couldn't be written: {e}"
 msgstr "Copia de atașat nu a putut fi scrisă: {e}"
 
+msgid "the copy {name} would replace an original"
+msgstr ""
+
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
+msgstr ""
+
+msgid "The date language can't be used."
+msgstr ""
+
+msgid "The date pattern can't be used."
 msgstr ""
 
 msgid "The default optional content configuration (D) has no Name"
@@ -11162,6 +11711,9 @@ msgid "The device's digital ID isn't available any more; start signing again to 
 msgstr ""
 
 msgid "The display datum transformation is approximate."
+msgstr ""
+
+msgid "The dock does not allow that change to this panel"
 msgstr ""
 
 msgid "The Dock shows it the next time PdfCraft opens."
@@ -11275,6 +11827,9 @@ msgstr "Documentul este acum conform cu {level}; salvați-l pentru a păstra mod
 msgid "The document opens without a password; this password is needed to change the restrictions. It's applied when you save."
 msgstr "Documentul se deschide fără parolă; această parolă este necesară pentru a modifica restricțiile. Se aplică la salvare."
 
+msgid "The document refused these properties. Correct them and try again."
+msgstr ""
+
 msgid "The document sets no language (Lang), and neither do its tags"
 msgstr "Documentul nu setează nicio limbă (Lang) și nici etichetele sale"
 
@@ -11313,6 +11868,9 @@ msgstr "The document's security settings don't allow printing"
 
 msgid "The document's security settings don't allow this change"
 msgstr "Setările de securitate ale documentului nu permit această modificare"
+
+msgid "The document's XMP metadata held the redacted text and was removed."
+msgstr ""
 
 msgid "The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself."
 msgstr ""
@@ -11356,6 +11914,9 @@ msgstr "Proprietățile câmpului nu au putut fi modificate."
 msgid "The field properties dialog is no longer open."
 msgstr "Dialogul de proprietăți ale câmpului nu mai este deschis."
 
+msgid "The field table could not be added."
+msgstr ""
+
 msgid "The field {name} no longer exists."
 msgstr "Câmpul {name} nu mai există."
 
@@ -11367,6 +11928,9 @@ msgstr ""
 
 msgid "The file has a reference XObject (Ref)"
 msgstr "Fișierul are un XObject de referință (Ref)"
+
+msgid "the file has no content"
+msgstr ""
 
 msgid "The file header isn't followed by a comment of four bytes above 127"
 msgstr ""
@@ -11386,11 +11950,20 @@ msgstr "Fișierul este PDF {}"
 msgid "The file is PDF {}, newer than the profile allows"
 msgstr "Fișierul este PDF {}, mai nou decât permite profilul"
 
+msgid "the file says {size}"
+msgstr ""
+
 msgid "The file trailer has no document ID"
 msgstr "Trailerul fișierului nu are ID de document"
 
+msgid "the files come to more than {n} MB at {name}"
+msgstr ""
+
 msgid "the first heading is an H{n}; headings should not skip levels"
 msgstr "primul titlu este un H{n}; titlurile nu ar trebui să sară niveluri"
+
+msgid "The first page is numbered {label}."
+msgstr ""
 
 msgid "the first row number can be at most {max}"
 msgstr "numărul primului rând poate fi cel mult {max}"
@@ -11524,11 +12097,20 @@ msgstr ""
 msgid "the name is not a plain file name"
 msgstr "numele nu este un nume simplu de fișier"
 
+msgid "the new document could not be opened"
+msgstr ""
+
 msgid "The new file has no signature left and no earlier revision holding it."
 msgstr "Fișierul nou nu mai are nicio semnătură și nicio revizie anterioară care să o conțină."
 
 msgid "The newest {n} of {total} PDFs"
 msgstr "Cele mai noi {n} din {total} PDF-uri"
+
+msgid "The number of digits must be from 1 to 12."
+msgstr ""
+
+msgid "the numbers run out at {name}"
+msgstr ""
 
 msgid "The objects are already aligned."
 msgstr ""
@@ -11571,6 +12153,9 @@ msgstr "Profilul intenției de ieșire nu este un profil de ieșire (de impriman
 
 msgid "The output profile can't convert colour to CMYK ({})"
 msgstr "Profilul de ieșire nu poate converti culoarea în CMYK ({})"
+
+msgid "The page can't be previewed"
+msgstr ""
 
 msgid "The page could not be separated: {error}"
 msgstr "Pagina nu a putut fi separată: {error}"
@@ -11650,6 +12235,9 @@ msgstr "Intenția de ieșire PDF/X nu are profil încorporat (DestOutputProfile)
 msgid "The PDF/X output intent has no OutputConditionIdentifier"
 msgstr "Intenția de ieșire PDF/X nu are OutputConditionIdentifier"
 
+msgid "The photo could not be read."
+msgstr ""
+
 msgid "The PIN goes only to the card; PdfCraft doesn't keep it."
 msgstr "PIN-ul ajunge doar la card; PdfCraft nu îl păstrează."
 
@@ -11657,6 +12245,9 @@ msgid "The PIN is incorrect."
 msgstr "Codul PIN este incorect."
 
 msgid "The PKCS #11 tokens' digital IDs couldn't be listed: {e}"
+msgstr ""
+
+msgid "The prefix and suffix can have at most 128 characters, and no # or >>."
 msgstr ""
 
 msgid "The preview could not be shown."
@@ -11694,6 +12285,9 @@ msgstr "Imprimanta a refuzat cererea"
 
 msgid "The printer stopped the job"
 msgstr "Imprimanta a oprit lucrarea"
+
+msgid "The printer's paper sizes are still being read"
+msgstr ""
 
 msgid "The printer's reply couldn't be understood"
 msgstr "Răspunsul imprimantei nu a putut fi înțeles"
@@ -11992,6 +12586,9 @@ msgstr ""
 msgid "The standard structure type {} is mapped to a type that isn't standard"
 msgstr "Tipul de structură standard {} este asociat cu un tip care nu este standard"
 
+msgid "The start number must be at least 1."
+msgstr ""
+
 msgid "The structure type {} isn't standard and isn't mapped to a standard type"
 msgstr "Tipul de structură {} nu este standard și nu este asociat cu un tip standard"
 
@@ -12156,6 +12753,9 @@ msgstr "nu există marcaje de anonimizare de aplicat"
 
 msgid "There is more than one PDF/X output intent"
 msgstr "Există mai multe intenții de ieșire PDF/X"
+
+msgid "There is no document to print."
+msgstr ""
 
 msgid "There is no folder to save the digital ID in."
 msgstr "Nu există niciun folder în care să se salveze ID-ul digital."
@@ -12328,6 +12928,9 @@ msgstr "Acest document nu este încă într-un folder: salvați-l mai întâi"
 msgid "This document isn't password-protected"
 msgstr "Acest document nu este protejat cu parolă"
 
+msgid "This document lists no layers to show."
+msgstr ""
+
 msgid "This document's script is asking"
 msgstr "Scriptul acestui document întreabă"
 
@@ -12336,6 +12939,9 @@ msgstr "Acest desen depășește limita de aliniere; se folosesc doar primele tr
 
 msgid "This field is locked. Unlock it to change its properties."
 msgstr "Acest câmp este blocat. Deblocați-l pentru a-i modifica proprietățile."
+
+msgid "This field is read-only, so it can't be signed."
+msgstr ""
 
 msgid "This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it."
 msgstr "Fontul acestui câmp nu poate desena „{c}” ({code}), așa că PdfCraft afișează ? în locul lui. Valoarea se salvează, iar alte vizualizatoare PDF redesenează câmpul pe baza ei."
@@ -12541,8 +13147,14 @@ msgstr ""
 msgid "to"
 msgstr "până la"
 
+msgid "to (of {n})"
+msgstr ""
+
 msgid "To change locked fields, also set Locked to No."
 msgstr "Pentru a modifica câmpurile blocate, setați și Blocat la Nu."
+
+msgid "To page"
+msgstr ""
 
 msgid "To print this large file, load all of it first with Load to edit."
 msgstr "To print this large file, load all of it first with Load to edit."
@@ -12589,6 +13201,9 @@ msgstr ""
 msgid "Took too long to read"
 msgstr "Took too long to read"
 
+msgid "Toolbar"
+msgstr ""
+
 msgid "Toolbar size"
 msgstr ""
 
@@ -12606,6 +13221,9 @@ msgstr "Sfat ecran:"
 
 msgid "Top left"
 msgstr "Stânga sus"
+
+msgid "Top margin"
+msgstr ""
 
 msgid "Top right"
 msgstr "Dreapta sus"
@@ -12701,8 +13319,14 @@ msgstr ""
 msgid "two cells would both be named {name}"
 msgstr "două celule s-ar numi amândouă {name}"
 
+msgid "two copies would be named {name}"
+msgstr ""
+
 msgid "Two-page view"
 msgstr "Vizualizare două pagini"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Față-verso:"
@@ -12825,6 +13449,9 @@ msgstr "Anulare fixare"
 msgid "Unpin from Home"
 msgstr "Anulează fixarea la Pagina de pornire"
 
+msgid "Unpin tab"
+msgstr ""
+
 msgid "Unpin tool"
 msgstr "Anulează fixarea instrumentului"
 
@@ -12854,6 +13481,9 @@ msgstr ""
 
 msgid "Unsupported measurements"
 msgstr "Măsurători neacceptate"
+
+msgid "Unsupported measurements: {n}"
+msgstr ""
 
 msgid "Untagged content"
 msgstr "Conținut neetichetat"
@@ -13058,6 +13688,9 @@ msgstr "validare: validă"
 msgid "validated: validity unknown"
 msgstr "validare: validitate necunoscută"
 
+msgid "Validation"
+msgstr ""
+
 msgid "Validity ends"
 msgstr "Sfârșitul valabilității"
 
@@ -13122,6 +13755,9 @@ msgid "Vertical coordinates"
 msgstr ""
 
 msgid "Vertical layout"
+msgstr ""
+
+msgid "Vertical offset from centre"
 msgstr ""
 
 msgid "Vertical resolution"
@@ -13248,6 +13884,9 @@ msgstr ""
 msgid "Where the file is going and what matters (size, quality, compatibility)"
 msgstr ""
 
+msgid "Which header and footer:"
+msgstr ""
+
 msgid "White on black"
 msgstr "Alb pe negru"
 
@@ -13305,6 +13944,9 @@ msgstr "Cuvinte sau expresii de anonimizat"
 
 msgid "Work, Personal, a name…"
 msgstr "Serviciu, Personal, un nume…"
+
+msgid "Working"
+msgstr ""
 
 msgid "Workspace modes"
 msgstr "Moduri spațiu de lucru"
@@ -13597,6 +14239,9 @@ msgstr "{label} ({n} probleme)"
 msgid "{label} failed: {e}"
 msgstr "{label} a eșuat: {e}"
 
+msgid "{list} and {last}"
+msgstr ""
+
 msgid "{mib} MiB ({bytes} bytes)"
 msgstr ""
 
@@ -13621,17 +14266,35 @@ msgstr "{names} certifică acest document, iar eliminarea unei semnături nu est
 msgid "{name} (default)"
 msgstr "{name} (implicit)"
 
+msgid "{name} (pinned)"
+msgstr ""
+
 msgid "{name} (you)"
 msgstr "{name} (dvs.)"
+
+msgid "{name} already exists"
+msgstr ""
 
 msgid "{name} can't be combined: {why}"
 msgstr "{name} nu poate fi combinat: {why}"
 
+msgid "{name} can't be copied into a grid: only text fields and check boxes with one export value can"
+msgstr ""
+
 msgid "{name} has no action"
 msgstr "{name} nu are nicio acțiune"
 
+msgid "{name} has no pages"
+msgstr ""
+
+msgid "{name} is password-protected"
+msgstr ""
+
 msgid "{name} is read-only"
 msgstr "{name} este doar pentru citire"
+
+msgid "{name} is signed, and numbering it would break the signature"
+msgstr ""
 
 msgid "{name} is too large for a word list (at most 1 MB)."
 msgstr "{name} este prea mare pentru o listă de cuvinte (cel mult 1 MB)."
@@ -13647,6 +14310,12 @@ msgstr "{name}, {date} și {time} devin numele dvs., data și ora."
 
 msgid "{name}: choosing images arrives on the web with file pickers for images"
 msgstr "{name}: alegerea imaginilor vine pe web odată cu selectoarele de fișiere pentru imagini"
+
+msgid "{name}: Click to collapse, right-click to edit"
+msgstr ""
+
+msgid "{name}: Click to expand"
+msgstr ""
 
 msgid "{name}: the {other} action isn't supported yet"
 msgstr "{name}: acțiunea {other} nu este acceptată încă"
@@ -13801,6 +14470,9 @@ msgid "{n} pages and no bookmarks"
 msgstr "{n} pagini și niciun semn de carte"
 
 msgid "{n} pages could not be searched; results are incomplete."
+msgstr ""
+
+msgid "{n} pages have render warnings, page {page} first: {what}."
 msgstr ""
 
 msgid "{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied."

@@ -28,8 +28,17 @@ msgstr "(imagine sau obiect)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 sau mai multe caractere"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Restricții de formatare"
@@ -37,10 +46,16 @@ msgstr "1. Restricții de formatare"
 msgid "1.5 Line Spacing"
 msgstr "Spațiere între rânduri 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Spațiu de 1/4 em"
 
 msgid "100%"
+msgstr ""
+
+msgid "1×"
 msgstr ""
 
 msgid "1×2 Empty Matrix"
@@ -85,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Pornirea aplicării"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Matrice goală 3×1"
 
@@ -107,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Elimină"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -132,8 +171,14 @@ msgstr "Un procesor de text gratuit și open-source, scris de la zero în Rust.\
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "un grup cu cerneală Word nu poate fi încă degrupat"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Un câmp de îmbinare corespondență"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "O secvență numerotată (figuri, tabele…)"
@@ -141,11 +186,20 @@ msgstr "O secvență numerotată (figuri, tabele…)"
 msgid "A password is required to open this document."
 msgstr "Pentru a deschide acest document este necesară o parolă."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Un cuprins"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -167,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "Despre WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Deasupra graficului"
@@ -210,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "Acceptă această modificare"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Accesat la"
 
@@ -235,6 +295,9 @@ msgid "Add a language…"
 msgstr "Adaugă o limbă…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -266,6 +329,9 @@ msgstr "Adăugați numerotarea rândurilor"
 
 msgid "Add New Source…"
 msgstr "Adăugare sursă nouă…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Adăugare obiect la selecție"
@@ -315,6 +381,12 @@ msgstr "Adăugați în galeria de stiluri"
 msgid "Add whether it is above or below"
 msgstr "Adăugați dacă este deasupra sau dedesubt"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Adăugare/editare\nbibliografie"
 
@@ -360,6 +432,12 @@ msgstr "Adresă:"
 msgid "Address\nBlock"
 msgstr "Bloc de\nadresă"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Căutare avansată"
 
@@ -375,11 +453,29 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "După:"
 
 msgid "Agents"
 msgstr "Agenți"
+
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
 
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
@@ -395,6 +491,12 @@ msgstr "Ah, latina. Limba maternă a termenelor-limită."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Ah, etapa de revizuire. Preferata mea. Foarte hotărâtă."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "albaneză"
@@ -441,11 +543,17 @@ msgstr "Toate marginile"
 msgid "All caps"
 msgstr "Toate majusculele"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Toate comenzile"
 
 msgid "All documents based on the Normal template?"
 msgstr "Toate documentele bazate pe șablonul „Normală”?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Toate fonturile"
@@ -459,11 +567,20 @@ msgstr "Tot marcajul"
 msgid "All pages in the range"
 msgstr "Toate paginile din interval"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Toate seturile de simboluri"
 
 msgid "All system fonts are already available."
 msgstr "Toate fonturile de sistem sunt deja disponibile."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Permite semnele de punctuație suspendate"
@@ -500,6 +617,15 @@ msgstr "un agent"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Un pachet de limbă instalat este folosit după acest folder."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "Și"
@@ -549,8 +675,17 @@ msgstr "Orice cifră"
 msgid "Any field"
 msgstr "Orice câmp"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Orice literă"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Oricine poate deschide acest document. Criptați-l cu o parolă pentru a rămâne privat."
@@ -601,11 +736,17 @@ msgstr "Argentina"
 msgid "Armenian"
 msgstr "armeană"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "Aranjează toate"
 
 msgid "Arrange\nAll"
 msgstr "Aranjare\ntot"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Articolul I."
@@ -628,11 +769,17 @@ msgstr "Font pentru textul asiatic:"
 msgid "Asian Typography"
 msgstr "Tipografie asiatică"
 
+msgid "Ask to open {app}"
+msgstr ""
+
 msgid "Assistant"
 msgstr "Asistent"
 
 msgid "Assistant Suggestions"
 msgstr "Sugestii de la Asistent"
+
+msgid "At"
+msgstr ""
 
 msgid "At least"
 msgstr "Cel puțin"
@@ -659,6 +806,9 @@ msgid "Austria"
 msgstr "Austria"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -708,6 +858,12 @@ msgstr "Automat urmează limba sistemului. Se schimbă meniurile și comenzile, 
 
 msgid "Automatic numbered lists"
 msgstr "Liste numerotate automate"
+
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
 
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Tabel automat 1 (3 niveluri)"
@@ -760,6 +916,18 @@ msgstr "B4 (JIS)   10,12\" × 14,33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7,17\" × 10,12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Baloane"
 
@@ -808,6 +976,9 @@ msgstr "Regula lui Bayes"
 msgid "Before"
 msgstr ""
 
+msgid "Before text"
+msgstr ""
+
 msgid "Before:"
 msgstr "Înainte:"
 
@@ -832,6 +1003,9 @@ msgstr "Sub text"
 msgid "Below the item"
 msgstr "Dedesubtul elementului"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Între"
 
@@ -850,6 +1024,9 @@ msgstr "Coeficient binomial cu paranteze unghiulare"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Dezvoltarea binomială a lui (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Gol"
 
@@ -861,6 +1038,9 @@ msgstr "Document gol"
 
 msgid "Blank Page"
 msgstr "Pagină goală"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Bloc de\nautori"
@@ -922,6 +1102,9 @@ msgstr "Borduri și umbrire"
 msgid "Borders and Shading…"
 msgstr "Borduri și umbrire…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosnia și Herțegovina"
 
@@ -934,6 +1117,9 @@ msgstr "Ambele fețe"
 msgid "Bottom Border"
 msgstr "Bordură jos"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Celula din stânga jos"
 
@@ -942,6 +1128,9 @@ msgstr "Margine jos"
 
 msgid "Bottom of Page"
 msgstr "Josul paginii"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Celula din dreapta jos"
@@ -975,6 +1164,9 @@ msgstr "Paranteze cu separatoare"
 
 msgid "Brazil"
 msgstr "Brazilia"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Întreruperi"
@@ -1024,8 +1216,14 @@ msgstr "Bibliotecă de marcatori"
 msgid "Bullets"
 msgstr "Marcatori"
 
+msgid "By"
+msgstr ""
+
 msgid "By author"
 msgstr "După autor"
+
+msgid "by {developer}"
+msgstr ""
 
 msgid "Cabo Verde"
 msgstr "Capul Verde"
@@ -1054,6 +1252,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Membru al canvasului"
 
@@ -1075,6 +1279,9 @@ msgstr "Numele zilelor cu majusculă"
 msgid "Capitalize the first word of a sentence"
 msgstr "Primul cuvânt al unei propoziții cu majusculă"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Numerotarea legendelor"
 
@@ -1093,8 +1300,14 @@ msgstr "Atenție, încă un pas înapoi și anulăm inventarea hârtiei."
 msgid "Caret Character"
 msgstr "Caracterul accent circumflex (^)"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Schimbări de majuscule"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Cazuri (trei condiții)"
@@ -1135,8 +1348,20 @@ msgstr "Margini\ncelulă"
 msgid "Center Glow"
 msgstr "Strălucire centrală"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Centrat ca grup"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
+
+msgid "ch"
+msgstr ""
 
 msgid "Change Chart Type"
 msgstr "Schimbare tip grafic"
@@ -1207,6 +1432,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Schimbare\ntip grafic"
 
@@ -1233,6 +1461,9 @@ msgstr "Capitolele încep la:"
 
 msgid "Character Border"
 msgstr "Bordură caracter"
+
+msgid "Character border"
+msgstr ""
 
 msgid "Character code:"
 msgstr "Cod caracter:"
@@ -1266,6 +1497,9 @@ msgstr "Caractere (fără spații)"
 
 msgid "Characters (with spaces)"
 msgstr "Caractere (cu spații)"
+
+msgid "Characters per line"
+msgstr ""
 
 msgid "Characters per line:"
 msgstr "Caractere pe rând:"
@@ -1315,14 +1549,23 @@ msgstr "Căutare erori"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Verificare ortografie pe măsură ce scrieți"
 
 msgid "Check spelling as you type"
 msgstr "Verificați ortografia pe măsură ce scrieți"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Verificare\naccesibilitate"
+
+msgid "Checked"
+msgstr ""
 
 msgid "Checked styles are allowed:"
 msgstr "Stilurile bifate sunt permise:"
@@ -1331,6 +1574,9 @@ msgid "Checked symbol"
 msgstr "Simbol bifat"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1360,6 +1606,12 @@ msgstr "Alegeți o comandă"
 msgid "Choose a shortcut"
 msgstr "Alegeți o scurtătură"
 
+msgid "Choose a workspace"
+msgstr ""
+
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1371,6 +1623,9 @@ msgstr "Alegere element din listă"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Alegeți foaia care conține destinatarii."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Aria cercului din rază"
@@ -1408,8 +1663,17 @@ msgstr "Ștergere stil de caracter"
 msgid "Clear Formatting Level"
 msgstr "Ștergere nivel de formatare"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Ștergere formatare paragraf"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Faceți clic pe bordura dintre două celule pentru a le îmbina. Esc oprește."
@@ -1423,6 +1687,9 @@ msgstr "Faceți clic pe nivelul de modificat:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Faceți clic în caseta de text goală în care să continue textul (Esc anulează)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Faceți clic pentru a reveni la inserare"
 
@@ -1434,6 +1701,9 @@ msgstr "Elementele clipboardului"
 
 msgid "Clipboard Pane"
 msgstr "Panou clipboard"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1450,6 +1720,18 @@ msgstr "Închidere vizualizare structură"
 msgid "Close Outline\nView"
 msgstr "Închidere\nvizualizare structură"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1465,8 +1747,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Nr. col.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Restrângere selecție"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Colaționare copii"
@@ -1486,6 +1789,9 @@ msgstr "Model de culoare:"
 msgid "Color only"
 msgstr "Doar culoare"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Culoare: {color}"
 
@@ -1497,6 +1803,9 @@ msgstr "Coloană"
 
 msgid "Column Break"
 msgstr "Salt la coloană nouă"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Selecție coloană"
@@ -1513,6 +1822,9 @@ msgstr "Combinare documente"
 msgid "Combo Box Content Control"
 msgstr "Control de conținut casetă combinată"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Comenzi"
 
@@ -1527,6 +1839,9 @@ msgstr "Comentarii lângă fiecare pagină și modificări urmărite în PDF-uri
 
 msgid "Comments Pane"
 msgstr "Panou comentarii"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Obiecte cu accent uzuale"
@@ -1579,8 +1894,20 @@ msgstr "Compararea cu un alt fișier necesită aplicația desktop."
 msgid "Comparison settings"
 msgstr "Setări de comparare"
 
+msgid "Completed"
+msgstr ""
+
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Comprimare imagini"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Comprimați punctuația de la începutul rândului"
@@ -1628,6 +1955,9 @@ msgstr ""
 msgid "Context Menu"
 msgstr ""
 
+msgid "Contextual"
+msgstr ""
+
 msgid "Contextual Tabs"
 msgstr ""
 
@@ -1654,6 +1984,9 @@ msgstr "Integrală pe contur cu limite suprapuse"
 
 msgid "Contour Integrals"
 msgstr "Integrale pe contur"
+
+msgid "Control Port"
+msgstr ""
 
 msgid "Controls"
 msgstr "Controale"
@@ -1709,6 +2042,9 @@ msgstr "Copie a textului marcat de un marcaj"
 msgid "Copy Styles"
 msgstr "Copiere stiluri"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Copiază în"
 
@@ -1757,16 +2093,31 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Nu s-a putut seta WordCraft ca implicit: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Nu s-a putut deschide {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
 msgstr ""
 
+msgid "Couldn't save preferences: {error}. Retrying…"
+msgstr ""
+
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -1777,6 +2128,9 @@ msgstr "Numărare după:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Numără cuvintele din casetele de text și din note"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Titlu de politețe"
@@ -1799,11 +2153,20 @@ msgstr "Creare grafică"
 msgid "Create Link"
 msgstr "Creare link"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Creare stil nou"
 
 msgid "Create Source"
 msgstr "Creare sursă"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Croată"
@@ -1967,8 +2330,14 @@ msgstr "Control de conținut selector de dată"
 msgid "Day"
 msgstr "Zi"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Zecimal"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Obiectele decorative adaugă doar interes vizual: cititoarele de ecran le omit."
@@ -1988,11 +2357,17 @@ msgstr "Adânc"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "Formatare implicită"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "Font implicit pentru paragraf"
@@ -2017,6 +2392,9 @@ msgstr "Definire format de numerotare nou"
 
 msgid "Deflate"
 msgstr "Deflate"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2050,6 +2428,9 @@ msgstr "Ștergere coloane"
 
 msgid "Delete Comment"
 msgstr "Ștergere comentariu"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Ștergere în ecuație"
@@ -2096,6 +2477,9 @@ msgstr "Retrogradare"
 msgid "Demote to Body Text"
 msgstr "Retrogradare la corp de text"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Derivata ca limită"
 
@@ -2116,6 +2500,9 @@ msgstr "Detașare șablon"
 
 msgid "Detect language automatically"
 msgstr "Detectează automat limba"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Dezvoltator"
@@ -2189,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Comunitatea Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Afișare pentru revizuire"
 
@@ -2240,8 +2630,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Sfârșitul documentului"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Formatarea documentului"
@@ -2255,11 +2654,20 @@ msgstr "Informații document"
 msgid "Document name"
 msgstr "Numele documentului"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Proprietate document"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Începutul documentului"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Șablonul documentului:"
@@ -2291,16 +2699,31 @@ msgstr "Nu adăuga spațiu între paragrafele cu același stil"
 msgid "Don't capitalize after:"
 msgstr "Nu folosi majusculă după:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Nu silabisi"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Nu citi citările și bibliografiile Zotero, Mendeley sau EndNote"
 
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
+
 msgid "Don't show me this tip again"
 msgstr "Nu mai afișa acest sfat"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2390,6 +2813,9 @@ msgstr "Descărcarea este dezactivată. Un clic pe „Adaugă o limbă…” sau
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2398,6 +2824,12 @@ msgstr "CIORNĂ"
 
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Trageți un dreptunghi pentru a desena un tabel sau o linie peste celule pentru a le împărți. Esc oprește."
+
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
 
 msgid "Draw Ink"
 msgstr "Desenare cu cerneală"
@@ -2438,13 +2870,34 @@ msgstr "Coborâtă"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Elimină toată formatarea și lipește text simplu."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Olandeză, Nederlands sau nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "Mesaje e-mail"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2473,6 +2926,9 @@ msgstr "Editare subsol"
 
 msgid "Edit Header"
 msgstr "Editare antet"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Editare documente individuale…"
@@ -2531,10 +2987,16 @@ msgstr "Conector săgeată în unghi"
 msgid "Elbow Connector"
 msgstr "Conector în unghi"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Accentuare"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -2552,6 +3014,9 @@ msgstr "Criptare cu parolă"
 msgid "Encrypt with Password…"
 msgstr "Criptare cu parolă…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Sfârșitul documentului"
 
@@ -2560,6 +3025,9 @@ msgstr "Sfârșitul secțiunii"
 
 msgid "End of Word"
 msgstr "Sfârșitul cuvântului"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Referință la nota de final"
@@ -2690,8 +3158,17 @@ msgstr "Guineea Ecuatorială"
 msgid "Erase Ink"
 msgstr "Ștergere cerneală"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Erori ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "esperanto"
@@ -2735,6 +3212,9 @@ msgstr "Excepții (opțional)"
 msgid "Exceptions…"
 msgstr "Excepții…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7,25\" × 10,50\""
 
@@ -2747,8 +3227,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Extindere sau restrângere titlu"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Exponențială"
@@ -2759,8 +3257,14 @@ msgstr "Serie exponențială"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Exportă o copie de partajat (PDF, document Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Export pagină ca PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Extindere selecție"
@@ -2771,14 +3275,29 @@ msgstr "Extindere selecție pe unități"
 msgid "Extra space"
 msgstr "Spațiu suplimentar"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Mai repede: pentru {command} apăsați {key} pe tastatură."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2816,6 +3335,9 @@ msgstr "Câmp…"
 msgid "Figure"
 msgstr "Figură"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Locații fișiere"
 
@@ -2825,8 +3347,14 @@ msgstr "Nume fișier:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Fișier › Nou afișează șabloanele .dotx și .dotm din acest folder la Personale; Salvare ca șablon Word pornește de aici."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Culoare de umplere:"
@@ -2840,8 +3368,20 @@ msgstr "Peliculă"
 msgid "Filter and Sort"
 msgstr "Filtrare și sortare"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Filtrare destinatari"
+
+msgid "Filtering {filters}"
+msgstr ""
+
+msgid "Find in list"
+msgstr ""
 
 msgid "Find in list:"
 msgstr "Căutați în listă:"
@@ -2849,11 +3389,17 @@ msgstr "Căutați în listă:"
 msgid "Find Next Editable Region"
 msgstr "Căutare următoarea zonă editabilă"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Căutare anteriorul"
 
 msgid "Find Recipient"
 msgstr "Căutare destinatar"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Expresie de căutat"
@@ -2863,6 +3409,9 @@ msgstr "Text de căutat"
 
 msgid "Find what:"
 msgstr "Căutați:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Căutare „{text}” în document"
@@ -2890,6 +3439,9 @@ msgstr "Prima coloană"
 
 msgid "First line"
 msgstr "Primul rând"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Primul rând:"
@@ -2924,11 +3476,23 @@ msgstr ""
 msgid "Floor"
 msgstr "Parte întreagă inferioară"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "După număr urmează:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Culoare font"
@@ -2942,6 +3506,21 @@ msgstr "Culoare font:"
 msgid "Font Dialog"
 msgstr "Dialog font"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Font: {font}"
 
@@ -2954,8 +3533,14 @@ msgstr "Font…"
 msgid "Footer"
 msgstr "Subsol"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Notă de subsol și notă de final"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Referință la nota de subsol"
@@ -3032,7 +3617,13 @@ msgstr "Fracție"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Fracțiile (1/2) ca și caractere de fracție (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3067,6 +3658,9 @@ msgstr "De la {name}"
 
 msgid "From:"
 msgstr "De la:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Pagină întreagă cu aceeași etichetă"
@@ -3104,6 +3698,9 @@ msgstr "Germană (Germania)"
 msgid "Germany"
 msgstr "Germania"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3120,6 +3717,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Preia lista pachetelor de limbă, apoi pachetul acestei limbi, dacă există."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3182,10 +3782,16 @@ msgstr "Accent grav"
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3242,11 +3848,29 @@ msgstr "Guatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "H:"
 
+msgid "Handwritten"
+msgstr ""
+
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Indent suspendat"
+
+msgid "Hanging punctuation"
+msgstr ""
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3259,6 +3883,9 @@ msgstr "Antet"
 
 msgid "Header & Footer"
 msgstr "Antet și subsol"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Rând de antet"
@@ -3293,8 +3920,14 @@ msgstr "Text titlu"
 msgid "Heading {n}"
 msgstr "Titlu {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Ebraică"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3305,11 +3938,20 @@ msgstr "Bună! Sunt Nib, asistentul dumneavoastră de scriere. Ofer sfaturi, com
 msgid "Hidden bookmarks"
 msgstr "Marcaje ascunse"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
+msgstr ""
+
+msgid "Hide bar"
 msgstr ""
 
 msgid "Hide Codes"
 msgstr "Ascundere coduri"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Ascunde din listele de stiluri"
@@ -3319,6 +3961,9 @@ msgstr "Ascundere cerneală"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Ascundere bară de acces rapid"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Ascundere spațiu alb"
@@ -3332,6 +3977,12 @@ msgstr "Ierarhie"
 msgid "Highlight"
 msgstr "Evidențiere"
 
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
+
 msgid "Highlight Merge Fields"
 msgstr "Evidențiere câmpuri de îmbinare"
 
@@ -3341,8 +3992,23 @@ msgstr "Evidențiere\ncâmpuri de îmbinare"
 msgid "Highlighter"
 msgstr "Marker"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
+msgstr ""
+
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
 msgstr ""
 
 msgid "Home folder"
@@ -3353,6 +4019,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "R.A.S. Hong Kong"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Linie orizontală"
@@ -3417,6 +4086,9 @@ msgstr "Opțiuni de silabisire…"
 msgid "Hyphenation zone:"
 msgstr "Zonă de silabisire:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Cratime (--) ca linii de pauză (—)"
 
@@ -3450,6 +4122,9 @@ msgstr "Matrice identitate"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Dacă…Atunci…Altfel"
 
@@ -3476,6 +4151,9 @@ msgstr "Ignorați cuvintele cu numere"
 
 msgid "Illustrations"
 msgstr "Ilustrații"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Imersiv"
@@ -3561,6 +4239,12 @@ msgstr "Index {n}"
 msgid "India"
 msgstr "India"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indoneziană"
 
@@ -3573,8 +4257,14 @@ msgstr "Inițiale:"
 msgid "Ink"
 msgstr "Cerneală"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Redare cerneală"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Cerneală în formă"
@@ -3759,6 +4449,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3812,6 +4505,15 @@ msgstr "Intersecție cu limită inferioară"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Intersecție cu limite în indice și exponent"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3921,11 +4623,20 @@ msgstr "Jurnal"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Alinierea unei ecuații afișate"
 
 msgid "Justified"
 msgstr "Aliniat stânga-dreapta"
+
+msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazahstan"
@@ -3954,6 +4665,9 @@ msgstr "Păstrați cu următorul"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Păstrează fonturile și formatarea textului copiat."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Kerning pentru fonturile:"
 
@@ -3962,6 +4676,9 @@ msgstr "Scurtături de tastatură:"
 
 msgid "Keys for this command:"
 msgstr "Taste pentru această comandă:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuweit"
@@ -4002,6 +4719,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Operator\nmare"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Doar cel mai mare"
 
@@ -4021,11 +4741,17 @@ msgstr "Ultima modificare"
 msgid "Last Name"
 msgstr "Nume de familie"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Ultima înregistrare"
 
 msgid "Last, First; Last, First"
 msgstr "Nume, Prenume; Nume, Prenume"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Font pentru textul latin:"
@@ -4084,6 +4810,9 @@ msgstr "Paranteză de deschidere dublată"
 msgid "Left indent"
 msgstr "Indent la stânga"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Margine stângă"
 
@@ -4117,6 +4846,9 @@ msgstr "Harpon spre stânga deasupra"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8,50\" × 14,00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Numerotare în stil juridic"
 
@@ -4132,12 +4864,18 @@ msgstr "Mai mic decât"
 msgid "Less than or equal"
 msgstr "Mai mic sau egal"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "Scrisoare"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8,50\" × 11,00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Titluri cu litere"
@@ -4175,8 +4913,17 @@ msgstr "Niveluri:"
 msgid "Licence: {licence}. Source: {source}"
 msgstr ""
 
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
+msgstr ""
+
 msgid "Liechtenstein"
 msgstr "Liechtenstein"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Variante luminoase"
@@ -4274,11 +5021,23 @@ msgstr "Rânduri și caractere"
 msgid "Lines only"
 msgstr "Doar linii"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Rânduri pe pagină:"
 
 msgid "Lines to drop:"
 msgstr "Rânduri de coborât:"
+
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
 
 msgid "Link entries to their headings"
 msgstr "Leagă intrările de titlurile lor"
@@ -4286,11 +5045,17 @@ msgstr "Leagă intrările de titlurile lor"
 msgid "Link level to style:"
 msgstr "Leagă nivelul de stilul:"
 
+msgid "Link Text Box"
+msgstr ""
+
 msgid "Link to Previous"
 msgstr "Legare de anteriorul"
 
 msgid "Link to:"
 msgstr "Legătură către:"
+
+msgid "Linked style"
+msgstr ""
 
 msgid "Linked style (paragraph and character)"
 msgstr "Stil legat (paragraf și caracter)"
@@ -4309,6 +5074,9 @@ msgstr "Definiție listă"
 
 msgid "List entries"
 msgstr "Intrări din listă"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Paragraf de listă"
@@ -4340,6 +5108,9 @@ msgstr "Încărcare fonturi instalate în sistem…"
 msgid "Loaded {count} system fonts."
 msgstr "S-au încărcat {count} fonturi de sistem."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Browserul dvs. nu acceptă accesul la fonturile locale."
 
@@ -4357,6 +5128,9 @@ msgstr "Blochează raportul de aspect"
 
 msgid "Lock Fields"
 msgstr "Blocare câmpuri"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Log"
@@ -4378,6 +5152,9 @@ msgstr "SAU logic"
 
 msgid "Logical OR with Limits"
 msgstr "SAU logic cu limite"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: pentru că adevăratele cuvinte sunt încă la cafenea."
@@ -4421,6 +5198,9 @@ msgstr "Setați WordCraft ca implicit pentru documentele Word…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Face panglica, meniurile și dialogurile mai mari sau mai mici. Auto urmează scalarea ecranului din sistem; 100% înseamnă un pixel de ecran pe punct. Zoomul documentului este separat."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malaezia"
 
@@ -4432,6 +5212,9 @@ msgstr "Gestionare stiluri"
 
 msgid "Manage Styles…"
 msgstr "Gestionare stiluri…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Silabisire manuală"
@@ -4481,11 +5264,17 @@ msgstr "Marcați textul selectat ca:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Marcare\ncitare"
 
 msgid "Mark\nEntry"
 msgstr "Marcare\nintrare"
+
+msgid "Markdown"
+msgstr ""
 
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
@@ -4494,6 +5283,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4520,6 +5315,9 @@ msgstr "Matrice cu paranteze drepte"
 msgid "Matrix"
 msgstr "Matrice"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Exemplu de maxim"
 
@@ -4528,6 +5326,12 @@ msgstr "Măsurat prin"
 
 msgid "Measurement units:"
 msgstr "Unități de măsură:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Îmbină celulele înainte de împărțire"
@@ -4538,8 +5342,17 @@ msgstr "Îmbinare formatare"
 msgid "Merge Record #"
 msgstr "Nr. înregistrare îmbinare"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mezosferă"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Mexic"
@@ -4547,8 +5360,17 @@ msgstr "Mexic"
 msgid "Midline Dots"
 msgstr "Puncte pe linia de mijloc"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Minus egal"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Indenturi în oglindă"
@@ -4567,6 +5389,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team și contribuitorii WordCraft."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4595,14 +5420,23 @@ msgstr "Lun"
 msgid "Monaco"
 msgstr "Monaco"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Muntenegru"
 
 msgid "Month"
 msgstr "Lună"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Mai multe >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Mai multe culori…"
@@ -4643,6 +5477,9 @@ msgstr "Maroc"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Mutare în ecuație"
 
@@ -4650,6 +5487,15 @@ msgid "Move or Resize"
 msgstr "Mutare sau redimensionare"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4666,6 +5512,9 @@ msgstr "Mutare după\ncitare"
 
 msgid "Move Selected Ink"
 msgstr "Mutare cerneală selectată"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Mutare tabel prin tragere"
@@ -4699,6 +5548,9 @@ msgstr "Listă pe mai multe niveluri"
 
 msgid "Multilevel List Library"
 msgstr "Bibliotecă de liste pe mai multe niveluri"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Mai multe pagini"
@@ -4823,6 +5675,12 @@ msgstr "Nota de subsol următoare"
 msgid "Next Record"
 msgstr "Înregistrarea următoare"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Secțiunea următoare"
 
@@ -4853,6 +5711,15 @@ msgstr "Fără bordură"
 msgid "No changes (read only)"
 msgstr "Fără modificări (doar citire)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Această copie nu include date despre contribuitori."
 
@@ -4862,14 +5729,29 @@ msgstr "Niciun document nu este deschis. Creați sau deschideți mai întâi un 
 msgid "no equation at the caret"
 msgstr "nu există nicio ecuație la cursor"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Nu s-au găsit erori: fiecare câmp de îmbinare se află în lista de destinatari."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Fără umplere"
 
 msgid "No fill"
 msgstr "Fără umplere"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Fără strălucire"
@@ -4883,8 +5765,14 @@ msgstr "Fără grilă"
 msgid "No header row"
 msgstr "Fără rând de antet"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Nicio pictogramă nu se potrivește căutării."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Nu există elemente de afișat."
@@ -4901,8 +5789,20 @@ msgstr ""
 msgid "No Markup"
 msgstr "Fără marcaj"
 
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
+
 msgid "No model credits were built into this copy."
 msgstr "Această copie nu include mențiuni despre modele."
+
+msgid "no name on the session bus"
+msgstr ""
 
 msgid "No new sources in that file"
 msgstr ""
@@ -4919,6 +5819,9 @@ msgstr "Fără spațiu între paragrafe"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Nu s-au găsit imprimante. Configurează o imprimantă de sistem sau exportă un PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4930,6 +5833,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Fără umbră"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Fără margini estompate"
@@ -5015,7 +5921,16 @@ msgstr "nu editați o ecuație"
 msgid "Not equal to"
 msgstr "Diferit de"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5036,17 +5951,29 @@ msgstr "Încă nesalvat"
 msgid "Not set"
 msgstr "Nesetat"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Nesetat: locurile uzuale din sistem"
 
 msgid "Not used by any command"
 msgstr "Nefolosit de nicio comandă"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Nu {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Nimic"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Nimic colectat încă. Elementele pe care le copiezi sau le tai apar aici."
@@ -5055,6 +5982,24 @@ msgid "nothing is selected"
 msgstr "nimic nu este selectat"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5077,6 +6022,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Număr de coloane:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5132,6 +6080,12 @@ msgstr "Rânduri alternante impare"
 msgid "Odd Page"
 msgstr "Pagină impară"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Office"
 
@@ -5174,6 +6128,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Taste de meniu vechi: Alt, {keys}. Continuați să tastați sau apăsați Esc pentru a anula."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5182,6 +6139,9 @@ msgstr "Activat: cursorul alunecă în noul loc când scrieți sau folosiți tas
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Activat: WordCraft se deschide la Fișier › Pornire, cu un document gol, șabloanele și documentele dvs. recente. Dezactivat: se deschide un document gol."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Unu"
@@ -5201,17 +6161,32 @@ msgstr "O pagină"
 msgid "One-sided"
 msgstr "Pe o singură față"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Permite doar acest tip de editare:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Se pot adăuga doar comentarii, cu excepția zonelor marcate ca editabile."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Doar pentru textul selectat"
 
 msgid "Only form fields can be filled in."
 msgstr "Se pot completa doar câmpurile de formular."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "doar în vizualizarea Schiță"
@@ -5237,6 +6212,9 @@ msgstr "Se pot urma doar linkurile web (http, https) și de e-mail (mailto)"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5247,14 +6225,38 @@ msgstr "Deschideți mai întâi un document"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Deschideți un fișier cu propriul browser al WordCraft când dialogul de fișiere al sistemului nu apare."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "Text OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr ""
 
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
+
 msgid "Opening print dialog…"
 msgstr "Se deschide dialogul de imprimare…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "De acum, deschide fișierele .docx, .doc, .rtf și .odt și șabloanele Word cu WordCraft."
@@ -5318,6 +6320,9 @@ msgstr "Altele:"
 
 msgid "Otherwise insert:"
 msgstr "Altfel inserează:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Nivel structură"
@@ -5430,6 +6435,9 @@ msgstr "Pagina pe care se află un pasaj marcat"
 msgid "Page Setup"
 msgstr "Configurare pagină"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Titlul paginii"
 
@@ -5445,8 +6453,17 @@ msgstr "Lățimea paginii"
 msgid "Page X of Y"
 msgstr "Pagina X din Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Pagina {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
+
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
 
 msgid "Page\nBorders"
 msgstr "Borduri\npagină"
@@ -5473,6 +6490,15 @@ msgid "Panama"
 msgstr "Panama"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5526,6 +6552,9 @@ msgstr "Paranteze rotunde"
 msgid "Parentheses with Separator"
 msgstr "Paranteze rotunde cu separator"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Diferențială parțială"
 
@@ -5562,11 +6591,17 @@ msgstr "Lipire: păstrare doar text"
 msgid "Paste: Merge Formatting"
 msgstr "Lipire: îmbinare formatare"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Lipește imaginea din clipboard."
 
 msgid "Paused"
 msgstr "În pauză"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Document PDF (*.pdf)"
@@ -5576,6 +6611,9 @@ msgstr "Pixuri"
 
 msgid "People"
 msgstr "Persoane"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Periodic"
@@ -5610,13 +6648,25 @@ msgstr "Pi supra 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Alegeți un grup personalizat (Grup nou creează unul)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Alegeți un câmp din listă"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5637,6 +6687,9 @@ msgstr "Control de conținut imagine"
 msgid "Picture Format"
 msgstr "Format imagine"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5654,6 +6707,27 @@ msgstr "Imagini"
 
 msgid "Pie"
 msgstr "Plăcintă"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Plasare în acest document"
@@ -5679,6 +6753,10 @@ msgstr "Plus egal"
 msgid "Points and above"
 msgstr "Puncte și mai mult"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Poloneză"
 
@@ -5694,11 +6772,29 @@ msgstr "Portugheză (Portugalia)"
 msgid "Possible spelling mistake"
 msgstr "Posibilă greșeală de ortografie"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Cod poștal"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Serie de puteri a lui (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5714,6 +6810,12 @@ msgstr "Degradeuri presetate"
 
 msgid "Press a key combination"
 msgstr "Apăsați o combinație de taste"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Previzualizare rezultate"
@@ -5732,6 +6834,12 @@ msgstr "Câmpul anterior"
 
 msgid "Previous Record"
 msgstr "Înregistrarea anterioară"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Secțiunea anterioară"
@@ -5898,8 +7006,17 @@ msgstr "Radical cu grad"
 msgid "Radicals"
 msgstr "Radicali"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Ridicat/coborât"
+
+msgid "Rating of {name}"
+msgstr ""
 
 msgid "Read Aloud"
 msgstr "Citire cu voce tare"
@@ -5949,6 +7066,9 @@ msgstr "Citește conținutul web din clipboard și păstrează formatarea."
 msgid "Recent documents to show:"
 msgstr "Documente recente de afișat:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Fonturi folosite recent"
 
@@ -5967,6 +7087,15 @@ msgstr ""
 msgid "Recipients: {count}"
 msgstr "Destinatari: {count}"
 
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
+
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Recolorați o imagine dintr-o singură culoare, cum ar fi o pictogramă"
 
@@ -5978,6 +7107,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Înregistrare macrocomandă"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6009,11 +7141,17 @@ msgstr "Tip de referință:"
 msgid "References"
 msgstr "Referințe"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Reflexie"
 
 msgid "Refresh printers"
 msgstr "Reîmprospătare imprimante"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Regiune:"
@@ -6042,14 +7180,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Respingere modificare"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Relație"
 
 msgid "Relative to original picture size"
 msgstr "Relativ la dimensiunea originală a imaginii"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Eliminare font adăugat"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Eliminați condiția"
@@ -6099,6 +7249,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Eliminați numele meu din comentarii, modificări și proprietățile fișierului la salvare"
 
@@ -6132,6 +7285,12 @@ msgstr "Eliminați spațiul dinaintea semnului de punctuație"
 msgid "Remove Watermark"
 msgstr "Eliminare filigran"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6140,6 +7299,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Redenumire document"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Redeschidere"
@@ -6159,6 +7321,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Control de conținut secțiune repetitivă"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Înlocuire totală"
 
@@ -6168,11 +7333,20 @@ msgstr "Înlocuiți pe măsură ce scrieți"
 msgid "Replace Document Text"
 msgstr "Înlocuire text document"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Înlocuiți textul pe măsură ce scrieți"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Înlocuiește cu:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Reluare"
@@ -6189,6 +7363,9 @@ msgstr "Cercetătorul necesită un serviciu online; WordCraft vă păstrează do
 msgid "Reset All…"
 msgstr "Resetare totală…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Resetare formatare caractere"
 
@@ -6201,14 +7378,26 @@ msgstr "Resetare formatare implicită"
 msgid "Reset Graphic"
 msgstr "Resetare grafică"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Resetare formatare paragraf"
 
 msgid "Reset Picture"
 msgstr "Resetare imagine"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Resetare sfaturi"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Resetare la Normal"
@@ -6239,6 +7428,12 @@ msgstr "Repornire în fiecare secțiune"
 
 msgid "Restart list after:"
 msgstr "Repornește lista după:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6282,6 +7477,9 @@ msgstr "Panglică"
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Panglică și bară de acces rapid:"
 
+msgid "Ribbon menu"
+msgstr ""
+
 msgid "Ribbon tabs"
 msgstr "File din panglică"
 
@@ -6315,6 +7513,9 @@ msgstr "Paranteză de închidere dublată"
 msgid "Right indent"
 msgstr "Indent la dreapta"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Margine dreaptă"
 
@@ -6329,6 +7530,9 @@ msgstr "Secțiune de la dreapta la stânga"
 
 msgid "Right-to-Left Table"
 msgstr "Tabel de la dreapta la stânga"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Direcție text de la dreapta la stânga"
@@ -6359,6 +7563,9 @@ msgstr "Rotire la dreapta cu 90°"
 
 msgid "Rotate with shape"
 msgstr "Rotire odată cu forma"
+
+msgid "rotate, turn, spin"
+msgstr ""
 
 msgid "Rounded"
 msgstr ""
@@ -6396,6 +7603,15 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "EȘANTION"
 
+msgid "Sample"
+msgstr ""
+
+msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sâm:"
 
@@ -6405,11 +7621,20 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Salvează o copie în alt format. Imprimarea trece printr-un PDF pe care îl puteți imprima din orice vizualizator."
 
+msgid "Save and Update"
+msgstr ""
+
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Salvare ca șablon Word…"
 
 msgid "Save documents"
 msgstr "Salvare documente"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Salvați documentul pentru a activa salvarea automată"
@@ -6420,6 +7645,9 @@ msgstr "Salvați documentul pentru a activa salvarea automată (un fișier pe ca
 msgid "Save these pages as PDF…"
 msgstr "Salvați aceste pagini ca PDF…"
 
+msgid "Saved {path}"
+msgstr ""
+
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
 
@@ -6428,6 +7656,9 @@ msgstr "Salvat. Salvat din nou. Tot salvat. E foarte salvat."
 
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Salvează un șablon .dotx în folderul de șabloane. Apare în Fișier › Nou, la Personale."
+
+msgid "Saving your work…"
+msgstr ""
 
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Salvarea fișierului {name} a fost anulată, deci rămâne deschis și nu s-a pierdut nimic."
@@ -6445,6 +7676,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6468,8 +7702,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Script"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Derulare panglică la stânga"
@@ -6480,11 +7723,26 @@ msgstr "Derulare panglică la dreapta"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Căutare comenzi"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Căutați comenzi și ajutor"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Căutare în document"
@@ -6495,14 +7753,26 @@ msgstr "Căutați șabloane"
 msgid "Search icons"
 msgstr "Căutați pictograme"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Opțiuni de căutare"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Căutare:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Funcția secantă"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "Secțiunea 1.01"
@@ -6515,6 +7785,9 @@ msgstr "Întreruperi de secțiune"
 
 msgid "Section Character"
 msgstr "Caracter de secțiune"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Direcția secțiunii:"
@@ -6591,6 +7864,9 @@ msgstr "selectați mai întâi o casetă de text"
 msgid "select a text box linked to another first"
 msgstr "selectați mai întâi o casetă de text legată de alta"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6657,6 +7933,9 @@ msgstr "selectează mai întâi două sau mai multe imagini sau forme (Shift+cli
 msgid "Select Word"
 msgstr "Selectare cuvânt"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Selectare\ndestinatari"
 
@@ -6711,6 +7990,9 @@ msgstr "Numele seriei"
 msgid "Series {n}"
 msgstr "Seria {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Setare ca implicit"
 
@@ -6753,10 +8035,16 @@ msgstr "Setare formatare paragraf"
 msgid "Set Proofing Language…"
 msgstr "Setare limbă de verificare…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6804,6 +8092,9 @@ msgstr "Tastă de scurtătură:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Afișați ghidaje de aliniere la mutarea imaginilor și formelor"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Afișați toate semnele de formatare"
 
@@ -6828,11 +8119,26 @@ msgstr "Afișează documentele cu culorile inversate, ca Vizualizare › Schimba
 msgid "Show every bibliography field"
 msgstr "Afișați fiecare câmp din bibliografie"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Afișare doar primul rând"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Afișați în galeria de stiluri"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Afișați numărul din listă"
@@ -6845,6 +8151,9 @@ msgstr "Afișați numărul cu toate nivelurile superioare"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Afișare KeyTips (Alt sau F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Afișare nivel"
@@ -6879,6 +8188,9 @@ msgstr "Afișare nivelul 9"
 msgid "Show Markup"
 msgstr "Afișare marcaj"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Afișare note"
 
@@ -6894,8 +8206,17 @@ msgstr "Afișare sau ascundere stil"
 msgid "Show Quick Access Toolbar"
 msgstr "Afișare bară de acces rapid"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Afișați revizuirile în baloane"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Afișare formatare text"
@@ -6923,6 +8244,12 @@ msgstr "Afișați ecranul de start când pornește WordCraft"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Afișează din nou sfaturile pe care ați cerut să nu le mai vedeți."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -6989,6 +8316,9 @@ msgstr "Laturile unui triunghi dreptunghic"
 
 msgid "Signature Line"
 msgstr "Linie de semnătură"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7077,11 +8407,23 @@ msgstr "Omite înregistrarea dacă"
 msgid "Skip Record If…"
 msgstr "Omite înregistrarea dacă…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Înclinat în jos"
 
 msgid "Slant Up"
 msgstr "Înclinat în sus"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "slovacă"
@@ -7089,11 +8431,17 @@ msgstr "slovacă"
 msgid "Slovenian"
 msgstr "slovenă"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Majuscule mici"
 
 msgid "Small change"
 msgstr "Modificare mică"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Ghilimele tipografice în loc de ghilimele drepte"
@@ -7110,6 +8458,9 @@ msgstr "Stiluri SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Derulare și zoom lin, cu meniuri și butoane care apar treptat. Dezactivat afișează fiecare schimbare imediat."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -7118,6 +8469,12 @@ msgstr "Margini estompate"
 
 msgid "Soft Glow"
 msgstr "Strălucire ușoară"
+
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
 
 msgid "Solid Accent"
 msgstr "Accent plin"
@@ -7128,11 +8485,17 @@ msgstr "Umplere uniformă"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Uneori"
 
 msgid "Sort by:"
 msgstr "Sortează după:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Ordinea de sortare:"
@@ -7164,11 +8527,17 @@ msgstr "Spațiu"
 msgid "Space after"
 msgstr "Spațiu după"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Spațiu după: {pt} pt"
 
 msgid "Space before"
 msgstr "Spațiu înainte"
+
+msgid "Space before (lines)"
+msgstr ""
 
 msgid "Space before/after:"
 msgstr "Spațiu înainte/după:"
@@ -7176,8 +8545,20 @@ msgstr "Spațiu înainte/după:"
 msgid "Space before: {pt} pt"
 msgstr "Spațiu înainte: {pt} pt"
 
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
+
 msgid "Spacing (pt):"
 msgstr "Spațiere (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spania"
@@ -7287,6 +8668,9 @@ msgstr "Pornire"
 msgid "State"
 msgstr "Stat"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5,50\" × 8,50\""
 
@@ -7297,6 +8681,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7347,6 +8734,10 @@ msgstr "Copertă Studio"
 msgid "Studio handbook"
 msgstr "Manual Studio"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -7386,11 +8777,17 @@ msgstr "Stiluri:"
 msgid "Subentry:"
 msgstr "Subintrare:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Trimitere lucrare de imprimare"
 
 msgid "Submitting print job…"
 msgstr "Se trimite lucrarea de imprimare…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Indice și exponent"
@@ -7406,6 +8803,9 @@ msgstr "Accentuare discretă"
 
 msgid "Subtle Reference"
 msgstr "Referință discretă"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Sugerat"
@@ -7464,6 +8864,9 @@ msgstr "swahili"
 msgid "Swap footnotes and endnotes"
 msgstr "Schimbă între ele notele de subsol și notele de final"
 
+msgid "swatch, palette"
+msgstr ""
+
 msgid "Swedish"
 msgstr "Suedeză"
 
@@ -7481,6 +8884,9 @@ msgstr "Comută\nferestrele"
 
 msgid "Switzerland"
 msgstr "Elveția"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -7564,6 +8970,9 @@ msgstr "Proprietăți tabel"
 msgid "Table Properties…"
 msgstr "Proprietăți tabel…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Înălțime rând tabel"
 
@@ -7572,6 +8981,9 @@ msgstr "Dimensiune tabel"
 
 msgid "Table Style Options"
 msgstr "Opțiuni stil de tabel"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Stiluri de tabel"
@@ -7624,6 +9036,9 @@ msgstr "Tehnologie"
 msgid "Tell me when a document's missing fonts can be downloaded"
 msgstr ""
 
+msgid "Telugu"
+msgstr ""
+
 msgid "Template"
 msgstr ""
 
@@ -7632,6 +9047,9 @@ msgstr "Șabloane și suplimente"
 
 msgid "Templates you save in your templates folder show up here."
 msgstr "Șabloanele salvate în folderul de șabloane apar aici."
+
+msgid "Text alignment"
+msgstr ""
 
 msgid "Text Box"
 msgstr "Casetă de text"
@@ -7656,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Efecte de text"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Efecte de text și tipografie"
@@ -7711,6 +9132,12 @@ msgstr "Filigran text"
 msgid "Text Wrapping"
 msgstr "Încadrare text"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Casetă\nde text"
 
@@ -7723,10 +9150,22 @@ msgstr "thailandeză"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Acest format nu păstrează totul, așa că documentul rămâne deschis. Salvați-l ca document Word (.docx) pentru a continua."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Parola nu este corectă. Verificați-o (parolele țin cont de majuscule/minuscule) și încercați din nou."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7743,6 +9182,9 @@ msgstr "cursorul nu este într-un tabel"
 
 msgid "The date it is today"
 msgstr "Data de azi"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Documentul nu are încă niciun marcaj."
@@ -7762,6 +9204,21 @@ msgstr "Documentul va fi salvat cu parolă. Salvați-l pentru a-l proteja."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Documentul pe care îl editați păstrează numele și datele; doar fișierul salvat le omite."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Marginile nu încap pe o pagină de această dimensiune; micșorează mai întâi marginile."
 
@@ -7770,6 +9227,9 @@ msgstr "Măsura trebuie să fie între {min} și {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Stilul nou preia formatarea paragrafului curent."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "Șablonul „Normală” nu a putut fi citit, așa că acest document folosește formatarea încorporată a WordCraft."
@@ -7792,7 +9252,19 @@ msgstr "Parola este opțională; fără ea oricine poate opri protecția."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Parola a fost eliminată. Salvați documentul pentru a păstra modificarea."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "the portal closed without answering"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7803,6 +9275,9 @@ msgstr "Imprimanta, imprimarea față-verso și numărul de pagini pe foaie se a
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Câmpul din lista de destinatari care completează fiecare parte a unui bloc de adresă și a unui rând de salut."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Verificarea ortografiei și a gramaticii s-a terminat."
@@ -7822,8 +9297,20 @@ msgstr "Dialogul de fișiere al sistemului nu este disponibil, așa că WordCraf
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "Textul de la punctul de inserare este marcat: Nu verifica ortografia și gramatica."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Ora de acum"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7873,6 +9360,12 @@ msgstr "Aceste semne apar chiar dacă Afișare/ascundere ¶ este dezactivat."
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Aceste câmpuri de îmbinare nu sunt în lista de destinatari:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Aceste setări vor fi folosite pentru documentele noi."
 
@@ -7915,14 +9408,29 @@ msgstr "Doar acest document?"
 msgid "This field has no options."
 msgstr "Acest câmp nu are opțiuni."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Acest folder nu poate fi citit: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Acest font nu are caractere de afișat."
 
+msgid "This is not a valid regular expression"
+msgstr ""
+
 msgid "this item is already at the top level"
 msgstr "acest element este deja la nivelul cel mai de sus"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Această pagină"
@@ -7948,6 +9456,9 @@ msgstr "acest SmartArt a fost creat în alt program: WordCraft îl afișează, d
 msgid "this text box is already linked: break the link first"
 msgstr "această casetă de text este deja legată: întrerupeți mai întâi legătura"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Trei"
 
@@ -7959,6 +9470,9 @@ msgstr "Strâns"
 
 msgid "Tilde"
 msgstr "Tildă"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Sfat"
@@ -8015,6 +9529,9 @@ msgstr "Sus și jos"
 msgid "Top Border"
 msgstr "Bordură sus"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Celula din stânga sus"
 
@@ -8027,6 +9544,9 @@ msgstr "Începutul paginii"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Celula din dreapta sus"
 
@@ -8034,6 +9554,9 @@ msgid "Total Row"
 msgstr "Rând total"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8189,6 +9712,9 @@ msgstr "Ucraina"
 msgid "Ukrainian"
 msgstr "Ucraineană"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Simbol nebifat"
 
@@ -8243,16 +9769,28 @@ msgstr "Reuniune cu limite în indice și exponent"
 msgid "Unions and Intersections"
 msgstr "Reuniuni și intersecții"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Regatul Unit"
 
 msgid "United States"
 msgstr "Statele Unite"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "stil de text decorativ necunoscut `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "Deconectare câmpuri"
@@ -8263,13 +9801,34 @@ msgstr "Deconectare\ncitări"
 msgid "Unlock Fields"
 msgstr "Deblocare câmpuri"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Puncte diagonale ascendente"
 
 msgid "Up one level"
 msgstr "Un nivel mai sus"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8278,8 +9837,14 @@ msgstr "Actualizare câmp"
 msgid "Update fields before printing"
 msgstr "Actualizați câmpurile înainte de imprimare"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Actualizare index"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Actualizare stil conform selecției"
@@ -8302,6 +9867,9 @@ msgstr "Actualizare conform selecției"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "URGENT"
 
@@ -8310,6 +9878,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Uruguay"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Folosiți „a” înaintea unui sunet consonantic"
@@ -8350,6 +9921,12 @@ msgstr "Nume utilizator:"
 msgid "User templates:"
 msgstr "Șabloane utilizator:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vectorul A"
 
@@ -8376,6 +9953,9 @@ msgstr "Bare verticale"
 
 msgid "Vertical Dots"
 msgstr "Puncte verticale"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "vietnameză"
@@ -8407,6 +9987,9 @@ msgstr "Vizualizare — vezi documentul cu editarea blocată"
 msgid "Views"
 msgstr "Vizualizări"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Efecte vizuale"
 
@@ -8425,6 +10008,9 @@ msgstr "Integrală de volum cu limite"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Integrală de volum cu limite suprapuse"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "Așteaptă ca lucrarea de imprimare să se termine de trimis înainte de a închide."
 
@@ -8433,6 +10019,9 @@ msgstr "Se așteaptă terminarea salvării…"
 
 msgid "Waiting for Zotero…"
 msgstr "Se așteaptă Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Gradient cald cu contur"
@@ -8464,6 +10053,9 @@ msgstr "galeză"
 msgid "West"
 msgstr "Vest"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Când a fost creat acest document"
 
@@ -8472,6 +10064,9 @@ msgstr "Când a fost imprimat acest document ultima dată"
 
 msgid "When this document was most recently saved"
 msgstr "Când a fost salvat acest document ultima dată"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Spațiu alb"
@@ -8493,6 +10088,9 @@ msgstr "Tot tabelul"
 
 msgid "Whole words"
 msgstr "Cuvinte întregi"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Lat"
@@ -8560,6 +10158,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Doar cuvinte"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Încadrare text"
 
@@ -8580,6 +10181,9 @@ msgstr "Blocaj de scriitor? Pe mine mă ajută să mă uit fix la cursor. Îmi f
 
 msgid "x bar"
 msgstr "x barat"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "An"
@@ -8617,6 +10221,9 @@ msgstr "Sistemul dvs. are efectele de animație activate."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8632,6 +10239,24 @@ msgstr "{added}; {count} nu au putut fi citite: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} omise (limita {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8641,8 +10266,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Tabel {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "{contributors} contribuitori · {commits} commituri"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} elemente evidențiate"
@@ -8652,6 +10283,30 @@ msgstr "Se vor imprima {count} din {total} pagini"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Vor fi îmbinați {count} din {total} destinatari."
+
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""
@@ -8688,6 +10343,12 @@ msgstr "{key}+clic pentru a urma linkul"
 
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
+
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
 
 msgid "{language} (default)"
 msgstr "{language} (implicită)"
@@ -8728,17 +10389,47 @@ msgstr "{name}   {height} × {width} in"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (embedded)"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} există deja. Alegeți din nou Salvare pentru a-l înlocui."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} este protejat cu parolă."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Opțiuni {name}"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} nu a fost găsit."
+
+msgid "{n} characters"
+msgstr ""
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8749,6 +10440,16 @@ msgstr[2] ""
 
 msgid "{n} entries marked."
 msgstr "{n} intrări marcate."
+
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8765,13 +10466,31 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} rânduri"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8789,6 +10508,9 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
@@ -8796,8 +10518,20 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
+
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"
@@ -8806,12 +10540,18 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8825,10 +10565,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} din {words} cuvinte"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
+msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8849,8 +10607,24 @@ msgstr "{words} de cuvinte! Aș arunca cu confetti, dar apoi ar trebui să fac c
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words} de cuvinte. Adică cu {words} mai multe decât am scris eu azi."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}” ({row}, {series}) nu este un număr."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Niciunul"

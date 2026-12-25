@@ -35,6 +35,24 @@ msgstr ""
 msgid "8 bit"
 msgstr ""
 
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
 msgid "About"
 msgstr ""
 
@@ -146,6 +164,12 @@ msgstr ""
 msgid "All Slices"
 msgstr ""
 
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
 msgid "Alpha"
 msgstr ""
 
@@ -174,6 +198,9 @@ msgid "Animation"
 msgstr ""
 
 msgid "Animation effects"
+msgstr ""
+
+msgid "Answer the question about downloads first."
 msgstr ""
 
 msgid "Anti-Alias"
@@ -208,6 +235,12 @@ msgid "Apply Data Set"
 msgstr ""
 
 msgid "Apply to:"
+msgstr ""
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
 msgstr ""
 
 msgid "Arc"
@@ -453,7 +486,19 @@ msgstr ""
 msgid "Calculate"
 msgstr ""
 
+msgid "Can't open the font list"
+msgstr ""
+
 msgid "Cancel"
+msgstr ""
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
 msgstr ""
 
 msgid "Canvas"
@@ -756,12 +801,24 @@ msgstr ""
 msgid "Correction"
 msgstr ""
 
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
 msgid "Couldn't open {name}: {e}"
 msgstr ""
 
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
+msgstr ""
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
 msgstr ""
 
 msgid "Country"
@@ -774,6 +831,9 @@ msgid "Crack Depth"
 msgstr ""
 
 msgid "Crack Spacing"
+msgstr ""
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
 msgstr ""
 
 msgid "Create"
@@ -1052,6 +1112,9 @@ msgstr ""
 msgid "Download"
 msgstr ""
 
+msgid "Download canceled."
+msgstr ""
+
 msgid "Draft"
 msgstr ""
 
@@ -1313,6 +1376,15 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Find"
 msgstr ""
 
@@ -1371,6 +1443,9 @@ msgid "Folder"
 msgstr ""
 
 msgid "Font"
+msgstr ""
+
+msgid "Font list from {date}"
 msgstr ""
 
 msgid "Font Size"
@@ -1601,6 +1676,9 @@ msgstr ""
 msgid "Hide Grid"
 msgstr ""
 
+msgid "Hide installed fonts"
+msgstr ""
+
 msgid "Hide Others"
 msgstr ""
 
@@ -1710,6 +1788,9 @@ msgid "Inside"
 msgstr ""
 
 msgid "Inspect Document"
+msgstr ""
+
+msgid "Install All"
 msgstr ""
 
 msgid "Install Plug-in"
@@ -1868,6 +1949,9 @@ msgstr ""
 msgid "Left Diagonal"
 msgstr ""
 
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
 msgid "Left to Right"
 msgstr ""
 
@@ -1917,6 +2001,9 @@ msgid "Libraries"
 msgstr ""
 
 msgid "Library"
+msgstr ""
+
+msgid "License text"
 msgstr ""
 
 msgid "Light"
@@ -2180,6 +2267,12 @@ msgstr ""
 msgid "More"
 msgstr ""
 
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
+
 msgid "Mosaic"
 msgstr ""
 
@@ -2300,6 +2393,9 @@ msgstr ""
 msgid "No document open"
 msgstr ""
 
+msgid "No fonts match “{text}”"
+msgstr ""
+
 msgid "No limit"
 msgstr ""
 
@@ -2376,6 +2472,9 @@ msgid "On"
 msgstr ""
 
 msgid "Only Web Colors"
+msgstr ""
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
 msgstr ""
 
 msgid "Opacity"
@@ -2663,6 +2762,9 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
+msgid "Preview of {family} unavailable"
+msgstr ""
+
 msgid "Previous"
 msgstr ""
 
@@ -2834,6 +2936,9 @@ msgstr ""
 msgid "Remove from favorites"
 msgstr ""
 
+msgid "Remove {family}?"
+msgstr ""
+
 msgid "Rename"
 msgstr ""
 
@@ -2850,6 +2955,9 @@ msgid "Repeat"
 msgstr ""
 
 msgid "Replace"
+msgstr ""
+
+msgid "Replace {family}?"
 msgstr ""
 
 msgid "Replace:"
@@ -2966,7 +3074,13 @@ msgstr ""
 msgid "Russian"
 msgstr ""
 
+msgid "Same name installed"
+msgstr ""
+
 msgid "Sample Size"
+msgstr ""
+
+msgid "Samples load when you reconnect."
 msgstr ""
 
 msgid "Sandstone"
@@ -3048,6 +3162,9 @@ msgid "Segments"
 msgstr ""
 
 msgid "Select"
+msgstr ""
+
+msgid "Select a font to see its styles."
 msgstr ""
 
 msgid "Select All"
@@ -3161,10 +3278,19 @@ msgstr ""
 msgid "Show in Folder"
 msgstr ""
 
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
 msgid "Show Mask"
 msgstr ""
 
 msgid "Show Mesh"
+msgstr ""
+
+msgid "Show Notice"
 msgstr ""
 
 msgid "Show Rulers"
@@ -3249,6 +3375,9 @@ msgid "Softness"
 msgstr ""
 
 msgid "Solarize"
+msgstr ""
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
 msgstr ""
 
 msgid "Sort"
@@ -3473,16 +3602,34 @@ msgstr ""
 msgid "Texture"
 msgstr ""
 
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
 msgid "The passwords don't match."
 msgstr ""
 
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
+
 msgid "Theme"
+msgstr ""
+
+msgid "There are no font files to remove."
 msgstr ""
 
 msgid "Thickness"
 msgstr ""
 
 msgid "This document has no bookmarks."
+msgstr ""
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
 msgstr ""
 
 msgid "Threshold"
@@ -3573,6 +3720,9 @@ msgid "Trap…"
 msgstr ""
 
 msgid "Triangle"
+msgstr ""
+
+msgid "Try {family} again"
 msgstr ""
 
 msgid "Turbulent"
@@ -3797,6 +3947,9 @@ msgstr ""
 msgid "yesterday"
 msgstr ""
 
+msgid "You're offline"
+msgstr ""
+
 msgid "Your changes will be lost if you don't save them."
 msgstr ""
 
@@ -3816,6 +3969,27 @@ msgid "Zoom out"
 msgstr ""
 
 msgid "Zoom Tool"
+msgstr ""
+
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
 msgstr ""
 
 msgctxt "unit"
@@ -3891,6 +4065,18 @@ msgstr ""
 
 msgctxt "unit"
 msgid "{n} TiB"
+msgstr ""
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
 msgstr ""
 
 msgid "−Bin"
