@@ -3767,7 +3767,7 @@ msgid "Transparent"
 msgstr "Transparente"
 
 msgid "Trap…"
-msgstr "Armadilha…"
+msgstr "Trapping…"
 
 msgid "Triangle"
 msgstr "Triângulo"
