@@ -1182,6 +1182,9 @@ msgstr ""
 msgid "All annotations are tagged"
 msgstr "ਸਾਰੀਆਂ ਟਿੱਪਣੀਆਂ ਨੂੰ ਟੈਗ ਕੀਤਾ ਹੈ"
 
+msgid "All Commands"
+msgstr ""
+
 #, fuzzy
 msgid "All document contents"
 msgstr "ਦਸਤਾਵੇਜ਼ ਦੀ ਸਾਰੀ ਸਮੱਗਰੀ"
@@ -2027,6 +2030,9 @@ msgid "CAdES signature (.p7m, .p7s)"
 msgstr ""
 
 msgid "CAdES signature envelope"
+msgstr ""
+
+msgid "Calculating…"
 msgstr ""
 
 msgid "Calculation"
@@ -12367,6 +12373,9 @@ msgstr "ਟੂਲ ਅਤੇ ਕਮਾਂਡਾਂ ਖੋਜੋ…"
 msgid "Search tools…"
 msgstr "ਟੂਲ ਖੋਜੋ…"
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr ""
 
@@ -12426,6 +12435,9 @@ msgstr "ਸੰਭਾਲਣ ਵੇਲੇ ਸੁਰੱਖਿਆ ਹਟਾਈ ਜ�
 #, fuzzy
 msgid "Select (V)"
 msgstr "ਚੁਣੋ (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr ""
@@ -13423,6 +13435,9 @@ msgstr "Space"
 msgid "Space Audit"
 msgstr "ਥਾਂ ਦੀ ਜਾਂਚ"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr ""
 
@@ -13734,6 +13749,9 @@ msgstr "ਸਾਰ ਦੀਆਂ ਚੋਣਾਂ"
 #, fuzzy
 msgid "Summarize with AI"
 msgstr "AI ਨਾਲ ਸਾਰ ਬਣਾਓ"
+
+msgid "Summarize…"
+msgstr ""
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""

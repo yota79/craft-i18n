@@ -982,6 +982,10 @@ msgstr "Oben ausrichten"
 msgid "All annotations are tagged"
 msgstr "Alle Anmerkungen sind getaggt"
 
+#, fuzzy
+msgid "All Commands"
+msgstr "Alle Befehle"
+
 msgid "All document contents"
 msgstr "Alle Dokumentinhalte"
 
@@ -1683,6 +1687,10 @@ msgstr "CAdES-Signatur (.p7m, .p7s)"
 
 msgid "CAdES signature envelope"
 msgstr "CAdES-Signaturumschlag"
+
+#, fuzzy
+msgid "Calculating…"
+msgstr "Wird berechnet…"
 
 msgid "Calculation"
 msgstr ""
@@ -5197,8 +5205,9 @@ msgstr "Vollbildmodus"
 msgid "Full screen mode ({key}); Esc leaves it"
 msgstr "Vollbildmodus ({key}); Esc"
 
+#, fuzzy
 msgid "Full screen mode with menu bar"
-msgstr ""
+msgstr "Vollbildmodus mit Menüleiste"
 
 msgid "Full-side strip"
 msgstr ""
@@ -6319,8 +6328,9 @@ msgstr "Logo"
 msgid "Logo and name"
 msgstr "Logo und Name"
 
+#, fuzzy
 msgid "Long edge"
-msgstr ""
+msgstr "Lange Kante"
 
 msgid "Longitude"
 msgstr ""
@@ -7518,8 +7528,9 @@ msgstr "Ein Wort oder Ausdruck pro Zeile"
 msgid "One {f} file per page, named after the document."
 msgstr "Eine {f}-Datei pro Seite, benannt nach dem Dokument."
 
+#, fuzzy
 msgid "One-sided"
-msgstr ""
+msgstr "Einseitig"
 
 msgid "One-time code (OTP)"
 msgstr "Einmalcode (OTP)"
@@ -10180,6 +10191,10 @@ msgstr "Werkzeuge und Befehle suchen…"
 msgid "Search tools…"
 msgstr "Werkzeuge suchen…"
 
+#, fuzzy
+msgid "Search:"
+msgstr "Suchen:"
+
 msgid "Searchable Image"
 msgstr "Durchsuchbares Bild"
 
@@ -10227,6 +10242,10 @@ msgstr "Die Sicherheit wird beim Speichern entfernt"
 
 msgid "Select (V)"
 msgstr "Auswählen (V)"
+
+#, fuzzy
+msgid "Select a command to see and change its shortcuts"
+msgstr "Wähle einen Befehl aus, um seine Tastenkürzel anzuzeigen und zu ändern"
 
 msgid "Select a file first"
 msgstr "Wähle zuerst eine Datei aus"
@@ -10588,8 +10607,9 @@ msgstr "Mit Umschalt-Klick mehrere Objekte auswählen. In einem leeren Bereich z
 msgid "ships in milestone {m}"
 msgstr "erscheint mit Meilenstein {m}"
 
+#, fuzzy
 msgid "Short edge"
-msgstr ""
+msgstr "Kurze Kante"
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Eine einfache Titelleiste für die Fensterschaltflächen statt der Tableiste anzeigen. GNOME zeichnet für Apps keine Titelleisten, daher folgt diese nicht seinem Design."
@@ -11049,6 +11069,10 @@ msgstr "Leertaste"
 msgid "Space Audit"
 msgstr "Speicherbelegung"
 
+#, fuzzy
+msgid "Space usage is unavailable for this file."
+msgstr "Die Speicherbelegung ist für diese Datei nicht verfügbar."
+
 msgid "Spacing between copies"
 msgstr "Abstand zwischen den Kopien"
 
@@ -11316,6 +11340,10 @@ msgstr "Zusammenfassungsoptionen"
 
 msgid "Summarize with AI"
 msgstr "Mit KI zusammenfassen"
+
+#, fuzzy
+msgid "Summarize…"
+msgstr "Zusammenfassen…"
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
@@ -13320,8 +13348,9 @@ msgstr ""
 msgid "Two-page view"
 msgstr "Doppelseitenansicht"
 
+#, fuzzy
 msgid "Two-sided"
-msgstr ""
+msgstr "Beidseitig"
 
 msgid "Two-sided:"
 msgstr "Beidseitig:"

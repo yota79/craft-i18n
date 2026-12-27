@@ -1085,6 +1085,9 @@ msgstr "மேலே சீரமை"
 msgid "All annotations are tagged"
 msgstr "அனைத்துக் குறிப்புகளும் குறியிடப்பட்டுள்ளன"
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr "அனைத்து ஆவண உள்ளடக்கமும்"
 
@@ -1864,6 +1867,9 @@ msgstr "CAdES கையொப்பம் (.p7m, .p7s)"
 #, fuzzy
 msgid "CAdES signature envelope"
 msgstr "CAdES கையொப்ப உறை"
+
+msgid "Calculating…"
+msgstr ""
 
 msgid "Calculation"
 msgstr ""
@@ -11319,6 +11325,9 @@ msgstr "கருவிகளையும் கட்டளைகளையு�
 msgid "Search tools…"
 msgstr "கருவிகளைத் தேடு…"
 
+msgid "Search:"
+msgstr ""
+
 #, fuzzy
 msgid "Searchable Image"
 msgstr "தேடக்கூடிய படம்"
@@ -11370,6 +11379,9 @@ msgstr "சேமிக்கும்போது பாதுகாப்ப�
 
 msgid "Select (V)"
 msgstr "தேர்ந்தெடு (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "முதலில் ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்"
@@ -12277,6 +12289,9 @@ msgstr "Space"
 msgid "Space Audit"
 msgstr "இடத் தணிக்கை"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 #, fuzzy
 msgid "Spacing between copies"
 msgstr "நகல்களுக்கு இடையிலான இடைவெளி"
@@ -12585,6 +12600,9 @@ msgstr "சுருக்க விருப்பங்கள்"
 #, fuzzy
 msgid "Summarize with AI"
 msgstr "AI மூலம் சுருக்கு"
+
+msgid "Summarize…"
+msgstr ""
 
 #, fuzzy
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"

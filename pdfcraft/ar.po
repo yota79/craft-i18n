@@ -1070,6 +1070,9 @@ msgstr "محاذاة للأعلى"
 msgid "All annotations are tagged"
 msgstr "كل التعليقات التوضيحية موسومة"
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr "كل محتويات المستند"
 
@@ -1804,6 +1807,9 @@ msgstr "توقيع CAdES (.p7m, .p7s)"
 
 msgid "CAdES signature envelope"
 msgstr "مغلف توقيع CAdES"
+
+msgid "Calculating…"
+msgstr ""
 
 msgid "Calculation"
 msgstr ""
@@ -10738,6 +10744,9 @@ msgstr "البحث في الأدوات والأوامر…"
 msgid "Search tools…"
 msgstr "البحث عن الأدوات…"
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr "صورة قابلة للبحث"
 
@@ -10787,6 +10796,9 @@ msgstr "سيُزال الأمان عند الحفظ"
 
 msgid "Select (V)"
 msgstr "تحديد (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "حدد ملفًا أولًا"
@@ -11634,6 +11646,9 @@ msgstr "مسافة"
 msgid "Space Audit"
 msgstr "تدقيق المساحة"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr "المسافة بين النسخ"
 
@@ -11917,6 +11932,9 @@ msgstr "خيارات التلخيص"
 
 msgid "Summarize with AI"
 msgstr "التلخيص بالذكاء الاصطناعي"
+
+msgid "Summarize…"
+msgstr ""
 
 #, fuzzy
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"

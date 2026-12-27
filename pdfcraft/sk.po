@@ -1292,6 +1292,9 @@ msgstr "Zarovnať nahor"
 msgid "All annotations are tagged"
 msgstr "Všetky anotácie majú značky"
 
+msgid "All Commands"
+msgstr ""
+
 #, fuzzy
 msgid "All document contents"
 msgstr "Celý obsah dokumentu"
@@ -2214,6 +2217,9 @@ msgstr "Podpis CAdES (.p7m, .p7s)"
 #, fuzzy
 msgid "CAdES signature envelope"
 msgstr "Obálka podpisu CAdES"
+
+msgid "Calculating…"
+msgstr ""
 
 msgid "Calculation"
 msgstr ""
@@ -13406,6 +13412,9 @@ msgstr "Hľadať nástroje a príkazy…"
 msgid "Search tools…"
 msgstr "Hľadať nástroje…"
 
+msgid "Search:"
+msgstr ""
+
 #, fuzzy
 msgid "Searchable Image"
 msgstr "Obrázok s vyhľadateľným textom"
@@ -13469,6 +13478,9 @@ msgstr "Zabezpečenie sa odstráni pri uložení"
 #, fuzzy
 msgid "Select (V)"
 msgstr "Vybrať (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 #, fuzzy
 msgid "Select a file first"
@@ -14550,6 +14562,9 @@ msgstr "Medzerník"
 msgid "Space Audit"
 msgstr "Analýza využitia priestoru"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 #, fuzzy
 msgid "Spacing between copies"
 msgstr "Rozstup kópií"
@@ -14898,6 +14913,9 @@ msgstr "Možnosti súhrnu"
 #, fuzzy
 msgid "Summarize with AI"
 msgstr "Zhrnúť pomocou AI"
+
+msgid "Summarize…"
+msgstr ""
 
 #, fuzzy
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"

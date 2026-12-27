@@ -982,6 +982,9 @@ msgstr "Fentre igazítás"
 msgid "All annotations are tagged"
 msgstr "Minden széljegyzet címkézett"
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr "A dokumentum teljes tartalma"
 
@@ -1683,6 +1686,9 @@ msgstr "CAdES aláírás (.p7m, .p7s)"
 
 msgid "CAdES signature envelope"
 msgstr "CAdES aláírás-boríték"
+
+msgid "Calculating…"
+msgstr ""
 
 msgid "Calculation"
 msgstr ""
@@ -10180,6 +10186,9 @@ msgstr "Eszközök és parancsok keresése…"
 msgid "Search tools…"
 msgstr "Eszközök keresése…"
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr "Kereshető kép"
 
@@ -10227,6 +10236,9 @@ msgstr "A védelem mentéskor megszűnik"
 
 msgid "Select (V)"
 msgstr "Kijelölés (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "Előbb válassz egy fájlt"
@@ -11049,6 +11061,9 @@ msgstr "Szóköz"
 msgid "Space Audit"
 msgstr "Helyfoglalás"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr "Távolság a másolatok között"
 
@@ -11316,6 +11331,9 @@ msgstr "Összefoglaló beállításai"
 
 msgid "Summarize with AI"
 msgstr "Összefoglalás MI-vel"
+
+msgid "Summarize…"
+msgstr ""
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""

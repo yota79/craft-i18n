@@ -980,6 +980,9 @@ msgstr ""
 msgid "All annotations are tagged"
 msgstr ""
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr ""
 
@@ -1680,6 +1683,9 @@ msgid "CAdES signature (.p7m, .p7s)"
 msgstr ""
 
 msgid "CAdES signature envelope"
+msgstr ""
+
+msgid "Calculating…"
 msgstr ""
 
 msgid "Calculation"
@@ -10178,6 +10184,9 @@ msgstr ""
 msgid "Search tools…"
 msgstr ""
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr ""
 
@@ -10224,6 +10233,9 @@ msgid "Security will be removed when you save"
 msgstr ""
 
 msgid "Select (V)"
+msgstr ""
+
+msgid "Select a command to see and change its shortcuts"
 msgstr ""
 
 msgid "Select a file first"
@@ -11047,6 +11059,9 @@ msgstr ""
 msgid "Space Audit"
 msgstr ""
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr ""
 
@@ -11313,6 +11328,9 @@ msgid "Summarize Options"
 msgstr ""
 
 msgid "Summarize with AI"
+msgstr ""
+
+msgid "Summarize…"
 msgstr ""
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"

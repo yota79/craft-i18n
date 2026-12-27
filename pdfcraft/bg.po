@@ -982,6 +982,9 @@ msgstr "Подравни отгоре"
 msgid "All annotations are tagged"
 msgstr "Всички анотации са етикетирани"
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr "Цялото съдържание на документа"
 
@@ -1683,6 +1686,9 @@ msgstr "Подпис CAdES (.p7m, .p7s)"
 
 msgid "CAdES signature envelope"
 msgstr "Плик с подпис CAdES"
+
+msgid "Calculating…"
+msgstr ""
 
 msgid "Calculation"
 msgstr ""
@@ -10180,6 +10186,9 @@ msgstr "Търсене на инструменти и команди…"
 msgid "Search tools…"
 msgstr "Търсене на инструменти…"
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr "Изображение с търсене"
 
@@ -10227,6 +10236,9 @@ msgstr "Защитата ще бъде премахната при записв�
 
 msgid "Select (V)"
 msgstr "Избиране (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "Първо изберете файл"
@@ -11049,6 +11061,9 @@ msgstr "Интервал"
 msgid "Space Audit"
 msgstr "Анализ на мястото"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr "Разстояние между копията"
 
@@ -11316,6 +11331,9 @@ msgstr "Опции за обобщение"
 
 msgid "Summarize with AI"
 msgstr "Обобщи с AI"
+
+msgid "Summarize…"
+msgstr ""
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""

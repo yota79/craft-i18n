@@ -1013,6 +1013,9 @@ msgstr "Alinhar acima"
 msgid "All annotations are tagged"
 msgstr "Todas as anotações estão marcadas"
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr "Todo o conteúdo do documento"
 
@@ -1728,6 +1731,9 @@ msgstr "Assinatura CAdES (.p7m, .p7s)"
 
 msgid "CAdES signature envelope"
 msgstr "Envelope de assinatura CAdES"
+
+msgid "Calculating…"
+msgstr ""
 
 #, fuzzy
 msgid "Calculation"
@@ -10391,6 +10397,9 @@ msgstr "Pesquisar ferramentas e comandos…"
 msgid "Search tools…"
 msgstr "Pesquisar ferramentas…"
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr "Imagem pesquisável"
 
@@ -10438,6 +10447,9 @@ msgstr "A segurança será removida ao salvar"
 
 msgid "Select (V)"
 msgstr "Selecionar (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "Selecione um arquivo primeiro"
@@ -11276,6 +11288,9 @@ msgstr "Espaço"
 msgid "Space Audit"
 msgstr "Auditoria de espaço"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr "Espaçamento entre as cópias"
 
@@ -11550,6 +11565,9 @@ msgstr "Opções de resumo"
 
 msgid "Summarize with AI"
 msgstr "Resumir com IA"
+
+msgid "Summarize…"
+msgstr ""
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr "Resumo: {errors} erros, {warnings} avisos, {info} informações"

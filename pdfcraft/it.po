@@ -1009,6 +1009,9 @@ msgstr "Allinea in alto"
 msgid "All annotations are tagged"
 msgstr "Tutte le annotazioni hanno i tag"
 
+msgid "All Commands"
+msgstr ""
+
 msgid "All document contents"
 msgstr "Tutto il contenuto del documento"
 
@@ -1729,6 +1732,9 @@ msgstr "Firma CAdES (.p7m, .p7s)"
 
 msgid "CAdES signature envelope"
 msgstr "Busta di firma CAdES"
+
+msgid "Calculating…"
+msgstr ""
 
 msgid "Calculation"
 msgstr ""
@@ -10442,6 +10448,9 @@ msgstr "Cerca strumenti e comandi…"
 msgid "Search tools…"
 msgstr "Cerca strumenti…"
 
+msgid "Search:"
+msgstr ""
+
 msgid "Searchable Image"
 msgstr "Immagine ricercabile"
 
@@ -10489,6 +10498,9 @@ msgstr "La protezione verrà rimossa al salvataggio"
 
 msgid "Select (V)"
 msgstr "Seleziona (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "Seleziona prima un file"
@@ -11326,6 +11338,9 @@ msgstr "Spazio"
 msgid "Space Audit"
 msgstr "Analisi dello spazio"
 
+msgid "Space usage is unavailable for this file."
+msgstr ""
+
 msgid "Spacing between copies"
 msgstr "Spaziatura tra le copie"
 
@@ -11603,6 +11618,9 @@ msgstr "Opzioni di riepilogo"
 
 msgid "Summarize with AI"
 msgstr "Riepiloga con IA"
+
+msgid "Summarize…"
+msgstr ""
 
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
