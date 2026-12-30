@@ -1241,6 +1241,9 @@ msgstr ""
 msgid "Draft"
 msgstr "ਖਰੜਾ"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 #, fuzzy
 msgid "Draw"
 msgstr "ਚਿੱਤਰ ਬਣਾਓ"
@@ -1907,6 +1910,9 @@ msgstr "ਲੇਟਵਾਂ"
 msgid "Horizontal scale"
 msgstr "ਲੇਟਵਾਂ ਪੈਮਾਨਾ"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Horizontally"
 msgstr "ਲੇਟਵੇਂ ਤੌਰ ਉੱਤੇ"
@@ -1951,6 +1957,9 @@ msgstr "ਆਯਾਤ ਕਰੋ"
 #, fuzzy
 msgid "Import…"
 msgstr "ਆਯਾਤ ਕਰੋ…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr ""
@@ -3306,6 +3315,9 @@ msgstr "ਮੁੜ ਸੈੱਟ ਕਰੋ"
 msgid "Reset Preferences"
 msgstr ""
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr ""
 
@@ -3316,6 +3328,9 @@ msgstr "ਪੈਨਲ ਵਿੰਡੋ ਦਾ ਮਾਪ ਬਦਲੋ"
 #, fuzzy
 msgid "Resize panels"
 msgstr "ਪੈਨਲਾਂ ਦਾ ਮਾਪ ਬਦਲੋ"
+
+msgid "Resize views"
+msgstr ""
 
 #, fuzzy
 msgid "Resolution"
@@ -3405,6 +3420,12 @@ msgid "Rows"
 msgstr "ਕਤਾਰਾਂ"
 
 msgid "Ruler"
+msgstr ""
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
 msgstr ""
 
 #, fuzzy
@@ -3499,8 +3520,23 @@ msgstr ""
 msgid "Scripts"
 msgstr "ਸਕ੍ਰਿਪਟਾਂ"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "ਖੋਜੋ"
+
+msgid "Search Tools"
+msgstr ""
 
 #, fuzzy
 msgid "Security"
@@ -4243,6 +4279,9 @@ msgstr "ਖੜ੍ਹਵਾਂ"
 msgid "Vertical Alignment"
 msgstr ""
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr ""
 
@@ -4507,6 +4546,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 #, fuzzy

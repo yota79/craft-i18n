@@ -1141,6 +1141,9 @@ msgstr "已取消下載。"
 msgid "Draft"
 msgstr "草稿"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "繪製"
 
@@ -1747,6 +1750,9 @@ msgstr "水平"
 msgid "Horizontal scale"
 msgstr "水平縮放"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "水平"
 
@@ -1785,6 +1791,9 @@ msgstr "匯入"
 
 msgid "Import…"
 msgstr "匯入…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "英吋"
@@ -3017,6 +3026,9 @@ msgstr "重設"
 msgid "Reset Preferences"
 msgstr "重設偏好設定"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "重設…"
 
@@ -3025,6 +3037,9 @@ msgstr "調整面板視窗大小"
 
 msgid "Resize panels"
 msgstr "調整面板大小"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "解析度"
@@ -3100,6 +3115,12 @@ msgstr "列"
 
 msgid "Ruler"
 msgstr "尺規"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "尺標"
@@ -3190,8 +3211,23 @@ msgstr "螢幕模式"
 msgid "Scripts"
 msgstr "指令碼"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "搜尋"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "安全性"
@@ -3880,6 +3916,9 @@ msgstr "垂直"
 msgid "Vertical Alignment"
 msgstr "垂直對齊方式"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "垂直文字工具"
 
@@ -4135,6 +4174,9 @@ msgstr "{what}，已完成 {percent}%（共 {size}）"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}：{error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "移除二進位"

@@ -1120,6 +1120,9 @@ msgstr ""
 msgid "Draft"
 msgstr ""
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Riši"
 
@@ -1725,6 +1728,9 @@ msgstr "Vodoravno"
 msgid "Horizontal scale"
 msgstr "Vodoravno merilo"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Vodoravno"
 
@@ -1762,6 +1768,9 @@ msgid "Import"
 msgstr ""
 
 msgid "Import…"
+msgstr ""
+
+msgid "In toolbar"
 msgstr ""
 
 msgid "Inches"
@@ -2985,6 +2994,9 @@ msgstr ""
 msgid "Reset Preferences"
 msgstr ""
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr ""
 
@@ -2993,6 +3005,9 @@ msgstr "Spremeni velikost okna razdelka"
 
 msgid "Resize panels"
 msgstr "Spremeni velikost razdelkov"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Ločljivost"
@@ -3067,6 +3082,12 @@ msgid "Rows"
 msgstr "Vrstice"
 
 msgid "Ruler"
+msgstr ""
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
 msgstr ""
 
 msgid "Rulers"
@@ -3156,8 +3177,23 @@ msgstr ""
 msgid "Scripts"
 msgstr "Skripti"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Iskanje"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Varnost"
@@ -3834,6 +3870,9 @@ msgstr "Navpično"
 msgid "Vertical Alignment"
 msgstr ""
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr ""
 
@@ -4091,6 +4130,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

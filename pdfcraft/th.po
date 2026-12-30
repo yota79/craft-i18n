@@ -952,6 +952,9 @@ msgstr ""
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "ผู้ช่วย AI"
 
@@ -1019,6 +1022,9 @@ msgid "All pages in range"
 msgstr "ทุกหน้าในช่วง"
 
 msgid "All permissions"
+msgstr ""
+
+msgid "All Tools"
 msgstr ""
 
 msgid "All tools"
@@ -1699,6 +1705,9 @@ msgstr ""
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "ปรับเทียบจากสองจุด"
 
@@ -1899,6 +1908,9 @@ msgstr "เปลี่ยนสีของลายเส้นด้วย �
 
 msgid "Change Title"
 msgstr "เปลี่ยนชื่อเรื่อง"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "เปลี่ยน {key}"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2310,6 +2325,9 @@ msgstr ""
 msgid "Close panel"
 msgstr "ปิดแผง"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "ปิดแท็บ"
 
@@ -2330,6 +2348,12 @@ msgstr "ปิดหน้าต่าง"
 
 msgid "Close window"
 msgstr "ปิดหน้าต่าง"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "ลูกศรปิด"
@@ -2363,6 +2387,9 @@ msgstr "ยุบทุกหน้า"
 
 msgid "Collapse all tools"
 msgstr "ยุบเครื่องมือทั้งหมด"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "ยุบแท็ก"
@@ -2454,6 +2481,9 @@ msgstr "จะมาในไมล์สโตน {m} รายการที�
 msgid "Coming soon"
 msgstr ""
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "ข้อมูลความคิดเห็นและแบบฟอร์ม"
 
@@ -2497,6 +2527,9 @@ msgid "Comments panel"
 msgstr "แผงความคิดเห็น"
 
 msgid "Comments to send"
+msgstr ""
+
+msgid "Comments {n}"
 msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
@@ -4323,6 +4356,9 @@ msgstr "ขยายทุกหน้า"
 msgid "Expand all tools"
 msgstr "ขยายเครื่องมือทั้งหมด"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "ขยายแท็ก"
 
@@ -4738,6 +4774,9 @@ msgstr ""
 
 msgid "Find options"
 msgstr "ตัวเลือกการค้นหา"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "ค้นหาข้อความ"
@@ -5491,6 +5530,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "แนวนอนกลับด้าน"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6057,6 +6099,9 @@ msgstr ""
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr ""
 
@@ -6372,6 +6417,9 @@ msgstr ""
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "ทำให้เข้าถึงได้"
 
@@ -6669,6 +6717,9 @@ msgstr "ตัวเลือกเพิ่มเติม"
 msgid "More options:"
 msgstr "ตัวเลือกเพิ่มเติม:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6743,6 +6794,15 @@ msgstr "ย้ายหน้า"
 
 msgid "Move pages"
 msgstr "ย้ายหน้า"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr ""
@@ -7982,6 +8042,9 @@ msgstr "การปรับขนาดและจัดการหน้า
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "ภาพขนาดย่อของหน้า"
 
@@ -8032,6 +8095,9 @@ msgstr "หน้า {pages} มีพื้นสีขาวของตัว
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "หน้า {page} มีเนื้อหามากกว่าที่ PdfCraft อ่านได้: บางส่วนจะไม่ถูกวาด และค้นหาหรือคัดลอกข้อความของหน้านี้ได้เพียงบางส่วน"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8162,8 +8228,14 @@ msgstr "หน้า: {k} จาก {n}"
 msgid "Pan & zoom"
 msgstr "เลื่อนและซูม"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "กู้คืนเค้าโครงแผงไม่ได้: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "ย้ายแผงไม่สำเร็จ: {error}"
@@ -8233,6 +8305,9 @@ msgstr ""
 
 msgid "Paste pages"
 msgstr "วางหน้า"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr ""
@@ -8371,6 +8446,9 @@ msgstr "Photometric"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "เลือกเครื่องมือในแถบด่วน หรือพิมพ์ด้านบน"
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8572,6 +8650,9 @@ msgstr "กดปุ่มใหม่ (Esc เพื่อยกเลิก)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "ป้องกันการกะพริบของ G-SYNC/FreeSync (มีผลเมื่อเปิดครั้งถัดไป)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -9327,6 +9408,9 @@ msgstr "การแสดงผล: hayro (bootstrap) · UI: egui · ไอค�
 msgid "Rendering…"
 msgstr "กำลังแสดงผล…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "เปิดแท็บที่ปิดไปอีกครั้ง"
 
@@ -9484,6 +9568,12 @@ msgstr "ปรับขนาดออบเจ็กต์"
 
 msgid "Resize window to initial page"
 msgstr "ปรับขนาดหน้าต่างตามหน้าแรก"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10125,6 +10215,9 @@ msgstr "สคริปต์ทำงานในแซนด์บ็อกซ
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "สคริปต์ทำงานในแซนด์บ็อกซ์ที่เข้าถึงไฟล์และเครือข่ายไม่ได้ เมื่อปิด JavaScript ฟังก์ชันมาตรฐานของ Acrobat สำหรับจัดรูปแบบ ตรวจสอบ และคำนวณยังคงทำงานได้"
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "เลื่อนข้อความยาว"
 
@@ -10150,6 +10243,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10322,6 +10421,9 @@ msgstr "เลือกเครื่องมือที่จะแสดง
 
 msgid "Select Trigger:"
 msgstr "เลือกตัวกระตุ้น:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10650,8 +10752,14 @@ msgstr ""
 msgid "Show in folder"
 msgstr ""
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "แสดงในแถบแท็บ"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "แสดงเลเยอร์"
@@ -10682,6 +10790,9 @@ msgstr ""
 
 msgid "Show password"
 msgstr "แสดงรหัสผ่าน"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "แสดงรายงาน"
@@ -10739,6 +10850,9 @@ msgstr ""
 
 msgid "Side by side"
 msgstr "เคียงข้างกัน"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "แผงด้านข้าง"
@@ -10963,6 +11077,9 @@ msgstr "หน้าที่เล็กกว่า"
 msgid "Smaller text"
 msgstr ""
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr ""
 
@@ -11033,6 +11150,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "บางหน้าไม่มีข้อความที่นับได้ ภาพสแกนต้องทำ OCR ก่อน"
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11354,6 +11474,12 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13179,6 +13305,9 @@ msgstr "วันนี้"
 msgid "Today: {date}"
 msgstr "วันนี้: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "สลับพอดีหน้า / พอดีความกว้าง"
 
@@ -13208,6 +13337,9 @@ msgstr ""
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13774,6 +13906,9 @@ msgstr "Vertical resolution"
 msgid "Vertical reversed"
 msgstr "แนวตั้งกลับด้าน"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "ข้อความแนวตั้งไม่สามารถย้ายพร้อมกับส่วนที่เลือกนี้ได้"
 
@@ -13800,6 +13935,9 @@ msgstr "ดูการแก้ไขครั้งที่ {n}"
 
 msgid "View signed version"
 msgstr "ดูฉบับที่เซ็น"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14509,6 +14647,9 @@ msgid "{s} action"
 msgstr "การทำงาน {s}"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

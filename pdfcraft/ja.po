@@ -952,6 +952,9 @@ msgstr "「署名」の後、mSzafir アプリの OTT コードを CloudSigner �
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "AI アシスタント"
 
@@ -1020,6 +1023,9 @@ msgstr "範囲内のすべてのページ"
 
 msgid "All permissions"
 msgstr "すべての権限"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "すべてのツール"
@@ -1699,6 +1705,9 @@ msgstr "計算順序"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "2点で校正"
 
@@ -1899,6 +1908,9 @@ msgstr "テキストに加えて線画の色も変更する"
 
 msgid "Change Title"
 msgstr "タイトルを変更"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "{key}を変更"
@@ -2116,6 +2128,9 @@ msgstr "ツールを選んで測定を開始します。"
 msgid "Choose a visible point on the model."
 msgstr "モデル上の見える点を選択してください。"
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr "先に詳細な単位形式を設定してください。"
 
@@ -2310,6 +2325,9 @@ msgstr "他のタブを閉じる"
 msgid "Close panel"
 msgstr "パネルを閉じる"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "タブを閉じる"
 
@@ -2330,6 +2348,12 @@ msgstr "ウインドウを閉じる"
 
 msgid "Close window"
 msgstr "ウィンドウを閉じる"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "閉じた矢印"
@@ -2363,6 +2387,9 @@ msgstr "すべてのページを折りたたむ"
 
 msgid "Collapse all tools"
 msgstr "すべてのツールを折りたたむ"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "タグを折りたたむ"
@@ -2454,6 +2481,9 @@ msgstr "マイルストーン {m} で対応予定です。「利用可能」の�
 msgid "Coming soon"
 msgstr "近日公開"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "注釈とフォームデータ"
 
@@ -2498,6 +2528,9 @@ msgstr "コメントパネル"
 
 msgid "Comments to send"
 msgstr "送信するコメント"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "注釈、リンク、フィールドを読み上げるにはタグツリーに含める必要があります。注釈にタグを付けてください。"
@@ -4323,6 +4356,9 @@ msgstr "すべてのページを展開"
 msgid "Expand all tools"
 msgstr "すべてのツールを展開"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "タグを展開"
 
@@ -4738,6 +4774,9 @@ msgstr "フォームフィールドを検出"
 
 msgid "Find options"
 msgstr "検索オプション"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "テキストを検索"
@@ -5491,6 +5530,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "横（逆順）"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr "ホットバー設定"
 
@@ -6057,6 +6099,9 @@ msgstr "文字を大きく"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "サムネイルを大きく"
 
@@ -6372,6 +6417,9 @@ msgstr "低信頼度の単語"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "アクセシビリティに対応"
 
@@ -6669,6 +6717,9 @@ msgstr "詳細オプション"
 msgid "More options:"
 msgstr "詳細オプション:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr "H見出しが複数含まれています"
 
@@ -6743,6 +6794,15 @@ msgstr "ページを移動"
 
 msgid "Move pages"
 msgstr "ページを移動"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "タブを左に移動"
@@ -7982,6 +8042,9 @@ msgstr "ページサイズと処理"
 msgid "Page templates"
 msgstr "ページテンプレート"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "ページサムネール"
 
@@ -8032,6 +8095,9 @@ msgstr "{pages} ページには独自の白い塗りがあり、背景が隠れ�
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "ページ {page} の内容は PdfCraft が読み取れる量を超えています。一部が描画されず、検索やコピーができるのはその文字の一部だけです。"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8162,8 +8228,14 @@ msgstr "ページ: {k}/{n}"
 msgid "Pan & zoom"
 msgstr "パン＆ズーム"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "パネルのレイアウトを復元できませんでした: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "パネルの移動が適用されませんでした: {error}"
@@ -8233,6 +8305,9 @@ msgstr "画像を貼り付け"
 
 msgid "Paste pages"
 msgstr "ページを貼り付け"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "パターンの線"
@@ -8371,6 +8446,9 @@ msgstr "光度"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "クイックバーでツールを選ぶか、上に入力してください。"
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr "ページ上の位置を選択"
@@ -8572,6 +8650,9 @@ msgstr "新しいキーを押してください（Esc でキャンセル）"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "G-SYNC/FreeSync のちらつきを防ぐ（次回起動時に適用）"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "プレビューは原稿台用です。下でインチ単位の範囲を指定するか、空のまま全体をスキャンします。"
@@ -9327,6 +9408,9 @@ msgstr "描画: hayro（暫定） · UI: egui · アイコン: Lucide（ISC） �
 msgid "Rendering…"
 msgstr "レンダリング中…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "閉じたタブを再度開く"
 
@@ -9484,6 +9568,12 @@ msgstr "オブジェクトのサイズを変更"
 
 msgid "Resize window to initial page"
 msgstr "最初のページに合わせてウィンドウサイズを変更"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr "デフォルトを復元"
@@ -10125,6 +10215,9 @@ msgstr "スクリプトは、ファイルやネットワークにアクセスで
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "スクリプトはファイルやネットワークにアクセスできないサンドボックスで実行されます。JavaScript を無効にしても、Acrobat の標準の書式設定・検証・計算関数は使用できます。"
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "長いテキストをスクロール"
 
@@ -10150,6 +10243,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10322,6 +10421,9 @@ msgstr "すばやくアクセスできるように、ホームに表示するツ
 
 msgid "Select Trigger:"
 msgstr "トリガーを選択:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr "選択された範囲"
@@ -10650,8 +10752,14 @@ msgstr "Finder で表示"
 msgid "Show in folder"
 msgstr "フォルダーで表示"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "タブバーに表示"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "レイヤーを表示"
@@ -10682,6 +10790,9 @@ msgstr "ページ端の影を表示"
 
 msgid "Show password"
 msgstr "パスワードを表示"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "レポートを表示"
@@ -10739,6 +10850,9 @@ msgstr "ヘッダーとフッターの領域を空けるためにページの内
 
 msgid "Side by side"
 msgstr "並べて表示"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "サイドパネル"
@@ -10963,6 +11077,9 @@ msgstr "ページを小さく表示"
 msgid "Smaller text"
 msgstr "文字を小さく"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "サムネイルを小さく"
 
@@ -11034,6 +11151,9 @@ msgstr "一部のページには集計できるテキストがありません。
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "一部のソフトマスクやパターンは、スナップ前に表示状態の確認が必要です。"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort comments by:"
 msgstr "注釈の並べ替え:"
@@ -11354,6 +11474,12 @@ msgstr "スキャナーの電源を切って入れ直し、準備ができるま
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "スキャナーの電源を切って入れ直し、準備ができるまで待って、「再試行」を選んでください。"
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13179,6 +13305,9 @@ msgstr "今日"
 msgid "Today: {date}"
 msgstr "今日: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "ページ全体／幅に合わせるを切り替え"
 
@@ -13208,6 +13337,9 @@ msgstr "このドキュメントに対してウィンドウが多すぎます"
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13774,6 +13906,9 @@ msgstr "垂直解像度"
 msgid "Vertical reversed"
 msgstr "縦（逆順）"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "この選択範囲では縦書きのテキストを移動できません。"
 
@@ -13800,6 +13935,9 @@ msgstr "リビジョン {n} を表示"
 
 msgid "View signed version"
 msgstr "署名済みのバージョンを表示"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr "表示 → グリッド ({grid}) はページ上にグリッドを描画します。表示 → グリッドにスナップ ({snap}) を有効にすると、ドラッグしたガイドがグリッドにスナップします。"
@@ -14510,6 +14648,9 @@ msgstr "{s} アクション"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
 msgstr "{s} アクションが JavaScript エンジン (M6) で実行されました"
+
+msgid "{tab}, modified"
+msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"
 msgstr "{type} には {count} 個の要素がありますが、これらは {n} 個ずつのセットで構成されています"

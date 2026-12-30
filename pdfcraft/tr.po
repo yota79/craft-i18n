@@ -952,6 +952,9 @@ msgstr "İmzala'dan sonra mSzafir uygulamasındaki OTT kodunu CloudSigner pencer
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "Yapay zekâ asistanı"
 
@@ -1020,6 +1023,9 @@ msgstr "Aralıktaki tüm sayfalar"
 
 msgid "All permissions"
 msgstr "Tüm izinler"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "Tüm araçlar"
@@ -1699,6 +1705,9 @@ msgstr "Hesaplama sırası"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "İki noktadan kalibre et"
 
@@ -1899,6 +1908,9 @@ msgstr "Metnin yanı sıra çizgi sanatının rengini de değiştir"
 
 msgid "Change Title"
 msgstr "Başlığı Değiştir"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "{key} değiştir"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2311,6 +2326,9 @@ msgstr "Diğer sekmeleri kapat"
 msgid "Close panel"
 msgstr "Paneli kapat"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "Sekmeyi kapat"
 
@@ -2331,6 +2349,12 @@ msgstr "Pencereyi Kapat"
 
 msgid "Close window"
 msgstr "Pencereyi kapat"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "Kapalı ok"
@@ -2364,6 +2388,9 @@ msgstr "Tüm sayfaları daralt"
 
 msgid "Collapse all tools"
 msgstr "Tüm araçları daralt"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "Etiketi daralt"
@@ -2455,6 +2482,9 @@ msgstr "Kilometre taşı {m} ile gelecek. Hazır olarak işaretlenen öğeler bu
 msgid "Coming soon"
 msgstr "Yakında"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "Yorum ve form verileri"
 
@@ -2499,6 +2529,9 @@ msgstr "Yorumlar paneli"
 
 msgid "Comments to send"
 msgstr "Gönderilecek yorumlar"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Seslendirilebilmesi için yorumların, bağlantıların ve alanların etiket ağacında olması gerekir. Açıklamaları etiketleyin."
@@ -4327,6 +4360,9 @@ msgstr "Tüm sayfaları genişlet"
 msgid "Expand all tools"
 msgstr "Tüm araçları genişlet"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "Etiketi genişlet"
 
@@ -4742,6 +4778,9 @@ msgstr "Form alanlarını bul"
 
 msgid "Find options"
 msgstr "Bulma seçenekleri"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "Metin bul"
@@ -5495,6 +5534,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "Yatay ters"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr "Kısayol çubuğu ayarları"
 
@@ -6061,6 +6103,9 @@ msgstr "Daha büyük metin"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Küçük resimleri büyüt"
 
@@ -6376,6 +6421,9 @@ msgstr "DÜŞÜK GÜVENLİ SÖZCÜKLER"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Bu değeri düşürmek en eski dosyaları unutturur. 0'da liste olmaz."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "Erişilebilir yap"
 
@@ -6673,6 +6721,9 @@ msgstr "Diğer seçenekler"
 msgid "More options:"
 msgstr "Diğer seçenekler:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6747,6 +6798,15 @@ msgstr "Sayfayı taşı"
 
 msgid "Move pages"
 msgstr "Sayfaları taşı"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "Sekmeyi sola taşı"
@@ -7986,6 +8046,9 @@ msgstr "Sayfa Boyutlandırma ve İşleme"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "Sayfa küçük resimleri"
 
@@ -8036,6 +8099,9 @@ msgstr "Arka planı gizleyecek kendi beyaz dolgusu olan sayfa: {pages}. Değişt
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Sayfa {page}, PdfCraft'ın okuyabileceğinden daha fazla içerik barındırıyor: bir kısmı çizilmiyor ve metninin yalnızca bir kısmı bulunabiliyor ya da kopyalanabiliyor."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8166,8 +8232,14 @@ msgstr "Sayfalar: {k} / {n}"
 msgid "Pan & zoom"
 msgstr "Kaydır ve yakınlaştır"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "Panel düzeni geri yüklenemedi: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "Panel taşıma uygulanmadı: {error}"
@@ -8237,6 +8309,9 @@ msgstr "Resmi Yapıştır"
 
 msgid "Paste pages"
 msgstr "Sayfaları yapıştır"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "Desen çizgileri"
@@ -8375,6 +8450,9 @@ msgstr "Fotometrik"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Hızlı çubuktan bir araç seçin veya yukarıya yazın."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8576,6 +8654,9 @@ msgstr "Yeni tuşlara basın (Esc iptal eder)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "G-SYNC/FreeSync titremesini önle (sonraki açılışta uygulanır)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Önizleme cam içindir. Aşağıda inç cinsinden bölge ayarlayın veya tüm yaprak için boş bırakın."
@@ -9331,6 +9412,9 @@ msgstr "Oluşturma: hayro (bootstrap) · Arayüz: egui · Simgeler: Lucide (ISC)
 msgid "Rendering…"
 msgstr "İşleniyor…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "Kapatılan sekmeyi yeniden aç"
 
@@ -9488,6 +9572,12 @@ msgstr "Nesneyi yeniden boyutlandır"
 
 msgid "Resize window to initial page"
 msgstr "Pencereyi başlangıç sayfasına göre yeniden boyutlandır"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10129,6 +10219,9 @@ msgstr "Komut dosyaları dosya veya ağ erişimi olmadan yalıtılmış alanda (
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Komut dosyaları dosya veya ağ erişimi olmadan yalıtılmış alanda (sandbox) çalışır. JavaScript kapalıyken bile Acrobat'ın standart biçimlendirme, doğrulama ve hesaplama işlevleri çalışmaya devam eder."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "Uzun metni kaydır"
 
@@ -10155,6 +10248,12 @@ msgstr "Search a folder…"
 
 msgid "Search all tools…"
 msgstr "Tüm araçlarda ara…"
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search comments"
 msgstr "Yorumları ara"
@@ -10326,6 +10425,9 @@ msgstr "Hızlı erişim için Giriş sayfanızda görüntülenecek araçları se
 
 msgid "Select Trigger:"
 msgstr "Tetikleyici Seçin:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10654,8 +10756,14 @@ msgstr "Finder’da göster"
 msgid "Show in folder"
 msgstr "Klasörde göster"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "Sekme çubuğunda göster"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "Katmanı göster"
@@ -10686,6 +10794,9 @@ msgstr "Sayfa kenarı gölgelerini göster"
 
 msgid "Show password"
 msgstr "Parolayı göster"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "Raporu Göster"
@@ -10743,6 +10854,9 @@ msgstr "Üst bilgi ve alt bilgiye yer açmak için sayfa içeriğini küçült"
 
 msgid "Side by side"
 msgstr "Yan yana"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "Yan paneller"
@@ -10967,6 +11081,9 @@ msgstr "Daha küçük sayfalar"
 msgid "Smaller text"
 msgstr "Daha küçük metin"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Küçük resimleri küçült"
 
@@ -11037,6 +11154,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "Bazı sayfalarda sayılabilecek metin yok. Taranmış görüntüler için önce OCR gerekir."
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11358,6 +11478,12 @@ msgstr "Tarayıcıyı kapatıp yeniden açın ve hazır olmasını bekleyin, ard
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Tarayıcıyı kapatıp yeniden açın ve hazır olmasını bekleyin, ardından “Yeniden dene” seçeneğini seçin."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13184,6 +13310,9 @@ msgstr "Bugün"
 msgid "Today: {date}"
 msgstr "Bugün: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "Sayfayı sığdır / genişliğe sığdır geçişi"
 
@@ -13213,6 +13342,9 @@ msgstr "Bu belge için çok fazla pencere var"
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13779,6 +13911,9 @@ msgstr "Dikey çözünürlük"
 msgid "Vertical reversed"
 msgstr "Dikey ters"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "Dikey metin bu seçimle taşınamaz."
 
@@ -13805,6 +13940,9 @@ msgstr "{n}. düzeltmeyi görüntüle"
 
 msgid "View signed version"
 msgstr "İmzalanmış sürümü görüntüle"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14538,6 +14676,9 @@ msgid "{s} action"
 msgstr "{s} eylemi"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

@@ -1120,6 +1120,9 @@ msgstr ""
 msgid "Draft"
 msgstr "Nacrt"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Crtanje"
 
@@ -1724,6 +1727,9 @@ msgstr "Horizontalno"
 msgid "Horizontal scale"
 msgstr "Horizontalna razmera"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Horizontalno"
 
@@ -1762,6 +1768,9 @@ msgstr "Uvoz"
 
 msgid "Import…"
 msgstr "Uvezi…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Inči"
@@ -2984,6 +2993,9 @@ msgstr "Resetuj"
 msgid "Reset Preferences"
 msgstr "Resetuj podešavanja"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Resetuj…"
 
@@ -2992,6 +3004,9 @@ msgstr "Promeni veličinu prozora panela"
 
 msgid "Resize panels"
 msgstr "Promeni veličinu panela"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Rezolucija"
@@ -3067,6 +3082,12 @@ msgstr "Redovi"
 
 msgid "Ruler"
 msgstr "Lenjir"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Lenjiri"
@@ -3155,8 +3176,23 @@ msgstr "Režim ekrana"
 msgid "Scripts"
 msgstr "Skripte"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Pretraga"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr ""
@@ -3833,6 +3869,9 @@ msgstr "Uspravno"
 msgid "Vertical Alignment"
 msgstr "Uspravno poravnanje"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Alatka za vertikalni tekst"
 
@@ -4085,6 +4124,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

@@ -1344,6 +1344,9 @@ msgstr ""
 msgid "Draft"
 msgstr "Koncept"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Kresliť"
 
@@ -2082,6 +2085,9 @@ msgstr "Vodorovne"
 msgid "Horizontal scale"
 msgstr "Vodorovná mierka"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Horizontally"
 msgstr "Vodorovne"
@@ -2130,6 +2136,9 @@ msgstr "Importovať"
 
 msgid "Import…"
 msgstr "Importovať…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Palce"
@@ -3603,6 +3612,9 @@ msgstr "Obnoviť"
 msgid "Reset Preferences"
 msgstr "Obnoviť predvoľby"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Obnoviť…"
 
@@ -3613,6 +3625,9 @@ msgstr "Zmeniť veľkosť okna panela"
 #, fuzzy
 msgid "Resize panels"
 msgstr "Zmeniť veľkosť panelov"
+
+msgid "Resize views"
+msgstr ""
 
 #, fuzzy
 msgid "Resolution"
@@ -3702,6 +3717,12 @@ msgstr "Riadky"
 
 msgid "Ruler"
 msgstr "Pravítko"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 #, fuzzy
 msgid "Rulers"
@@ -3810,8 +3831,23 @@ msgstr "Režim obrazovky"
 msgid "Scripts"
 msgstr "Indexy"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Hľadať"
+
+msgid "Search Tools"
+msgstr ""
 
 #, fuzzy
 msgid "Security"
@@ -4615,6 +4651,9 @@ msgstr "Zvisle"
 msgid "Vertical Alignment"
 msgstr "Zvislé zarovnanie"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Vertical Type Tool"
 msgstr "Zvislý text"
@@ -4915,6 +4954,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 #, fuzzy

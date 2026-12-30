@@ -952,6 +952,9 @@ msgstr "సంతకం చేయి నొక్కిన తర్వాత, m
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "AI సహాయకుడు"
 
@@ -1020,6 +1023,9 @@ msgstr "పరిధిలోని అన్ని పేజీలు"
 
 msgid "All permissions"
 msgstr "అన్ని అనుమతులు"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "అన్ని సాధనాలు"
@@ -1699,6 +1705,9 @@ msgstr "గణన క్రమం"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "రెండు బిందువుల నుండి క్యాలిబ్రేట్ చేయి"
 
@@ -1898,6 +1907,9 @@ msgid "Change the colour of line art as well as text"
 msgstr "వచనంతో పాటు రేఖా చిత్రాల రంగును కూడా మార్చు"
 
 msgid "Change Title"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change {key}"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2311,6 +2326,9 @@ msgstr "ఇతర ట్యాబ్‌లను మూసివేయి"
 msgid "Close panel"
 msgstr "ప్యానెల్‌ను మూసివేయి"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "ట్యాబ్‌ను మూసివేయి"
 
@@ -2331,6 +2349,12 @@ msgstr "విండోను మూసివేయి"
 
 msgid "Close window"
 msgstr "విండోను మూసివేయి"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "మూసిన బాణం"
@@ -2364,6 +2388,9 @@ msgstr "అన్ని పేజీలను ముడుచు"
 
 msgid "Collapse all tools"
 msgstr "అన్ని సాధనాలను కుదించు"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "ట్యాగ్‌ను కుదించు"
@@ -2455,6 +2482,9 @@ msgstr "మైల్‌స్టోన్ {m}లో వస్తుంది. �
 msgid "Coming soon"
 msgstr "త్వరలో"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "వ్యాఖ్య మరియు ఫారం డేటా"
 
@@ -2499,6 +2529,9 @@ msgstr "వ్యాఖ్యల ప్యానెల్"
 
 msgid "Comments to send"
 msgstr "పంపే వ్యాఖ్యలు"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "వ్యాఖ్యలు, లింక్‌లు మరియు ఫీల్డ్‌లు చదివి వినిపించబడాలంటే అవి ట్యాగ్ ట్రీలో ఉండాలి. ఉల్లేఖనలను ట్యాగ్ చేయండి."
@@ -4327,6 +4360,9 @@ msgstr "అన్ని పేజీలను విస్తరించు"
 msgid "Expand all tools"
 msgstr "అన్ని సాధనాలను విస్తరించు"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "ట్యాగ్‌ను విస్తరించు"
 
@@ -4742,6 +4778,9 @@ msgstr ""
 
 msgid "Find options"
 msgstr "కనుగొనే ఎంపికలు"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "టెక్స్ట్‌ను కనుగొను"
@@ -5495,6 +5534,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "అడ్డంగా, వ్యతిరేక దిశలో"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6061,6 +6103,9 @@ msgstr "పెద్ద టెక్స్ట్"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "పెద్ద థంబ్‌నెయిల్‌లు"
 
@@ -6376,6 +6421,9 @@ msgstr "తక్కువ విశ్వసనీయత గల పదాలు
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "యాక్సెసిబుల్‌గా మార్చు"
 
@@ -6673,6 +6721,9 @@ msgstr "మరిన్ని ఎంపికలు"
 msgid "More options:"
 msgstr "మరిన్ని ఎంపికలు:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6747,6 +6798,15 @@ msgstr "పేజీని తరలించు"
 
 msgid "Move pages"
 msgstr "పేజీలను తరలించు"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "ట్యాబ్‌ను ఎడమకు తరలించండి"
@@ -7986,6 +8046,9 @@ msgstr "పేజీ పరిమాణం & నిర్వహణ"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "పేజీ థంబ్‌నెయిల్‌లు"
 
@@ -8036,6 +8099,9 @@ msgstr "పేజీ {pages}కి సొంత తెల్లని నిం�
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "పేజీ {page}లో PdfCraft చదవగలిగే దానికంటే ఎక్కువ కంటెంట్ ఉంది: దానిలో కొంత భాగం గీయబడదు, దాని వచనంలో కొంత భాగాన్ని మాత్రమే వెతకడం లేదా కాపీ చేయడం సాధ్యం."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8166,7 +8232,13 @@ msgstr "పేజీలు: {n}లో {k}"
 msgid "Pan & zoom"
 msgstr "ప్యాన్ మరియు జూమ్"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
+msgstr ""
+
+msgid "Panel Menu"
 msgstr ""
 
 msgid "Panel move was not applied: {error}"
@@ -8237,6 +8309,9 @@ msgstr "చిత్రాన్ని అతికించు"
 
 msgid "Paste pages"
 msgstr "పేజీలను అతికించు"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "ప్యాటర్న్ స్ట్రోక్‌లు"
@@ -8375,6 +8450,9 @@ msgstr "Photometric"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "త్వరిత బార్‌లో ఒక సాధనాన్ని ఎంచుకోండి, లేదా పైన టైప్ చేయండి."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8576,6 +8654,9 @@ msgstr "కొత్త కీలను నొక్కండి (Esc రద్�
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "G-SYNC/FreeSync మినుకుమినుకులను నివారించు (తదుపరి ప్రారంభంలో వర్తిస్తుంది)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -9331,6 +9412,9 @@ msgstr "రెండరింగ్: hayro (తాత్కాలికంగా
 msgid "Rendering…"
 msgstr ""
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "మూసివేసిన ట్యాబ్‌ను మళ్లీ తెరువు"
 
@@ -9488,6 +9572,12 @@ msgstr "వస్తువు పరిమాణాన్ని మార్చ�
 
 msgid "Resize window to initial page"
 msgstr "విండోను ప్రారంభ పేజీకి సరిపోయేలా పరిమాణం మార్చు"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10129,6 +10219,9 @@ msgstr "స్క్రిప్ట్‌లు ఫైల్ లేదా నె
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "స్క్రిప్ట్‌లు ఫైల్ లేదా నెట్‌వర్క్ యాక్సెస్ లేని శాండ్‌బాక్స్‌లో నడుస్తాయి. JavaScript ఆఫ్‌లో ఉన్నా, Acrobat ప్రామాణిక ఫార్మాట్, ధృవీకరణ, గణన ఫంక్షన్‌లు పనిచేస్తాయి."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "పొడవైన టెక్స్ట్‌ను స్క్రోల్ చేయి"
 
@@ -10154,6 +10247,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10326,6 +10425,9 @@ msgstr "త్వరిత ప్రాప్యత కోసం మీ హో�
 
 msgid "Select Trigger:"
 msgstr "ట్రిగ్గర్‌ను ఎంచుకోండి:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10654,8 +10756,14 @@ msgstr "Finder లో చూపించు"
 msgid "Show in folder"
 msgstr "ఫోల్డర్‌లో చూపించు"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "ట్యాబ్ బార్‌లో చూపించు"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "లేయర్‌ను చూపించు"
@@ -10686,6 +10794,9 @@ msgstr "పేజీ అంచుల నీడలను చూపించు"
 
 msgid "Show password"
 msgstr "పాస్‌వర్డ్‌ను చూపించు"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "నివేదికను చూపించు"
@@ -10743,6 +10854,9 @@ msgstr "హెడర్ మరియు ఫుటర్‌కు చోటు �
 
 msgid "Side by side"
 msgstr "పక్కపక్కన"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "సైడ్ ప్యానెల్‌లు"
@@ -10967,6 +11081,9 @@ msgstr "చిన్న పేజీలు"
 msgid "Smaller text"
 msgstr "చిన్న టెక్స్ట్"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "చిన్న థంబ్‌నెయిల్‌లు"
 
@@ -11037,6 +11154,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "కొన్ని పేజీల్లో లెక్కించగల వచనం లేదు. స్కాన్ చేసిన చిత్రాలకు ముందుగా OCR అవసరం."
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11358,6 +11478,12 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13184,6 +13310,9 @@ msgstr "ఈరోజు"
 msgid "Today: {date}"
 msgstr "ఈరోజు: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "పేజీకి సరిపోయేలా / వెడల్పుకు సరిపోయేలా మధ్య మారు"
 
@@ -13213,6 +13342,9 @@ msgstr ""
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13779,6 +13911,9 @@ msgstr "Vertical resolution"
 msgid "Vertical reversed"
 msgstr "నిలువుగా, వ్యతిరేక దిశలో"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "ఈ ఎంపికతో నిలువు వచనాన్ని కదిలించలేరు."
 
@@ -13805,6 +13940,9 @@ msgstr "రివిజన్ {n} చూడు"
 
 msgid "View signed version"
 msgstr "సంతకం చేసిన వెర్షన్‌ను చూడు"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14538,6 +14676,9 @@ msgid "{s} action"
 msgstr "{s} చర్య"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

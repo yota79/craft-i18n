@@ -1141,6 +1141,9 @@ msgstr "İndirme iptal edildi."
 msgid "Draft"
 msgstr "Taslak"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Çiz"
 
@@ -1748,6 +1751,9 @@ msgstr "Yatay"
 msgid "Horizontal scale"
 msgstr "Yatay ölçek"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Yatay olarak"
 
@@ -1786,6 +1792,9 @@ msgstr "İthalat"
 
 msgid "Import…"
 msgstr "İçe aktar…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "İnç"
@@ -3018,6 +3027,9 @@ msgstr "Sıfırla"
 msgid "Reset Preferences"
 msgstr "Tercihleri Sıfırla"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Sıfırla…"
 
@@ -3026,6 +3038,9 @@ msgstr "Panel penceresini yeniden boyutlandır"
 
 msgid "Resize panels"
 msgstr "Panelleri yeniden boyutlandır"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Çözünürlük"
@@ -3101,6 +3116,12 @@ msgstr "Satırlar"
 
 msgid "Ruler"
 msgstr "Cetvel"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Cetveller"
@@ -3191,8 +3212,23 @@ msgstr "Ekran Modu"
 msgid "Scripts"
 msgstr "Komut dosyaları"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Ara"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Güvenlik"
@@ -3881,6 +3917,9 @@ msgstr "Dikey"
 msgid "Vertical Alignment"
 msgstr "Dikey Hizalama"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Dikey Metin Aracı"
 
@@ -4141,6 +4180,9 @@ msgstr "{what}, %{percent} (toplam {size})"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

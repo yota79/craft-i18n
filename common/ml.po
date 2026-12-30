@@ -1463,6 +1463,9 @@ msgstr ""
 msgid "Draft"
 msgstr "ഡ്രാഫ്റ്റ്"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 #, fuzzy
 msgid "Draw"
 msgstr "വരയ്ക്കുക"
@@ -2261,6 +2264,9 @@ msgstr "തിരശ്ചീനം"
 msgid "Horizontal scale"
 msgstr "തിരശ്ചീന സ്കെയിൽ"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Horizontally"
 msgstr "തിരശ്ചീനമായി"
@@ -2312,6 +2318,9 @@ msgstr "ഇറക്കുമതി ചെയ്യുക"
 #, fuzzy
 msgid "Import…"
 msgstr "ഇറക്കുമതി ചെയ്യുക…"
+
+msgid "In toolbar"
+msgstr ""
 
 #, fuzzy
 msgid "Inches"
@@ -3929,6 +3938,9 @@ msgstr "പുനഃസജ്ജമാക്കുക"
 msgid "Reset Preferences"
 msgstr "മുൻഗണനകൾ പുനഃസജ്ജമാക്കുക"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 #, fuzzy
 msgid "Reset…"
 msgstr "പുനഃസജ്ജമാക്കുക…"
@@ -3940,6 +3952,9 @@ msgstr "പാനൽ വിൻഡോയുടെ വലുപ്പം മാറ
 #, fuzzy
 msgid "Resize panels"
 msgstr "പാനലുകളുടെ വലുപ്പം മാറ്റുക"
+
+msgid "Resize views"
+msgstr ""
 
 #, fuzzy
 msgid "Resolution"
@@ -4038,6 +4053,12 @@ msgstr "വരികൾ"
 #, fuzzy
 msgid "Ruler"
 msgstr "റൂളർ"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 #, fuzzy
 msgid "Rulers"
@@ -4153,9 +4174,24 @@ msgstr "സ്ക്രീൻ മോഡ്"
 msgid "Scripts"
 msgstr "സ്ക്രിപ്റ്റുകൾ"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 #, fuzzy
 msgid "Search"
 msgstr "തിരയുക"
+
+msgid "Search Tools"
+msgstr ""
 
 #, fuzzy
 msgid "Security"
@@ -5043,6 +5079,9 @@ msgstr "ലംബം"
 msgid "Vertical Alignment"
 msgstr "ലംബ വിന്യാസം"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Vertical Type Tool"
 msgstr "ലംബ എഴുത്ത് ഉപകരണം"
@@ -5342,6 +5381,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

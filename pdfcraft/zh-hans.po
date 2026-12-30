@@ -952,6 +952,9 @@ msgstr "点击“签名”后，在 CloudSigner 窗口中输入 mSzafir 应用�
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "AI 助手"
 
@@ -1020,6 +1023,9 @@ msgstr "范围内的所有页面"
 
 msgid "All permissions"
 msgstr "所有权限"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "所有工具"
@@ -1699,6 +1705,9 @@ msgstr "计算顺序"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "使用两点校准"
 
@@ -1898,6 +1907,9 @@ msgid "Change the colour of line art as well as text"
 msgstr "除文本外也更改线条的颜色"
 
 msgid "Change Title"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change {key}"
@@ -2116,6 +2128,9 @@ msgstr "选择工具开始测量。"
 msgid "Choose a visible point on the model."
 msgstr "请选择模型上的可见点。"
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr "请先设置高级单位格式。"
 
@@ -2310,6 +2325,9 @@ msgstr "关闭其他标签页"
 msgid "Close panel"
 msgstr "关闭面板"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "关闭标签页"
 
@@ -2330,6 +2348,12 @@ msgstr "关闭窗口"
 
 msgid "Close window"
 msgstr "关闭窗口"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "闭合箭头"
@@ -2363,6 +2387,9 @@ msgstr "折叠所有页面"
 
 msgid "Collapse all tools"
 msgstr "折叠所有工具"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "折叠标签"
@@ -2454,6 +2481,9 @@ msgstr "{m} 里程碑推出。标记为就绪的项目现已可用。"
 msgid "Coming soon"
 msgstr "即将推出"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "注释和表单数据"
 
@@ -2498,6 +2528,9 @@ msgstr "注释面板"
 
 msgid "Comments to send"
 msgstr "要发送的批注"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "注释、链接和字段必须位于标记树中才能被播报。请标记注释。"
@@ -4323,6 +4356,9 @@ msgstr "展开所有页面"
 msgid "Expand all tools"
 msgstr "展开所有工具"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "展开标签"
 
@@ -4738,6 +4774,9 @@ msgstr "查找表单字段"
 
 msgid "Find options"
 msgstr "查找选项"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "查找文本"
@@ -5491,6 +5530,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "水平反转"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6057,6 +6099,9 @@ msgstr "放大文字"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "放大缩略图"
 
@@ -6372,6 +6417,9 @@ msgstr "低置信度词语"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "设为无障碍"
 
@@ -6669,6 +6717,9 @@ msgstr "更多选项"
 msgid "More options:"
 msgstr "更多选项："
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6743,6 +6794,15 @@ msgstr "移动页面"
 
 msgid "Move pages"
 msgstr "移动页面"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "将标签页左移"
@@ -7982,6 +8042,9 @@ msgstr "页面大小和处理"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "页面缩略图"
 
@@ -8032,6 +8095,9 @@ msgstr "第 {pages} 页有自己的白色填充，会遮住背景。替换它"
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "第 {page} 页的内容超过 PdfCraft 能读取的量：其中一部分没有绘制，文字也只有部分能搜索或复制。"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8162,7 +8228,13 @@ msgstr "页面：{k}/{n}"
 msgid "Pan & zoom"
 msgstr "平移和缩放"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
+msgstr ""
+
+msgid "Panel Menu"
 msgstr ""
 
 msgid "Panel move was not applied: {error}"
@@ -8233,6 +8305,9 @@ msgstr "粘贴图像"
 
 msgid "Paste pages"
 msgstr "粘贴页面"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "图案描边"
@@ -8371,6 +8446,9 @@ msgstr "光度"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "在快捷栏中选择工具，或在上方输入。"
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr "在页面上选取位置"
@@ -8572,6 +8650,9 @@ msgstr "按下新按键（Esc 取消）"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "防止 G-SYNC/FreeSync 闪烁（下次启动时生效）"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "预览用于稿台。在下方用英寸设置区域，留空则扫描整张。"
@@ -9327,6 +9408,9 @@ msgstr "渲染：hayro（初期实现） · 界面：egui · 图标：Lucide（I
 msgid "Rendering…"
 msgstr ""
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "重新打开已关闭的标签页"
 
@@ -9484,6 +9568,12 @@ msgstr "调整对象大小"
 
 msgid "Resize window to initial page"
 msgstr "调整窗口大小以适合初始页面"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10125,6 +10215,9 @@ msgstr "脚本在沙盒中运行，无法访问文件或网络。脚本请求打
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "脚本在无文件和网络访问权限的沙盒中运行。关闭 JavaScript 后，Acrobat 的标准格式化、验证和计算函数仍可使用。"
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "滚动长文本"
 
@@ -10150,6 +10243,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10322,6 +10421,9 @@ msgstr "选择要在主页上显示的工具以便快速访问。"
 
 msgid "Select Trigger:"
 msgstr "选择触发器："
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10650,8 +10752,14 @@ msgstr "在访达中显示"
 msgid "Show in folder"
 msgstr "在文件夹中显示"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "在标签栏中显示"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "显示图层"
@@ -10682,6 +10790,9 @@ msgstr "显示页面边缘阴影"
 
 msgid "Show password"
 msgstr "显示密码"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "显示报告"
@@ -10739,6 +10850,9 @@ msgstr "缩小页面内容，为页眉和页脚留出空间"
 
 msgid "Side by side"
 msgstr "并排"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "侧边面板"
@@ -10963,6 +11077,9 @@ msgstr "缩小页面"
 msgid "Smaller text"
 msgstr "缩小文字"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "缩小缩略图"
 
@@ -11034,6 +11151,9 @@ msgstr "部分页面没有可统计的文本。扫描图像需要先进行OCR识
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "部分软蒙版或图案填充需要在吸附前检查可见性。"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort comments by:"
 msgstr "注释排序依据："
@@ -11354,6 +11474,12 @@ msgstr "请关闭扫描仪后重新开机，并等待其就绪，然后选择“
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "请关闭扫描仪后重新开机，并等待其就绪，然后选择“重试”。"
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13179,6 +13305,9 @@ msgstr "今天"
 msgid "Today: {date}"
 msgstr "今天：{date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "切换适合页面/适合宽度"
 
@@ -13208,6 +13337,9 @@ msgstr ""
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13774,6 +13906,9 @@ msgstr "垂直分辨率"
 msgid "Vertical reversed"
 msgstr "垂直反转"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "无法随此选区移动竖排文本。"
 
@@ -13800,6 +13935,9 @@ msgstr "查看修订版本{n}"
 
 msgid "View signed version"
 msgstr "查看已签名版本"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14509,6 +14647,9 @@ msgid "{s} action"
 msgstr "{s}动作"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

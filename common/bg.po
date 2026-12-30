@@ -1141,6 +1141,9 @@ msgstr "Изтеглянето е отменено."
 msgid "Draft"
 msgstr "Чернова"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Рисуване"
 
@@ -1748,6 +1751,9 @@ msgstr "Хоризонтално"
 msgid "Horizontal scale"
 msgstr "Хоризонтален мащаб"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Хоризонтално"
 
@@ -1786,6 +1792,9 @@ msgstr ""
 
 msgid "Import…"
 msgstr "Импортиране…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Инчове"
@@ -3018,6 +3027,9 @@ msgstr "Нулиране"
 msgid "Reset Preferences"
 msgstr "Нулиране на настройките"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Нулиране…"
 
@@ -3026,6 +3038,9 @@ msgstr "Преоразмеряване на прозореца на панела
 
 msgid "Resize panels"
 msgstr "Преоразмеряване на панели"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Резолюция"
@@ -3101,6 +3116,12 @@ msgstr "Редове"
 
 msgid "Ruler"
 msgstr "Линийка"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Линийки"
@@ -3191,8 +3212,23 @@ msgstr "Режим на екрана"
 msgid "Scripts"
 msgstr "Скриптове"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Търсене"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Сигурност"
@@ -3881,6 +3917,9 @@ msgstr "Вертикално"
 msgid "Vertical Alignment"
 msgstr "Вертикално подравняване"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Инструмент „Вертикален текст“"
 
@@ -4141,6 +4180,9 @@ msgstr "{what}, {percent}% от {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

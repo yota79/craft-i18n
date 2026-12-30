@@ -952,6 +952,9 @@ msgstr "Po kliku Podpiši v okno CloudSignerja vnesite kodo OTT iz aplikacije mS
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "Pomočnik UI"
 
@@ -1020,6 +1023,9 @@ msgstr "Vse strani v obsegu"
 
 msgid "All permissions"
 msgstr "Vsa dovoljenja"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "Vsa orodja"
@@ -1699,6 +1705,9 @@ msgstr "Vrstni red izračunov"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "Umeri z dvema točkama"
 
@@ -1898,6 +1907,9 @@ msgid "Change the colour of line art as well as text"
 msgstr "Spremeni barvo tudi črt, ne samo besedila"
 
 msgid "Change Title"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change {key}"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2313,6 +2328,9 @@ msgstr "Zapri druge zavihke"
 msgid "Close panel"
 msgstr "Zapri razdelek"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "Zapri zavihek"
 
@@ -2333,6 +2351,12 @@ msgstr "Zapri okno"
 
 msgid "Close window"
 msgstr "Zapri okno"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "Zaprta puščica"
@@ -2366,6 +2390,9 @@ msgstr "Strni vse strani"
 
 msgid "Collapse all tools"
 msgstr "Strni vsa orodja"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "Strni oznako"
@@ -2457,6 +2484,9 @@ msgstr "Prihaja v fazi {m}. Elementi, označeni z Omogočeno, delujejo že danes
 msgid "Coming soon"
 msgstr "Kmalu"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "Podatki komentarjev in obrazcev"
 
@@ -2501,6 +2531,9 @@ msgstr "Razdelek s komentarji"
 
 msgid "Comments to send"
 msgstr "Opombe za pošiljanje"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Komentarji, povezave in polja morajo biti v drevesu oznak, da jih podporne tehnologije izgovorijo. Označite opombe."
@@ -4335,6 +4368,9 @@ msgstr "Razširi vse strani"
 msgid "Expand all tools"
 msgstr "Razširi vsa orodja"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "Razširi oznako"
 
@@ -4750,6 +4786,9 @@ msgstr "Poišči polja obrazca"
 
 msgid "Find options"
 msgstr "Možnosti iskanja"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "Poišči besedilo"
@@ -5503,6 +5542,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "Vodoravno obrnjeno"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6069,6 +6111,9 @@ msgstr "Večje besedilo"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Večje sličice"
 
@@ -6384,6 +6429,9 @@ msgstr "BESEDE Z NIZKO ZANESLJIVOSTJO"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "Naredi dostopno"
 
@@ -6681,6 +6729,9 @@ msgstr "Več možnosti"
 msgid "More options:"
 msgstr "Več možnosti:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6755,6 +6806,15 @@ msgstr "Premakni stran"
 
 msgid "Move pages"
 msgstr "Premakni strani"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "Premakni zavihek levo"
@@ -7994,6 +8054,9 @@ msgstr "Velikost in obravnava strani"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "Pregled strani"
 
@@ -8044,6 +8107,9 @@ msgstr "Stran z lastnim belim polnilom, ki bi skrilo ozadje: {pages}. Zamenjaj"
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Stran {page} vsebuje več vsebine, kot je PdfCraft lahko prebere: del ni narisan, najti ali kopirati pa je mogoče le del njenega besedila."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8174,7 +8240,13 @@ msgstr "Strani: {k} od {n}"
 msgid "Pan & zoom"
 msgstr "Premik in povečava"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
+msgstr ""
+
+msgid "Panel Menu"
 msgstr ""
 
 msgid "Panel move was not applied: {error}"
@@ -8245,6 +8317,9 @@ msgstr "Prilepi sliko"
 
 msgid "Paste pages"
 msgstr "Prilepi strani"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "Poteze vzorcev"
@@ -8383,6 +8458,9 @@ msgstr "Fotometrija"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Izberite orodje v hitri vrstici ali tipkajte zgoraj."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8584,6 +8662,9 @@ msgstr "Pritisnite nove tipke (Esc prekliče)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "Prepreči utripanje G-SYNC/FreeSync (ob naslednjem zagonu)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Predogled je za steklo. Spodaj nastavite območje v palcih ali pustite prazno za cel list."
@@ -9339,6 +9420,9 @@ msgstr "Izris: hayro (bootstrap) · Vmesnik: egui · Ikone: Lucide (ISC) · Pisa
 msgid "Rendering…"
 msgstr ""
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "Znova odpri zaprti zavihek"
 
@@ -9496,6 +9580,12 @@ msgstr "Spremeni velikost objekta"
 
 msgid "Resize window to initial page"
 msgstr "Prilagodi velikost okna začetni strani"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10137,6 +10227,9 @@ msgstr "Skripti se izvajajo v peskovniku brez dostopa do datotek ali omrežja. S
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Skripti se izvajajo v peskovniku brez dostopa do datotek ali omrežja. Ko je JavaScript izklopljen, Acrobatove standardne funkcije za oblikovanje, preverjanje in izračun še vedno delujejo."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "Pomikaj dolgo besedilo"
 
@@ -10162,6 +10255,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10334,6 +10433,9 @@ msgstr "Izberite orodja za prikaz na domači strani za hiter dostop."
 
 msgid "Select Trigger:"
 msgstr "Izberite sprožilec:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10662,8 +10764,14 @@ msgstr "Prikaži v Finderju"
 msgid "Show in folder"
 msgstr "Prikaži v mapi"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "Pokaži v vrstici zavihkov"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "Pokaži plast"
@@ -10694,6 +10802,9 @@ msgstr "Prikaži sence robov strani"
 
 msgid "Show password"
 msgstr "Pokaži geslo"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "Pokaži poročilo"
@@ -10751,6 +10862,9 @@ msgstr "Pomanjšaj vsebino strani, da bo prostor za glavo in nogo"
 
 msgid "Side by side"
 msgstr "Drug ob drugem"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "Stranski razdelki"
@@ -10975,6 +11089,9 @@ msgstr "Manjše strani"
 msgid "Smaller text"
 msgstr "Manjše besedilo"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Manjše sličice"
 
@@ -11045,6 +11162,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "Nekatere strani ne vsebujejo besedila za štetje. Optično prebrane slike najprej potrebujejo OCR."
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11366,6 +11486,12 @@ msgstr "Izklopite in znova vklopite optični bralnik ter počakajte, da je pripr
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Izklopite in znova vklopite optični bralnik ter počakajte, da je pripravljen, nato izberite »Poskusi znova«."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13194,6 +13320,9 @@ msgstr "Danes"
 msgid "Today: {date}"
 msgstr "Danes: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "Preklopi prilagoditev strani / širini"
 
@@ -13223,6 +13352,9 @@ msgstr "Preveč oken za ta dokument"
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13789,6 +13921,9 @@ msgstr "Navpična ločljivost"
 msgid "Vertical reversed"
 msgstr "Navpično obrnjeno"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "Navpičnega besedila s tem izborom ni mogoče premakniti."
 
@@ -13815,6 +13950,9 @@ msgstr "Poglej revizijo {n}"
 
 msgid "View signed version"
 msgstr "Poglej podpisano različico"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14596,6 +14734,9 @@ msgid "{s} action"
 msgstr "Dejanj: {s}"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

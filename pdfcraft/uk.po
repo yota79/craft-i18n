@@ -952,6 +952,9 @@ msgstr "Після «Підписати» введіть OTT-код із зас�
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "ШІ-помічник"
 
@@ -1020,6 +1023,9 @@ msgstr "Усі сторінки діапазону"
 
 msgid "All permissions"
 msgstr "Усі дозволи"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "Усі інструменти"
@@ -1699,6 +1705,9 @@ msgstr "Порядок обчислень"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "Калібрувати за двома точками"
 
@@ -1898,6 +1907,9 @@ msgid "Change the colour of line art as well as text"
 msgstr "Змінювати колір і ліній, а не лише тексту"
 
 msgid "Change Title"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change {key}"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2312,6 +2327,9 @@ msgstr "Закрити інші вкладки"
 msgid "Close panel"
 msgstr "Закрити панель"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "Закрити вкладку"
 
@@ -2332,6 +2350,12 @@ msgstr "Закрити вікно"
 
 msgid "Close window"
 msgstr "Закрити вікно"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "Закрита стрілка"
@@ -2365,6 +2389,9 @@ msgstr "Згорнути всі сторінки"
 
 msgid "Collapse all tools"
 msgstr "Згорнути всі інструменти"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "Згорнути тег"
@@ -2456,6 +2483,9 @@ msgstr "З’явиться на етапі {m}. Елементи з позна�
 msgid "Coming soon"
 msgstr "Незабаром"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "Дані коментарів і форми"
 
@@ -2500,6 +2530,9 @@ msgstr "Панель коментарів"
 
 msgid "Comments to send"
 msgstr "Коментарі для надсилання"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Коментарі, посилання й поля мають бути в дереві тегів, щоб їх озвучували. Додайте теги до коментарів."
@@ -4331,6 +4364,9 @@ msgstr "Розгорнути всі сторінки"
 msgid "Expand all tools"
 msgstr "Розгорнути всі інструменти"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "Розгорнути тег"
 
@@ -4746,6 +4782,9 @@ msgstr "Знайти поля форми"
 
 msgid "Find options"
 msgstr "Параметри пошуку"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "Знайти текст"
@@ -5499,6 +5538,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "Горизонтально у зворотному порядку"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6065,6 +6107,9 @@ msgstr "Більший текст"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Збільшити мініатюри"
 
@@ -6380,6 +6425,9 @@ msgstr "СЛОВА З НИЗЬКОЮ ДОСТОВІРНІСТЮ"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "Зробити доступним"
 
@@ -6677,6 +6725,9 @@ msgstr "Додаткові параметри"
 msgid "More options:"
 msgstr "Додаткові параметри:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6751,6 +6802,15 @@ msgstr "Перемістити сторінку"
 
 msgid "Move pages"
 msgstr "Перемістити сторінки"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "Перемістити вкладку ліворуч"
@@ -7990,6 +8050,9 @@ msgstr "Розмір і розміщення сторінок"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "Мініатюри сторінок"
 
@@ -8040,6 +8103,9 @@ msgstr "Сторінка з власною білою заливкою, яка �
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Сторінка {page} містить більше вмісту, ніж PdfCraft може прочитати: частину не намальовано, а знайти чи скопіювати можна лише частину її тексту."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8170,7 +8236,13 @@ msgstr "Сторінки: {k} із {n}"
 msgid "Pan & zoom"
 msgstr "Панорамування та масштабування"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
+msgstr ""
+
+msgid "Panel Menu"
 msgstr ""
 
 msgid "Panel move was not applied: {error}"
@@ -8241,6 +8313,9 @@ msgstr "Вставити зображення"
 
 msgid "Paste pages"
 msgstr "Вставити сторінки"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "Штрихи візерунків"
@@ -8379,6 +8454,9 @@ msgstr "Фотометрія"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Виберіть інструмент на панелі швидкого доступу або введіть текст вище."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8580,6 +8658,9 @@ msgstr "Натисніть нові клавіші (Esc — скасувати)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "Запобігати мерехтінню G-SYNC/FreeSync (після перезапуску)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Попередній перегляд для скла. Нижче задайте область у дюймах або залиште порожньою для всього аркуша."
@@ -9335,6 +9416,9 @@ msgstr "Відтворення: hayro (початковий рушій) · Ін�
 msgid "Rendering…"
 msgstr ""
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "Відкрити закриту вкладку"
 
@@ -9492,6 +9576,12 @@ msgstr "Змінити розмір об’єкта"
 
 msgid "Resize window to initial page"
 msgstr "Змінити розмір вікна за початковою сторінкою"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10133,6 +10223,9 @@ msgstr "Сценарії виконуються в ізольованому се
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Сценарії виконуються в ізольованому середовищі без доступу до файлів і мережі. Коли JavaScript вимкнено, стандартні функції форматування, перевірки й обчислення Acrobat усе одно працюють."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "Прокручувати довгий текст"
 
@@ -10158,6 +10251,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10330,6 +10429,9 @@ msgstr "Виберіть інструменти для відображення 
 
 msgid "Select Trigger:"
 msgstr "Виберіть подію:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10658,8 +10760,14 @@ msgstr "Показати у Finder"
 msgid "Show in folder"
 msgstr "Показати в теці"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "Показувати на панелі вкладок"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "Показати шар"
@@ -10690,6 +10798,9 @@ msgstr "Показувати тіні на краях сторінок"
 
 msgid "Show password"
 msgstr "Показати пароль"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "Показати звіт"
@@ -10747,6 +10858,9 @@ msgstr "Зменшити вміст сторінки, щоб звільнити 
 
 msgid "Side by side"
 msgstr "Поруч"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "Бічні панелі"
@@ -10971,6 +11085,9 @@ msgstr "Менші сторінки"
 msgid "Smaller text"
 msgstr "Менший текст"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Зменшити мініатюри"
 
@@ -11041,6 +11158,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "Деякі сторінки не містять тексту для підрахунку. Для відсканованих зображень спочатку потрібне OCR."
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11362,6 +11482,12 @@ msgstr "Вимкніть і знову ввімкніть сканер та за
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Вимкніть і знову ввімкніть сканер та зачекайте, доки він буде готовий, потім виберіть «Повторити»."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13189,6 +13315,9 @@ msgstr "Сьогодні"
 msgid "Today: {date}"
 msgstr "Сьогодні: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "Перемкнути масштаб за сторінкою / за шириною"
 
@@ -13218,6 +13347,9 @@ msgstr ""
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13784,6 +13916,9 @@ msgstr "Вертикальна роздільність"
 msgid "Vertical reversed"
 msgstr "Вертикально у зворотному порядку"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "Вертикальний текст не можна перемістити разом із цим виділенням."
 
@@ -13810,6 +13945,9 @@ msgstr "Переглянути редакцію {n}"
 
 msgid "View signed version"
 msgstr "Переглянути підписану версію"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14567,6 +14705,9 @@ msgid "{s} action"
 msgstr "Дія: {s}"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

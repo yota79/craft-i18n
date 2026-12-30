@@ -1141,6 +1141,9 @@ msgstr "다운로드를 취소했습니다."
 msgid "Draft"
 msgstr "초안"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "그리기"
 
@@ -1747,6 +1750,9 @@ msgstr "가로"
 msgid "Horizontal scale"
 msgstr "가로 비율"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "가로로"
 
@@ -1785,6 +1791,9 @@ msgstr "가져오기"
 
 msgid "Import…"
 msgstr "가져오기…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "인치"
@@ -3017,6 +3026,9 @@ msgstr "재설정"
 msgid "Reset Preferences"
 msgstr "환경 설정 재설정"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "재설정…"
 
@@ -3025,6 +3037,9 @@ msgstr "패널 창 크기 조절"
 
 msgid "Resize panels"
 msgstr "패널 크기 조절"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "해상도"
@@ -3100,6 +3115,12 @@ msgstr "행"
 
 msgid "Ruler"
 msgstr "눈금자"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "눈금자"
@@ -3190,8 +3211,23 @@ msgstr "화면 모드"
 msgid "Scripts"
 msgstr "스크립트"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "검색"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "보안"
@@ -3880,6 +3916,9 @@ msgstr "세로"
 msgid "Vertical Alignment"
 msgstr "세로 정렬"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "세로 문자 도구"
 
@@ -4135,6 +4174,9 @@ msgstr "{what}, {size} 중 {percent}%"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

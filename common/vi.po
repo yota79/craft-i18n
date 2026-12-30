@@ -1141,6 +1141,9 @@ msgstr "Đã hủy tải xuống."
 msgid "Draft"
 msgstr "Nháp"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Vẽ"
 
@@ -1747,6 +1750,9 @@ msgstr "Ngang"
 msgid "Horizontal scale"
 msgstr "Tỷ lệ ngang"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Theo chiều ngang"
 
@@ -1785,6 +1791,9 @@ msgstr "Nhập"
 
 msgid "Import…"
 msgstr "Nhập…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Inch"
@@ -3017,6 +3026,9 @@ msgstr "Đặt lại"
 msgid "Reset Preferences"
 msgstr "Đặt lại tùy chọn"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Đặt lại…"
 
@@ -3025,6 +3037,9 @@ msgstr "Đổi kích thước cửa sổ bảng"
 
 msgid "Resize panels"
 msgstr "Đổi kích thước các bảng"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Độ phân giải"
@@ -3100,6 +3115,12 @@ msgstr "Hàng"
 
 msgid "Ruler"
 msgstr "Thước"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Thước"
@@ -3190,8 +3211,23 @@ msgstr "Chế độ màn hình"
 msgid "Scripts"
 msgstr "Script"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Tìm"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Bảo mật"
@@ -3880,6 +3916,9 @@ msgstr "Dọc"
 msgid "Vertical Alignment"
 msgstr "Căn dọc"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Công cụ Chữ dọc"
 
@@ -4135,6 +4174,9 @@ msgstr "{what}, {percent}% trong tổng số {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

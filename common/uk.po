@@ -1141,6 +1141,9 @@ msgstr "Завантаження скасовано."
 msgid "Draft"
 msgstr "Чернетка"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Малювати"
 
@@ -1749,6 +1752,9 @@ msgstr "Горизонтально"
 msgid "Horizontal scale"
 msgstr "Горизонтальний масштаб"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Горизонтально"
 
@@ -1787,6 +1793,9 @@ msgstr "Імпорт"
 
 msgid "Import…"
 msgstr "Імпортувати…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Дюйми"
@@ -3019,6 +3028,9 @@ msgstr "Скинути"
 msgid "Reset Preferences"
 msgstr "Скинути налаштування"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Скинути…"
 
@@ -3027,6 +3039,9 @@ msgstr "Змінити розмір вікна панелі"
 
 msgid "Resize panels"
 msgstr "Змінити розмір панелей"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Роздільність"
@@ -3102,6 +3117,12 @@ msgstr "Рядки"
 
 msgid "Ruler"
 msgstr "Лінійка"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Лінійки"
@@ -3192,8 +3213,23 @@ msgstr "Режим екрану"
 msgid "Scripts"
 msgstr "Сценарії"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Пошук"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Безпека"
@@ -3882,6 +3918,9 @@ msgstr "Вертикально"
 msgid "Vertical Alignment"
 msgstr "Вертикальне вирівнювання"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Інструмент «Вертикальний текст»"
 
@@ -4147,6 +4186,9 @@ msgstr "{what}, {percent} % з {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

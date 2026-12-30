@@ -983,6 +983,9 @@ msgstr "Depois de Assinar, digite o código OTT do app mSzafir na janela do Clou
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "Assistente de IA"
 
@@ -1051,6 +1054,9 @@ msgstr "Todas as páginas no intervalo"
 
 msgid "All permissions"
 msgstr "Todas as permissões"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "Todas as ferramentas"
@@ -1746,6 +1752,9 @@ msgstr "Ordem de cálculo"
 msgid "Calculation order links"
 msgstr "Links da ordem de cálculo"
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "Calibrar a partir de dois pontos"
 
@@ -1952,6 +1961,9 @@ msgstr "Alterar também a cor dos traços, além do texto"
 
 msgid "Change Title"
 msgstr "Alterar título"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "Alterar {key}"
@@ -2174,6 +2186,9 @@ msgstr "Escolha uma ferramenta para começar a medir."
 msgid "Choose a visible point on the model."
 msgstr "Escolha um ponto visível no modelo."
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr "Escolha primeiro formatos de unidade avançados."
 
@@ -2372,6 +2387,9 @@ msgstr "Fechar as outras guias"
 msgid "Close panel"
 msgstr "Fechar painel"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "Fechar aba"
 
@@ -2392,6 +2410,12 @@ msgstr "Fechar Janela"
 
 msgid "Close window"
 msgstr "Fechar janela"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "Seta fechada"
@@ -2426,6 +2450,9 @@ msgstr "Recolher todas as páginas"
 
 msgid "Collapse all tools"
 msgstr "Recolher todas as ferramentas"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "Recolher tag"
@@ -2519,6 +2546,9 @@ msgstr "Previsto para o marco {m}. Itens marcados como Pronto já funcionam hoje
 msgid "Coming soon"
 msgstr "Em breve"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "Dados de comentário e formulário"
 
@@ -2565,6 +2595,9 @@ msgstr "Painel de comentários"
 
 msgid "Comments to send"
 msgstr "Comentários a enviar"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Comentários, links e campos devem estar na árvore de marcas para serem anunciados. Marque as anotações."
@@ -4426,6 +4459,9 @@ msgstr "Expandir todas as páginas"
 msgid "Expand all tools"
 msgstr "Expandir todas as ferramentas"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "Expandir tag"
 
@@ -4844,6 +4880,9 @@ msgstr "Encontrar campos de formulário"
 
 msgid "Find options"
 msgstr "Opções de localização"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "Localizar texto"
@@ -5607,6 +5646,9 @@ msgstr "Deslocamento horizontal a partir do centro"
 msgid "Horizontal reversed"
 msgstr "Horizontal invertida"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr "Configurações da barra de ferramentas rápida"
 
@@ -6183,6 +6225,9 @@ msgstr "Texto maior"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Miniaturas maiores"
 
@@ -6509,6 +6554,9 @@ msgstr "PALAVRAS DE BAIXA CONFIANÇA"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Reduzir esse valor remove os arquivos mais antigos da lista. Com 0, não há lista."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "Tornar acessível"
 
@@ -6814,6 +6862,9 @@ msgstr "Mais opções"
 msgid "More options:"
 msgstr "Mais opções:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr "mais de um título H dentro dele"
 
@@ -6888,6 +6939,15 @@ msgstr "Mover página"
 
 msgid "Move pages"
 msgstr "Mover páginas"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "Mover aba para a esquerda"
@@ -8156,6 +8216,9 @@ msgstr "Dimensionamento e manuseio de página"
 msgid "Page templates"
 msgstr "Modelos de página"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "Miniaturas de página"
 
@@ -8207,6 +8270,9 @@ msgstr "A página {pages} tem um preenchimento branco próprio, que esconderia o
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "A página {page} contém mais conteúdo do que o PdfCraft consegue ler: parte dela não é desenhada e só parte do seu texto pode ser pesquisada ou copiada."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 #, fuzzy
 msgid "Page {page}: {reading} {label}"
@@ -8344,8 +8410,14 @@ msgstr "Páginas: {k} de {n}"
 msgid "Pan & zoom"
 msgstr "Enquadramento e zoom"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "Não foi possível restaurar o layout dos painéis: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "A movimentação do painel não foi aplicada: {error}"
@@ -8417,6 +8489,9 @@ msgstr "Colar imagem"
 
 msgid "Paste pages"
 msgstr "Colar páginas"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "Traços de padrões"
@@ -8559,6 +8634,9 @@ msgstr "Fotometria"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Escolha uma ferramenta na barra rápida ou digite acima."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr "Escolher posição na página"
@@ -8764,6 +8842,9 @@ msgstr "Pressione as novas teclas (Esc cancela)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "Evitar cintilação de G-SYNC/FreeSync (na próxima inicialização)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "A prévia é para o vidro. Defina abaixo uma região em polegadas, ou deixe vazia para a folha inteira."
@@ -9531,6 +9612,9 @@ msgstr "Renderização: hayro (bootstrap) · Interface: egui · Ícones: Lucide 
 msgid "Rendering…"
 msgstr "Renderizando…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "Reabrir aba fechada"
 
@@ -9690,6 +9774,12 @@ msgstr "Redimensionar objeto"
 
 msgid "Resize window to initial page"
 msgstr "Redimensionar janela para a página inicial"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr "Restaurar padrões"
@@ -10338,6 +10428,9 @@ msgstr "Os scripts são executados em uma sandbox sem acesso a arquivos ou à re
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Os scripts são executados em um sandbox sem acesso a arquivos ou rede. Com o JavaScript desativado, as funções padrão de formatação, validação e cálculo do Acrobat ainda funcionam."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "Rolar texto longo"
 
@@ -10364,6 +10457,12 @@ msgstr "Search a folder…"
 
 msgid "Search all tools…"
 msgstr "Pesquisar em todas as ferramentas…"
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search comments"
 msgstr "Pesquisar comentários"
@@ -10540,6 +10639,9 @@ msgstr "Selecione ferramentas para exibir na página Início para acesso rápido
 
 msgid "Select Trigger:"
 msgstr "Selecionar acionador:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr "Área selecionada"
@@ -10875,8 +10977,14 @@ msgstr "Mostrar no Finder"
 msgid "Show in folder"
 msgstr "Mostrar na pasta"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "Mostrar na barra de abas"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "Mostrar camada"
@@ -10907,6 +11015,9 @@ msgstr "Mostrar sombras nas bordas das páginas"
 
 msgid "Show password"
 msgstr "Mostrar senha"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "Exibir relatório"
@@ -10966,6 +11077,9 @@ msgstr "Reduzir o conteúdo da página para dar espaço ao cabeçalho e ao rodap
 
 msgid "Side by side"
 msgstr "Lado a lado"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "Painéis laterais"
@@ -11192,6 +11306,9 @@ msgstr "Páginas menores"
 msgid "Smaller text"
 msgstr "Texto menor"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Miniaturas menores"
 
@@ -11265,6 +11382,9 @@ msgstr "Algumas páginas não contêm texto para contar. As imagens digitalizada
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Algumas máscaras de transparência ou pinturas com padrão precisam de verificação de visibilidade antes do ajuste."
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort comments by:"
 msgstr "Classificar comentários por:"
@@ -11593,6 +11713,12 @@ msgstr "Desligue e ligue o scanner novamente e aguarde até que esteja pronto; d
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Desligue e ligue o scanner novamente e aguarde até que esteja pronto; depois escolha “Tentar novamente”."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 #, fuzzy
 msgid "Switch to List view to change the pages it takes"
@@ -13472,6 +13598,9 @@ msgstr "Hoje"
 msgid "Today: {date}"
 msgstr "Hoje: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "Alternar ajustar à página / ajustar à largura"
 
@@ -13501,6 +13630,9 @@ msgstr "Janelas em excesso para este documento"
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 #, fuzzy
 msgid "Toolbar"
@@ -14077,6 +14209,9 @@ msgstr "Resolução vertical"
 msgid "Vertical reversed"
 msgstr "Vertical invertida"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "O texto vertical não pode ser movido com esta seleção."
 
@@ -14103,6 +14238,9 @@ msgstr "Exibir revisão {n}"
 
 msgid "View signed version"
 msgstr "Exibir versão assinada"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr "Exibir > Grade ({grid}) desenha uma grade sobre as páginas; Exibir > Ajustar à grade ({snap}) faz uma guia arrastada se ajustar a ela."
@@ -14849,6 +14987,9 @@ msgstr "ação {s}"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
 msgstr "{s} ações executadas no motor JavaScript (M6)"
+
+msgid "{tab}, modified"
+msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"
 msgstr "{type} tem {count} elementos, mas eles vêm em grupos de {n}"

@@ -1359,6 +1359,9 @@ msgstr ""
 msgid "Draft"
 msgstr "చిత్తుప్రతి"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "గీయి"
 
@@ -2102,6 +2105,9 @@ msgstr "అడ్డంగా"
 msgid "Horizontal scale"
 msgstr "అడ్డు స్కేల్"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "అడ్డంగా"
 
@@ -2149,6 +2155,9 @@ msgstr "దిగుమతి చేయి"
 #, fuzzy
 msgid "Import…"
 msgstr "దిగుమతి చేయి…"
+
+msgid "In toolbar"
+msgstr ""
 
 #, fuzzy
 msgid "Inches"
@@ -3645,6 +3654,9 @@ msgstr "రీసెట్ చేయి"
 msgid "Reset Preferences"
 msgstr "ప్రాధాన్యతలను రీసెట్ చేయి"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 #, fuzzy
 msgid "Reset…"
 msgstr "రీసెట్ చేయి…"
@@ -3654,6 +3666,9 @@ msgstr "ప్యానెల్ విండో పరిమాణం మార
 
 msgid "Resize panels"
 msgstr "ప్యానెల్‌ల పరిమాణం మార్చు"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "రిజల్యూషన్"
@@ -3739,6 +3754,12 @@ msgstr "వరుసలు"
 #, fuzzy
 msgid "Ruler"
 msgstr "రూలర్"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 #, fuzzy
 msgid "Rulers"
@@ -3851,8 +3872,23 @@ msgstr "స్క్రీన్ మోడ్"
 msgid "Scripts"
 msgstr "స్క్రిప్ట్‌లు"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "శోధన"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "భద్రత"
@@ -4687,6 +4723,9 @@ msgstr "నిలువుగా"
 msgid "Vertical Alignment"
 msgstr "నిలువు అమరిక"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Vertical Type Tool"
 msgstr "నిలువు టెక్స్ట్ సాధనం"
@@ -4968,6 +5007,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

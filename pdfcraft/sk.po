@@ -1252,6 +1252,9 @@ msgstr "Po výbere možnosti Podpísať zadajte v okne CloudSigner kód OTT z ap
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 #, fuzzy
 msgid "AI Assistant"
 msgstr "Asistent AI"
@@ -1342,6 +1345,9 @@ msgstr "Všetky strany v rozsahu"
 #, fuzzy
 msgid "All permissions"
 msgstr "Všetky povolenia"
+
+msgid "All Tools"
+msgstr ""
 
 #, fuzzy
 msgid "All tools"
@@ -2231,6 +2237,9 @@ msgstr "Poradie výpočtov"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 #, fuzzy
 msgid "Calibrate from two points"
 msgstr "Kalibrovať podľa dvoch bodov"
@@ -2493,6 +2502,9 @@ msgstr "Zmeniť farbu textu aj čiarovej grafiky"
 #, fuzzy
 msgid "Change Title"
 msgstr "Zmeniť názov"
+
+msgid "Change view"
+msgstr ""
 
 #, fuzzy
 msgid "Change {key}"
@@ -2778,6 +2790,9 @@ msgstr "Ak chcete začať merať, vyberte nástroj."
 msgid "Choose a visible point on the model."
 msgstr "Vyberte viditeľný bod na modeli."
 
+msgid "Choose a workspace"
+msgstr ""
+
 #, fuzzy
 msgid "Choose advanced unit formats first."
 msgstr "Najprv vyberte rozšírené formáty jednotiek."
@@ -3035,6 +3050,9 @@ msgstr "Zavrieť ostatné karty"
 msgid "Close panel"
 msgstr "Zavrieť panel"
 
+msgid "Close panel window"
+msgstr ""
+
 #, fuzzy
 msgid "Close Tab"
 msgstr "Zavrieť kartu"
@@ -3062,6 +3080,12 @@ msgstr "Zavrieť okno"
 #, fuzzy
 msgid "Close window"
 msgstr "Zavrieť okno"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 #, fuzzy
 msgid "Closed arrow"
@@ -3105,6 +3129,9 @@ msgstr "Zbaliť všetky strany"
 #, fuzzy
 msgid "Collapse all tools"
 msgstr "Zbaliť všetky nástroje"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 #, fuzzy
 msgid "Collapse tag"
@@ -3225,6 +3252,9 @@ msgstr "Pripravuje sa v míľniku {m}. Položky označené ako Pripravené už f
 msgid "Coming soon"
 msgstr "Už čoskoro"
 
+msgid "Commands"
+msgstr ""
+
 #, fuzzy
 msgid "Comment and form data"
 msgstr "Údaje komentárov a formulárov"
@@ -3282,6 +3312,9 @@ msgstr "Panel komentárov"
 #, fuzzy
 msgid "Comments to send"
 msgstr "Komentáre na odoslanie"
+
+msgid "Comments {n}"
+msgstr ""
 
 #, fuzzy
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
@@ -5691,6 +5724,9 @@ msgstr "Rozbaliť všetky strany"
 msgid "Expand all tools"
 msgstr "Rozbaliť všetky nástroje"
 
+msgid "Expand column"
+msgstr ""
+
 #, fuzzy
 msgid "Expand tag"
 msgstr "Rozbaliť značku"
@@ -6241,6 +6277,9 @@ msgstr "Nájsť polia formulára"
 #, fuzzy
 msgid "Find options"
 msgstr "Možnosti vyhľadávania"
+
+msgid "Find Previous"
+msgstr ""
 
 #, fuzzy
 msgid "Find text"
@@ -7235,6 +7274,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "Vodorovne obrátene"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 #, fuzzy
 msgid "Hotbar settings"
 msgstr "Nastavenia panela rýchleho prístupu"
@@ -7979,6 +8021,9 @@ msgstr "Väčší text"
 msgid "Larger than 512 MiB"
 msgstr "Viac ako 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 #, fuzzy
 msgid "Larger thumbnails"
 msgstr "Väčšie miniatúry"
@@ -8392,6 +8437,9 @@ msgstr "SLOVÁ S NÍZKOU ISTOTOU"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Znížením hodnoty sa zo zoznamu odstránia najstaršie súbory. Pri hodnote 0 sa zoznam nevedie."
 
+msgid "Main menu"
+msgstr ""
+
 #, fuzzy
 msgid "Make accessible"
 msgstr "Sprístupniť"
@@ -8781,6 +8829,9 @@ msgstr "Ďalšie možnosti"
 msgid "More options:"
 msgstr "Ďalšie možnosti:"
 
+msgid "More tabs"
+msgstr ""
+
 #, fuzzy
 msgid "more than one H heading in it"
 msgstr "obsahuje viac ako jeden nadpis H"
@@ -8880,6 +8931,15 @@ msgstr "Presunúť stranu"
 #, fuzzy
 msgid "Move pages"
 msgstr "Presunúť strany"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 #, fuzzy
 msgid "Move Tab Left"
@@ -10509,6 +10569,9 @@ msgstr "Veľkosť a spracovanie strán"
 msgid "Page templates"
 msgstr "Šablóny strán"
 
+msgid "Page text"
+msgstr ""
+
 #, fuzzy
 msgid "Page thumbnails"
 msgstr "Miniatúry strán"
@@ -10575,6 +10638,9 @@ msgstr "Strana {pages} má vlastný biely podklad, ktorý by zakryl pozadie. Nah
 #, fuzzy
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Strana {page} obsahuje viac údajov, než PdfCraft dokáže prečítať. Časť sa nevykreslí a vyhľadávať alebo kopírovať možno iba časť textu."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -10743,9 +10809,15 @@ msgstr "Strany: {k} z {n}"
 msgid "Pan & zoom"
 msgstr "Posun a priblíženie"
 
+msgid "Pane options"
+msgstr ""
+
 #, fuzzy
 msgid "Panel layout could not be restored: {error}"
 msgstr "Rozloženie panelov sa nepodarilo obnoviť: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 #, fuzzy
 msgid "Panel move was not applied: {error}"
@@ -10837,6 +10909,9 @@ msgstr "Prilepiť obrázok"
 #, fuzzy
 msgid "Paste pages"
 msgstr "Prilepiť strany"
+
+msgid "Pasteboard"
+msgstr ""
 
 #, fuzzy
 msgid "Pattern strokes"
@@ -11019,6 +11094,9 @@ msgstr "Fotometrické"
 #, fuzzy
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Vyberte nástroj na paneli rýchleho prístupu alebo píšte vyššie."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 #, fuzzy
 msgid "Pick page position"
@@ -11284,6 +11362,9 @@ msgstr "Stlačte nové klávesy (Esc zruší výber)"
 #, fuzzy
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "Zabrániť blikaniu G-SYNC/FreeSync (od ďalšieho spustenia)"
+
+msgid "Preview failed"
+msgstr ""
 
 #, fuzzy
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -12282,6 +12363,9 @@ msgstr "Vykresľovanie: hayro (bootstrap) · Rozhranie: egui · Ikony: Lucide (I
 msgid "Rendering…"
 msgstr "Vykresľuje sa…"
 
+msgid "Reopen"
+msgstr ""
+
 #, fuzzy
 msgid "Reopen Closed Tab"
 msgstr "Znova otvoriť zatvorenú kartu"
@@ -12489,6 +12573,12 @@ msgstr "Zmeniť veľkosť objektu"
 #, fuzzy
 msgid "Resize window to initial page"
 msgstr "Prispôsobiť veľkosť okna úvodnej strane"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 #, fuzzy
 msgid "Restore defaults"
@@ -13337,6 +13427,9 @@ msgstr "Skripty sa spúšťajú izolovane bez prístupu k súborom a sieti. Na o
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Skripty sa spúšťajú izolovane bez prístupu k súborom a sieti. Štandardné funkcie formátovania, overovania a výpočtov aplikácie Acrobat fungujú aj pri vypnutom JavaScripte."
 
+msgid "Scroll bars"
+msgstr ""
+
 #, fuzzy
 msgid "Scroll long text"
 msgstr "Posúvať dlhý text"
@@ -13372,6 +13465,12 @@ msgstr "Prehľadať priečinok…"
 #, fuzzy
 msgid "Search all tools…"
 msgstr "Hľadať vo všetkých nástrojoch…"
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 #, fuzzy
 msgid "Search comments"
@@ -13594,6 +13693,9 @@ msgstr "Vyberte nástroje na rýchly prístup z úvodnej stránky."
 #, fuzzy
 msgid "Select Trigger:"
 msgstr "Vyberte spúšťač:"
+
+msgid "Select {name}"
+msgstr ""
 
 #, fuzzy
 msgid "Selected area"
@@ -14024,9 +14126,15 @@ msgstr "Zobraziť vo Finderi"
 msgid "Show in folder"
 msgstr "Zobraziť v priečinku"
 
+msgid "Show in one column"
+msgstr ""
+
 #, fuzzy
 msgid "Show in the tab strip"
 msgstr "Zobraziť v páse kariet"
+
+msgid "Show in two columns"
+msgstr ""
 
 #, fuzzy
 msgid "Show layer"
@@ -14067,6 +14175,9 @@ msgstr "Zobraziť tiene okrajov strán"
 #, fuzzy
 msgid "Show password"
 msgstr "Zobraziť heslo"
+
+msgid "Show replace"
+msgstr ""
 
 #, fuzzy
 msgid "Show Report"
@@ -14143,6 +14254,9 @@ msgstr "Zmenšiť obsah strany, aby sa zmestila hlavička a päta"
 #, fuzzy
 msgid "Side by side"
 msgstr "Vedľa seba"
+
+msgid "Side panel"
+msgstr ""
 
 #, fuzzy
 msgid "Side panels"
@@ -14438,6 +14552,9 @@ msgstr "Menšie strany"
 msgid "Smaller text"
 msgstr "Menší text"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 #, fuzzy
 msgid "Smaller thumbnails"
 msgstr "Menšie miniatúry"
@@ -14532,6 +14649,9 @@ msgstr "Niektoré strany neobsahujú spočítateľný text. Naskenované obrázk
 #, fuzzy
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Pri niektorých mäkkých maskách alebo vzorových výplniach treba pred prichytávaním skontrolovať viditeľnosť."
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 #, fuzzy
 msgid "Sort comments by:"
@@ -14947,6 +15067,12 @@ msgstr "Vypnite a znova zapnite skener, počkajte, kým bude pripravený, a vybe
 #, fuzzy
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Vypnite a znova zapnite skener, počkajte, kým bude pripravený, a vyberte Skúsiť znova."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -17351,6 +17477,9 @@ msgstr "Dnes"
 msgid "Today: {date}"
 msgstr "Dnes: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 #, fuzzy
 msgid "Toggle fit page / fit width"
 msgstr "Prepnúť prispôsobenie strane / šírke"
@@ -17390,6 +17519,9 @@ msgstr "Pre tento dokument je otvorených priveľa okien"
 #, fuzzy
 msgid "Took too long to read"
 msgstr "Čítanie trvalo príliš dlho"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -18134,6 +18266,9 @@ msgstr "Zvislé rozlíšenie"
 msgid "Vertical reversed"
 msgstr "Zvislo obrátene"
 
+msgid "Vertical ruler"
+msgstr ""
+
 #, fuzzy
 msgid "Vertical text cannot be moved with this selection."
 msgstr "Zvislý text nemožno týmto výberom presunúť."
@@ -18169,6 +18304,9 @@ msgstr "Zobraziť revíziu {n}"
 #, fuzzy
 msgid "View signed version"
 msgstr "Zobraziť podpísanú verziu"
+
+msgid "View {n}"
+msgstr ""
 
 #, fuzzy
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
@@ -19135,6 +19273,9 @@ msgstr "Akcia {s}"
 #, fuzzy
 msgid "{s} actions run in the JavaScript engine (M6)"
 msgstr "Akcie {s} sa spúšťajú v prostredí JavaScriptu (M6)"
+
+msgid "{tab}, modified"
+msgstr ""
 
 #, fuzzy
 msgid "{type} has {count} elements, but they come in sets of {n}"

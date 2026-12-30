@@ -950,6 +950,9 @@ msgstr ""
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr ""
 
@@ -1017,6 +1020,9 @@ msgid "All pages in range"
 msgstr ""
 
 msgid "All permissions"
+msgstr ""
+
+msgid "All Tools"
 msgstr ""
 
 msgid "All tools"
@@ -1697,6 +1703,9 @@ msgstr ""
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr ""
 
@@ -1896,6 +1905,9 @@ msgid "Change the colour of line art as well as text"
 msgstr ""
 
 msgid "Change Title"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change {key}"
@@ -2114,6 +2126,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2309,6 +2324,9 @@ msgstr ""
 msgid "Close panel"
 msgstr ""
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr ""
 
@@ -2328,6 +2346,12 @@ msgid "Close Window"
 msgstr ""
 
 msgid "Close window"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
 msgstr ""
 
 msgid "Closed arrow"
@@ -2361,6 +2385,9 @@ msgid "Collapse all pages"
 msgstr ""
 
 msgid "Collapse all tools"
+msgstr ""
+
+msgid "Collapse column to icons"
 msgstr ""
 
 msgid "Collapse tag"
@@ -2453,6 +2480,9 @@ msgstr ""
 msgid "Coming soon"
 msgstr ""
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr ""
 
@@ -2496,6 +2526,9 @@ msgid "Comments panel"
 msgstr ""
 
 msgid "Comments to send"
+msgstr ""
+
+msgid "Comments {n}"
 msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
@@ -4325,6 +4358,9 @@ msgstr ""
 msgid "Expand all tools"
 msgstr ""
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr ""
 
@@ -4739,6 +4775,9 @@ msgid "Find form fields"
 msgstr ""
 
 msgid "Find options"
+msgstr ""
+
+msgid "Find Previous"
 msgstr ""
 
 msgid "Find text"
@@ -5493,6 +5532,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr ""
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6059,6 +6101,9 @@ msgstr ""
 msgid "Larger than 512 MiB"
 msgstr ""
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr ""
 
@@ -6374,6 +6419,9 @@ msgstr ""
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr ""
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr ""
 
@@ -6671,6 +6719,9 @@ msgstr ""
 msgid "More options:"
 msgstr ""
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6744,6 +6795,15 @@ msgid "Move page"
 msgstr ""
 
 msgid "Move pages"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
 msgstr ""
 
 msgid "Move Tab Left"
@@ -7984,6 +8044,9 @@ msgstr ""
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr ""
 
@@ -8033,6 +8096,9 @@ msgid "Page {pages} paints its own white backdrop, which would hide the backgrou
 msgstr ""
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
+msgstr ""
+
+msgid "Page {page} of {count}"
 msgstr ""
 
 msgid "Page {page}: {reading} {label}"
@@ -8164,7 +8230,13 @@ msgstr ""
 msgid "Pan & zoom"
 msgstr ""
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
+msgstr ""
+
+msgid "Panel Menu"
 msgstr ""
 
 msgid "Panel move was not applied: {error}"
@@ -8234,6 +8306,9 @@ msgid "Paste Image"
 msgstr ""
 
 msgid "Paste pages"
+msgstr ""
+
+msgid "Pasteboard"
 msgstr ""
 
 msgid "Pattern strokes"
@@ -8372,6 +8447,9 @@ msgid "Photometric"
 msgstr ""
 
 msgid "Pick a tool in the quick bar, or type above."
+msgstr ""
+
+msgid "Pick an annotation tool, or type above."
 msgstr ""
 
 msgid "Pick page position"
@@ -8573,6 +8651,9 @@ msgid "Press the new keys (Esc cancels)"
 msgstr ""
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
+msgstr ""
+
+msgid "Preview failed"
 msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -9329,6 +9410,9 @@ msgstr ""
 msgid "Rendering…"
 msgstr ""
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr ""
 
@@ -9485,6 +9569,12 @@ msgid "Resize object"
 msgstr ""
 
 msgid "Resize window to initial page"
+msgstr ""
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
 msgstr ""
 
 msgid "Restore defaults"
@@ -10127,6 +10217,9 @@ msgstr ""
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr ""
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr ""
 
@@ -10152,6 +10245,12 @@ msgid "Search a folder…"
 msgstr ""
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10323,6 +10422,9 @@ msgid "Select tools to display on your Home page for quick access."
 msgstr ""
 
 msgid "Select Trigger:"
+msgstr ""
+
+msgid "Select {name}"
 msgstr ""
 
 msgid "Selected area"
@@ -10652,7 +10754,13 @@ msgstr ""
 msgid "Show in folder"
 msgstr ""
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
+msgstr ""
+
+msgid "Show in two columns"
 msgstr ""
 
 msgid "Show layer"
@@ -10683,6 +10791,9 @@ msgid "Show Page Edge Shadows"
 msgstr ""
 
 msgid "Show password"
+msgstr ""
+
+msgid "Show replace"
 msgstr ""
 
 msgid "Show Report"
@@ -10740,6 +10851,9 @@ msgid "Shrink the page content to make room for the header and footer"
 msgstr ""
 
 msgid "Side by side"
+msgstr ""
+
+msgid "Side panel"
 msgstr ""
 
 msgid "Side panels"
@@ -10965,6 +11079,9 @@ msgstr ""
 msgid "Smaller text"
 msgstr ""
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr ""
 
@@ -11035,6 +11152,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr ""
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11355,6 +11475,12 @@ msgid "Switch the scanner off and on again, wait until it is ready, then choose 
 msgstr ""
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
+msgstr ""
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
 msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
@@ -13182,6 +13308,9 @@ msgstr ""
 msgid "Today: {date}"
 msgstr ""
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr ""
 
@@ -13210,6 +13339,9 @@ msgid "Too many windows for this document"
 msgstr ""
 
 msgid "Took too long to read"
+msgstr ""
+
+msgid "Tool group"
 msgstr ""
 
 msgid "Toolbar"
@@ -13777,6 +13909,9 @@ msgstr ""
 msgid "Vertical reversed"
 msgstr ""
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr ""
 
@@ -13802,6 +13937,9 @@ msgid "View revision {n}"
 msgstr ""
 
 msgid "View signed version"
+msgstr ""
+
+msgid "View {n}"
 msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
@@ -14536,6 +14674,9 @@ msgid "{s} action"
 msgstr ""
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

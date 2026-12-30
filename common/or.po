@@ -1463,6 +1463,9 @@ msgstr ""
 msgid "Draft"
 msgstr "ଡ୍ରାଫ୍ଟ"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 #, fuzzy
 msgid "Draw"
 msgstr "ଆଙ୍କନ୍ତୁ"
@@ -2261,6 +2264,9 @@ msgstr "ଭୂସମାନ୍ତର"
 msgid "Horizontal scale"
 msgstr "ଭୂସମାନ୍ତର ସ୍କେଲ"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Horizontally"
 msgstr "ଭୂସମାନ୍ତର ଭାବେ"
@@ -2312,6 +2318,9 @@ msgstr "ଆମଦାନି କରନ୍ତୁ"
 #, fuzzy
 msgid "Import…"
 msgstr "ଆମଦାନି କରନ୍ତୁ…"
+
+msgid "In toolbar"
+msgstr ""
 
 #, fuzzy
 msgid "Inches"
@@ -3929,6 +3938,9 @@ msgstr "ରିସେଟ କରନ୍ତୁ"
 msgid "Reset Preferences"
 msgstr "ପସନ୍ଦ ରିସେଟ କରନ୍ତୁ"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 #, fuzzy
 msgid "Reset…"
 msgstr "ରିସେଟ କରନ୍ତୁ…"
@@ -3940,6 +3952,9 @@ msgstr "ପ୍ୟାନେଲ ୱିଣ୍ଡୋର ଆକାର ବଦଳାନ
 #, fuzzy
 msgid "Resize panels"
 msgstr "ପ୍ୟାନେଲର ଆକାର ବଦଳାନ୍ତୁ"
+
+msgid "Resize views"
+msgstr ""
 
 #, fuzzy
 msgid "Resolution"
@@ -4038,6 +4053,12 @@ msgstr "ଧାଡ଼ି"
 #, fuzzy
 msgid "Ruler"
 msgstr "ରୁଲର"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 #, fuzzy
 msgid "Rulers"
@@ -4153,9 +4174,24 @@ msgstr "ସ୍କ୍ରିନ ମୋଡ"
 msgid "Scripts"
 msgstr "ସ୍କ୍ରିପ୍ଟ"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 #, fuzzy
 msgid "Search"
 msgstr "ଖୋଜନ୍ତୁ"
+
+msgid "Search Tools"
+msgstr ""
 
 #, fuzzy
 msgid "Security"
@@ -5043,6 +5079,9 @@ msgstr "ଭୂଲମ୍ବ"
 msgid "Vertical Alignment"
 msgstr "ଭୂଲମ୍ବ ଆଲାଇନମେଣ୍ଟ"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Vertical Type Tool"
 msgstr "ଭୂଲମ୍ବ ଟେକ୍ସଟ ଟୁଲ"
@@ -5342,6 +5381,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

@@ -1141,6 +1141,10 @@ msgstr "Download abgebrochen."
 msgid "Draft"
 msgstr "Entwurf"
 
+#, fuzzy
+msgid "Drag tools to or from the toolbar."
+msgstr "Werkzeuge in die Werkzeugleiste oder aus ihr heraus ziehen."
+
 msgid "Draw"
 msgstr "Zeichnen"
 
@@ -1748,6 +1752,10 @@ msgstr "Horizontal"
 msgid "Horizontal scale"
 msgstr "Horizontale Skalierung"
 
+#, fuzzy
+msgid "Horizontal scroll bar"
+msgstr "Horizontale Bildlaufleiste"
+
 msgid "Horizontally"
 msgstr "Horizontal"
 
@@ -1786,6 +1794,10 @@ msgstr "Importieren"
 
 msgid "Import…"
 msgstr "Importieren…"
+
+#, fuzzy
+msgid "In toolbar"
+msgstr "In der Werkzeugleiste"
 
 msgid "Inches"
 msgstr "Zoll"
@@ -3018,6 +3030,10 @@ msgstr "Zurücksetzen"
 msgid "Reset Preferences"
 msgstr "Voreinstellungen zurücksetzen"
 
+#, fuzzy
+msgid "Reset Zero Point"
+msgstr "Nullpunkt zurücksetzen"
+
 msgid "Reset…"
 msgstr "Zurücksetzen…"
 
@@ -3026,6 +3042,10 @@ msgstr "Bedienfeldfenster skalieren"
 
 msgid "Resize panels"
 msgstr "Bedienfelder skalieren"
+
+#, fuzzy
+msgid "Resize views"
+msgstr "Ansichtsgrößen ändern"
 
 msgid "Resolution"
 msgstr "Auflösung"
@@ -3101,6 +3121,14 @@ msgstr "Zeilen"
 
 msgid "Ruler"
 msgstr "Lineal"
+
+#, fuzzy
+msgid "Ruler origin"
+msgstr "Linealursprung"
+
+#, fuzzy
+msgid "Ruler units"
+msgstr "Linealeinheiten"
 
 msgid "Rulers"
 msgstr "Lineale"
@@ -3191,8 +3219,28 @@ msgstr "Bildschirmmodus"
 msgid "Scripts"
 msgstr "Skripte"
 
+#, fuzzy
+msgid "Scroll down"
+msgstr "Bildlauf nach unten"
+
+#, fuzzy
+msgid "Scroll left"
+msgstr "Bildlauf nach links"
+
+#, fuzzy
+msgid "Scroll right"
+msgstr "Bildlauf nach rechts"
+
+#, fuzzy
+msgid "Scroll up"
+msgstr "Bildlauf nach oben"
+
 msgid "Search"
 msgstr "Suchen"
+
+#, fuzzy
+msgid "Search Tools"
+msgstr "Werkzeuge suchen"
 
 msgid "Security"
 msgstr "Sicherheit"
@@ -3881,6 +3929,10 @@ msgstr "Vertikal"
 msgid "Vertical Alignment"
 msgstr "Vertikale Ausrichtung"
 
+#, fuzzy
+msgid "Vertical scroll bar"
+msgstr "Vertikale Bildlaufleiste"
+
 msgid "Vertical Type Tool"
 msgstr "Vertikaler-Text-Werkzeug"
 
@@ -4141,6 +4193,10 @@ msgstr "{what}, {percent} % von {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+#, fuzzy
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr "↑↓ auswählen  Eingabetaste ausführen  Esc schließen"
 
 msgid "−Bin"
 msgstr "−Bin"

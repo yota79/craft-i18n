@@ -952,6 +952,9 @@ msgstr ""
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "AI 도우미"
 
@@ -1020,6 +1023,9 @@ msgstr "범위의 모든 페이지"
 
 msgid "All permissions"
 msgstr "모든 권한"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "모든 도구"
@@ -1699,6 +1705,9 @@ msgstr "Calculation order"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "두 점으로 보정"
 
@@ -1899,6 +1908,9 @@ msgstr "텍스트뿐 아니라 선 그림의 색상도 변경"
 
 msgid "Change Title"
 msgstr "제목 변경"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "{key} 변경"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2310,6 +2325,9 @@ msgstr ""
 msgid "Close panel"
 msgstr "패널 닫기"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "탭 닫기"
 
@@ -2330,6 +2348,12 @@ msgstr "윈도우 닫기"
 
 msgid "Close window"
 msgstr "창 닫기"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "닫힌 화살표"
@@ -2363,6 +2387,9 @@ msgstr "모든 페이지 접기"
 
 msgid "Collapse all tools"
 msgstr "모든 도구 접기"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "태그 접기"
@@ -2454,6 +2481,9 @@ msgstr "마일스톤 {m}에 제공됩니다. “준비됨”으로 표시된 항
 msgid "Coming soon"
 msgstr ""
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "주석 및 양식 데이터"
 
@@ -2497,6 +2527,9 @@ msgid "Comments panel"
 msgstr "주석 패널"
 
 msgid "Comments to send"
+msgstr ""
+
+msgid "Comments {n}"
 msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
@@ -4323,6 +4356,9 @@ msgstr "모든 페이지 펼치기"
 msgid "Expand all tools"
 msgstr "모든 도구 펼치기"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "태그 펼치기"
 
@@ -4738,6 +4774,9 @@ msgstr ""
 
 msgid "Find options"
 msgstr "찾기 옵션"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "텍스트 찾기"
@@ -5491,6 +5530,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "가로 역순"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6057,6 +6099,9 @@ msgstr ""
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Larger thumbnails"
 
@@ -6372,6 +6417,9 @@ msgstr ""
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "접근성 확보"
 
@@ -6669,6 +6717,9 @@ msgstr "추가 옵션"
 msgid "More options:"
 msgstr "추가 옵션:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6743,6 +6794,15 @@ msgstr "페이지 이동"
 
 msgid "Move pages"
 msgstr "페이지 이동"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr ""
@@ -7982,6 +8042,9 @@ msgstr "페이지 크기 조정 및 처리"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "페이지 축소판"
 
@@ -8032,6 +8095,9 @@ msgstr "{pages}페이지에는 배경을 가리는 자체 흰색 채우기가 �
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "{page}페이지에는 PdfCraft가 읽을 수 있는 것보다 많은 내용이 있습니다. 일부가 그려지지 않으며, 텍스트는 일부만 찾거나 복사할 수 있습니다."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8162,8 +8228,14 @@ msgstr "페이지: {n}개 중 {k}개"
 msgid "Pan & zoom"
 msgstr "팬 및 확대/축소"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "패널 레이아웃을 복원할 수 없습니다: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "패널 이동이 적용되지 않았습니다: {error}"
@@ -8233,6 +8305,9 @@ msgstr ""
 
 msgid "Paste pages"
 msgstr "페이지 붙여넣기"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "패턴 선"
@@ -8371,6 +8446,9 @@ msgstr "Photometric"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "빠른 도구 모음에서 도구를 선택하거나 위에 입력하세요."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8572,6 +8650,9 @@ msgstr "새 키를 누르세요(Esc로 취소)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "G-SYNC/FreeSync 깜박임 방지 (다음 실행 시 적용)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -9327,6 +9408,9 @@ msgstr "렌더링: hayro(부트스트랩) · UI: egui · 아이콘: Lucide(ISC) 
 msgid "Rendering…"
 msgstr "렌더링 중…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "닫은 탭 다시 열기"
 
@@ -9484,6 +9568,12 @@ msgstr "개체 크기 조정"
 
 msgid "Resize window to initial page"
 msgstr "초기 페이지에 맞게 창 크기 조정"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10125,6 +10215,9 @@ msgstr "스크립트는 파일이나 네트워크에 접근할 수 없는 샌드
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "스크립트는 파일이나 네트워크 접근 없이 샌드박스에서 실행됩니다. JavaScript가 꺼져 있어도 Acrobat의 표준 형식, 유효성 검사 및 계산 함수는 계속 작동합니다."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "긴 텍스트 스크롤"
 
@@ -10150,6 +10243,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10322,6 +10421,9 @@ msgstr "빠른 액세스를 위해 홈 페이지에 표시할 도구를 선택�
 
 msgid "Select Trigger:"
 msgstr "트리거 선택:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10650,8 +10752,14 @@ msgstr ""
 msgid "Show in folder"
 msgstr ""
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "탭 스트립에 표시"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "레이어 표시"
@@ -10682,6 +10790,9 @@ msgstr ""
 
 msgid "Show password"
 msgstr "암호 표시"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "보고서 표시"
@@ -10739,6 +10850,9 @@ msgstr "Shrink the page content to make room for the header and footer"
 
 msgid "Side by side"
 msgstr "나란히 보기"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "측면 패널"
@@ -10963,6 +11077,9 @@ msgstr "더 작은 페이지"
 msgid "Smaller text"
 msgstr ""
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Smaller thumbnails"
 
@@ -11033,6 +11150,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "일부 페이지에 계산 가능한 텍스트가 없습니다. 스캔한 이미지는 먼저 OCR을 실행해야 합니다."
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11354,6 +11474,12 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13179,6 +13305,9 @@ msgstr "오늘"
 msgid "Today: {date}"
 msgstr "오늘: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "페이지 맞춤 / 폭 맞춤 전환"
 
@@ -13208,6 +13337,9 @@ msgstr ""
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13774,6 +13906,9 @@ msgstr "Vertical resolution"
 msgid "Vertical reversed"
 msgstr "세로 역순"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "세로 텍스트는 이 선택 항목과 함께 이동할 수 없습니다."
 
@@ -13800,6 +13935,9 @@ msgstr "버전 {n} 보기"
 
 msgid "View signed version"
 msgstr "서명된 버전 보기"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14509,6 +14647,9 @@ msgid "{s} action"
 msgstr "{s} 동작"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

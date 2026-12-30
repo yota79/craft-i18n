@@ -1463,6 +1463,9 @@ msgstr ""
 msgid "Draft"
 msgstr "मसुदा"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 #, fuzzy
 msgid "Draw"
 msgstr "रेखाटा"
@@ -2261,6 +2264,9 @@ msgstr "आडवे"
 msgid "Horizontal scale"
 msgstr "आडवे प्रमाण"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Horizontally"
 msgstr "आडव्या दिशेने"
@@ -2312,6 +2318,9 @@ msgstr "आयात करा"
 #, fuzzy
 msgid "Import…"
 msgstr "आयात करा…"
+
+msgid "In toolbar"
+msgstr ""
 
 #, fuzzy
 msgid "Inches"
@@ -3928,6 +3937,9 @@ msgstr "रीसेट करा"
 msgid "Reset Preferences"
 msgstr "प्राधान्ये रीसेट करा"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 #, fuzzy
 msgid "Reset…"
 msgstr "रीसेट करा…"
@@ -3939,6 +3951,9 @@ msgstr "पॅनेल विंडोचा आकार बदला"
 #, fuzzy
 msgid "Resize panels"
 msgstr "पॅनेलचा आकार बदला"
+
+msgid "Resize views"
+msgstr ""
 
 #, fuzzy
 msgid "Resolution"
@@ -4037,6 +4052,12 @@ msgstr "ओळी"
 #, fuzzy
 msgid "Ruler"
 msgstr "मोजपट्टी"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 #, fuzzy
 msgid "Rulers"
@@ -4152,9 +4173,24 @@ msgstr "स्क्रीन मोड"
 msgid "Scripts"
 msgstr "स्क्रिप्ट"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 #, fuzzy
 msgid "Search"
 msgstr "शोधा"
+
+msgid "Search Tools"
+msgstr ""
 
 #, fuzzy
 msgid "Security"
@@ -5042,6 +5078,9 @@ msgstr "उभे"
 msgid "Vertical Alignment"
 msgstr "उभे संरेखन"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Vertical Type Tool"
 msgstr "उभा मजकूर साधन"
@@ -5341,6 +5380,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

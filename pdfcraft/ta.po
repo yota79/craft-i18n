@@ -1049,6 +1049,9 @@ msgstr "\"கையொப்பமிடு\" என்பதற்குப் 
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 #, fuzzy
 msgid "AI Assistant"
 msgstr "AI உதவியாளர்"
@@ -1125,6 +1128,9 @@ msgstr "வரம்பில் உள்ள அனைத்துப் பக
 #, fuzzy
 msgid "All permissions"
 msgstr "அனைத்து அனுமதிகளும்"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "அனைத்துக் கருவிகள்"
@@ -1880,6 +1886,9 @@ msgstr "கணக்கீட்டு வரிசை"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "இரு புள்ளிகளிலிருந்து அளவுத்திருத்தம் செய்"
 
@@ -2100,6 +2109,9 @@ msgstr "உரையுடன் கோட்டுக் கலையின் 
 
 msgid "Change Title"
 msgstr "தலைப்பை மாற்று"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "{key} ஐ மாற்று"
@@ -2342,6 +2354,9 @@ msgstr "அளவிடத் தொடங்க ஒரு கருவியை
 msgid "Choose a visible point on the model."
 msgstr "மாதிரியில் தெரியும் ஒரு புள்ளியைத் தேர்ந்தெடுக்கவும்."
 
+msgid "Choose a workspace"
+msgstr ""
+
 #, fuzzy
 msgid "Choose advanced unit formats first."
 msgstr "முதலில் மேம்பட்ட அலகு வடிவங்களைத் தேர்ந்தெடுக்கவும்."
@@ -2569,6 +2584,9 @@ msgstr "பிற தாவல்களை மூடு"
 msgid "Close panel"
 msgstr "பலகத்தை மூடு"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "தாவலை மூடு"
 
@@ -2592,6 +2610,12 @@ msgstr "சாளரத்தை மூடு"
 
 msgid "Close window"
 msgstr "சாளரத்தை மூடு"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "மூடிய அம்பு"
@@ -2628,6 +2652,9 @@ msgstr "அனைத்துப் பக்கங்களையும் ச�
 
 msgid "Collapse all tools"
 msgstr "அனைத்துக் கருவிகளையும் சுருக்கு"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "குறிச்சொல்லைச் சுருக்கு"
@@ -2726,6 +2753,9 @@ msgstr "மைல்கல் {m} இல் வரவுள்ளது. 'தய
 msgid "Coming soon"
 msgstr "விரைவில் வரும்"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "கருத்து மற்றும் படிவத் தரவு"
 
@@ -2772,6 +2802,9 @@ msgstr "கருத்துகள் பலகம்"
 #, fuzzy
 msgid "Comments to send"
 msgstr "அனுப்ப வேண்டிய கருத்துகள்"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "கருத்துகள், இணைப்புகள், புலங்கள் ஆகியவை அறிவிக்கப்பட குறிச்சொல் மரத்தில் இருக்க வேண்டும். குறிப்புகளைக் குறியிடவும்."
@@ -4788,6 +4821,9 @@ msgstr "அனைத்துப் பக்கங்களையும் வ�
 msgid "Expand all tools"
 msgstr "அனைத்துக் கருவிகளையும் விரிவாக்கு"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "குறிச்சொல்லை விரிவாக்கு"
 
@@ -5236,6 +5272,9 @@ msgstr "படிவப் புலங்களைத் தேடு"
 
 msgid "Find options"
 msgstr "தேடல் விருப்பங்கள்"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "உரையைத் தேடு"
@@ -6107,6 +6146,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "கிடைமட்டம் தலைகீழ்"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr "விரைவுப் பட்டை அமைப்புகள்"
 
@@ -6739,6 +6781,9 @@ msgstr "பெரிய உரை"
 msgid "Larger than 512 MiB"
 msgstr "512 MiB ஐ விடப் பெரியது"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "பெரிய சிறுபடங்கள்"
 
@@ -7086,6 +7131,9 @@ msgstr "குறைந்த நம்பக அளவுள்ள சொற்
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "இதைக் குறைத்தால் பழைய கோப்புகள் மறக்கப்படும். 0 எனில் பட்டியல் இருக்காது."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "அணுகத்தக்கதாக்கு"
 
@@ -7414,6 +7462,9 @@ msgstr "மேலும் விருப்பங்கள்"
 msgid "More options:"
 msgstr "மேலும் விருப்பங்கள்:"
 
+msgid "More tabs"
+msgstr ""
+
 #, fuzzy
 msgid "more than one H heading in it"
 msgstr "அதில் ஒன்றுக்கு மேற்பட்ட H தலைப்புகள் உள்ளன"
@@ -7494,6 +7545,15 @@ msgstr "பக்கத்தை நகர்த்து"
 
 msgid "Move pages"
 msgstr "பக்கங்களை நகர்த்து"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 #, fuzzy
 msgid "Move Tab Left"
@@ -8868,6 +8928,9 @@ msgstr "பக்க அளவும் கையாளுதலும்"
 msgid "Page templates"
 msgstr "பக்க வார்ப்புருக்கள்"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "பக்கச் சிறுபடங்கள்"
 
@@ -8922,6 +8985,9 @@ msgstr "பக்கம் {pages} தனக்கென வெள்ளைப�
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "பக்கம் {page} இல் PdfCraft படிக்கக்கூடியதை விட அதிகமான உள்ளடக்கம் உள்ளது: அதன் ஒரு பகுதி வரையப்படவில்லை, அதன் உரையில் ஒரு பகுதியை மட்டுமே கண்டறியவோ நகலெடுக்கவோ முடியும்."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -9065,8 +9131,14 @@ msgstr "பக்கங்கள்: {n} இல் {k}"
 msgid "Pan & zoom"
 msgstr "நகர்த்தல் & பெரிதாக்கம்"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "பலகத் தளவமைப்பை மீட்டெடுக்க இயலவில்லை: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "பலக நகர்வு பயன்படுத்தப்படவில்லை: {error}"
@@ -9141,6 +9213,9 @@ msgstr "படத்தை ஒட்டு"
 
 msgid "Paste pages"
 msgstr "பக்கங்களை ஒட்டு"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "வடிவமாதிரித் தீற்றல்கள்"
@@ -9296,6 +9371,9 @@ msgstr "ஒளியளவியல்"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "விரைவுப் பட்டையில் ஒரு கருவியைத் தேர்ந்தெடுக்கவும், அல்லது மேலே தட்டச்சிடவும்."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 #, fuzzy
 msgid "Pick page position"
@@ -9518,6 +9596,9 @@ msgstr "புதிய விசைகளை அழுத்தவும் (Es
 #, fuzzy
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "G-SYNC/FreeSync திரைச் சிமிட்டலைத் தடு (அடுத்த முறை தொடங்கும்போது பொருந்தும்)"
+
+msgid "Preview failed"
+msgstr ""
 
 #, fuzzy
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -10364,6 +10445,9 @@ msgstr "வரைவு: hayro (bootstrap) · இடைமுகம்: egui · 
 msgid "Rendering…"
 msgstr "வரைகிறது…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "மூடிய தாவலை மீண்டும் திற"
 
@@ -10529,6 +10613,12 @@ msgstr "பொருளின் அளவை மாற்று"
 
 msgid "Resize window to initial page"
 msgstr "சாளரத்தைத் தொடக்கப் பக்கத்துக்கு ஏற்ப மறுஅளவாக்கு"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 #, fuzzy
 msgid "Restore defaults"
@@ -11262,6 +11352,9 @@ msgstr "ஸ்கிரிப்ட்கள் கோப்பு அல்ல�
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "ஸ்கிரிப்ட்கள் கோப்பு அல்லது பிணைய அணுகல் இல்லாத சாண்ட்பாக்ஸில் இயங்கும். JavaScript நிறுத்தப்பட்டிருந்தாலும், Acrobat-இன் நிலையான வடிவமைப்பு, சரிபார்ப்பு, கணக்கீட்டுச் செயல்பாடுகள் செயல்படும்."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "நீண்ட உரையை ஸ்க்ரோல் செய்"
 
@@ -11292,6 +11385,12 @@ msgstr "ஒரு கோப்புறையில் தேடு…"
 
 msgid "Search all tools…"
 msgstr "அனைத்துக் கருவிகளையும் தேடு…"
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search comments"
 msgstr "கருத்துகளைத் தேடு"
@@ -11476,6 +11575,9 @@ msgstr "விரைவான அணுகலுக்கு உங்கள் 
 
 msgid "Select Trigger:"
 msgstr "தூண்டுதலைத் தேர்ந்தெடுக்கவும்:"
+
+msgid "Select {name}"
+msgstr ""
 
 #, fuzzy
 msgid "Selected area"
@@ -11836,9 +11938,15 @@ msgstr "Finder-இல் காட்டு"
 msgid "Show in folder"
 msgstr "கோப்புறையில் காட்டு"
 
+msgid "Show in one column"
+msgstr ""
+
 #, fuzzy
 msgid "Show in the tab strip"
 msgstr "தாவல் பட்டையில் காட்டு"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "அடுக்கைக் காட்டு"
@@ -11871,6 +11979,9 @@ msgstr "பக்க விளிம்பு நிழல்களைக் க
 
 msgid "Show password"
 msgstr "கடவுச்சொல்லைக் காட்டு"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "அறிக்கையைக் காட்டு"
@@ -11936,6 +12047,9 @@ msgstr "தலைப்பு மற்றும் அடிக்குறி�
 
 msgid "Side by side"
 msgstr "அருகருகே"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "பக்கப் பலகங்கள்"
@@ -12186,6 +12300,9 @@ msgstr "சிறிய பக்கங்கள்"
 msgid "Smaller text"
 msgstr "சிறிய உரை"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "சிறிய சிறுபடங்கள்"
 
@@ -12266,6 +12383,9 @@ msgstr "சில பக்கங்களில் எண்ணக்கூட�
 #, fuzzy
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "ஒட்டுதலுக்கு முன், சில மென் முகமூடிகளுக்கோ வடிவமாதிரி வண்ணங்களுக்கோ தெரிவுநிலைச் சரிபார்ப்பு தேவை."
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort comments by:"
 msgstr "கருத்துகளை இதன்படி வரிசைப்படுத்து:"
@@ -12633,6 +12753,12 @@ msgstr "வருடியை அணைத்து மீண்டும் இ
 #, fuzzy
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "வருடியை அணைத்து மீண்டும் இயக்கி, அது தயாராகும் வரை காத்திருந்து, பின்னர் \"மீண்டும் முயலவும்\" என்பதைத் தேர்ந்தெடுக்கவும்."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -14728,6 +14854,9 @@ msgstr "இன்று"
 msgid "Today: {date}"
 msgstr "இன்று: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "பக்கத்துக்குப் பொருத்து / அகலத்துக்குப் பொருத்து மாற்று"
 
@@ -14765,6 +14894,9 @@ msgstr "இந்த ஆவணத்துக்கு மிக அதிகம
 #, fuzzy
 msgid "Took too long to read"
 msgstr "படிக்க அதிக நேரம் ஆனது"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -15392,6 +15524,9 @@ msgstr "செங்குத்துத் தெளிவுத்திற�
 msgid "Vertical reversed"
 msgstr "செங்குத்து தலைகீழ்"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "செங்குத்து உரையை இந்தத் தேர்வுடன் நகர்த்த இயலாது."
 
@@ -15420,6 +15555,9 @@ msgstr "திருத்தம் {n} ஐப் பார்"
 
 msgid "View signed version"
 msgstr "கையொப்பமிட்ட பதிப்பைப் பார்"
+
+msgid "View {n}"
+msgstr ""
 
 #, fuzzy
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
@@ -16221,6 +16359,9 @@ msgstr "{s} செயல்"
 #, fuzzy
 msgid "{s} actions run in the JavaScript engine (M6)"
 msgstr "{s} செயல்கள் JavaScript இயந்திரத்தில் இயங்கும் (M6)"
+
+msgid "{tab}, modified"
+msgstr ""
 
 #, fuzzy
 msgid "{type} has {count} elements, but they come in sets of {n}"

@@ -1141,6 +1141,9 @@ msgstr "Hämtningen avbröts."
 msgid "Draft"
 msgstr "Utkast"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Rita"
 
@@ -1748,6 +1751,9 @@ msgstr "Vågrät"
 msgid "Horizontal scale"
 msgstr ""
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr ""
 
@@ -1786,6 +1792,9 @@ msgstr "Importera"
 
 msgid "Import…"
 msgstr "Importera…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Tum"
@@ -3018,6 +3027,9 @@ msgstr "Återställ"
 msgid "Reset Preferences"
 msgstr "Återställ inställningar"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Återställ…"
 
@@ -3026,6 +3038,9 @@ msgstr "Ändra storlek på panelfönster"
 
 msgid "Resize panels"
 msgstr "Ändra storlek på paneler"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr ""
@@ -3101,6 +3116,12 @@ msgstr ""
 
 msgid "Ruler"
 msgstr "Linjal"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Linjaler"
@@ -3191,8 +3212,23 @@ msgstr "Skärmläge"
 msgid "Scripts"
 msgstr "Skript"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Sök"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Säkerhet"
@@ -3881,6 +3917,9 @@ msgstr "Lodrät"
 msgid "Vertical Alignment"
 msgstr "Lodrät justering"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Vertikalt textverktyg"
 
@@ -4141,6 +4180,9 @@ msgstr "{what}, {percent} % av {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

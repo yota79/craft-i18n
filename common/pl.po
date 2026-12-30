@@ -1141,6 +1141,9 @@ msgstr "Anulowano pobieranie."
 msgid "Draft"
 msgstr "Robocza"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Rysowanie"
 
@@ -1749,6 +1752,9 @@ msgstr "Poziomo"
 msgid "Horizontal scale"
 msgstr "Skala pozioma"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "W poziomie"
 
@@ -1787,6 +1793,9 @@ msgstr "Importuj"
 
 msgid "Import…"
 msgstr "Importuj…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Cale"
@@ -3019,6 +3028,9 @@ msgstr "Resetuj"
 msgid "Reset Preferences"
 msgstr "Resetuj preferencje"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Resetuj…"
 
@@ -3027,6 +3039,9 @@ msgstr "Zmień rozmiar okna paneli"
 
 msgid "Resize panels"
 msgstr "Zmień rozmiar paneli"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Rozdzielczość"
@@ -3102,6 +3117,12 @@ msgstr "Wiersze"
 
 msgid "Ruler"
 msgstr "Linijka"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Linijki"
@@ -3192,8 +3213,23 @@ msgstr "Tryb ekranu"
 msgid "Scripts"
 msgstr "Skrypty"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Wyszukaj"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Zabezpieczenia"
@@ -3882,6 +3918,9 @@ msgstr "Pionowo"
 msgid "Vertical Alignment"
 msgstr "Wyrównanie w pionie"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Narzędzie Tekst pionowy"
 
@@ -4147,6 +4186,9 @@ msgstr "{what}, {percent}% z {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

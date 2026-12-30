@@ -1141,6 +1141,9 @@ msgstr "Nedlastingen ble avbrutt."
 msgid "Draft"
 msgstr "Kladd"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Tegn"
 
@@ -1748,6 +1751,9 @@ msgstr "Vannrett"
 msgid "Horizontal scale"
 msgstr "Vannrett skalering"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Vannrett"
 
@@ -1786,6 +1792,9 @@ msgstr "Importer"
 
 msgid "Import…"
 msgstr "Importer…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Tommer"
@@ -3018,6 +3027,9 @@ msgstr "Tilbakestill"
 msgid "Reset Preferences"
 msgstr "Tilbakestill innstillingene"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Tilbakestill…"
 
@@ -3026,6 +3038,9 @@ msgstr "Endre størrelse på panelvinduet"
 
 msgid "Resize panels"
 msgstr "Endre størrelse på panelene"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Oppløsning"
@@ -3101,6 +3116,12 @@ msgstr "Rader"
 
 msgid "Ruler"
 msgstr "Linjal"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Linjaler"
@@ -3191,8 +3212,23 @@ msgstr "Skjermmodus"
 msgid "Scripts"
 msgstr "Skript"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Søk"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Sikkerhet"
@@ -3881,6 +3917,9 @@ msgstr "Loddrett"
 msgid "Vertical Alignment"
 msgstr "Loddrett justering"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Verktøy for loddrett tekst"
 
@@ -4141,6 +4180,9 @@ msgstr "{what}, {percent} % av {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr "−Bin"

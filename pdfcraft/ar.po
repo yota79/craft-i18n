@@ -1040,6 +1040,9 @@ msgstr "بعد النقر على توقيع، أدخل رمز OTT من تطبي�
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "مساعد الذكاء الاصطناعي"
 
@@ -1108,6 +1111,9 @@ msgstr "كل الصفحات في النطاق"
 
 msgid "All permissions"
 msgstr "كل الأذونات"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "كل الأدوات"
@@ -1820,6 +1826,9 @@ msgstr "ترتيب الحساب"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "المعايرة من نقطتين"
 
@@ -2025,6 +2034,9 @@ msgstr "تغيير لون الخطوط أيضًا، وليس النص فقط"
 
 msgid "Change Title"
 msgstr "تغيير العنوان"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "تغيير {key}"
@@ -2252,6 +2264,9 @@ msgstr "اختر أداة لبدء القياس."
 msgid "Choose a visible point on the model."
 msgstr "اختر نقطة مرئية على النموذج."
 
+msgid "Choose a workspace"
+msgstr ""
+
 #, fuzzy
 msgid "Choose advanced unit formats first."
 msgstr "اختر تنسيقات الوحدات المتقدمة أولاً."
@@ -2469,6 +2484,9 @@ msgstr "إغلاق علامات التبويب الأخرى"
 msgid "Close panel"
 msgstr "إغلاق اللوحة"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "إغلاق علامة التبويب"
 
@@ -2489,6 +2507,12 @@ msgstr "إغلاق النافذة"
 
 msgid "Close window"
 msgstr "إغلاق النافذة"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "سهم مغلق"
@@ -2523,6 +2547,9 @@ msgstr "طي كل الصفحات"
 
 msgid "Collapse all tools"
 msgstr "طي كل الأدوات"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "طي الوسم"
@@ -2619,6 +2646,9 @@ msgstr "قادم في المرحلة {m}. العناصر الموسومة بـ«
 msgid "Coming soon"
 msgstr "قريبًا"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "بيانات التعليقات والنماذج"
 
@@ -2664,6 +2694,9 @@ msgstr "لوحة التعليقات"
 #, fuzzy
 msgid "Comments to send"
 msgstr "التعليقات المراد إرسالها"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "التعليقات والروابط والحقول يجب أن تكون في شجرة الوسوم كي تُعلَن. وسّم التعليقات التوضيحية."
@@ -4594,6 +4627,9 @@ msgstr "توسيع كل الصفحات"
 msgid "Expand all tools"
 msgstr "توسيع كل الأدوات"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "توسيع الوسم"
 
@@ -5021,6 +5057,9 @@ msgstr "البحث عن حقول النموذج"
 
 msgid "Find options"
 msgstr "خيارات البحث"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "البحث عن نص"
@@ -5854,6 +5893,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "أفقي معكوس"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 #, fuzzy
 msgid "Hotbar settings"
 msgstr "إعدادات الشريط السريع"
@@ -6447,6 +6489,9 @@ msgstr "نص أكبر"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "تكبير الصور المصغرة"
 
@@ -6777,6 +6822,9 @@ msgstr "كلمات منخفضة الثقة"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "جعل المستند سهل الوصول"
 
@@ -7090,6 +7138,9 @@ msgstr "خيارات أخرى"
 msgid "More options:"
 msgstr "خيارات أخرى:"
 
+msgid "More tabs"
+msgstr ""
+
 #, fuzzy
 msgid "more than one H heading in it"
 msgstr "أكثر من عنوان H واحد فيه"
@@ -7167,6 +7218,15 @@ msgstr "نقل الصفحة"
 
 msgid "Move pages"
 msgstr "نقل الصفحات"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "نقل علامة التبويب إلى اليسار"
@@ -8458,6 +8518,9 @@ msgstr "حجم الصفحات ومعالجتها"
 msgid "Page templates"
 msgstr "قوالب الصفحات"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "مصغرات الصفحات"
 
@@ -8510,6 +8573,9 @@ msgstr "الصفحة {pages} ترسم تعبئة بيضاء خاصة بها ست
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "تحتوي الصفحة {page} على محتوى أكثر مما يستطيع PdfCraft قراءته: جزء منها لا يُرسم، ولا يمكن البحث إلا في جزء من نصها أو نسخه."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8651,8 +8717,14 @@ msgstr "الصفحات: {k} من {n}"
 msgid "Pan & zoom"
 msgstr "التحريك والتكبير/التصغير"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "تعذرت استعادة تخطيط اللوحات: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "لم يُطبَّق نقل اللوحة: {error}"
@@ -8725,6 +8797,9 @@ msgstr "لصق الصورة"
 
 msgid "Paste pages"
 msgstr "لصق الصفحات"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "ضربات الأنماط"
@@ -8869,6 +8944,9 @@ msgstr "ضوئي"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "اختر أداة من الشريط السريع، أو اكتب أعلاه."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 #, fuzzy
 msgid "Pick page position"
@@ -9079,6 +9157,9 @@ msgstr "اضغط المفاتيح الجديدة (Esc للإلغاء)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "منع وميض G-SYNC/FreeSync (يسري عند التشغيل التالي)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "المعاينة للوحة. عيّن منطقة بالبوصة أدناه أو اتركها فارغة للورقة كلها."
@@ -9862,6 +9943,9 @@ msgstr "العرض: hayro (مبدئي) · الواجهة: egui · الأيقون
 msgid "Rendering…"
 msgstr "يُعرض…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "إعادة فتح علامة التبويب المغلقة"
 
@@ -10022,6 +10106,12 @@ msgstr "تغيير حجم عنصر"
 
 msgid "Resize window to initial page"
 msgstr "تغيير حجم النافذة ليلائم الصفحة الأولى"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 #, fuzzy
 msgid "Restore defaults"
@@ -10684,6 +10774,9 @@ msgstr "تعمل السكربتات في بيئة معزولة دون وصول �
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "تعمل السكربتات في بيئة معزولة دون وصول إلى الملفات أو الشبكة. عند إيقاف JavaScript تبقى دوال Acrobat القياسية للتنسيق والتحقق والحساب تعمل."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "تمرير النص الطويل"
 
@@ -10711,6 +10804,12 @@ msgstr "Search a folder…"
 #, fuzzy
 msgid "Search all tools…"
 msgstr "البحث في جميع الأدوات…"
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search comments"
 msgstr "البحث في التعليقات"
@@ -10886,6 +10985,9 @@ msgstr "حدد الأدوات المراد عرضها على صفحتك الرئ
 
 msgid "Select Trigger:"
 msgstr "اختر المشغِّل:"
+
+msgid "Select {name}"
+msgstr ""
 
 #, fuzzy
 msgid "Selected area"
@@ -11228,8 +11330,14 @@ msgstr "إظهار في Finder"
 msgid "Show in folder"
 msgstr "إظهار في المجلد"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "إظهار في شريط علامات التبويب"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "إظهار الطبقة"
@@ -11262,6 +11370,9 @@ msgstr "إظهار ظلال حواف الصفحات"
 
 msgid "Show password"
 msgstr "إظهار كلمة المرور"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "إظهار التقرير"
@@ -11320,6 +11431,9 @@ msgstr "تصغير محتوى الصفحة لإفساح المجال للرأس 
 
 msgid "Side by side"
 msgstr "جنبًا إلى جنب"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "اللوحات الجانبية"
@@ -11548,6 +11662,9 @@ msgstr "صفحات أصغر"
 msgid "Smaller text"
 msgstr "نص أصغر"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "تصغير الصور المصغرة"
 
@@ -11623,6 +11740,9 @@ msgstr "لا تحتوي بعض الصفحات على نص قابل للعد. ت�
 #, fuzzy
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "تتطلب بعض الأقنعة الناعمة أو تعبئات الأنماط فحص الرؤية قبل الالتقاط."
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort comments by:"
 msgstr "فرز التعليقات حسب:"
@@ -11961,6 +12081,12 @@ msgstr "أوقف تشغيل الماسح الضوئي ثم شغّله من جد�
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "أوقف تشغيل الماسح الضوئي ثم شغّله من جديد، وانتظر حتى يصبح جاهزًا، ثم اختر «إعادة المحاولة»."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13917,6 +14043,9 @@ msgstr "اليوم"
 msgid "Today: {date}"
 msgstr "اليوم: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "التبديل بين ملاءمة الصفحة وملاءمة العرض"
 
@@ -13946,6 +14075,9 @@ msgstr "عدد النوافذ لهذا المستند كبير جدًا"
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -14544,6 +14676,9 @@ msgstr "الدقة الرأسية"
 msgid "Vertical reversed"
 msgstr "عمودي معكوس"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "لا يمكن نقل النص العمودي مع هذا التحديد."
 
@@ -14572,6 +14707,9 @@ msgstr "عرض المراجعة {n}"
 
 msgid "View signed version"
 msgstr "عرض النسخة الموقعة"
+
+msgid "View {n}"
+msgstr ""
 
 #, fuzzy
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
@@ -15432,6 +15570,9 @@ msgstr "إجراء {s}"
 #, fuzzy
 msgid "{s} actions run in the JavaScript engine (M6)"
 msgstr "تعمل إجراءات {s} في محرك JavaScript ‏(M6)"
+
+msgid "{tab}, modified"
+msgstr ""
 
 #, fuzzy
 msgid "{type} has {count} elements, but they come in sets of {n}"

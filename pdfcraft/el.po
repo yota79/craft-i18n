@@ -952,6 +952,9 @@ msgstr "Μετά την Υπογραφή, εισαγάγετε τον κωδικ
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "Βοηθός AI"
 
@@ -1020,6 +1023,9 @@ msgstr "Όλες οι σελίδες του εύρους"
 
 msgid "All permissions"
 msgstr "Όλα τα δικαιώματα"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "Όλα τα εργαλεία"
@@ -1699,6 +1705,9 @@ msgstr "Σειρά υπολογισμού"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "Βαθμονόμηση με δύο σημεία"
 
@@ -1898,6 +1907,9 @@ msgid "Change the colour of line art as well as text"
 msgstr "Αλλαγή χρώματος και στα γραμμικά σχέδια, όχι μόνο στο κείμενο"
 
 msgid "Change Title"
+msgstr ""
+
+msgid "Change view"
 msgstr ""
 
 msgid "Change {key}"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2311,6 +2326,9 @@ msgstr "Κλείσιμο των άλλων καρτελών"
 msgid "Close panel"
 msgstr "Κλείσιμο πίνακα"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "Κλείσιμο καρτέλας"
 
@@ -2331,6 +2349,12 @@ msgstr "Κλείσιμο παραθύρου"
 
 msgid "Close window"
 msgstr "Κλείσιμο παραθύρου"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "Κλειστή αιχμή βέλους"
@@ -2364,6 +2388,9 @@ msgstr "Σύμπτυξη όλων των σελίδων"
 
 msgid "Collapse all tools"
 msgstr "Σύμπτυξη όλων των εργαλείων"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "Σύμπτυξη ετικέτας"
@@ -2455,6 +2482,9 @@ msgstr "Αναμένεται στο ορόσημο {m}. Τα στοιχεία μ
 msgid "Coming soon"
 msgstr "Σύντομα"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "Δεδομένα σχολίων και φόρμας"
 
@@ -2498,6 +2528,9 @@ msgid "Comments panel"
 msgstr "Πίνακας σχολίων"
 
 msgid "Comments to send"
+msgstr ""
+
+msgid "Comments {n}"
 msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
@@ -4327,6 +4360,9 @@ msgstr "Ανάπτυξη όλων των σελίδων"
 msgid "Expand all tools"
 msgstr "Ανάπτυξη όλων των εργαλείων"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "Ανάπτυξη ετικέτας"
 
@@ -4742,6 +4778,9 @@ msgstr ""
 
 msgid "Find options"
 msgstr "Επιλογές αναζήτησης"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "Εύρεση κειμένου"
@@ -5495,6 +5534,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "Οριζόντια αντίστροφα"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6061,6 +6103,9 @@ msgstr "Μεγαλύτερο κείμενο"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Μεγαλύτερες μικρογραφίες"
 
@@ -6376,6 +6421,9 @@ msgstr "ΛΕΞΕΙΣ ΧΑΜΗΛΗΣ ΑΞΙΟΠΙΣΤΙΑΣ"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "Lowering this forgets the oldest files. At 0 there is no list."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "Βελτίωση προσβασιμότητας"
 
@@ -6673,6 +6721,9 @@ msgstr "Περισσότερες επιλογές"
 msgid "More options:"
 msgstr "Περισσότερες επιλογές:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6747,6 +6798,15 @@ msgstr "Μετακίνηση σελίδας"
 
 msgid "Move pages"
 msgstr "Μετακίνηση σελίδων"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "Μετακίνηση καρτέλας αριστερά"
@@ -7986,6 +8046,9 @@ msgstr "Μέγεθος και διαχείριση σελίδων"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "Μικρογραφίες σελίδων"
 
@@ -8036,6 +8099,9 @@ msgstr "Η σελίδα {pages} έχει δική της λευκή γέμιση
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Η σελίδα {page} περιέχει περισσότερο περιεχόμενο από όσο μπορεί να διαβάσει το PdfCraft: ένα μέρος της δεν σχεδιάζεται και μόνο μέρος του κειμένου της μπορεί να αναζητηθεί ή να αντιγραφεί."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8166,7 +8232,13 @@ msgstr "Σελίδες: {k} από {n}"
 msgid "Pan & zoom"
 msgstr "Μετατόπιση και ζουμ"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
+msgstr ""
+
+msgid "Panel Menu"
 msgstr ""
 
 msgid "Panel move was not applied: {error}"
@@ -8237,6 +8309,9 @@ msgstr "Επικόλληση εικόνας"
 
 msgid "Paste pages"
 msgstr "Επικόλληση σελίδων"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "Πινελιές μοτίβων"
@@ -8375,6 +8450,9 @@ msgstr "Photometric"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Επιλέξτε εργαλείο από τη γραμμή γρήγορης πρόσβασης ή πληκτρολογήστε παραπάνω."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8576,6 +8654,9 @@ msgstr "Πατήστε τα νέα πλήκτρα (Esc για ακύρωση)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "Αποτροπή τρεμοπαίγματος G-SYNC/FreeSync (στην επόμενη εκκίνηση)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -9331,6 +9412,9 @@ msgstr "Απόδοση: hayro (bootstrap) · Περιβάλλον: egui · Ει�
 msgid "Rendering…"
 msgstr ""
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "Επαναφορά κλειστής καρτέλας"
 
@@ -9488,6 +9572,12 @@ msgstr "Αλλαγή μεγέθους αντικειμένου"
 
 msgid "Resize window to initial page"
 msgstr "Προσαρμογή μεγέθους παραθύρου στην αρχική σελίδα"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10129,6 +10219,9 @@ msgstr "Οι δέσμες ενεργειών εκτελούνται σε απο�
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Τα σενάρια εκτελούνται σε απομονωμένο περιβάλλον χωρίς πρόσβαση σε αρχεία ή δίκτυο. Με απενεργοποιημένη τη JavaScript, οι τυπικές λειτουργίες μορφοποίησης, επικύρωσης και υπολογισμού του Acrobat εξακολουθούν να λειτουργούν."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "Κύλιση μεγάλου κειμένου"
 
@@ -10154,6 +10247,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10326,6 +10425,9 @@ msgstr "Επιλέξτε εργαλεία για εμφάνιση στην Αρ�
 
 msgid "Select Trigger:"
 msgstr "Επιλέξτε συμβάν ενεργοποίησης:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10654,8 +10756,14 @@ msgstr "Εμφάνιση στο Finder"
 msgid "Show in folder"
 msgstr "Εμφάνιση στον φάκελο"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "Εμφάνιση στη γραμμή καρτελών"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "Εμφάνιση επιπέδου"
@@ -10686,6 +10794,9 @@ msgstr "Εμφάνιση σκιών στα άκρα των σελίδων"
 
 msgid "Show password"
 msgstr "Εμφάνιση κωδικού πρόσβασης"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "Εμφάνιση αναφοράς"
@@ -10743,6 +10854,9 @@ msgstr "Σμίκρυνση του περιεχομένου της σελίδας
 
 msgid "Side by side"
 msgstr "Δίπλα-δίπλα"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "Πλευρικοί πίνακες"
@@ -10967,6 +11081,9 @@ msgstr "Μικρότερες σελίδες"
 msgid "Smaller text"
 msgstr "Μικρότερο κείμενο"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Μικρότερες μικρογραφίες"
 
@@ -11037,6 +11154,9 @@ msgid "Some pages contain no countable text. Scanned images need OCR first."
 msgstr "Ορισμένες σελίδες δεν περιέχουν κείμενο για καταμέτρηση. Οι σαρωμένες εικόνες χρειάζονται πρώτα OCR."
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
+msgstr ""
+
+msgid "Sort by: {sort}"
 msgstr ""
 
 msgid "Sort comments by:"
@@ -11358,6 +11478,12 @@ msgstr "Switch the scanner off and on again, wait until it is ready, then choose
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Switch the scanner off and on again, wait until it is ready, then choose Try again."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13184,6 +13310,9 @@ msgstr "Σήμερα"
 msgid "Today: {date}"
 msgstr "Σήμερα: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "Εναλλαγή προσαρμογής στη σελίδα / στο πλάτος"
 
@@ -13213,6 +13342,9 @@ msgstr "Πάρα πολλά παράθυρα για αυτό το έγγραφο
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13779,6 +13911,9 @@ msgstr "Vertical resolution"
 msgid "Vertical reversed"
 msgstr "Κατακόρυφα αντίστροφα"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "Δεν είναι δυνατή η μετακίνηση κατακόρυφου κειμένου με αυτή την επιλογή."
 
@@ -13805,6 +13940,9 @@ msgstr "Προβολή αναθεώρησης {n}"
 
 msgid "View signed version"
 msgstr "Προβολή υπογεγραμμένης έκδοσης"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14538,6 +14676,9 @@ msgid "{s} action"
 msgstr "Ενέργεια {s}"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

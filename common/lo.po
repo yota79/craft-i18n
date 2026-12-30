@@ -1141,6 +1141,9 @@ msgstr "ຍົກເລີກການດາວໂຫຼດແລ້ວ."
 msgid "Draft"
 msgstr ""
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr ""
 
@@ -1747,6 +1750,9 @@ msgstr ""
 msgid "Horizontal scale"
 msgstr ""
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr ""
 
@@ -1784,6 +1790,9 @@ msgid "Import"
 msgstr ""
 
 msgid "Import…"
+msgstr ""
+
+msgid "In toolbar"
 msgstr ""
 
 msgid "Inches"
@@ -3017,6 +3026,9 @@ msgstr ""
 msgid "Reset Preferences"
 msgstr ""
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr ""
 
@@ -3024,6 +3036,9 @@ msgid "Resize panel window"
 msgstr ""
 
 msgid "Resize panels"
+msgstr ""
+
+msgid "Resize views"
 msgstr ""
 
 msgid "Resolution"
@@ -3099,6 +3114,12 @@ msgid "Rows"
 msgstr ""
 
 msgid "Ruler"
+msgstr ""
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
 msgstr ""
 
 msgid "Rulers"
@@ -3190,7 +3211,22 @@ msgstr ""
 msgid "Scripts"
 msgstr ""
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
+msgstr ""
+
+msgid "Search Tools"
 msgstr ""
 
 msgid "Security"
@@ -3880,6 +3916,9 @@ msgstr ""
 msgid "Vertical Alignment"
 msgstr ""
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr ""
 
@@ -4135,6 +4174,9 @@ msgstr "{what}, {percent}% ຂອງ {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr ""

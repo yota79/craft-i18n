@@ -318,7 +318,7 @@ msgid "Automatically"
 msgstr "Automaticamente"
 
 msgid "AutoSave"
-msgstr ""
+msgstr "Autogardado"
 
 msgid "Available"
 msgstr "Dispoñíbel"
@@ -1120,6 +1120,9 @@ msgstr ""
 msgid "Draft"
 msgstr "Borrador"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "Debuxar"
 
@@ -1723,6 +1726,9 @@ msgstr "Horizontal"
 msgid "Horizontal scale"
 msgstr "Escala horizontal"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr "Horizontalmente"
 
@@ -1761,6 +1767,9 @@ msgstr "Importar"
 
 msgid "Import…"
 msgstr "Importar…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "Polgadas"
@@ -2983,6 +2992,9 @@ msgstr "Restabelecer"
 msgid "Reset Preferences"
 msgstr "Restabelecer preferencias"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Restabelecer…"
 
@@ -2991,6 +3003,9 @@ msgstr "Redimensionar xanela do panel"
 
 msgid "Resize panels"
 msgstr "Redimensionar paneis"
+
+msgid "Resize views"
+msgstr ""
 
 msgid "Resolution"
 msgstr "Resolución"
@@ -3066,6 +3081,12 @@ msgstr "Filas"
 
 msgid "Ruler"
 msgstr "Regra"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr "Regras"
@@ -3154,8 +3175,23 @@ msgstr "Modo de pantalla"
 msgid "Scripts"
 msgstr "Scripts"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Buscar"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr "Seguranza"
@@ -3832,6 +3868,9 @@ msgstr "Vertical"
 msgid "Vertical Alignment"
 msgstr "Aliñamento vertical"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr "Ferramenta de texto vertical"
 
@@ -4079,6 +4118,9 @@ msgid "{what}, {percent}% of {size}"
 msgstr ""
 
 msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
 msgstr ""
 
 msgid "−Bin"

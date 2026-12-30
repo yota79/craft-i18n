@@ -952,6 +952,9 @@ msgstr "После нажатия «Подписать» введите OTT-ко
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "ИИ-помощник"
 
@@ -1020,6 +1023,9 @@ msgstr "Все страницы в диапазоне"
 
 msgid "All permissions"
 msgstr "Все разрешения"
+
+msgid "All Tools"
+msgstr ""
 
 msgid "All tools"
 msgstr "Все инструменты"
@@ -1699,6 +1705,9 @@ msgstr "Порядок вычислений"
 msgid "Calculation order links"
 msgstr ""
 
+msgid "Calendar"
+msgstr ""
+
 msgid "Calibrate from two points"
 msgstr "Калибровать по двум точкам"
 
@@ -1899,6 +1908,9 @@ msgstr "Менять цвет и линий, а не только текста"
 
 msgid "Change Title"
 msgstr "Изменить заголовок"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "Изменить {key}"
@@ -2116,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr "Выберите видимую точку на модели."
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr "Сначала выберите расширенные форматы единиц."
 
@@ -2312,6 +2327,9 @@ msgstr "Закрыть другие вкладки"
 msgid "Close panel"
 msgstr "Закрыть панель"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "Закрыть вкладку"
 
@@ -2332,6 +2350,12 @@ msgstr "Закрыть окно"
 
 msgid "Close window"
 msgstr "Закрыть окно"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "Закрытая стрелка"
@@ -2365,6 +2389,9 @@ msgstr "Свернуть все страницы"
 
 msgid "Collapse all tools"
 msgstr "Свернуть все инструменты"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "Свернуть тег"
@@ -2456,6 +2483,9 @@ msgstr "Появится на этапе {m}. Пункты с пометкой �
 msgid "Coming soon"
 msgstr "Скоро"
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "Комментарии и данные формы"
 
@@ -2500,6 +2530,9 @@ msgstr "Панель комментариев"
 
 msgid "Comments to send"
 msgstr "Отправляемые комментарии"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
 msgstr "Комментарии, ссылки и поля должны быть в дереве тегов, чтобы озвучиваться. Разметьте аннотации."
@@ -4331,6 +4364,9 @@ msgstr "Развернуть все страницы"
 msgid "Expand all tools"
 msgstr "Развернуть все инструменты"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "Развернуть тег"
 
@@ -4746,6 +4782,9 @@ msgstr "Найти поля формы"
 
 msgid "Find options"
 msgstr "Параметры поиска"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "Найти текст"
@@ -5499,6 +5538,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "По горизонтали в обратном порядке"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr ""
 
@@ -6065,6 +6107,9 @@ msgstr "Больший текст"
 msgid "Larger than 512 MiB"
 msgstr "Larger than 512 MiB"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "Увеличить миниатюры"
 
@@ -6380,6 +6425,9 @@ msgstr "СЛОВА С НИЗКОЙ ДОСТОВЕРНОСТЬЮ"
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "При уменьшении самые старые файлы удаляются из списка. При 0 список не ведётся."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "Сделать доступным"
 
@@ -6677,6 +6725,9 @@ msgstr "Ещё"
 msgid "More options:"
 msgstr "Дополнительные параметры:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6751,6 +6802,15 @@ msgstr "Переместить страницу"
 
 msgid "Move pages"
 msgstr "Переместить страницы"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr "Переместить вкладку влево"
@@ -7990,6 +8050,9 @@ msgstr "Размер и обработка страниц"
 msgid "Page templates"
 msgstr ""
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "Миниатюры страниц"
 
@@ -8040,6 +8103,9 @@ msgstr "Страница с собственной белой заливкой, 
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
 msgstr "Страница {page} содержит больше содержимого, чем PdfCraft может прочитать: часть не отрисована, а найти или скопировать можно лишь часть её текста."
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "Page {page}: {reading} {label}"
 msgstr ""
@@ -8170,8 +8236,14 @@ msgstr "Страницы: {k} из {n}"
 msgid "Pan & zoom"
 msgstr "Панорамирование и масштабирование"
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "Не удалось восстановить расположение панелей: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "Перемещение панели не применено: {error}"
@@ -8241,6 +8313,9 @@ msgstr "Вставить изображение"
 
 msgid "Paste pages"
 msgstr "Вставить страницы"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr "Штрихи узоров"
@@ -8379,6 +8454,9 @@ msgstr "Фотометрия"
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "Выберите инструмент на быстрой панели или введите выше."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr "Выбрать позицию на странице"
@@ -8580,6 +8658,9 @@ msgstr "Нажмите новые клавиши (Esc — отмена)"
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
 msgstr "Предотвращать мерцание G-SYNC/FreeSync (после перезапуска)"
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
 msgstr "Предпросмотр для стекла. Задайте область в дюймах ниже или оставьте пустой для всего листа."
@@ -9335,6 +9416,9 @@ msgstr "Рендеринг: hayro (bootstrap) · UI: egui · Иконки: Lucid
 msgid "Rendering…"
 msgstr "Отрисовка…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "Открыть закрытую вкладку"
 
@@ -9492,6 +9576,12 @@ msgstr "Изменить размер объекта"
 
 msgid "Resize window to initial page"
 msgstr "Изменять размер окна по начальной странице"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10133,6 +10223,9 @@ msgstr "Скрипты выполняются в песочнице без до�
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "Скрипты выполняются в песочнице без доступа к файлам и сети. При отключённом JavaScript стандартные функции Acrobat форматирования, проверки и вычислений всё равно работают."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "Прокрутка длинного текста"
 
@@ -10158,6 +10251,12 @@ msgid "Search a folder…"
 msgstr "Search a folder…"
 
 msgid "Search all tools…"
+msgstr ""
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
 msgstr ""
 
 msgid "Search comments"
@@ -10330,6 +10429,9 @@ msgstr "Выберите инструменты для отображения н
 
 msgid "Select Trigger:"
 msgstr "Выберите триггер:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10658,8 +10760,14 @@ msgstr "Показать в Finder"
 msgid "Show in folder"
 msgstr "Показать в папке"
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
 msgstr "Показывать на панели вкладок"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show layer"
 msgstr "Показать слой"
@@ -10690,6 +10798,9 @@ msgstr "Показывать тени по краям страниц"
 
 msgid "Show password"
 msgstr "Показать пароль"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "Показать отчёт"
@@ -10747,6 +10858,9 @@ msgstr "Уменьшить содержимое страницы, чтобы о�
 
 msgid "Side by side"
 msgstr "Рядом"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "Боковые панели"
@@ -10971,6 +11085,9 @@ msgstr "Мельче страницы"
 msgid "Smaller text"
 msgstr "Меньший текст"
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "Уменьшить миниатюры"
 
@@ -11042,6 +11159,9 @@ msgstr "На некоторых страницах нет текста для п
 
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Для некоторых мягких масок или заливок узором требуется проверка видимости перед привязкой."
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort comments by:"
 msgstr "Сортировать комментарии по:"
@@ -11362,6 +11482,12 @@ msgstr "Выключите и снова включите сканер и дож
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
 msgstr "Выключите и снова включите сканер и дождитесь его готовности, затем нажмите «Повторить»."
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
+msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
 msgstr ""
@@ -13189,6 +13315,9 @@ msgstr "Сегодня"
 msgid "Today: {date}"
 msgstr "Сегодня: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "Переключить по странице / по ширине"
 
@@ -13218,6 +13347,9 @@ msgstr ""
 
 msgid "Took too long to read"
 msgstr "Took too long to read"
+
+msgid "Tool group"
+msgstr ""
 
 msgid "Toolbar"
 msgstr ""
@@ -13784,6 +13916,9 @@ msgstr "Вертикальное разрешение"
 msgid "Vertical reversed"
 msgstr "По вертикали в обратном порядке"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "Вертикальный текст нельзя переместить вместе с этим выделением."
 
@@ -13810,6 +13945,9 @@ msgstr "Просмотреть ревизию {n}"
 
 msgid "View signed version"
 msgstr "Просмотреть подписанную версию"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14567,6 +14705,9 @@ msgid "{s} action"
 msgstr "{s} действие"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"

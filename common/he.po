@@ -1141,6 +1141,9 @@ msgstr "ההורדה בוטלה."
 msgid "Draft"
 msgstr "טיוטה"
 
+msgid "Drag tools to or from the toolbar."
+msgstr ""
+
 msgid "Draw"
 msgstr "ציור"
 
@@ -1749,6 +1752,9 @@ msgstr "אופקי"
 msgid "Horizontal scale"
 msgstr ""
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 msgid "Horizontally"
 msgstr ""
 
@@ -1787,6 +1793,9 @@ msgstr ""
 
 msgid "Import…"
 msgstr "ייבוא…"
+
+msgid "In toolbar"
+msgstr ""
 
 msgid "Inches"
 msgstr "אינצ'ים"
@@ -3019,6 +3028,9 @@ msgstr "איפוס"
 msgid "Reset Preferences"
 msgstr ""
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "איפוס…"
 
@@ -3026,6 +3038,9 @@ msgid "Resize panel window"
 msgstr ""
 
 msgid "Resize panels"
+msgstr ""
+
+msgid "Resize views"
 msgstr ""
 
 msgid "Resolution"
@@ -3102,6 +3117,12 @@ msgstr ""
 
 msgid "Ruler"
 msgstr "סרגל"
+
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
 
 msgid "Rulers"
 msgstr ""
@@ -3192,8 +3213,23 @@ msgstr ""
 msgid "Scripts"
 msgstr "כתבים"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "חיפוש"
+
+msgid "Search Tools"
+msgstr ""
 
 msgid "Security"
 msgstr ""
@@ -3882,6 +3918,9 @@ msgstr "אנכי"
 msgid "Vertical Alignment"
 msgstr "יישור אנכי"
 
+msgid "Vertical scroll bar"
+msgstr ""
+
 msgid "Vertical Type Tool"
 msgstr ""
 
@@ -4147,6 +4186,9 @@ msgstr "{what}, {percent}% מתוך {size}"
 #, fuzzy
 msgid "{what}: {error}"
 msgstr "{what}: {error}"
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 msgid "−Bin"
 msgstr ""
